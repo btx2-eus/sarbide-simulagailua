@@ -178,7 +178,7 @@ table.yrs tr.last td { font-weight: 700; }
 ul.flags { list-style: none; margin: -4px 0 0; padding: 0; display: grid; gap: 2px; font-size: .8rem; color: var(--muted); }
 ul.flags b { color: var(--ink); margin-right: 2px; }
 .deg { scroll-margin-top: 150px; }
-@media (max-width: 920px) { .deg { scroll-margin-top: 12px; } }
+
 
 .panel { background: var(--sheet); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px; display: grid; gap: 8px; min-width: 0; }
 .panel h2 { font-size: 1.12rem; font-weight: 700; }
@@ -256,6 +256,28 @@ details summary { cursor: pointer; color: var(--accent); font-weight: 700; }
 .nag .k.prov { text-transform: none; letter-spacing: 0; color: var(--warn); font-weight: 700; }
 .v-thin { background: var(--paper); color: var(--muted); }
 .banner.intro { background: var(--accent-soft); }
+#sheet:focus, #sec-degs:focus, #rcol:focus { outline: none; }
+.linkbtn { border: 0; background: none; padding: 6px 4px; color: var(--accent); text-decoration: underline; cursor: pointer; font-size: .88rem; }
+.ovt .mob { display: none; }
+.jump { display: none; }
+.picked .x { min-width: 36px; min-height: 36px; }
+@media (max-width: 920px) {
+  .jump { display: flex; position: sticky; top: env(safe-area-inset-top, 0px); z-index: 6; margin: 12px -16px 0; padding: 6px 16px; gap: 6px; background: rgba(246, 247, 244, .96); border-bottom: 1px solid var(--line); }
+  .jump a { flex: 1; text-align: center; padding: 9px 6px; border-radius: 8px; border: 1px solid var(--line); background: var(--sheet); color: var(--accent); font-weight: 700; font-size: .9rem; text-decoration: none; min-height: 44px; display: flex; align-items: center; justify-content: center; gap: 6px; }
+  .jump a .num { font-size: .75rem; color: var(--muted); font-weight: 600; }
+  #sheet, #sec-degs, #rcol, .deg { scroll-margin-top: 66px; }
+  .picked .ops { gap: 6px; }
+  .picked .x { min-width: 44px; min-height: 44px; border: 1px solid var(--line); }
+  .row { grid-template-columns: minmax(0, 1fr) 82px 44px; }
+  .row .x { min-height: 44px; }
+}
+@media (max-width: 520px) {
+  .ovt .mob { display: inline; }
+  .ovt small.mob { display: block; font-family: var(--f-body); font-size: .74rem; color: var(--muted); font-weight: 400; white-space: nowrap; }
+  .ovt .dsk { display: none; }
+  .ovt.hn .dcol { display: none; }
+  table.ovt td.you { white-space: nowrap; }
+}
 
 /* ---------- explainer + footer ---------- */
 .how { margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; }
@@ -295,7 +317,7 @@ footer a { color: var(--accent); }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   body { background: #fff; font-size: 10pt; }
   .wrap { padding: 0; max-width: none; }
-  .top .lang, .top h1 small, .banner, .sheet, #whatif, .btn, .x, details, .how, footer button, .ticks { display: none !important; }
+  .top .lang, .top h1 small, .banner, .jump, .sheet, #whatif, .btn, .x, details, .how, footer button, .ticks { display: none !important; }
   .top { padding-bottom: 8px; }
   .top h1 { font-size: 18pt; }
   .grid { display: block; margin-top: 8px; }
@@ -364,6 +386,9 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       prioPick: 'Aukeratu zure zikloa (01) lehentasuna duzun jakiteko.', tagNoPrio: 'Lehentasunik ez',
       sampleBanner: 'Adibideko notak dira.', sampleBanner2: 'Aldatu zureak jartzeko, edo hasi hutsetik.',
       clear: 'Hutsetik hasi', example: 'Adibidea kargatu',
+      goGrades: 'Sartu notak', goDegs: 'Bilatu graduak', exampleOr: 'edo ikusi adibide bat',
+      navL: 'Atalak', navGrades: 'Notak', navDegs: 'Graduak', navRes: 'Emaitzak',
+      ovYouCut: 'Zu / ebakia', histShort: (k, n) => `${k}/${n} ikasturte`,
       s1: 'Batxilergoa', s1hint: 'Ikasgai guztien batez besteko aritmetikoa, bi kurtsoetakoa. Erlijioa ez da kontatzen.',
       mota: 'Batxilergo mota',
       motak: { zt: 'Zientzia eta Teknologia', ggz: 'Giza eta Gizarte Zientziak', arteak: 'Arteak', orokorra: 'Orokorra' },
@@ -385,7 +410,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       admAcc: 'Sarbide-fasean egin duzu: han ateratako notarekin haztatzen du, ez da bi aldiz kontatzen.',
       admDup: 'Errepikatuta: behin bakarrik kontatzen da.',
       admOver: 'Gehienez 3 ikasgai (+ 2. atzerriko hizkuntza): hau ez da kontatzen.',
-      intro: 'Oraindik ez dago notarik.', intro2: 'Sartu zureak, edo ikusi nola dabilen adibide batekin.',
+      intro: 'Oraindik ez dago notarik.', intro2: 'Hasi dakizunetik: zure notak edo interesatzen zaizkizun graduak.',
       prov: 'behin-behinekoa', provT: 'Emaitza behin-behinekoa.', missT: 'Falta da:',
       missCourse: (c, k, n) => `${c}: ${k}/${n} ikasgairen nota`, missAvg: c => `${c}: batez bestekoa`,
       missBad: 'nota okerren bat (0–10, gehienez 3 hamartar)', missN: c => `${c}: ikasgai kopurua (zenbaki osoa)`,
@@ -503,6 +528,9 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       prioPick: 'Elige tu ciclo (01) para saber si tienes prioridad.', tagNoPrio: 'Sin prioridad',
       sampleBanner: 'Son notas de ejemplo.', sampleBanner2: 'Cámbialas por las tuyas o empieza de cero.',
       clear: 'Empezar de cero', example: 'Cargar ejemplo',
+      goGrades: 'Introducir notas', goDegs: 'Buscar grados', exampleOr: 'o ver un ejemplo',
+      navL: 'Secciones', navGrades: 'Notas', navDegs: 'Grados', navRes: 'Resultados',
+      ovYouCut: 'Tú / corte', histShort: (k, n) => `${k} de ${n} ${n === 1 ? 'curso' : 'cursos'}`,
       s1: 'Bachillerato', s1hint: 'Media aritmética de todas las materias de los dos cursos. Religión no cuenta.',
       mota: 'Modalidad de bachillerato',
       motak: { zt: 'Ciencias y Tecnología', ggz: 'Humanidades y CC. Sociales', arteak: 'Artes', orokorra: 'General' },
@@ -524,7 +552,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       admAcc: 'Ya la hiciste en la fase de acceso: pondera con esa nota, no cuenta dos veces.',
       admDup: 'Repetida: solo cuenta una vez.',
       admOver: 'Máximo 3 materias (+ 2.ª lengua extranjera): esta no cuenta.',
-      intro: 'Todavía no hay notas.', intro2: 'Introduce las tuyas o mira cómo funciona con un ejemplo.',
+      intro: 'Todavía no hay notas.', intro2: 'Empieza por lo que ya sabes: tus notas o los grados que te interesan.',
       prov: 'provisional', provT: 'Resultado provisional.', missT: 'Falta:',
       missCourse: (c, k, n) => `${c}: nota de ${k} de ${n} materias`, missAvg: c => `${c}: la media`,
       missBad: 'alguna nota no válida (0–10, hasta 3 decimales)', missN: c => `${c}: el número de materias (entero)`,
@@ -667,6 +695,15 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
   if (S && S.sample && getMine()) restoreMine();
   if (!S || !S.b1 || !S.sf || S.sample) S = blank(S && S.lang === 'es' ? 'es' : 'eu');
   normalize();
+  // course rows start with template subject names; translate those (and only those) when the language changes
+  function relabel(from, to) {
+    if (from === to || !T[from] || !T[to]) return;
+    const pairs = new Map();
+    ['b1rows', 'b2rows'].forEach(k => T[from][k].forEach((n, i) => pairs.set(n, T[to][k][i])));
+    const extra = { eu: ['Biologia', 'Kimika', 'Matematika II'], es: ['Biología', 'Química', 'Matemáticas II'] };
+    if (extra[from] && extra[to]) extra[from].forEach((n, i) => pairs.set(n, extra[to][i]));
+    ['b1', 'b2'].forEach(k => (S[k] && S[k].rows || []).forEach(r => { if (pairs.has(r.n)) r.n = pairs.get(r.n); }));
+  }
   function save() { try { localStorage.setItem(STORE, JSON.stringify(S)); return true; } catch (e) { return false; } }
 
   let campusFilter = 'all';
@@ -889,7 +926,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       ${adm}
       ${S.adm.length < 4 ? `<button type="button" class="btn quiet" data-act="addadm">${L.addAdm}</button>` : ''}
     </section>
-    <section class="sec" aria-labelledby="h-s4">
+    <section class="sec" id="sec-degs" aria-labelledby="h-s4">
       <h2 id="h-s4"><span class="step">${fp ? '03' : '04'}</span>${L.s4} <span class="small num">${S.degrees.length}/8</span></h2>
       <p class="hint">${L.s4hint}</p>
       <div class="chips" role="group">
@@ -1188,17 +1225,17 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       else col = ctx.fp ? needText(needNAU(c, x.bon.b)) : ctx.bn != null ? needText(needSF(c, ctx.bn, x.bon.b)) : L.missing;
       return `<tr><td class="rk">${i + 1}</td>
         <td class="dn"><a href="#gradua-${i + 1}">${esc(nm(x.d))}</a><small>${L.campus[x.d.campus]}${reqsOf(x.d.id).length ? ` <span class="tag req">${L.reqTag}</span>` : ''}${myCycle() && !hasPrio(x.d, myCycle()) ? ` <span class="tag req">${L.tagNoPrio}</span>` : ''}</small></td>
-        <td class="num">${x.nag == null ? L.missing : fmt(x.nag)}${x.nag != null && ctx.prov ? `<small>${L.prov}</small>` : ''}</td>
+        <td class="num you">${x.nag == null ? L.missing : fmt(x.nag)}<span class="mob"> / ${fmt(c)}${h.f ? '<sup class="flag">*</sup>' : ''}</span>${x.nag != null ? `<small class="mob">${col.replace(/<[^>]+>/g, '')} · ${L.histShort(x.k, x.ys.length)}</small>` : ''}${x.nag != null && ctx.prov ? `<small>${L.prov}</small>` : ''}</td>
         <td class="num cut">${fmt(c)}${h.f ? '<sup class="flag">*</sup>' : ''}${(tr => tr ? `<span class="tr ${tr.sl > 0 ? 'up' : 'down'}" title="${tr.sl > 0 ? L.trUp : L.trDown}" aria-label="${tr.sl > 0 ? L.trUp : L.trDown}">${tr.sl > 0 ? '▲' : '▼'}</span>` : '')(trendOf(x.d))}</td>
-        <td class="num">${col}</td>
+        <td class="num dcol">${col}</td>
         ${haveNag ? `<td class="res">${x.nag == null ? '' : `<span class="vp v-${x.cls}">${L.v[x.cls]}</span> <span class="mini">${x.k}/${x.ys.length}</span>`}</td>` : ''}</tr>`;
     }).join('');
     const top = haveNag
       ? `<p class="ovsum">${['good', 'ok', 'warn', 'bad'].filter(k => counts[k]).map(k => `<span class="vp v-${k}">${counts[k]} · ${L.v[k]}</span>`).join('')}</p>`
       : `<p class="small">${ctx.fp ? L.ovNoNagFp : L.ovNoNag}</p>`;
     return `<section class="panel ov" aria-labelledby="ov-h"><h2 id="ov-h">${L.ovTitle}</h2>${top}
-      <div class="tbl-wrap"><table class="ovt"><thead><tr><th scope="col">#</th><th scope="col">${L.ovDeg}</th><th scope="col">${L.ovYou}</th>
-      <th scope="col" class="cut">${L.ovCut} ${yrLabel(LAST)}</th><th scope="col">${haveNag ? L.thDiff : ctx.fp ? L.ovNeedFp : L.ovNeed}</th>${haveNag ? `<th scope="col">${L.ovRes}</th>` : ''}</tr></thead>
+      <div class="tbl-wrap"><table class="ovt${haveNag ? ' hn' : ''}"><thead><tr><th scope="col">#</th><th scope="col">${L.ovDeg}</th><th scope="col"><span class="dsk">${L.ovYou}</span><span class="mob">${L.ovYouCut} ${yrLabel(LAST)}</span></th>
+      <th scope="col" class="cut">${L.ovCut} ${yrLabel(LAST)}</th><th scope="col" class="dcol">${haveNag ? L.thDiff : ctx.fp ? L.ovNeedFp : L.ovNeed}</th>${haveNag ? `<th scope="col">${L.ovRes}</th>` : ''}</tr></thead>
       <tbody>${rows}</tbody></table></div>${star ? `<p class="small">${L.ovStar}</p>` : ''}</section>`;
   }
 
@@ -1398,10 +1435,11 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
           <button type="button" data-act="lang" data-v="es" aria-pressed="${S.lang === 'es'}">CAS</button></div></header>
       ${getMine() ? `<div class="banner"><span><b>${L.exMine}</b> ${L.exMine2}</span><span class="bbtns"><button type="button" class="btn solid" data-act="restore">${L.exBack}</button><button type="button" class="btn quiet" data-act="dropmine">${L.exDrop}</button></span></div>`
         : S.sample ? `<div class="banner"><span><b>${L.sampleBanner}</b> ${L.sampleBanner2}</span><button type="button" class="btn solid" data-act="clear">${L.clear}</button></div>`
-        : isEmpty() ? `<div class="banner intro"><span><b>${L.intro}</b> ${L.intro2}</span><button type="button" class="btn quiet" data-act="example">${L.example}</button></div>` : ''}
+        : isEmpty() ? `<div class="banner intro"><span><b>${L.intro}</b> ${L.intro2}</span><span class="bbtns"><button type="button" class="btn solid" data-act="gogrades">${L.goGrades}</button><button type="button" class="btn solid" data-act="godegs">${L.goDegs}</button><button type="button" class="linkbtn" data-act="example">${L.exampleOr}</button></span></div>` : ''}
+      <nav class="jump" aria-label="${L.navL}"><a href="#sheet">${L.navGrades}</a><a href="#sec-degs">${L.navDegs} <span class="num">${S.degrees.length}/8</span></a><a href="#rcol">${L.navRes}</a></nav>
       <div class="grid">
         <form class="sheet" id="sheet" autocomplete="off">${sheetHTML()}</form>
-        <div class="rcol">${withView(() => { const r = resultsHTML(); return `<div class="summary" id="summary"><div id="tiles">${r.head}</div><div id="whatif">${whatifHTML()}</div></div><div id="results">${r.body}</div>`; })}</div>
+        <div class="rcol" id="rcol">${withView(() => { const r = resultsHTML(); return `<div class="summary" id="summary"><div id="tiles">${r.head}</div><div id="whatif">${whatifHTML()}</div></div><div id="results">${r.body}</div>`; })}</div>
       </div>
       ${howHTML()}`;
     if (!S.sample) {
@@ -1479,7 +1517,9 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     }
     const a = b.dataset.act, i = +b.dataset.i;
     switch (a) {
-      case 'lang': S.lang = b.dataset.v; break;
+      case 'lang': { const from = S.lang; S.lang = b.dataset.v; relabel(from, S.lang); break; }
+      case 'gogrades': { const n = document.querySelector('#sheet input.g'); if (n) { n.scrollIntoView({ block: 'center' }); n.focus(); } return; }
+      case 'godegs': { const n = document.getElementById('deg-search'); if (n) { document.getElementById('sec-degs').scrollIntoView(); n.focus(); setTimeout(showList, 0); } return; }
       case 'mode': S[b.dataset.k].mode = b.dataset.v; dropSample(); break;
       case 'addrow': S[b.dataset.k].rows.push({ n: t().newRow, g: '' }); break;
       case 'delrow': S[b.dataset.k].rows.splice(i, 1); dropSample(); break;
@@ -1539,6 +1579,17 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     save();
     renderAll();
   }
+  // section bar (phones): scroll without leaving a #hash in the address, and move keyboard focus there
+  app.addEventListener('click', e => {
+    const a = e.target.closest('.jump a');
+    if (!a) return;
+    const el = document.getElementById(a.getAttribute('href').slice(1));
+    if (!el) return;
+    e.preventDefault();
+    el.scrollIntoView({ block: 'start' });
+    if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '-1');
+    el.focus({ preventScroll: true });
+  });
   app.addEventListener('focusin', e => { if (e.target.id === 'deg-search') showList(); });
   app.addEventListener('keydown', e => {
     if (e.target.id !== 'deg-search') return;
