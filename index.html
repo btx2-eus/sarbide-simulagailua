@@ -90,6 +90,8 @@ button, input, select { font: inherit; color: inherit; }
 
 .row { display: grid; grid-template-columns: minmax(0, 1fr) 84px 32px; gap: 6px; align-items: center; margin-bottom: 6px; }
 .row.two { grid-template-columns: minmax(0, 1fr) 84px; }
+.row .subj { display: grid; gap: 4px; min-width: 0; }
+.row .subj select { width: 100%; min-width: 0; text-overflow: ellipsis; }
 .row.three { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 84px; }
 .field { display: grid; gap: 5px; }
 label.lbl { font-size: .86rem; color: var(--muted); }
@@ -426,9 +428,10 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       avg: 'Batez bestekoa', nsub: 'Ikasgai kopurua', subject: 'Ikasgaia', grade: 'Nota',
       addRow: '+ Ikasgaia gehitu', remove: 'Kendu',
       bn: 'Batxilergoko nota (BN)',
-      b1rows: ['Gaztelania eta Literatura I', 'Euskara eta Literatura I', 'Atzerriko Hizkuntza I', 'Filosofia', 'Gorputz Hezkuntza', 'Modalitatekoa 1', 'Modalitatekoa 2', 'Modalitatekoa 3', 'Hautazkoa'],
-      b2rows: ['Gaztelania eta Literatura II', 'Euskara eta Literatura II', 'Atzerriko Hizkuntza II', 'Espainiako Historia', 'Filosofiaren Historia', 'Modalitatekoa 1', 'Modalitatekoa 2', 'Modalitatekoa 3', 'Hautazkoa'],
       newRow: 'Ikasgai berria',
+      pickSubj: 'Aukeratu ikasgaia…', pickMod: 'Aukeratu modalitatekoa…', pickAuk: 'Aukeratu aukerakoa…',
+      grpKom: 'Komunak', grpMod: m => `Modalitatekoak · ${m}`, grpOther: 'Beste modalitate batzuetakoak',
+      grpAuk: 'Aukerakoak (76/2023 Dekretua)', otherSubj: 'Beste bat (ikastetxekoa)…', otherPh: 'Idatzi ikasgaiaren izena',
       s2: 'USaP · sarbide-fasea', s2hint: 'Derrigorrezkoa. Bost azterketen batez bestekoa; gutxienez 4 behar da. Oraindik ez badakizu, utzi hutsik: emaitzetan zenbat behar duzun ikusiko duzu.',
       gazt: 'Gaztelania eta Literatura II', eusk: 'Euskara eta Literatura II', euskEx: 'Euskaratik salbuetsita nago',
       lang: 'Atzerriko hizkuntza II', langs: { ingelesa: 'Ingelesa', frantsesa: 'Frantsesa', alemana: 'Alemana', italiera: 'Italiera', portugesa: 'Portugesa' },
@@ -570,9 +573,10 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       avg: 'Media', nsub: 'N.º de materias', subject: 'Materia', grade: 'Nota',
       addRow: '+ Añadir materia', remove: 'Quitar',
       bn: 'Nota de bachillerato (NB)',
-      b1rows: ['Lengua Castellana y Literatura I', 'Euskara y Literatura I', 'Lengua Extranjera I', 'Filosofía', 'Educación Física', 'Modalidad 1', 'Modalidad 2', 'Modalidad 3', 'Optativa'],
-      b2rows: ['Lengua Castellana y Literatura II', 'Euskara y Literatura II', 'Lengua Extranjera II', 'Historia de España', 'Historia de la Filosofía', 'Modalidad 1', 'Modalidad 2', 'Modalidad 3', 'Optativa'],
       newRow: 'Materia nueva',
+      pickSubj: 'Elige materia…', pickMod: 'Elige materia de modalidad…', pickAuk: 'Elige optativa…',
+      grpKom: 'Comunes', grpMod: m => `De modalidad · ${m}`, grpOther: 'De otras modalidades',
+      grpAuk: 'Optativas (Decreto 76/2023)', otherSubj: 'Otra (propia del centro)…', otherPh: 'Escribe el nombre de la materia',
       s2: 'PAU · fase de acceso', s2hint: 'Obligatoria. Media de los cinco exámenes; hace falta al menos un 4. Si aún no lo sabes, déjalo en blanco: en los resultados verás cuánto necesitas.',
       gazt: 'Lengua Castellana y Literatura II', eusk: 'Euskara y Literatura II', euskEx: 'Estoy exento/a de euskera',
       lang: 'Lengua extranjera II', langs: { ingelesa: 'Inglés', frantsesa: 'Francés', alemana: 'Alemán', italiera: 'Italiano', portugesa: 'Portugués' },
@@ -688,24 +692,105 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
   function getUndo() { try { return JSON.parse(localStorage.getItem(UNDO) || 'null'); } catch (e) { return null; } }
   function setUndo(v) { try { if (v) localStorage.setItem(UNDO, JSON.stringify(v)); else localStorage.removeItem(UNDO); } catch (e) { /* storage unavailable */ } }
   function setMine(v) { try { if (v) localStorage.setItem(MINE, JSON.stringify(v)); else localStorage.removeItem(MINE); } catch (e) { /* storage unavailable */ } }
+  // ---------------------------------------------------------------- Batxilergoa subjects
+  // Official names, Decreto 76/2023 (EHAA 2023-06-09) arts. 11-15 and Annex II (optional subjects)
+  const BS = {
+    gh: ['Gorputz Hezkuntza', 'Educación Física'], filo: ['Filosofia', 'Filosofía'],
+    eus1: ['Euskara eta Literatura I', 'Lengua Vasca y Literatura I'], gaz1: ['Gaztelania eta Literatura I', 'Lengua Castellana y Literatura I'],
+    atz1: ['Atzerriko Hizkuntza I', 'Lengua Extranjera I'],
+    hist: ['Espainiako Historia', 'Historia de España'], filoh: ['Filosofiaren Historia', 'Historia de la Filosofía'],
+    eus2: ['Euskara eta Literatura II', 'Lengua Vasca y Literatura II'], gaz2: ['Gaztelania eta Literatura II', 'Lengua Castellana y Literatura II'],
+    atz2: ['Atzerriko Hizkuntza II', 'Lengua Extranjera II'],
+    mat1: ['Matematika I', 'Matemáticas I'], bgiz: ['Biologia, Geologia eta Ingurumen Zientziak', 'Biología, Geología y Ciencias Ambientales'],
+    mt1: ['Marrazketa Teknikoa I', 'Dibujo Técnico I'], fk: ['Fisika eta Kimika', 'Física y Química'],
+    ti1: ['Teknologia eta Ingeniaritza I', 'Tecnología e Ingeniería I'],
+    lat1: ['Latina I', 'Latín I'], gzm1: ['Gizarte Zientziei Aplikatutako Matematika I', 'Matemáticas Aplicadas a las Ciencias Sociales I'],
+    eko: ['Ekonomia', 'Economía'], grek1: ['Grekoa I', 'Griego I'], mgh: ['Mundu Garaikidearen Historia', 'Historia del Mundo Contemporáneo'],
+    litu: ['Literatura Unibertsala', 'Literatura Universal'],
+    ma1: ['Marrazketa Artistikoa I', 'Dibujo Artístico I'], iek: ['Ikus-entzunezko Kultura', 'Cultura Audiovisual'],
+    mtap1: ['Arte Plastikoei eta Diseinuari Aplikatutako Marrazketa Teknikoa I', 'Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño I'],
+    proi: ['Proiektu Artistikoak', 'Proyectos Artísticos'], bol: ['Bolumena', 'Volumen'],
+    am1: ['Analisi Musikala I', 'Análisis Musical I'], ae1: ['Arte Eszenikoak I', 'Artes Escénicas I'],
+    kor1: ['Korua eta Ahots Teknika I', 'Coro y Técnica Vocal I'], mhp: ['Musika Hizkuntza eta Praktika', 'Lenguaje y Práctica Musical'],
+    mato: ['Matematika Orokorra', 'Matemáticas Generales'], eeej: ['Ekonomia, Ekintzailetza eta Enpresa Jarduera', 'Economía, Emprendimiento y Actividad Empresarial'],
+    mat2: ['Matematika II', 'Matemáticas II'], gzm2: ['Gizarte Zientziei Aplikatutako Matematika II', 'Matemáticas Aplicadas a las Ciencias Sociales II'],
+    bio: ['Biologia', 'Biología'], mt2: ['Marrazketa Teknikoa II', 'Dibujo Técnico II'], fis: ['Fisika', 'Física'],
+    geo: ['Geologia eta Ingurumen Zientziak', 'Geología y Ciencias Ambientales'], kim: ['Kimika', 'Química'],
+    ti2: ['Teknologia eta Ingeniaritza II', 'Tecnología e Ingeniería II'],
+    lat2: ['Latina II', 'Latín II'], enp: ['Enpresa eta Negozio Ereduen Diseinua', 'Empresa y Diseño de Modelos de Negocio'],
+    geog: ['Geografia', 'Geografía'], grek2: ['Grekoa II', 'Griego II'], ah: ['Artearen Historia', 'Historia del Arte'],
+    ma2: ['Marrazketa Artistikoa II', 'Dibujo Artístico II'],
+    mtap2: ['Arte Plastikoei eta Diseinuari Aplikatutako Marrazketa Teknikoa II', 'Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II'],
+    dis: ['Diseinua', 'Diseño'], aoin: ['Artearen Oinarriak', 'Fundamentos Artísticos'],
+    agpt: ['Adierazpen Grafiko-plastikoaren Teknikak', 'Técnicas de Expresión Gráfico-plástica'],
+    am2: ['Analisi Musikala II', 'Análisis Musical II'], ae2: ['Arte Eszenikoak II', 'Artes Escénicas II'],
+    kor2: ['Korua eta Ahots Teknika II', 'Coro y Técnica Vocal II'], mdh: ['Musikaren eta Dantzaren Historia', 'Historia de la Música y de la Danza'],
+    litd: ['Literatura Dramatikoa', 'Literatura Dramática'],
+    zo: ['Zientzia Orokorrak', 'Ciencias Generales'], kam: ['Kultura eta Arte Mugimenduak', 'Movimientos Culturales y Artísticos'],
+    // Annex II optional subjects
+    akoin: ['Administrazio eta Kudeaketa Oinarriak', 'Fundamentos de Administración y Gestión'],
+    ahoz: ['Ahozko Komunikazioa Atzerriko Hizkuntzan', 'Comunicación Oral en Lengua Extranjera'],
+    alj: ['Aljebra eta Kalkulua', 'Álgebra y Cálculo'], anap: ['Anatomia Aplikatua', 'Anatomía Aplicada'],
+    arg: ['Argazkigintza', 'Fotografía'], abh1: ['Atzerriko Bigarren Hizkuntza I', 'Segunda Lengua Extranjera I'],
+    abh2: ['Atzerriko Bigarren Hizkuntza II', 'Segunda Lengua Extranjera II'], elek: ['Elektronika', 'Electrónica'],
+    ehh: ['Euskal Herriko Historia', 'Historia de Euskal Herria'],
+    lit20: ['XX. Mendeko Euskal Literatura eta Literatura Espainiarra', 'Literatura Vasca y Literatura Española del Siglo XX'],
+    gatz: ['Egungo Munduaren Gatazkak eta Errealitateak, eta Komunikabideekin eta Sare Sozialekin duten Erlazioa', 'Conflictos y Realidades del Mundo Actual y su Relación con los Medios de Comunicación y las Redes Sociales'],
+    gaf: ['Giza Anatomia eta Fisiologia', 'Fisiología y Anatomía Humana'], gant: ['Gizarte-antropologia', 'Antropología Social'],
+    ikt1: ['Informazioaren eta Komunikazioaren Teknologiak I', 'Tecnologías de la Información y Comunicación I'],
+    ikt2: ['Informazioaren eta Komunikazioaren Teknologiak II', 'Tecnologías de la Información y Comunicación II'],
+    irs: ['Irudia eta Soinua', 'Imagen y Sonido'], jfao: ['Jarduera Fisikoa, Aisia eta Osasuna', 'Actividad Física, Ocio y Salud'],
+    kz: ['Kultura Zientifikoa', 'Cultura Científica'], labt: ['Laborategiko Teknikak', 'Técnicas de Laboratorio'],
+    liz: ['Lurraren eta Ingurumenaren Zientziak', 'Ciencias de la Tierra y del Medioambiente'], mek: ['Mekanika', 'Mecánica'],
+    musi: ['Musika-informatika', 'Informática Musical'], pint: ['Pintura', 'Pintura'], psik: ['Psikologia', 'Psicología'],
+    zuz: ['Zuzenbidea', 'Derecho'],
+  };
+  const BK = { b1: ['gaz1', 'eus1', 'atz1', 'filo', 'gh'], b2: ['gaz2', 'eus2', 'atz2', 'hist', 'filoh'] };
+  const BM = {
+    b1: { zt: ['mat1', 'bgiz', 'mt1', 'fk', 'ti1'], ggz: ['lat1', 'gzm1', 'eko', 'grek1', 'mgh', 'litu'],
+      arteak: ['ma1', 'iek', 'mtap1', 'proi', 'bol', 'am1', 'ae1', 'kor1', 'mhp'], orokorra: ['mato', 'eeej'] },
+    b2: { zt: ['mat2', 'gzm2', 'bio', 'mt2', 'fis', 'geo', 'kim', 'ti2'], ggz: ['lat2', 'gzm2', 'enp', 'geog', 'grek2', 'ah'],
+      arteak: ['ma2', 'mtap2', 'dis', 'aoin', 'agpt', 'am2', 'ae2', 'kor2', 'mdh', 'litd'], orokorra: ['zo', 'kam'] },
+  };
+  const AUKC = ['akoin', 'ahoz', 'alj', 'anap', 'arg', 'elek', 'ehh', 'lit20', 'gatz', 'gaf', 'gant', 'irs', 'jfao', 'kz', 'labt', 'liz', 'mek', 'musi', 'mdh', 'pint', 'psik', 'zuz'];
+  const BA = { b1: ['abh1', 'ikt1', ...AUKC], b2: ['abh2', 'ikt2', ...AUKC] };
+  const bsName = id => BS[id] ? BS[id][S.lang === 'es' ? 1 : 0] : '';
+  // starting rows: 5 common subjects, 3 modality slots, 1 optional slot
+  const startRows = key => [...BK[key].map(s => ({ s, n: '', g: '' })), ...[0, 1, 2].map(() => ({ s: '', k: 'mod', n: '', g: '' })), { s: '', k: 'auk', n: '', g: '' }];
+  // rows saved before the dropdown (free text): map known names to ids, keep the rest as "other"
+  function migrateRows(key, rows) {
+    const norm = x => String(x || '').trim().toLowerCase();
+    const byName = new Map();
+    for (const [id, [eu, es]] of Object.entries(BS)) { byName.set(norm(eu), id); byName.set(norm(es), id); }
+    byName.set(norm('Euskara y Literatura I'), 'eus1'); byName.set(norm('Euskara y Literatura II'), 'eus2');
+    const slot = /^(modalitatekoa|modalidad) \d$/, opt = /^(hautazkoa|optativa)$/, fresh = /^(ikasgai berria|materia nueva)$/;
+    return rows.map((r, i) => {
+      if ('s' in r) return r;
+      const n = norm(r.n), g = r.g ?? '';
+      if (!n) return i < 5 ? { s: BK[key][i], n: '', g } : { s: '', k: i < 8 ? 'mod' : 'auk', n: '', g };
+      if (byName.has(n)) return { s: byName.get(n), n: '', g };
+      if (slot.test(n)) return { s: '', k: 'mod', n: '', g };
+      if (opt.test(n)) return { s: '', k: 'auk', n: '', g };
+      if (fresh.test(n)) return { s: '', n: '', g };
+      return { s: 'x', n: r.n, g };
+    });
+  }
   // ---------------------------------------------------------------- state
   function sample(lang) {
-    const t = T[lang];
     return {
       lang, sample: true, mota: 'zt',
-      b1: { mode: 'avg', avg: '8,30', n: '9', rows: t.b1rows.map(n => ({ n, g: '' })) },
-      b2: { mode: 'rows', avg: '', n: '9', rows: t.b2rows.map((n, i) => ({ n: i === 5 ? (lang === 'eu' ? 'Biologia' : 'Biología') : i === 6 ? (lang === 'eu' ? 'Kimika' : 'Química') : i === 7 ? (lang === 'eu' ? 'Matematika II' : 'Matemáticas II') : n, g: ['8', '8', '9', '8', '7', '9', '8', '8', '9'][i] })) },
+      b1: { mode: 'avg', avg: '8,30', n: '9', rows: startRows('b1') },
+      b2: { mode: 'rows', avg: '', n: '9', rows: ['gaz2', 'eus2', 'atz2', 'hist', 'filoh', 'mat2', 'bio', 'kim', 'psik'].map((s, i) => ({ s, n: '', g: ['8', '8', '9', '8', '7', '9', '8', '8', '9'][i] })) },
       sf: { gazt: '7,5', eusk: '7,75', euskEx: false, lang: 'ingelesa', langG: '8,5', hist: 'espainiako_historia', histG: '7', mod: 'matematika', modG: '7,25' },
       adm: [{ s: 'biologia', g: '8' }, { s: 'kimika', g: '7,5' }], via: 'btx', fp: { nmc: '' },
       degrees: ['gipuzkoa_erizaintza', 'bizkaia_biologia', 'gipuzkoa_psikologia', 'araba_historia'],
     };
   }
   function blank(lang) {
-    const t = T[lang];
     return {
       lang, sample: false, mota: 'zt',
-      b1: { mode: 'avg', avg: '', n: '', rows: t.b1rows.map(() => ({ n: '', g: '' })) },
-      b2: { mode: 'rows', avg: '', n: '', rows: t.b2rows.map(() => ({ n: '', g: '' })) },
+      b1: { mode: 'avg', avg: '', n: '', rows: startRows('b1') },
+      b2: { mode: 'rows', avg: '', n: '', rows: startRows('b2') },
       sf: { gazt: '', eusk: '', euskEx: false, lang: 'ingelesa', langG: '', hist: 'espainiako_historia', histG: '', mod: 'matematika', modG: '' },
       adm: [], degrees: [], via: 'btx', fp: { nmc: '' },
     };
@@ -716,6 +801,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     S.via = S.via === 'fp' ? 'fp' : 'btx';
     S.fp = S.fp && typeof S.fp === 'object' ? S.fp : { nmc: '' };
     fixMod();
+    for (const k of ['b1', 'b2']) if (S[k] && Array.isArray(S[k].rows)) S[k].rows = migrateRows(k, S[k].rows);
     S.degrees = (S.degrees || []).filter(id => DEG[id]);
   }
   // bring back the user's own data saved before the example was loaded; the backup is removed
@@ -730,15 +816,6 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
   if (S && S.sample && getMine()) restoreMine();
   if (!S || !S.b1 || !S.sf || S.sample) S = blank(S && S.lang === 'es' ? 'es' : 'eu');
   normalize();
-  // course rows start with template subject names; translate those (and only those) when the language changes
-  function relabel(from, to) {
-    if (from === to || !T[from] || !T[to]) return;
-    const pairs = new Map();
-    ['b1rows', 'b2rows'].forEach(k => T[from][k].forEach((n, i) => pairs.set(n, T[to][k][i])));
-    const extra = { eu: ['Biologia', 'Kimika', 'Matematika II'], es: ['Biología', 'Química', 'Matemáticas II'] };
-    if (extra[from] && extra[to]) extra[from].forEach((n, i) => pairs.set(n, extra[to][i]));
-    ['b1', 'b2'].forEach(k => (S[k] && S[k].rows || []).forEach(r => { if (pairs.has(r.n)) r.n = pairs.get(r.n); }));
-  }
   function save() { try { localStorage.setItem(STORE, JSON.stringify(S)); return true; } catch (e) { return false; } }
 
   let campusFilter = 'all';
@@ -878,6 +955,18 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     const cls = g != null && isNaN(g) ? ' bad' : '';
     return `<input type="text" inputmode="decimal" class="g${cls}" id="${id}" value="${esc(val ?? '')}" placeholder="0–10" autocomplete="off" ${extra}>`;
   }
+  function subjSelect(key, r, i) {
+    const L = t(), cmp = (a, b) => bsName(a).localeCompare(bsName(b), S.lang);
+    const mine = BM[key][S.mota] || [], seen = new Set([...BK[key], ...mine]);
+    const others = [...new Set(Object.values(BM[key]).flat())].filter(id => !seen.has(id)).sort(cmp);
+    const auk = BA[key].filter(id => !seen.has(id) && !others.includes(id)).sort(cmp);
+    const o = id => `<option value="${id}"${r.s === id ? ' selected' : ''}>${esc(bsName(id))}</option>`;
+    const grp = (lbl, ids) => ids.length ? `<optgroup label="${esc(lbl)}">${ids.map(o).join('')}</optgroup>` : '';
+    const pick = r.k === 'mod' ? L.pickMod : r.k === 'auk' ? L.pickAuk : L.pickSubj;
+    return `<select id="${key}-r${i}-s" data-bind="${key}.rows.${i}.s" aria-label="${L.subject} ${i + 1}"><option value=""${r.s ? '' : ' selected'}>${pick}</option>`
+      + grp(L.grpKom, BK[key]) + grp(L.grpMod(L.motak[S.mota] || ''), mine) + grp(L.grpOther, others) + grp(L.grpAuk, auk)
+      + `<option value="x"${r.s === 'x' ? ' selected' : ''}>${L.otherSubj}</option></select>`;
+  }
   function courseHTML(key) {
     const c = S[key], L = t();
     const head = `<div class="sub"><span>${L[key]}</span><span class="seg" role="group">
@@ -888,9 +977,8 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
         <div class="field"><label class="lbl" for="${key}-avg">${L.avg}</label>${gradeInput(key + '-avg', c.avg, `data-bind="${key}.avg"`)}</div>
         <div class="field"><label class="lbl" for="${key}-n">${L.nsub}</label><input type="text" inputmode="numeric" id="${key}-n" class="g${String(c.n ?? '').trim() && !nOK(c.n) ? ' bad' : ''}" value="${esc(c.n)}" data-bind="${key}.n" data-int="1"></div></div>`;
     }
-    const ph = L[key + 'rows'] || [];
-    const rows = c.rows.map((r, i) => { const nm = r.n || ph[i] || `${L.subject} ${i + 1}`; return `<div class="row">
-      <input type="text" id="${key}-r${i}-n" value="${esc(r.n)}" placeholder="${esc(ph[i] || L.subject)}" aria-label="${L.subject} ${i + 1}" data-bind="${key}.rows.${i}.n">
+    const rows = c.rows.map((r, i) => { const nm = (r.s === 'x' ? r.n : bsName(r.s)) || `${L.subject} ${i + 1}`; return `<div class="row">
+      <div class="subj">${subjSelect(key, r, i)}${r.s === 'x' ? `<input type="text" id="${key}-r${i}-n" value="${esc(r.n)}" placeholder="${L.otherPh}" aria-label="${L.otherPh}" data-bind="${key}.rows.${i}.n">` : ''}</div>
       ${gradeInput(`${key}-r${i}-g`, r.g, `aria-label="${L.grade}: ${esc(nm)}" data-bind="${key}.rows.${i}.g"`)}
       <button type="button" class="x" data-act="delrow" data-k="${key}" data-i="${i}" aria-label="${L.remove}: ${esc(nm)}">×</button></div>`; }).join('');
     return head + rows + `<button type="button" class="btn quiet" data-act="addrow" data-k="${key}">${L.addRow}</button>`;
@@ -1549,7 +1637,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     save();
     const id = el.id;
     renderAll();
-    const n = document.getElementById(id);
+    const n = document.getElementById(el.value === 'x' && /-r\d+-s$/.test(id) ? id.replace(/-s$/, '-n') : id);
     if (n) n.focus();
   });
   app.addEventListener('submit', e => e.preventDefault());
@@ -1561,11 +1649,11 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     }
     const a = b.dataset.act, i = +b.dataset.i;
     switch (a) {
-      case 'lang': { const from = S.lang; S.lang = b.dataset.v; relabel(from, S.lang); break; }
+      case 'lang': S.lang = b.dataset.v; break;
       case 'gogrades': { const n = document.querySelector('#sheet input.g'); if (n) { n.scrollIntoView({ block: 'center' }); n.focus(); } return; }
       case 'godegs': { const n = document.getElementById('deg-search'); if (n) { document.getElementById('sec-degs').scrollIntoView(); n.focus(); setTimeout(showList, 0); } return; }
       case 'mode': S[b.dataset.k].mode = b.dataset.v; dropSample(); break;
-      case 'addrow': S[b.dataset.k].rows.push({ n: t().newRow, g: '' }); break;
+      case 'addrow': S[b.dataset.k].rows.push({ s: '', n: '', g: '' }); break;
       case 'delrow': S[b.dataset.k].rows.splice(i, 1); dropSample(); break;
       case 'addadm': S.adm.push({ s: '', g: '' }); break;
       case 'deladm': S.adm.splice(i, 1); dropSample(); break;
