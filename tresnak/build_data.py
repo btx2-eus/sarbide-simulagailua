@@ -106,7 +106,7 @@ for name, v in raw.items():
         if val < 175: cells[subj_of(h)] = 0.2
         elif val < 235: cells[subj_of(h)] = 0.1
     prio = v['page'] == 5 and rid not in PRIO_NO
-    W[rid] = {'w': cells, 'prio': prio}
+    W[rid] = {'w': cells, 'prio': prio, 'rama': v['page']}  # PDF page = branch of knowledge (1 Arte-Hum … 5 Ing-Arq)
 assert len(W) == 69, len(W)
 
 # ---------- degrees ----------
@@ -231,6 +231,7 @@ for (c, k), h in hist.items():
         w[r] = W[r]['w']
     deg = {'id': f'{CAMPUS[c]}_{k}', 'campus': CAMPUS[c], 'eus': eus, 'cas': cas, 'w': rows,
            'prio': any(W[r]['prio'] for r in rows),
+           'rama': sorted({W[r]['rama'] for r in rows}),
            'h': {str(y): h[y] for y in sorted(h)}}
     if (c, k) in NOTE: deg['note'] = NOTE[(c, k)]
     degrees.append(deg)

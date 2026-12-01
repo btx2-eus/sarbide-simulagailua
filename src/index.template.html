@@ -263,6 +263,10 @@ footer { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--line);
 footer a { color: var(--accent); }
 @media (max-width: 920px) { .summary { position: static; } }
 .rcol { min-width: 0; }
+.via { display: grid; gap: 4px; padding-top: 14px; }
+.via .seg { display: flex; }
+.via .seg button { flex: 1; padding: 7px 8px; font-size: .88rem; }
+.tiles.one { grid-template-columns: minmax(0, 320px); }
 .wi-off { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 10px; }
 .wi { margin-top: 10px; padding: 12px 14px; background: var(--sheet); border: 1.5px solid var(--accent); border-radius: var(--r); display: grid; gap: 8px; }
 .wi-h { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
@@ -328,7 +332,22 @@ footer a { color: var(--accent); }
   const T = {
     eu: {
       title: 'EHU sarbide-simulagailua',
-      lead: 'Sartu zure batxilergoko eta USaPeko notak, aukeratu 8 gradu arte, eta ikusi azken bost urteetako ebaki-notekin sartuko zinatekeen.',
+      lead: 'Sartu zure notak (batxilergoa eta USaP, edo goi-mailako LH zikloa), aukeratu 8 gradu arte, eta ikusi azken bost urteetako ebaki-notekin sartuko zinatekeen.',
+      viaL: 'Nondik zatoz?', viaBtx: 'Batxilergoa', viaFp: 'LH: goi-mailako zikloa',
+      fpS: 'Goi-mailako zikloa (LH)', fpNmc: 'Zikloaren nota',
+      fpHint: 'Sarbide-nota (NAU) zikloaren nota da: tituluan agertzen dena edo, ez badago, espedientearen batez bestekoa. Ez duzu sarbide-fasea egin behar.',
+      fpS3hint: 'Borondatezkoa. Gehienez 3 ikasgai (komunak edo modalitatekoak, Gaztelania, Euskara edo Historia barne) + atzerriko hizkuntza bat. 5 edo gehiago ateratzen badituzu, gradu bakoitzaren haztapenaren arabera puntu gehiago ematen dituzte.',
+      admOverFp: 'Gehienez 3 ikasgai + atzerriko hizkuntza bat: hau ez da kontatzen.',
+      tNAUfp: 'Sarbide-nota (zikloa)', tNAUfps: 'zikloaren nota', fpLow: 'Zikloaren notak 5 edo gehiago izan behar du.', missFp: 'zikloaren nota',
+      needFpA: b => `Zikloaren nota<small>${b > 0 ? 'orain dituzun haztapenekin' : 'haztapenik gabe'}</small>`,
+      needFpB: c => `Onarpen-fasean<small>bi ikasgaitan, haztapenak: ${c}</small>`,
+      needFpNote: '“Onarpen-fasean”: zure zikloaren notarekin, gradu honetan gehien haztatzen duten bi ikasgaietan atera beharko zenukeena.',
+      needNo: 'ez da behar', needFp5: 'gutxienez 5',
+      ovNeedFp: 'Zikloa behar', ovNoNagFp: 'Zikloaren nota sartzean, hemen ikusiko duzu gradu bakoitzean sartuko zinatekeen. Bitartean, “Zikloa behar”: azken ebaki-notara iristeko behar duzun zikloaren nota, orain dituzun haztapenekin.',
+      fpPrio: r => `Lehentasuna: zure zikloaren lanbide-familia gradu honen jakintza-adarrari (${r}) lotuta badago, lehentasuna duzu; bestela, lehentasuna dutenen ondoren sartzen zara.`,
+      fpPrioLink: 'Familiak eta adarrak (EHU)',
+      ramak: { 1: 'Arte eta Humanitateak', 2: 'Zientziak', 3: 'Osasun Zientziak', 4: 'Gizarte eta Lege Zientziak', 5: 'Ingeniaritza eta Arkitektura' },
+      wiNAU: 'Zikloaren nota',
       sampleBanner: 'Adibideko notak dira.', sampleBanner2: 'Aldatu zureak jartzeko, edo hasi hutsetik.',
       clear: 'Hutsetik hasi', example: 'Adibidea kargatu',
       s1: 'Batxilergoa', s1hint: 'Ikasgai guztien batez besteko aritmetikoa, bi kurtsoetakoa. Erlijioa ez da kontatzen.',
@@ -364,7 +383,7 @@ footer a { color: var(--accent); }
       wiBN: 'Batxilergoko nota (BN)', wiSF: 'Sarbide-fasea (batez bestekoa)',
       wiSFnote: 'Sarbide-faseko azterketa guztiak kopuru berean igotzen edo jaisten dira.',
       wiRec: 'gomendatua', wiRecNote: '“Gomendatua”: oraindik aukeratu ez duzun ikasgaia, zure graduetarako konbinazio onenekoa.',
-      wiNoAdm: 'Onarpen-faseko ikasgaiak probatzeko, aukeratu graduak (04) edo ikasgaiak (03).',
+      wiNoAdm: 'Onarpen-faseko ikasgaiak probatzeko, aukeratu graduak edo onarpen-faseko ikasgaiak.',
       simTag: 'Simulazioa', simTag2: 'ez dira zure benetako notak.',
       placesCh: (a, b, pct, y1, y2) => `Plazak: ${a} → ${b} (${pct > 0 ? '+' : '−'}${Math.abs(pct)} %), ${y1}tik ${y2}ra. ${b < a ? 'Plaza gutxiago izanda, ebaki-nota igo daiteke.' : 'Plaza gehiago izanda, ebaki-nota jaitsi daiteke.'}`,
       trend: (up, v, y1, y2) => `Joera: ebaki-nota ${up ? 'igotzen' : 'jaisten'} ari da, urtean ${up ? '+' : '−'}${v} batez beste (${y1} – ${y2}).`,
@@ -425,6 +444,7 @@ footer a { color: var(--accent); }
         'Batxilergoko nota (BN): BTX1 eta BTX2ko ikasgai guztien batez bestekoa (Erlijioa kanpo), bi hamartarrekin.',
         'Sarbide-fasea (SF): 5 azterketen batez bestekoa (4, euskaratik salbuetsita bazaude), hiru hamartarrekin. Gutxienez 4.',
         'Onarpen-fasean (eta sarbide-fasean) 5 edo gehiago ateratako ikasgaiak gradu bakoitzaren taularen arabera haztatzen dira (0,1 edo 0,2). Bi onenak hartzen dira.',
+        'LHtik (goi-mailako zikloa): NAG = zikloaren nota + a·M1 + b·M2. Ez dago sarbide-faserik; onarpen-fasean gehienez 3 ikasgai + atzerriko hizkuntza bat. Lanbide-familiari lotutako adarreko graduetan lehentasuna dago.',
       ],
       how2: [
         'Gradu bakoitzean zure onarpen-nota azken bost urteetako ebaki-notekin alderatzen da.',
@@ -443,7 +463,22 @@ footer a { color: var(--accent); }
     },
     es: {
       title: 'Simulador de acceso a la EHU',
-      lead: 'Introduce tus notas de bachillerato y de la PAU, elige hasta 8 grados y mira si habrías entrado con las notas de corte de los últimos cinco años.',
+      lead: 'Introduce tus notas (bachillerato y PAU, o ciclo de FP de grado superior), elige hasta 8 grados y mira si habrías entrado con las notas de corte de los últimos cinco años.',
+      viaL: '¿Desde dónde accedes?', viaBtx: 'Bachillerato', viaFp: 'FP: ciclo de grado superior',
+      fpS: 'Ciclo de grado superior (FP)', fpNmc: 'Nota del ciclo',
+      fpHint: 'La nota de acceso (NAU) es la del ciclo: la que figura en el título o, si no figura, la media del expediente. No tienes que hacer la fase de acceso.',
+      fpS3hint: 'Voluntaria. Hasta 3 materias (comunes o de modalidad, también Lengua Castellana, Euskera o Historia) + una lengua extranjera. Si sacas 5 o más, suman según la ponderación de cada grado.',
+      admOverFp: 'Máximo 3 materias + una lengua extranjera: esta no cuenta.',
+      tNAUfp: 'Nota de acceso (ciclo)', tNAUfps: 'nota del ciclo', fpLow: 'La nota del ciclo tiene que ser 5 o más.', missFp: 'la nota del ciclo',
+      needFpA: b => `Nota del ciclo<small>${b > 0 ? 'con tus ponderaciones actuales' : 'sin ponderaciones'}</small>`,
+      needFpB: c => `En la fase de admisión<small>en dos materias, ponderaciones: ${c}</small>`,
+      needFpNote: '«En la fase de admisión»: lo que necesitarías, con tu nota del ciclo, en las dos materias que más ponderan en este grado.',
+      needNo: 'no hace falta', needFp5: 'mínimo 5',
+      ovNeedFp: 'Ciclo necesario', ovNoNagFp: 'Cuando metas la nota del ciclo verás aquí si habrías entrado en cada grado. Mientras tanto, «Ciclo necesario»: la nota del ciclo que necesitas para llegar al último corte, con tus ponderaciones actuales.',
+      fpPrio: r => `Prioridad: si la familia profesional de tu ciclo está vinculada a la rama de este grado (${r}), tienes prioridad; si no, entras después de quienes la tienen.`,
+      fpPrioLink: 'Familias y ramas (EHU)',
+      ramak: { 1: 'Artes y Humanidades', 2: 'Ciencias', 3: 'Ciencias de la Salud', 4: 'Ciencias Sociales y Jurídicas', 5: 'Ingeniería y Arquitectura' },
+      wiNAU: 'Nota del ciclo',
       sampleBanner: 'Son notas de ejemplo.', sampleBanner2: 'Cámbialas por las tuyas o empieza de cero.',
       clear: 'Empezar de cero', example: 'Cargar ejemplo',
       s1: 'Bachillerato', s1hint: 'Media aritmética de todas las materias de los dos cursos. Religión no cuenta.',
@@ -479,7 +514,7 @@ footer a { color: var(--accent); }
       wiBN: 'Nota de bachillerato (NB)', wiSF: 'Fase de acceso (media)',
       wiSFnote: 'Todos los exámenes de la fase de acceso suben o bajan lo mismo.',
       wiRec: 'recomendada', wiRecNote: '«Recomendada»: materia que aún no has elegido, de la mejor combinación para tus grados.',
-      wiNoAdm: 'Para probar materias de la fase de admisión, elige grados (04) o materias (03).',
+      wiNoAdm: 'Para probar materias de la fase de admisión, elige grados o materias de admisión.',
       simTag: 'Simulación', simTag2: 'no son tus notas reales.',
       placesCh: (a, b, pct, y1, y2) => `Plazas: ${a} → ${b} (${pct > 0 ? '+' : '−'}${Math.abs(pct)} %) de ${y1} a ${y2}. ${b < a ? 'Con menos plazas, el corte puede subir.' : 'Con más plazas, el corte puede bajar.'}`,
       trend: (up, v, y1, y2) => `Tendencia: el corte ${up ? 'sube' : 'baja'}, de media ${up ? '+' : '−'}${v} por año (${y1} – ${y2}).`,
@@ -537,6 +572,7 @@ footer a { color: var(--accent); }
         'Nota de bachillerato (NB): media de todas las materias de 1.º y 2.º (sin Religión), con dos decimales.',
         'Fase de acceso (FA): media de los 5 exámenes (4 si estás exento/a de euskera), con tres decimales. Mínimo 4.',
         'Las materias de la fase de admisión (y de acceso) con 5 o más se ponderan según la tabla de cada grado (0,1 o 0,2). Se cogen las dos mejores.',
+        'Desde FP (ciclo superior): NAG = nota del ciclo + a·M1 + b·M2. No hay fase de acceso; en admisión, hasta 3 materias + una lengua extranjera. Hay prioridad en los grados de la rama vinculada a la familia profesional.',
       ],
       how2: [
         'En cada grado se compara tu nota de admisión con las notas de corte de los últimos cinco años.',
@@ -565,7 +601,7 @@ footer a { color: var(--accent); }
       b1: { mode: 'avg', avg: '8,30', n: '9', rows: t.b1rows.map(n => ({ n, g: '' })) },
       b2: { mode: 'rows', avg: '', n: '9', rows: t.b2rows.map((n, i) => ({ n: i === 5 ? (lang === 'eu' ? 'Biologia' : 'Biología') : i === 6 ? (lang === 'eu' ? 'Kimika' : 'Química') : i === 7 ? (lang === 'eu' ? 'Matematika II' : 'Matemáticas II') : n, g: ['8', '8', '9', '8', '7', '9', '8', '8', '9'][i] })) },
       sf: { gazt: '7,5', eusk: '7,75', euskEx: false, lang: 'ingelesa', langG: '8,5', hist: 'espainiako_historia', histG: '7', mod: 'matematika', modG: '7,25' },
-      adm: [{ s: 'biologia', g: '8' }, { s: 'kimika', g: '7,5' }],
+      adm: [{ s: 'biologia', g: '8' }, { s: 'kimika', g: '7,5' }], via: 'btx', fp: { nmc: '' },
       degrees: ['gipuzkoa_erizaintza', 'bizkaia_biologia', 'gipuzkoa_psikologia', 'araba_historia'],
     };
   }
@@ -576,12 +612,14 @@ footer a { color: var(--accent); }
       b1: { mode: 'avg', avg: '', n: '9', rows: t.b1rows.map(n => ({ n, g: '' })) },
       b2: { mode: 'rows', avg: '', n: '9', rows: t.b2rows.map(n => ({ n, g: '' })) },
       sf: { gazt: '', eusk: '', euskEx: false, lang: 'ingelesa', langG: '', hist: 'espainiako_historia', histG: '', mod: 'matematika', modG: '' },
-      adm: [], degrees: [],
+      adm: [], degrees: [], via: 'btx', fp: { nmc: '' },
     };
   }
   let S;
   try { S = JSON.parse(localStorage.getItem(STORE) || 'null'); } catch (e) { S = null; }
   if (!S || !S.b1 || !S.sf || S.sample) S = blank(S && S.lang === 'es' ? 'es' : 'eu');
+  S.via = S.via === 'fp' ? 'fp' : 'btx';
+  S.fp = S.fp && typeof S.fp === 'object' ? S.fp : { nmc: '' };
   S.degrees = (S.degrees || []).filter(id => DEG[id]);
   function save() { try { localStorage.setItem(STORE, JSON.stringify(S)); } catch (e) { /* storage unavailable */ } }
 
@@ -599,6 +637,10 @@ footer a { color: var(--accent); }
     return [];
   }
   const L2 = 'atzerri2';
+  const LANGS = ['ingelesa', 'atzerri1', 'atzerri2'];
+  const FP_URL = 'https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/vias-de-acceso/bachillerato-y-ciclos-formativos-de-grado-superior/acceso-desde-ciclos-formativos-grado-superior';
+  const FP = () => S.via === 'fp';
+  const examOf = id => ({ ids: id === 'ingelesa' ? ['ingelesa', 'atzerri1'] : [id] });
 
   // ---------------------------------------------------------------- helpers
   function parseG(v) {
@@ -635,6 +677,7 @@ footer a { color: var(--accent); }
     return { bn: r2(sum / n), partial: !(a && b) };
   }
   function accessGrades() {
+    if (FP()) return [];
     const f = S.sf;
     const list = [
       { k: 'gazt', g: parseG(f.gazt), ids: ['gaztelania'] },
@@ -646,12 +689,24 @@ footer a { color: var(--accent); }
     return list.filter(x => x.g !== undefined);
   }
   function calcSF() {
+    if (FP()) return null;
     const g = accessGrades();
     if (g.some(x => x.g == null || isNaN(x.g))) return null;
     return r3(g.reduce((s, x) => s + x.g, 0) / g.length);
   }
   // Admission rows: up to 3 subjects not taken in the access phase + one 2nd foreign language; no repeats.
   function admStatus() {
+    if (FP()) {  // FP: up to 3 subjects (any, incl. common ones) + one foreign language
+      const seen = new Set();
+      let n3 = 0, nl = 0;
+      return S.adm.map(r => {
+        if (!r.s) return 'ok';
+        if (seen.has(r.s)) return 'dup';
+        seen.add(r.s);
+        if (LANGS.includes(r.s)) { if (nl >= 1) return 'over'; nl++; } else { if (n3 >= 3) return 'over'; n3++; }
+        return 'ok';
+      });
+    }
     const acc = new Set([S.sf.hist, S.sf.mod]);
     const seen = new Set();
     let n3 = 0;
@@ -672,7 +727,7 @@ footer a { color: var(--accent); }
     for (const [i, r] of S.adm.entries()) {
       if (st[i] !== 'ok') continue;
       const g = parseG(r.g);
-      if (r.s && g != null && !isNaN(g) && g >= 5) out.push({ ids: [r.s], g, label: sname(r.s) });
+      if (r.s && g != null && !isNaN(g) && g >= 5) out.push({ ...examOf(r.s), g, label: sname(r.s) });
     }
     return out;
   }
@@ -717,21 +772,32 @@ footer a { color: var(--accent); }
   function sheetHTML() {
     const L = t(), f = S.sf;
     const opt = (obj, sel) => Object.entries(obj).map(([k, v]) => `<option value="${k}"${k === sel ? ' selected' : ''}>${esc(v)}</option>`).join('');
-    const noAdm = new Set(['gaztelania', 'euskara', 'ingelesa', 'atzerri1', f.hist, f.mod]);
+    const fp = FP();
+    const noAdm = new Set(fp ? [L2] : ['gaztelania', 'euskara', 'ingelesa', 'atzerri1', f.hist, f.mod]);
     const allOpts = D.subjects.map(s => ({ id: s.id, n: S.lang === 'eu' ? s.eus : s.cas })).sort((a, b) => a.n.localeCompare(b.n, S.lang));
     const ast = admStatus();
     const adm = S.adm.map((r, i) => {
       const others = S.adm.filter((x, j) => j !== i && x.s).map(x => x.s);
-      const full = others.filter(id => id !== L2 && !noAdm.has(id)).length >= 3;
-      const opts = allOpts.filter(o => o.id === r.s || (!noAdm.has(o.id) && !others.includes(o.id) && (!full || o.id === L2)));
-      const msg = { acc: L.admAcc, dup: L.admDup, over: L.admOver }[ast[i]];
+      const isL = id => fp ? LANGS.includes(id) : id === L2;
+      const full = others.filter(id => !isL(id) && !noAdm.has(id)).length >= 3;
+      const langTaken = others.some(isL);
+      const opts = allOpts.filter(o => o.id === r.s || (!noAdm.has(o.id) && !others.includes(o.id) && (isL(o.id) ? !langTaken : !full)));
+      const msg = { acc: L.admAcc, dup: L.admDup, over: fp ? L.admOverFp : L.admOver }[ast[i]];
       return `<div class="row">
       <select id="adm-${i}-s" data-bind="adm.${i}.s" aria-label="${L.subject} ${i + 1}"${msg ? ` aria-describedby="adm-${i}-m"` : ''}><option value="">${L.pick}</option>${opts.map(o => `<option value="${o.id}"${o.id === r.s ? ' selected' : ''}>${esc(o.n)}</option>`).join('')}</select>
       ${gradeInput(`adm-${i}-g`, r.g, `aria-label="${L.grade}" data-bind="adm.${i}.g"`)}
       <button type="button" class="x" data-act="deladm" data-i="${i}" aria-label="${L.remove}">×</button></div>${msg ? `<p class="admwarn" id="adm-${i}-m">${msg}</p>` : ''}`;
     }).join('');
     const bn = calcBN(), sf = calcSF();
-    return `
+    const via = `<div class="via" role="group" aria-label="${esc(L.viaL)}"><span class="lbl">${L.viaL}</span><span class="seg">
+      <button type="button" data-act="via" data-v="btx" aria-pressed="${!fp}">${L.viaBtx}</button><button type="button" data-act="via" data-v="fp" aria-pressed="${fp}">${L.viaFp}</button></span></div>`;
+    const s1 = fp ? `
+    <section class="sec" aria-labelledby="h-s1">
+      <h2 id="h-s1"><span class="step">01</span>${L.fpS}</h2>
+      <p class="hint">${L.fpHint}</p>
+      <div class="row two"><label class="lbl" for="fp-nmc">${L.fpNmc}</label>${gradeInput('fp-nmc', S.fp.nmc, 'data-bind="fp.nmc"')}</div>
+    </section>` : '';
+    return via + s1 + (fp ? '' : `
     <section class="sec" aria-labelledby="h-s1">
       <h2 id="h-s1"><span class="step">01</span>${L.s1}</h2>
       <p class="hint">${L.s1hint}</p>
@@ -750,15 +816,15 @@ footer a { color: var(--accent); }
       <div class="row two"><select id="sf-hist" data-bind="sf.hist" aria-label="${L.hist}">${opt(L.histOpts, f.hist)}</select>${gradeInput('sf-histg', f.histG, `aria-label="${L.hist}" data-bind="sf.histG"`)}</div>
       <div class="row two"><select id="sf-mod" data-bind="sf.mod" aria-label="${L.mod}">${opt(L.modOpts, f.mod)}</select>${gradeInput('sf-modg', f.modG, `aria-label="${L.mod}" data-bind="sf.modG"`)}</div>
       <div class="out"><span>${L.sf}</span><span class="num" id="out-sf">${fmt(sf)}</span></div>
-    </section>
+    </section>`) + `
     <section class="sec" aria-labelledby="h-s3">
-      <h2 id="h-s3"><span class="step">03</span>${L.s3}</h2>
-      <p class="hint">${L.s3hint}</p>
+      <h2 id="h-s3"><span class="step">${fp ? '02' : '03'}</span>${L.s3}</h2>
+      <p class="hint">${fp ? L.fpS3hint : L.s3hint}</p>
       ${adm}
       ${S.adm.length < 4 ? `<button type="button" class="btn quiet" data-act="addadm">${L.addAdm}</button>` : ''}
     </section>
     <section class="sec" aria-labelledby="h-s4">
-      <h2 id="h-s4"><span class="step">04</span>${L.s4} <span class="small num">${S.degrees.length}/8</span></h2>
+      <h2 id="h-s4"><span class="step">${fp ? '03' : '04'}</span>${L.s4} <span class="small num">${S.degrees.length}/8</span></h2>
       <p class="hint">${L.s4hint}</p>
       <div class="chips" role="group">
         ${['all', 'araba', 'bizkaia', 'gipuzkoa'].map(c => `<button type="button" class="chip" data-act="campus" data-v="${c}" aria-pressed="${campusFilter === c}">${c === 'all' ? L.all : L.campus[c]}</button>`).join('')}
@@ -831,10 +897,24 @@ footer a { color: var(--accent); }
     else if (x <= 4 + EPS) why = 'min';
     return { x, why };
   }
+  // FP: cycle grade needed with the current weights (a cycle grade is at least 5).
+  function needNAU(cut, bonus) {
+    const x = cut - bonus;
+    return x > 10 + EPS ? { x, why: 'over' } : x <= 5 + EPS ? { x: 5, why: 'fp5' } : { x, why: 'cut' };
+  }
+  // FP: same grade in the two best-weighted subjects, given the cycle grade; a subject only weighs with 5 or more.
+  function needAdmFP(cut, nau, csum) {
+    const x = (cut - nau) / csum;
+    if (x <= EPS) return { x: 0, why: 'no' };
+    const y = Math.max(5, x);
+    return { x: y, why: y > 10 + EPS ? 'over' : x < 5 - EPS ? 'w5' : 'cut' };
+  }
   function needText(r) {
     const L = t();
     if (r.why === 'over') return L.needOver;
     if (r.why === 'min') return L.needMin;
+    if (r.why === 'no') return `<small>${L.needNo}</small>`;
+    if (r.why === 'fp5') return `5,00 <small>${L.needFp5}</small>`;
     const v = fmt(Math.ceil(r.x * 100 - EPS) / 100, 2);
     if (r.why === 'pass') return `${v} <small>${L.needPass}</small>`;
     if (r.why === 'w5') return `${v} <small>${L.needW5}</small>`;
@@ -865,7 +945,9 @@ footer a { color: var(--accent); }
       return { s: r.s, g: g != null && !isNaN(g) ? g : 7, rec: false };
     });
     if (!adm.length) { const best = bestFor(); if (best) adm = best.combo.map(s => ({ s, g: 7, rec: true })); }
-    WI = { bn: b ? Math.max(5, b.bn) : 7, sf: sf != null ? Math.max(4, sf) : 6, sf0: sf, adm };
+    const nmc = parseG(S.fp.nmc);
+    WI = { bn: b ? Math.max(5, b.bn) : 7, sf: sf != null ? Math.max(4, sf) : 6, sf0: sf, adm,
+      nau: nmc != null && !isNaN(nmc) ? Math.max(5, nmc) : 7 };
   }
   function whatIfState() {
     const v = JSON.parse(JSON.stringify(S));
@@ -879,6 +961,7 @@ footer a { color: var(--accent); }
       v.sf[k] = str(ok ? Math.min(10, Math.max(0, g + WI.sf - WI.sf0)) : WI.sf);
     }
     v.adm = WI.adm.map(a => ({ s: a.s, g: str(a.g) }));
+    v.fp = { nmc: str(WI.nau) };
     return v;
   }
   function withView(fn) {
@@ -896,8 +979,8 @@ footer a { color: var(--accent); }
     const adm = WI.adm.map((a, i) => row(`adm.${i}`, esc(sname(a.s)), 0, 10, 0.1, a.g, a.rec ? ` <span class="tag best">${L.wiRec}</span>` : '')).join('');
     return `<div class="wi" role="group" aria-labelledby="wi-h"><div class="wi-h"><b id="wi-h">${L.wiT}</b><span class="small">${L.wiHint}</span>
       <button type="button" class="btn solid" data-act="wioff">${L.wiOff}</button></div>
-      <div class="wi-g">${row('bn', L.wiBN, 5, 10, 0.05, WI.bn)}${row('sf', L.wiSF, 4, 10, 0.05, WI.sf)}${adm}</div>
-      <p class="small">${L.wiSFnote} ${WI.adm.some(a => a.rec) ? L.wiRecNote : ''} ${WI.adm.length ? '' : L.wiNoAdm}</p></div>`;
+      <div class="wi-g">${FP() ? row('nau', L.wiNAU, 5, 10, 0.05, WI.nau) : row('bn', L.wiBN, 5, 10, 0.05, WI.bn) + row('sf', L.wiSF, 4, 10, 0.05, WI.sf)}${adm}</div>
+      <p class="small">${FP() ? '' : L.wiSFnote} ${WI.adm.some(a => a.rec) ? L.wiRecNote : ''} ${WI.adm.length ? '' : L.wiNoAdm}</p></div>`;
   }
   function printBtn() {
     const L = t();
@@ -916,7 +999,7 @@ footer a { color: var(--accent); }
   }
   function degStats(d, ctx) {
     const bon = bonusFor(d, ctx.cands);
-    const nag = ctx.nau != null && ctx.nau >= 5 && ctx.sf >= 4 ? Math.min(14, r3(ctx.nau + bon.b)) : null;
+    const nag = ctx.nau != null && ctx.nau >= 5 && (ctx.fp || ctx.sf >= 4) ? Math.min(14, r3(ctx.nau + bon.b)) : null;
     const ys = YEARS.filter(y => d.h[y]);
     let k = null, cls = 'none';
     if (nag != null) {
@@ -952,7 +1035,16 @@ footer a { color: var(--accent); }
     }
     // what do you need
     let need;
-    if (bn == null) need = `<div class="need"><b>${L.needTitle}</b> ${L.needBN}</div>`;
+    if (ctx.fp) {
+      const cl = effCut(last), cm = Math.max(...ys.map(y => effCut(d.h[y])));
+      const top = topCoefs(d), showB = top.sum > 0 && ctx.nau != null;
+      const goals = [[L.needLastRow(`${LAST}-${(LAST + 1) % 100}`), cl]];
+      if (cm > cl) goals.push([L.needMaxRow, cm]);
+      need = `<div class="need"><b>${L.needTitle}</b>
+        <div class="tbl-wrap"><table class="needt"><thead><tr><th scope="col">${L.needGoal}</th><th scope="col">${L.needFpA(bon.b)}</th>${showB ? `<th scope="col">${L.needFpB(top.label)}</th>` : ''}</tr></thead><tbody>
+        ${goals.map(([lbl, c]) => `<tr><td>${lbl} <span class="num">${fmt(c)}</span></td><td class="num">${needText(needNAU(c, bon.b))}</td>${showB ? `<td class="num">${needText(needAdmFP(c, ctx.nau, top.sum))}</td>` : ''}</tr>`).join('')}
+        </tbody></table></div>${showB ? `<div class="small">${L.needFpNote}</div>` : ''}</div>`;
+    } else if (bn == null) need = `<div class="need"><b>${L.needTitle}</b> ${L.needBN}</div>`;
     else {
       const cl = effCut(last), cm = Math.max(...ys.map(y => effCut(d.h[y])));
       const top = topCoefs(d);
@@ -968,7 +1060,8 @@ footer a { color: var(--accent); }
       : `<div class="wlist small">${L.wnone}</div>`;
     const notes = [];
     if (d.w.length > 1) notes.push(`<div class="note">${L.double}</div>`);
-    if (d.prio && S.mota !== 'zt') notes.push(`<div class="note prio">${L.prio}</div>`);
+    if (!ctx.fp && d.prio && S.mota !== 'zt') notes.push(`<div class="note prio">${L.prio}</div>`);
+    if (ctx.fp && d.rama) notes.push(`<div class="note">${L.fpPrio(d.rama.map(r => L.ramak[r]).join(' / '))} <a href="${FP_URL}" target="_blank" rel="noopener">${L.fpPrioLink}</a></div>`);
     if (ys.length < YEARS.length) notes.push(`<div class="note">${L.newDeg}</div>`);
     const prev = d.h[LAST - 1];
     if (prev && prev.p && last.p) {
@@ -1021,7 +1114,7 @@ footer a { color: var(--accent); }
       if (h.f) star = true;
       let col;
       if (x.nag != null) { const df = x.nag - c; col = `<span class="diff ${df >= 0 ? 'pos' : 'neg'}">${df >= 0 ? '+' : '−'}${fmt(Math.abs(df))}</span>`; }
-      else col = ctx.bn != null ? needText(needSF(c, ctx.bn, x.bon.b)) : L.missing;
+      else col = ctx.fp ? needText(needNAU(c, x.bon.b)) : ctx.bn != null ? needText(needSF(c, ctx.bn, x.bon.b)) : L.missing;
       return `<tr><td class="rk">${i + 1}</td>
         <td class="dn"><a href="#gradua-${i + 1}">${esc(nm(x.d))}</a><small>${L.campus[x.d.campus]}${reqsOf(x.d.id).length ? ` <span class="tag req">${L.reqTag}</span>` : ''}</small></td>
         <td class="num">${x.nag == null ? L.missing : fmt(x.nag)}${x.nag != null && ctx.prov ? `<small>${L.prov}</small>` : ''}</td>
@@ -1031,15 +1124,16 @@ footer a { color: var(--accent); }
     }).join('');
     const top = haveNag
       ? `<p class="ovsum">${['good', 'ok', 'warn', 'bad'].filter(k => counts[k]).map(k => `<span class="vp v-${k}">${counts[k]} · ${L.v[k]}</span>`).join('')}</p>`
-      : `<p class="small">${L.ovNoNag}</p>`;
+      : `<p class="small">${ctx.fp ? L.ovNoNagFp : L.ovNoNag}</p>`;
     return `<section class="panel ov" aria-labelledby="ov-h"><h2 id="ov-h">${L.ovTitle}</h2>${top}
       <div class="tbl-wrap"><table class="ovt"><thead><tr><th scope="col">#</th><th scope="col">${L.ovDeg}</th><th scope="col">${L.ovYou}</th>
-      <th scope="col" class="cut">${L.ovCut} ${yrLabel(LAST)}</th><th scope="col">${haveNag ? L.thDiff : L.ovNeed}</th>${haveNag ? `<th scope="col">${L.ovRes}</th>` : ''}</tr></thead>
+      <th scope="col" class="cut">${L.ovCut} ${yrLabel(LAST)}</th><th scope="col">${haveNag ? L.thDiff : ctx.fp ? L.ovNeedFp : L.ovNeed}</th>${haveNag ? `<th scope="col">${L.ovRes}</th>` : ''}</tr></thead>
       <tbody>${rows}</tbody></table></div>${star ? `<p class="small">${L.ovStar}</p>` : ''}</section>`;
   }
 
   // ---- admission-phase subject advice
   function accessExams() {
+    if (FP()) return [];
     const f = S.sf, ex = [{ ids: ['gaztelania'] }];
     if (!f.euskEx) ex.push({ ids: ['euskara'] });
     ex.push({ ids: f.lang === 'ingelesa' ? ['ingelesa', 'atzerri1'] : ['atzerri1'] });
@@ -1061,17 +1155,18 @@ footer a { color: var(--accent); }
   }
   let comboCache = { key: '', best: null };
   function bestCombo(degs, acc, subs) {
-    const key = JSON.stringify([S.degrees, acc]);
+    const fp = FP();
+    const key = JSON.stringify([S.degrees, acc, fp]);
     if (comboCache.key === key) return comboCache.best;
     const accIds = new Set(acc.flatMap(e => e.ids));
-    const cand = subs.filter(id => !accIds.has(id) && !['gaztelania', 'euskara', 'ingelesa', 'atzerri1', 'atzerri2'].includes(id));
-    const l2 = subs.includes('atzerri2');
+    const cand = subs.filter(id => !accIds.has(id) && !(fp ? LANGS : ['gaztelania', 'euskara', ...LANGS]).includes(id));
+    const langOpts = fp ? (subs.some(id => id === 'ingelesa' || id === 'atzerri1') ? ['ingelesa'] : []) : (subs.includes(L2) ? [L2] : []);
     let best = null;
     const consider = combo => {
-      const c = coverage(degs, acc.concat(combo.map(id => ({ ids: [id] }))));
+      const c = coverage(degs, acc.concat(combo.map(examOf)));
       if (!best || c.full > best.full || (c.full === best.full && (c.sum > best.sum || (c.sum === best.sum && combo.length < best.combo.length)))) best = { ...c, combo };
     };
-    const tryWith = combo => { consider(combo); if (l2) consider(combo.concat('atzerri2')); };
+    const tryWith = combo => { consider(combo); for (const l of langOpts) consider(combo.concat(l)); };
     tryWith([]);
     for (let a = 0; a < cand.length; a++) {
       tryWith([cand[a]]);
@@ -1114,7 +1209,7 @@ footer a { color: var(--accent); }
     };
     const names = best.combo.map(id => esc(sname(id))).join(' + ');
     const head = best.combo.length ? L.subjBest(names, best.full, degs.length) : L.subjNone(best.full, degs.length);
-    const now = admIds.size && !WI ? `<p class="small">${L.subjNow(coverage(degs, acc.concat([...admIds].map(id => ({ ids: [id] })))).full, degs.length)}</p>` : '';
+    const now = admIds.size && !WI ? `<p class="small">${L.subjNow(coverage(degs, acc.concat([...admIds].map(examOf))).full, degs.length)}</p>` : '';
     return `<section class="panel subj" aria-labelledby="sj-h"><h2 id="sj-h">${L.subjTitle}</h2>
       <p>${head}</p>${now}
       <div class="tbl-wrap"><table class="mx"><thead><tr><th scope="col" class="sn">${L.subjCol}</th>${degs.map((d, i) => `<th scope="col" title="${esc(nm(d))}">${i + 1}</th>`).join('')}</tr></thead>
@@ -1127,6 +1222,13 @@ footer a { color: var(--accent); }
   function missingList() {
     const L = t(), out = [];
     let bad = false;
+    if (FP()) {
+      const g = parseG(S.fp.nmc);
+      if (g == null) out.push(L.missFp); else if (isNaN(g)) bad = true;
+      if (S.adm.some(r => { const x = parseG(r.g); return x != null && isNaN(x); })) bad = true;
+      if (bad) out.push(L.missBad);
+      return out;
+    }
     for (const key of ['b1', 'b2']) {
       const c = S[key];
       if (c.mode === 'avg') {
@@ -1152,22 +1254,28 @@ footer a { color: var(--accent); }
   function isEmpty() {
     const any = c => c.mode === 'avg' ? String(c.avg || '').trim() : c.rows.some(r => String(r.g || '').trim());
     const f = S.sf;
+    if (FP()) return !String(S.fp.nmc || '').trim() && !S.adm.some(r => String(r.g || '').trim()) && !S.degrees.length;
     return !any(S.b1) && !any(S.b2) && ![f.gazt, f.eusk, f.langG, f.histG, f.modG].some(v => String(v || '').trim())
       && !S.adm.some(r => String(r.g || '').trim()) && !S.degrees.length;
   }
   function resultsHTML() {
     const L = t();
-    const b = calcBN(), sf = calcSF();
+    const fp = FP();
+    const b = fp ? null : calcBN(), sf = calcSF();
     const bn = b ? b.bn : null;
-    const nau = bn != null && sf != null ? r3(0.6 * bn + 0.4 * sf) : null;
+    const nmc = fp ? parseG(S.fp.nmc) : null;
+    const nau = fp ? (nmc != null && !isNaN(nmc) ? r3(nmc) : null) : bn != null && sf != null ? r3(0.6 * bn + 0.4 * sf) : null;
     const miss = isEmpty() ? [] : missingList();
-    const ctx = { bn, sf, nau, cands: weighable(), prov: miss.length > 0 };
+    const ctx = { bn, sf, nau, fp, cands: weighable(), prov: miss.length > 0 };
     let warn = '';
-    if (sf != null && sf < 4) warn = `<div class="warnbox">${L.sfLow}</div>`;
+    if (fp && nau != null && nau < 5) warn = `<div class="warnbox">${L.fpLow}</div>`;
+    else if (sf != null && sf < 4) warn = `<div class="warnbox">${L.sfLow}</div>`;
     else if (nau != null && nau < 5) warn = `<div class="warnbox">${L.nauLow}</div>`;
     if (miss.length) warn += `<div class="missbox">${nau != null ? `<b>${L.provT}</b> ` : ''}${L.missT} ${miss.map(esc).join(' · ')}</div>`;
     const sim = WI ? `<div class="simtag"><b>${L.simTag}:</b> ${L.simTag2}</div>` : '';
-    const tiles = `${sim}<div class="tiles${WI ? ' sim' : ''}">
+    const tiles = fp ? `${sim}<div class="tiles one${WI ? ' sim' : ''}">
+      <div class="tile main"><div class="k">${L.tNAUfp}</div><div>${nau == null ? `<span class="v blank">${L.missing}</span>` : `<span class="v">${fmt(nau)}</span>`}</div><div class="s">${L.tNAUfps}</div></div>
+    </div>${warn}` : `${sim}<div class="tiles${WI ? ' sim' : ''}">
       <div class="tile"><div class="k">${L.tBN}</div><div class="v">${fmt(bn, 2)}</div><div class="s">${L.tBNs}</div></div>
       <div class="tile"><div class="k">${L.tSF}</div><div class="v">${fmt(sf)}</div><div class="s">${L.tSFs}</div></div>
       <div class="tile main"><div class="k">${L.tNAU}</div><div>${nau == null ? `<span class="v blank">${L.missing}</span>` : `<span class="v">${fmt(nau)}</span>`}</div><div class="s">${L.tNAUs}</div></div>
@@ -1190,8 +1298,8 @@ footer a { color: var(--accent); }
     const d = new Date();
     return `<section class="printonly"><p><b>${L.pDate}:</b> ${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}${WI ? ` · <b>${L.simTag}</b> (${L.simTag2})` : ''}</p>
       <h2>${L.pGrades}</h2>
-      <ul><li>${L.b1}: <b>${WI ? fmt(WI.bn, 2) : course('b1')}</b> · ${L.b2}: <b>${WI ? fmt(WI.bn, 2) : course('b2')}</b> → ${L.bn}: <b class="num">${fmt(ctx.bn, 2)}</b></li>
-      <li>${acc.join(' · ')} → ${L.sf}: <b class="num">${fmt(ctx.sf)}</b></li>
+      <ul>${ctx.fp ? `<li>${L.fpNmc}: <b class="num">${fmt(ctx.nau)}</b></li>` : `<li>${L.b1}: <b>${WI ? fmt(WI.bn, 2) : course('b1')}</b> · ${L.b2}: <b>${WI ? fmt(WI.bn, 2) : course('b2')}</b> → ${L.bn}: <b class="num">${fmt(ctx.bn, 2)}</b></li>
+      <li>${acc.join(' · ')} → ${L.sf}: <b class="num">${fmt(ctx.sf)}</b></li>`}
       <li>${L.pAdm}: ${adm.length ? adm.join(' · ') : L.pNone}</li></ul></section>`;
   }
 
@@ -1311,7 +1419,8 @@ footer a { color: var(--accent); }
       case 'moresubj': showAllSubj = !showAllSubj; break;
       case 'clear': S = blank(S.lang); WI = null; break;
       case 'example': S = sample(S.lang); WI = null; break;
-      case 'wion': startWI(); renderAll(); { const n = document.getElementById('wi-sf'); if (n) n.focus(); } return;
+      case 'wion': startWI(); renderAll(); { const n = document.getElementById(FP() ? 'wi-nau' : 'wi-sf'); if (n) n.focus(); } return;
+      case 'via': S.via = b.dataset.v; WI = null; break;
       case 'wioff': WI = null; renderAll(); { const n = app.querySelector('[data-act="wion"]'); if (n) n.focus(); } return;
       case 'print': window.print(); return;
       default: return;
