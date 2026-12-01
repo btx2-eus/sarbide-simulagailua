@@ -1,0 +1,2544 @@
+[
+{
+"fam": "Actividades Físicas y Deportivas",
+"kind": "fp",
+"code": "503",
+"plan": "LOGSE",
+"name": "Animación de actividades físicas y deportivas",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Actividades Físicas y Deportivas",
+"kind": "fp",
+"code": "732",
+"plan": "LOE",
+"name": "Acondicionamiento físico",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Actividades Físicas y Deportivas",
+"kind": "fp",
+"code": "733",
+"plan": "LOE",
+"name": "Enseñanza y animación sociodeportiva",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Administración y Gestión/ Administración",
+"kind": "fp",
+"code": "729",
+"plan": "LOE",
+"name": "Administración y finanzas",
+"r": [
+4
+]
+},
+{
+"fam": "Administración y Gestión/ Administración",
+"kind": "fp",
+"code": "738",
+"plan": "LOE",
+"name": "Asistencia a la Dirección",
+"r": [
+4
+]
+},
+{
+"fam": "Administración y Gestión/ Administración",
+"kind": "fp",
+"code": "507",
+"plan": "LOGSE",
+"name": "Administración y finanzas",
+"r": [
+4
+]
+},
+{
+"fam": "Administración y Gestión/ Administración",
+"kind": "fp",
+"code": "508",
+"plan": "LOGSE",
+"name": "Secretariado",
+"r": [
+4
+]
+},
+{
+"fam": "Agraria/ Actividades Agrarias",
+"kind": "fp",
+"code": "501",
+"plan": "LOGSE",
+"name": "Gestión y organización de empresas Agropecuarias",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Agraria/ Actividades Agrarias",
+"kind": "fp",
+"code": "502",
+"plan": "LOGSE",
+"name": "Gestión y organización de los recursos naturales y paisajísticos",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Agraria/ Actividades Agrarias",
+"kind": "fp",
+"code": "765",
+"plan": "LOE",
+"name": "Ganadería y asistencia en sanidad animal",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Agraria/ Actividades Agrarias",
+"kind": "fp",
+"code": "751",
+"plan": "LOE",
+"name": "Gestión forestal y del medio natural",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Agraria/ Actividades Agrarias",
+"kind": "fp",
+"code": "756",
+"plan": "LOE",
+"name": "Paisajismo y medio rural",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Artes Gráficas",
+"kind": "fp",
+"code": "509",
+"plan": "LOGSE",
+"name": "Diseño y producción editorial",
+"r": [
+1,
+4,
+5
+]
+},
+{
+"fam": "Artes Gráficas",
+"kind": "fp",
+"code": "510",
+"plan": "LOGSE",
+"name": "Producción en industrial de artes gráficas",
+"r": [
+1,
+4,
+5
+]
+},
+{
+"fam": "Artes Gráficas",
+"kind": "fp",
+"code": "768",
+"plan": "LOE",
+"name": "Diseño y edición de publicaciones impresas y multimedia",
+"r": [
+1,
+4,
+5
+]
+},
+{
+"fam": "Artes Gráficas",
+"kind": "fp",
+"code": "769",
+"plan": "LOE",
+"name": "Diseño y gestión de la producción gráfica",
+"r": [
+1,
+4,
+5
+]
+},
+{
+"fam": "Artes y Artesanías",
+"kind": "fp",
+"code": "736",
+"plan": "LOE",
+"name": "Artista fallero y construcción de escenografías",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Comercio y Márketing",
+"kind": "fp",
+"code": "511",
+"plan": "LOGSE",
+"name": "Comercio internacional",
+"r": [
+4
+]
+},
+{
+"fam": "Comercio y Márketing",
+"kind": "fp",
+"code": "742",
+"plan": "LOE",
+"name": "Comercio internacional",
+"r": [
+4
+]
+},
+{
+"fam": "Comercio y Márketing",
+"kind": "fp",
+"code": "512",
+"plan": "LOGSE",
+"name": "Gestión comercial y marketing",
+"r": [
+4
+]
+},
+{
+"fam": "Comercio y Márketing",
+"kind": "fp",
+"code": "513",
+"plan": "LOGSE",
+"name": "Gestión del transporte",
+"r": [
+4
+]
+},
+{
+"fam": "Comercio y Márketing",
+"kind": "fp",
+"code": "514",
+"plan": "LOGSE",
+"name": "Servicios al consumidor",
+"r": [
+4
+]
+},
+{
+"fam": "Comercio y Márketing",
+"kind": "fp",
+"code": "750",
+"plan": "LOE",
+"name": "Gestión de ventas y espacios comerciales",
+"r": [
+4
+]
+},
+{
+"fam": "Comercio y Márketing",
+"kind": "fp",
+"code": "754",
+"plan": "LOE",
+"name": "Marketing y publicidad",
+"r": [
+4
+]
+},
+{
+"fam": "Comercio y Márketing",
+"kind": "fp",
+"code": "764",
+"plan": "LOE",
+"name": "Transporte y logística",
+"r": [
+4
+]
+},
+{
+"fam": "Edificación y Obra Civil",
+"kind": "fp",
+"code": "519",
+"plan": "LOGSE",
+"name": "Desarrollo de proyectos urbanísticos y operaciones topográficas",
+"r": [
+5
+]
+},
+{
+"fam": "Edificación y Obra Civil",
+"kind": "fp",
+"code": "520",
+"plan": "LOGSE",
+"name": "Desarrollo y aplicación de proyectos de construcción",
+"r": [
+5
+]
+},
+{
+"fam": "Edificación y Obra Civil",
+"kind": "fp",
+"code": "521",
+"plan": "LOGSE",
+"name": "Realización y planes de obra",
+"r": [
+5
+]
+},
+{
+"fam": "Edificación y Obra Civil",
+"kind": "fp",
+"code": "702",
+"plan": "LOE",
+"name": "Proyectos de edificación",
+"r": [
+5
+]
+},
+{
+"fam": "Edificación y Obra Civil",
+"kind": "fp",
+"code": "760",
+"plan": "LOE",
+"name": "Proyectos de obra civil",
+"r": [
+5
+]
+},
+{
+"fam": "Edificación y Obra Civil",
+"kind": "fp",
+"code": "770",
+"plan": "LOE",
+"name": "Organización y control de obras de construcción",
+"r": [
+5
+]
+},
+{
+"fam": "Electricidad y Electrónica",
+"kind": "fp",
+"code": "522",
+"plan": "LOGSE",
+"name": "Desarrollo de productos electrónicos",
+"r": [
+5
+]
+},
+{
+"fam": "Electricidad y Electrónica",
+"kind": "fp",
+"code": "523",
+"plan": "LOGSE",
+"name": "Instalaciones electrotécnicas",
+"r": [
+5
+]
+},
+{
+"fam": "Electricidad y Electrónica",
+"kind": "fp",
+"code": "524",
+"plan": "LOGSE",
+"name": "Sistemas de regulación y control automáticos",
+"r": [
+5
+]
+},
+{
+"fam": "Electricidad y Electrónica",
+"kind": "fp",
+"code": "525",
+"plan": "LOGSE",
+"name": "Sistemas de telecomunicación e informáticos",
+"r": [
+5
+]
+},
+{
+"fam": "Electricidad y Electrónica",
+"kind": "fp",
+"code": "708",
+"plan": "LOE",
+"name": "Sistemas de telecomunicaciones e informáticos",
+"r": [
+5
+]
+},
+{
+"fam": "Electricidad y Electrónica",
+"kind": "fp",
+"code": "739",
+"plan": "LOE",
+"name": "Automatización y robótica industrial",
+"r": [
+5
+]
+},
+{
+"fam": "Electricidad y Electrónica",
+"kind": "fp",
+"code": "783",
+"plan": "LOE",
+"name": "Electromedicina clínica",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Electricidad y Electrónica",
+"kind": "fp",
+"code": "753",
+"plan": "LOE",
+"name": "Mantenimiento electrónico",
+"r": [
+5
+]
+},
+{
+"fam": "Electricidad y Electrónica",
+"kind": "fp",
+"code": "730",
+"plan": "LOE",
+"name": "Sistemas electrotécnicos y automatizados",
+"r": [
+5
+]
+},
+{
+"fam": "Energía y Agua",
+"kind": "fp",
+"code": "741",
+"plan": "LOE",
+"name": "Centrales eléctricas",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Energía y Agua",
+"kind": "fp",
+"code": "705",
+"plan": "LOE",
+"name": "Eficiencia energética y energía solar térmica",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Energía y Agua",
+"kind": "fp",
+"code": "747",
+"plan": "LOE",
+"name": "Energias renovables",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Energía y Agua",
+"kind": "fp",
+"code": "785",
+"plan": "LOE",
+"name": "Gestión del agua",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Fabricación Mecánica",
+"kind": "fp",
+"code": "526",
+"plan": "LOGSE",
+"name": "Construcciones metálicas",
+"r": [
+5
+]
+},
+{
+"fam": "Fabricación Mecánica",
+"kind": "fp",
+"code": "701",
+"plan": "LOE",
+"name": "Construcciones metálicas",
+"r": [
+5
+]
+},
+{
+"fam": "Fabricación Mecánica",
+"kind": "fp",
+"code": "527",
+"plan": "LOGSE",
+"name": "Desarrollo de proyectos mecánicos",
+"r": [
+5
+]
+},
+{
+"fam": "Fabricación Mecánica",
+"kind": "fp",
+"code": "575",
+"plan": "LOGSE",
+"name": "Óptica de anteojería",
+"r": [
+2,
+3,
+5
+]
+},
+{
+"fam": "Fabricación Mecánica",
+"kind": "fp",
+"code": "528",
+"plan": "LOGSE",
+"name": "Producción por fundición y pulvimetalurgia",
+"r": [
+5
+]
+},
+{
+"fam": "Fabricación Mecánica",
+"kind": "fp",
+"code": "529",
+"plan": "LOGSE",
+"name": "Producción por mecanizado",
+"r": [
+5
+]
+},
+{
+"fam": "Fabricación Mecánica",
+"kind": "fp",
+"code": "709",
+"plan": "LOE",
+"name": "Diseño en fabricación mecánica",
+"r": [
+5
+]
+},
+{
+"fam": "Fabricación Mecánica",
+"kind": "fp",
+"code": "711",
+"plan": "LOE",
+"name": "Programación de la producción en fabricación mecánica",
+"r": [
+5
+]
+},
+{
+"fam": "Fabricación Mecánica",
+"kind": "fp",
+"code": "758",
+"plan": "LOE",
+"name": "Programación de la producción en moldeo de metales y polímeros",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Hosteleria y Turismo",
+"kind": "fp",
+"code": "530",
+"plan": "LOGSE",
+"name": "Agencias de viajes",
+"r": [
+1,
+4
+]
+},
+{
+"fam": "Hosteleria y Turismo",
+"kind": "fp",
+"code": "531",
+"plan": "LOGSE",
+"name": "Alojamiento",
+"r": [
+1,
+4
+]
+},
+{
+"fam": "Hosteleria y Turismo",
+"kind": "fp",
+"code": "576",
+"plan": "LOGSE",
+"name": "Animación turística",
+"r": [
+1,
+4
+]
+},
+{
+"fam": "Hosteleria y Turismo",
+"kind": "fp",
+"code": "532",
+"plan": "LOGSE",
+"name": "Información y comercialización turística",
+"r": [
+1,
+4
+]
+},
+{
+"fam": "Hosteleria y Turismo",
+"kind": "fp",
+"code": "533",
+"plan": "LOGSE",
+"name": "Restauración",
+"r": [
+4
+]
+},
+{
+"fam": "Hosteleria y Turismo",
+"kind": "fp",
+"code": "713",
+"plan": "LOE",
+"name": "Agencias de viajes y gestión de eventos",
+"r": [
+1,
+4
+]
+},
+{
+"fam": "Hosteleria y Turismo",
+"kind": "fp",
+"code": "714",
+"plan": "LOE",
+"name": "Dirección de cocina",
+"r": [
+4
+]
+},
+{
+"fam": "Hosteleria y Turismo",
+"kind": "fp",
+"code": "716",
+"plan": "LOE",
+"name": "Dirección de servicios de restauración",
+"r": [
+4
+]
+},
+{
+"fam": "Hosteleria y Turismo",
+"kind": "fp",
+"code": "706",
+"plan": "LOE",
+"name": "Gestión de alojamientos turísticos",
+"r": [
+1,
+4
+]
+},
+{
+"fam": "Hosteleria y Turismo",
+"kind": "fp",
+"code": "710",
+"plan": "LOE",
+"name": "Guía, información y asistencias turísticas",
+"r": [
+1,
+4
+]
+},
+{
+"fam": "Imagen Personal",
+"kind": "fp",
+"code": "534",
+"plan": "LOGSE",
+"name": "Asesoría de imagen personal",
+"r": [
+2,
+3
+]
+},
+{
+"fam": "Imagen Personal",
+"kind": "fp",
+"code": "535",
+"plan": "LOGSE",
+"name": "Estética",
+"r": [
+2,
+3
+]
+},
+{
+"fam": "Imagen Personal",
+"kind": "fp",
+"code": "737",
+"plan": "LOE",
+"name": "Asesoría de imagen personal y corporativa",
+"r": [
+2,
+3
+]
+},
+{
+"fam": "Imagen Personal",
+"kind": "fp",
+"code": "766",
+"plan": "LOE",
+"name": "Caracterización y maquillaje profesional",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Imagen Personal",
+"kind": "fp",
+"code": "748",
+"plan": "LOE",
+"name": "Estética integral y bienestar",
+"r": [
+2,
+3
+]
+},
+{
+"fam": "Imagen Personal",
+"kind": "fp",
+"code": "749",
+"plan": "LOE",
+"name": "Estilismo y dirección de peluquería",
+"r": [
+2,
+3
+]
+},
+{
+"fam": "Imagen Personal",
+"kind": "fp",
+"code": "791",
+"plan": "LOE",
+"name": "Termalismo y Bienestar",
+"r": [
+2,
+3
+]
+},
+{
+"fam": "Imagen y Sonido/ Comunicación, Imagen y Sonido",
+"kind": "fp",
+"code": "515",
+"plan": "LOGSE",
+"name": "Imagen",
+"r": [
+1,
+4,
+5
+]
+},
+{
+"fam": "Imagen y Sonido/ Comunicación, Imagen y Sonido",
+"kind": "fp",
+"code": "516",
+"plan": "LOGSE",
+"name": "Producción de audiovisuales, radio y espectáculos",
+"r": [
+1,
+4,
+5
+]
+},
+{
+"fam": "Imagen y Sonido/ Comunicación, Imagen y Sonido",
+"kind": "fp",
+"code": "517",
+"plan": "LOGSE",
+"name": "Realización de audiovisuales y espectáculos",
+"r": [
+1,
+4,
+5
+]
+},
+{
+"fam": "Imagen y Sonido/ Comunicación, Imagen y Sonido",
+"kind": "fp",
+"code": "518",
+"plan": "LOGSE",
+"name": "Sonido",
+"r": [
+1,
+4,
+5
+]
+},
+{
+"fam": "Imagen y Sonido/ Comunicación, Imagen y Sonido",
+"kind": "fp",
+"code": "735",
+"plan": "LOE",
+"name": "Animación 3D, juegos y entornos interactivos",
+"r": [
+1,
+4,
+5
+]
+},
+{
+"fam": "Imagen y Sonido/ Comunicación, Imagen y Sonido",
+"kind": "fp",
+"code": "752",
+"plan": "LOE",
+"name": "Iluminación, captación y tratamiento de imagen",
+"r": [
+1,
+4,
+5
+]
+},
+{
+"fam": "Imagen y Sonido/ Comunicación, Imagen y Sonido",
+"kind": "fp",
+"code": "757",
+"plan": "LOE",
+"name": "Producción de audiovisuales y espectáculos",
+"r": [
+1,
+4,
+5
+]
+},
+{
+"fam": "Imagen y Sonido/ Comunicación, Imagen y Sonido",
+"kind": "fp",
+"code": "761",
+"plan": "LOE",
+"name": "Realización de proyectos audiovisuales y espectáculos",
+"r": [
+1,
+4,
+5
+]
+},
+{
+"fam": "Imagen y Sonido/ Comunicación, Imagen y Sonido",
+"kind": "fp",
+"code": "762",
+"plan": "LOE",
+"name": "Sonido para audiovisuales y espectáculos",
+"r": [
+1,
+4,
+5
+]
+},
+{
+"fam": "Industrias Alimentarias",
+"kind": "fp",
+"code": "536",
+"plan": "LOGSE",
+"name": "Industria alimentaria",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Industrias Alimentarias",
+"kind": "fp",
+"code": "718",
+"plan": "LOE",
+"name": "Procesos y calidad en la industria alimentaria",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Industrias Alimentarias",
+"kind": "fp",
+"code": "717",
+"plan": "LOE",
+"name": "Vitivinicultura",
+"r": [
+2
+]
+},
+{
+"fam": "Informática y Comunicaciones/ Informática",
+"kind": "fp",
+"code": "537",
+"plan": "LOGSE",
+"name": "Administración de sistemas informáticos",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Informática y Comunicaciones/ Informática",
+"kind": "fp",
+"code": "538",
+"plan": "LOGSE",
+"name": "Desarrollo de aplicaciones informáticas",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Informática y Comunicaciones/ Informática",
+"kind": "fp",
+"code": "720",
+"plan": "LOE",
+"name": "Administración de sistemas informáticos en red",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Informática y Comunicaciones/ Informática",
+"kind": "fp",
+"code": "719",
+"plan": "LOE",
+"name": "Desarrollo de aplicaciones multiplataforma",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Informática y Comunicaciones/ Informática",
+"kind": "fp",
+"code": "721",
+"plan": "LOE",
+"name": "Desarrollo de aplicaciones web",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Instalación y Mantenimiento/ Mantenimiento y servicios a la Producción",
+"kind": "fp",
+"code": "544",
+"plan": "LOGSE",
+"name": "Desarrollo del proyectos de instalaciones de fluidos, térmicas y de manutención",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Instalación y Mantenimiento/ Mantenimiento y servicios a la Producción",
+"kind": "fp",
+"code": "545",
+"plan": "LOGSE",
+"name": "Mantenimiento de equipo industrial",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Instalación y Mantenimiento/ Mantenimiento y servicios a la Producción",
+"kind": "fp",
+"code": "546",
+"plan": "LOGSE",
+"name": "Mantenimiento y montaje de instalaciones de edificio y proceso",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Instalación y Mantenimiento/ Mantenimiento y servicios a la Producción",
+"kind": "fp",
+"code": "577",
+"plan": "LOGSE",
+"name": "Prevención de riesgos profesionales",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Instalación y Mantenimiento/ Mantenimiento y servicios a la Producción",
+"kind": "fp",
+"code": "703",
+"plan": "LOE",
+"name": "Desarrollo de proyectos de instalaciones térmicas y de fluidos",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Instalación y Mantenimiento/ Mantenimiento y servicios a la Producción",
+"kind": "fp",
+"code": "722",
+"plan": "LOE",
+"name": "Mantenimiento de intalaciones térmicas y de fluidos",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Instalación y Mantenimiento/ Mantenimiento y servicios a la Producción",
+"kind": "fp",
+"code": "755",
+"plan": "LOE",
+"name": "Mecatrónica industrial",
+"r": [
+5
+]
+},
+{
+"fam": "Madera, Mueble y Corcho/ Madera y Mueble",
+"kind": "fp",
+"code": "539",
+"plan": "LOGSE",
+"name": "Desarrollo de productos en carpintería y mueble",
+"r": [
+5
+]
+},
+{
+"fam": "Madera, Mueble y Corcho/ Madera y Mueble",
+"kind": "fp",
+"code": "540",
+"plan": "LOGSE",
+"name": "Producción de madera y mueble",
+"r": [
+5
+]
+},
+{
+"fam": "Madera, Mueble y Corcho/ Madera y Mueble",
+"kind": "fp",
+"code": "745",
+"plan": "LOE",
+"name": "Diseño y amueblamiento",
+"r": [
+5
+]
+},
+{
+"fam": "Marítimo-Pesquera/ Actividades Marítimo-Pesqueras",
+"kind": "fp",
+"code": "505",
+"plan": "LOGSE",
+"name": "Navegación, pesca y transporte marítimo",
+"r": [
+5
+]
+},
+{
+"fam": "Marítimo-Pesquera/ Actividades Marítimo-Pesqueras",
+"kind": "fp",
+"code": "504",
+"plan": "LOGSE",
+"name": "Producción acuícola",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Marítimo-Pesquera/ Actividades Marítimo-Pesqueras",
+"kind": "fp",
+"code": "506",
+"plan": "LOGSE",
+"name": "Supervisión y control de máquinas e instalaciones del buque",
+"r": [
+5
+]
+},
+{
+"fam": "Marítimo-Pesquera/ Actividades Marítimo-Pesqueras",
+"kind": "fp",
+"code": "723",
+"plan": "LOE",
+"name": "Acuicultura",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Marítimo-Pesquera/ Actividades Marítimo-Pesqueras",
+"kind": "fp",
+"code": "767",
+"plan": "",
+"name": "Organización del mantenimineto de maquinaria de buques y embarcaciones",
+"r": [
+5
+]
+},
+{
+"fam": "Marítimo-Pesquera/ Actividades Marítimo-Pesqueras",
+"kind": "fp",
+"code": "763",
+"plan": "LOE",
+"name": "Transporte marítimo y pesca de altura",
+"r": [
+5
+]
+},
+{
+"fam": "Química",
+"kind": "fp",
+"code": "500",
+"plan": "LOGSE",
+"name": "Análisis y control",
+"r": [
+2
+]
+},
+{
+"fam": "Química",
+"kind": "fp",
+"code": "547",
+"plan": "LOGSE",
+"name": "Fabricación de productos farmaceúticos y afines",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Química",
+"kind": "fp",
+"code": "548",
+"plan": "LOGSE",
+"name": "Industrias de proceso de pasta y papel",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Química",
+"kind": "fp",
+"code": "549",
+"plan": "LOGSE",
+"name": "Industrias de proceso químico",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Química",
+"kind": "fp",
+"code": "550",
+"plan": "LOGSE",
+"name": "Plásticos y caucho",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Química",
+"kind": "fp",
+"code": "551",
+"plan": "LOGSE",
+"name": "Química ambiental",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Química",
+"kind": "fp",
+"code": "771",
+"plan": "LOE",
+"name": "Fabricación de productos farmaceúticos , biotecnológicos y afines",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Química",
+"kind": "fp",
+"code": "707",
+"plan": "LOE",
+"name": "Laboratorio de análisis y de control de calidad",
+"r": [
+2
+]
+},
+{
+"fam": "Química",
+"kind": "fp",
+"code": "725",
+"plan": "LOE",
+"name": "Química industrial",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Sanidad",
+"kind": "fp",
+"code": "574",
+"plan": "LOGSE",
+"name": "Audioprótesis",
+"r": [
+3,
+5
+]
+},
+{
+"fam": "Sanidad",
+"kind": "fp",
+"code": "726",
+"plan": "LOE",
+"name": "Audiología protésica",
+"r": [
+3,
+5
+]
+},
+{
+"fam": "Sanidad",
+"kind": "fp",
+"code": "553",
+"plan": "LOGSE",
+"name": "Anatomía patológica y citología",
+"r": [
+2,
+3
+]
+},
+{
+"fam": "Sanidad",
+"kind": "fp",
+"code": "774",
+"plan": "LOE",
+"name": "Anatomia patológica y citodiagnóstico",
+"r": [
+2,
+3
+]
+},
+{
+"fam": "Sanidad",
+"kind": "fp",
+"code": "554",
+"plan": "LOGSE",
+"name": "Dietética",
+"r": [
+2,
+3
+]
+},
+{
+"fam": "Sanidad",
+"kind": "fp",
+"code": "555",
+"plan": "LOGSE",
+"name": "Documentación sanitaria",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Sanidad",
+"kind": "fp",
+"code": "778",
+"plan": "LOE",
+"name": "Documentación y administración sanitarias",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Sanidad",
+"kind": "fp",
+"code": "556",
+"plan": "LOGSE",
+"name": "Higiene bucodental",
+"r": [
+3
+]
+},
+{
+"fam": "Sanidad",
+"kind": "fp",
+"code": "777",
+"plan": "LOE",
+"name": "Higiene bucodental",
+"r": [
+3
+]
+},
+{
+"fam": "Sanidad",
+"kind": "fp",
+"code": "557",
+"plan": "LOGSE",
+"name": "Imagen para el diagnóstico",
+"r": [
+2,
+3
+]
+},
+{
+"fam": "Sanidad",
+"kind": "fp",
+"code": "775",
+"plan": "LOE",
+"name": "Imagen para el diagnóstico y medicina nuclear",
+"r": [
+2,
+3
+]
+},
+{
+"fam": "Sanidad",
+"kind": "fp",
+"code": "558",
+"plan": "LOGSE",
+"name": "Laboratorio de diagnóstico clínico",
+"r": [
+2,
+3
+]
+},
+{
+"fam": "Sanidad",
+"kind": "fp",
+"code": "773",
+"plan": "LOE",
+"name": "Laboratorio clínico y biomédico",
+"r": [
+2,
+3
+]
+},
+{
+"fam": "Sanidad",
+"kind": "fp",
+"code": "552",
+"plan": "LOGSE",
+"name": "Ortoprotésica",
+"r": [
+3,
+5
+]
+},
+{
+"fam": "Sanidad",
+"kind": "fp",
+"code": "772",
+"plan": "LOE",
+"name": "Ortoprótesis y productos de apoyo",
+"r": [
+3,
+5
+]
+},
+{
+"fam": "Sanidad",
+"kind": "fp",
+"code": "559",
+"plan": "LOGSE",
+"name": "Prótesis dentales",
+"r": [
+3
+]
+},
+{
+"fam": "Sanidad",
+"kind": "fp",
+"code": "759",
+"plan": "LOE",
+"name": "Prótesis dentales",
+"r": [
+3
+]
+},
+{
+"fam": "Sanidad",
+"kind": "fp",
+"code": "560",
+"plan": "LOGSE",
+"name": "Radioterapia",
+"r": [
+2,
+3
+]
+},
+{
+"fam": "Sanidad",
+"kind": "fp",
+"code": "776",
+"plan": "LOE",
+"name": "Radioterapia y dosimetría",
+"r": [
+2,
+3
+]
+},
+{
+"fam": "Sanidad",
+"kind": "fp",
+"code": "561",
+"plan": "LOGSE",
+"name": "Salud ambiental",
+"r": [
+2,
+3
+]
+},
+{
+"fam": "Seguridad y Medio Ambiente",
+"kind": "fp",
+"code": "746",
+"plan": "LOE",
+"name": "Educación y contról ambiental",
+"r": [
+2
+]
+},
+{
+"fam": "Seguridad y Medio Ambiente",
+"kind": "fp",
+"code": "779",
+"plan": "LOE",
+"name": "Coordinación de emergencias y protección civil",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Seguridad y Medio Ambiente",
+"kind": "fp",
+"code": "784",
+"plan": "LOE",
+"name": "Química y salud Ambiental",
+"r": [
+2,
+3,
+5
+]
+},
+{
+"fam": "Servicios Socioculturales y a la Comunidad",
+"kind": "fp",
+"code": "562",
+"plan": "LOGSE",
+"name": "Animación sociocultural",
+"r": [
+4
+]
+},
+{
+"fam": "Servicios Socioculturales y a la Comunidad",
+"kind": "fp",
+"code": "734",
+"plan": "LOE",
+"name": "Animación sociocultural y turística",
+"r": [
+4
+]
+},
+{
+"fam": "Servicios Socioculturales y a la Comunidad",
+"kind": "fp",
+"code": "564",
+"plan": "LOGSE",
+"name": "Educación infantil",
+"r": [
+4
+]
+},
+{
+"fam": "Servicios Socioculturales y a la Comunidad",
+"kind": "fp",
+"code": "704",
+"plan": "LOE",
+"name": "Educación infantil",
+"r": [
+4
+]
+},
+{
+"fam": "Servicios Socioculturales y a la Comunidad",
+"kind": "fp",
+"code": "792",
+"plan": "LOE",
+"name": "Formación para la movilidad segura y sostenible",
+"r": [
+4,
+5
+]
+},
+{
+"fam": "Servicios Socioculturales y a la Comunidad",
+"kind": "fp",
+"code": "565",
+"plan": "LOGSE",
+"name": "Integración social",
+"r": [
+4
+]
+},
+{
+"fam": "Servicios Socioculturales y a la Comunidad",
+"kind": "fp",
+"code": "731",
+"plan": "LOE",
+"name": "Integración social",
+"r": [
+4
+]
+},
+{
+"fam": "Servicios Socioculturales y a la Comunidad",
+"kind": "fp",
+"code": "563",
+"plan": "LOGSE",
+"name": "Interpretación de la lengua de signos",
+"r": [
+1,
+4
+]
+},
+{
+"fam": "Servicios Socioculturales y a la Comunidad",
+"kind": "fp",
+"code": "781",
+"plan": "LOE",
+"name": "Mediación comunicativa",
+"r": [
+1,
+4
+]
+},
+{
+"fam": "Servicios Socioculturales y a la Comunidad",
+"kind": "fp",
+"code": "782",
+"plan": "LOE",
+"name": "Promoción de igualdad de género",
+"r": [
+1,
+3,
+4
+]
+},
+{
+"fam": "Textil, Confección y Piel",
+"kind": "fp",
+"code": "566",
+"plan": "LOGSE",
+"name": "Curtidos",
+"r": [
+5
+]
+},
+{
+"fam": "Textil, Confección y Piel",
+"kind": "fp",
+"code": "567",
+"plan": "LOGSE",
+"name": "Patronaje",
+"r": [
+5
+]
+},
+{
+"fam": "Textil, Confección y Piel",
+"kind": "fp",
+"code": "568",
+"plan": "LOGSE",
+"name": "Procesos de confección industrial",
+"r": [
+5
+]
+},
+{
+"fam": "Textil, Confección y Piel",
+"kind": "fp",
+"code": "569",
+"plan": "LOGSE",
+"name": "Procesos de ennoblecimiento textil",
+"r": [
+5
+]
+},
+{
+"fam": "Textil, Confección y Piel",
+"kind": "fp",
+"code": "570",
+"plan": "LOGSE",
+"name": "Procesos textiles de hilatura y tejeduría de calada",
+"r": [
+5
+]
+},
+{
+"fam": "Textil, Confección y Piel",
+"kind": "fp",
+"code": "571",
+"plan": "LOGSE",
+"name": "Procesos textiles de tejeduría de punto",
+"r": [
+5
+]
+},
+{
+"fam": "Textil, Confección y Piel",
+"kind": "fp",
+"code": "744",
+"plan": "LOE",
+"name": "Diseño técnico en textil y piel",
+"r": [
+5
+]
+},
+{
+"fam": "Textil, Confección y Piel",
+"kind": "fp",
+"code": "728",
+"plan": "LOE",
+"name": "Diseño y producción de calzado y complementos",
+"r": [
+5
+]
+},
+{
+"fam": "Textil, Confección y Piel",
+"kind": "fp",
+"code": "727",
+"plan": "LOE",
+"name": "Patronaje y moda",
+"r": [
+5
+]
+},
+{
+"fam": "Textil, Confección y Piel",
+"kind": "fp",
+"code": "724",
+"plan": "LOE",
+"name": "Vestuario a medida y de espectáculos",
+"r": [
+5
+]
+},
+{
+"fam": "Transporte y Mantenimiento de Vehículos/ Mantenimiento de Vehículos Autopropulsados",
+"kind": "fp",
+"code": "541",
+"plan": "LOGSE",
+"name": "Automoción",
+"r": [
+5
+]
+},
+{
+"fam": "Transporte y Mantenimiento de Vehículos/ Mantenimiento de Vehículos Autopropulsados",
+"kind": "fp",
+"code": "740",
+"plan": "LOE",
+"name": "Automoción",
+"r": [
+5
+]
+},
+{
+"fam": "Transporte y Mantenimiento de Vehículos/ Mantenimiento de Vehículos Autopropulsados",
+"kind": "fp",
+"code": "542",
+"plan": "LOGSE",
+"name": "Mantenimiento aeromecánico",
+"r": [
+5
+]
+},
+{
+"fam": "Transporte y Mantenimiento de Vehículos/ Mantenimiento de Vehículos Autopropulsados",
+"kind": "fp",
+"code": "543",
+"plan": "LOGSE",
+"name": "Mantenimiento de aviónica",
+"r": [
+5
+]
+},
+{
+"fam": "Transporte y Mantenimiento de Vehículos/ Mantenimiento de Vehículos Autopropulsados",
+"kind": "fp",
+"code": "786",
+"plan": "LOE",
+"name": "Mantenimiento aeromecánico de aviones con motor de piston",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Transporte y Mantenimiento de Vehículos/ Mantenimiento de Vehículos Autopropulsados",
+"kind": "fp",
+"code": "787",
+"plan": "LOE",
+"name": "Mantenimiento aeromecánico de aviones con motor de turbina",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Transporte y Mantenimiento de Vehículos/ Mantenimiento de Vehículos Autopropulsados",
+"kind": "fp",
+"code": "788",
+"plan": "LOE",
+"name": "Mantenimiento aeromecánico de helicópteros con motor de piston",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Transporte y Mantenimiento de Vehículos/ Mantenimiento de Vehículos Autopropulsados",
+"kind": "fp",
+"code": "789",
+"plan": "LOE",
+"name": "Mantenimiento aeromecánico de helicópteros con motor deturbina",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Transporte y Mantenimiento de Vehículos/ Mantenimiento de Vehículos Autopropulsados",
+"kind": "fp",
+"code": "790",
+"plan": "LOE",
+"name": "Mantenimiento de sistemas electrónicos y aviónicos en aeronaves",
+"r": [
+2,
+5
+]
+},
+{
+"fam": "Vidrio y Cerámica",
+"kind": "fp",
+"code": "572",
+"plan": "LOGSE",
+"name": "Desarrollo y fabricación de productos cerámicos",
+"r": [
+5
+]
+},
+{
+"fam": "Vidrio y Cerámica",
+"kind": "fp",
+"code": "743",
+"plan": "LOE",
+"name": "Desarrollo y fabricación de productos cerámicos",
+"r": [
+5
+]
+},
+{
+"fam": "Vidrio y Cerámica",
+"kind": "fp",
+"code": "573",
+"plan": "LOGSE",
+"name": "Fabricación y transformación de productos de vidrio",
+"r": [
+5
+]
+},
+{
+"fam": "Escultura",
+"kind": "arte",
+"code": "647",
+"plan": "",
+"name": "Dorado, plateado y policromía",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Escultura",
+"kind": "arte",
+"code": "648",
+"plan": "",
+"name": "Ebanisteria artística",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Escultura",
+"kind": "arte",
+"code": "649",
+"plan": "",
+"name": "Escultura aplicada al espectáculo",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Escultura",
+"kind": "arte",
+"code": "646",
+"plan": "",
+"name": "Fundición artística",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Escultura",
+"kind": "arte",
+"code": "650",
+"plan": "",
+"name": "Moldes y reproducciones escultóricos",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Escultura",
+"kind": "arte",
+"code": "601",
+"plan": "",
+"name": "Técnicas escultóricas",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Escultura",
+"kind": "arte",
+"code": "602",
+"plan": "",
+"name": "Técnicas escultóricas en madera",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Escultura",
+"kind": "arte",
+"code": "604",
+"plan": "",
+"name": "Técnicas escultóricas en metal",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Escultura",
+"kind": "arte",
+"code": "603",
+"plan": "",
+"name": "Técnicas escultóricas en piedra",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Escultura",
+"kind": "arte",
+"code": "645",
+"plan": "",
+"name": "Técnicas escultóricas en piel",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Artes aplicadas a la Indumentaria",
+"kind": "arte",
+"code": "616",
+"plan": "",
+"name": "Estilismo de indumentaria",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Artes aplicadas a la Indumentaria",
+"kind": "arte",
+"code": "617",
+"plan": "",
+"name": "Modelismo de indumentaria",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Artes aplicadas al Libro",
+"kind": "arte",
+"code": "606",
+"plan": "",
+"name": "Encuadernación artística",
+"r": [
+1,
+4
+]
+},
+{
+"fam": "Artes aplicadas al Libro",
+"kind": "arte",
+"code": "607",
+"plan": "",
+"name": "Edición de arte",
+"r": [
+1,
+4
+]
+},
+{
+"fam": "Artes aplicadas al Libro",
+"kind": "arte",
+"code": "605",
+"plan": "",
+"name": "Grabado y técnicas de estampación",
+"r": [
+1,
+4
+]
+},
+{
+"fam": "Artes Aplicadas al Muro",
+"kind": "arte",
+"code": "609",
+"plan": "",
+"name": "Mosaicos",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Artes Aplicadas al Muro",
+"kind": "arte",
+"code": "608",
+"plan": "",
+"name": "Artes aplicadas al muro",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Arte Floral",
+"kind": "arte",
+"code": "630",
+"plan": "",
+"name": "Arte floral",
+"r": [
+1,
+4
+]
+},
+{
+"fam": "Cerámica Artística",
+"kind": "arte",
+"code": "610",
+"plan": "",
+"name": "Recubrimientos cerámicos",
+"r": [
+1,
+2,
+5
+]
+},
+{
+"fam": "Cerámica Artística",
+"kind": "arte",
+"code": "611",
+"plan": "",
+"name": "Cerámica artística",
+"r": [
+1,
+2,
+5
+]
+},
+{
+"fam": "Cerámica Artística",
+"kind": "arte",
+"code": "612",
+"plan": "",
+"name": "Modelismo y matriceria cerámica",
+"r": [
+1,
+2,
+5
+]
+},
+{
+"fam": "Comunicación Gráfica y Audiovisual",
+"kind": "arte",
+"code": "640",
+"plan": "",
+"name": "Animación",
+"r": [
+1,
+4
+]
+},
+{
+"fam": "Comunicación Gráfica y Audiovisual",
+"kind": "arte",
+"code": "641",
+"plan": "",
+"name": "Cómic",
+"r": [
+1,
+4
+]
+},
+{
+"fam": "Comunicación Gráfica y Audiovisual",
+"kind": "arte",
+"code": "615",
+"plan": "",
+"name": "Fotografía",
+"r": [
+1,
+4
+]
+},
+{
+"fam": "Comunicación Gráfica y Audiovisual",
+"kind": "arte",
+"code": "642",
+"plan": "",
+"name": "Gráfica audiovisual",
+"r": [
+1,
+4
+]
+},
+{
+"fam": "Comunicación Gráfica y Audiovisual",
+"kind": "arte",
+"code": "643",
+"plan": "",
+"name": "Gráfica impresa",
+"r": [
+1,
+4
+]
+},
+{
+"fam": "Comunicación Gráfica y Audiovisual",
+"kind": "arte",
+"code": "644",
+"plan": "",
+"name": "Gráfica interactiva",
+"r": [
+1,
+4
+]
+},
+{
+"fam": "Comunicación Gráfica y Audiovisual",
+"kind": "arte",
+"code": "613",
+"plan": "",
+"name": "Gráfica publicitaria",
+"r": [
+1,
+4
+]
+},
+{
+"fam": "Comunicación Gráfica y Audiovisual",
+"kind": "arte",
+"code": "614",
+"plan": "",
+"name": "Ilustración",
+"r": [
+1,
+4
+]
+},
+{
+"fam": "Diseño Industrial",
+"kind": "arte",
+"code": "618",
+"plan": "",
+"name": "Modelismo y maquetismo",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Diseño Industrial",
+"kind": "arte",
+"code": "619",
+"plan": "",
+"name": "Modelismo Industrial",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Diseño Industrial",
+"kind": "arte",
+"code": "620",
+"plan": "",
+"name": "Mobiliario",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Diseño de Interiores",
+"kind": "arte",
+"code": "621",
+"plan": "",
+"name": "Amueblamiento",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Diseño de Interiores",
+"kind": "arte",
+"code": "622",
+"plan": "",
+"name": "Arquitectura efímera",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Diseño de Interiores",
+"kind": "arte",
+"code": "623",
+"plan": "",
+"name": "Escaparatismo",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Diseño de Interiores",
+"kind": "arte",
+"code": "624",
+"plan": "",
+"name": "Elementos de jardín",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Diseño de Interiores",
+"kind": "arte",
+"code": "625",
+"plan": "",
+"name": "Proyectos y dirección de obras de decoración",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Esmaltes Artísticos",
+"kind": "arte",
+"code": "629",
+"plan": "",
+"name": "Esmalte artísticos al fuego sobre metales",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Joyería de Arte",
+"kind": "arte",
+"code": "628",
+"plan": "",
+"name": "Orfebrería y platería artísticas",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Joyería de Arte",
+"kind": "arte",
+"code": "626",
+"plan": "",
+"name": "Bisutería artística",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Joyería de Arte",
+"kind": "arte",
+"code": "627",
+"plan": "",
+"name": "Joyería artística",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Textiles Artísticos",
+"kind": "arte",
+"code": "633",
+"plan": "",
+"name": "Arte textil",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Textiles Artísticos",
+"kind": "arte",
+"code": "634",
+"plan": "",
+"name": "Encajes artísticos",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Textiles Artísticos",
+"kind": "arte",
+"code": "635",
+"plan": "",
+"name": "Bordados y reposteros",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Textiles Artísticos",
+"kind": "arte",
+"code": "636",
+"plan": "",
+"name": "Estampaciones y tintados artísticos",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Textiles Artísticos",
+"kind": "arte",
+"code": "637",
+"plan": "",
+"name": "Estilismo tejidos de calada",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Textiles Artísticos",
+"kind": "arte",
+"code": "638",
+"plan": "",
+"name": "Tejidos en bajo lizo",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Textiles Artísticos",
+"kind": "arte",
+"code": "639",
+"plan": "",
+"name": "Colorido de colecciones",
+"r": [
+1,
+5
+]
+},
+{
+"fam": "Vidrio Artístico",
+"kind": "arte",
+"code": "631",
+"plan": "",
+"name": "Artes del vidrio",
+"r": [
+1,
+2,
+5
+]
+},
+{
+"fam": "Vidrio Artístico",
+"kind": "arte",
+"code": "632",
+"plan": "",
+"name": "Vidrieras artísticas",
+"r": [
+1,
+2,
+5
+]
+},
+{
+"fam": "Técnico Deportivo Superior",
+"kind": "kirol",
+"code": "900",
+"plan": "",
+"name": "Futbol",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Técnico Deportivo Superior",
+"kind": "kirol",
+"code": "901",
+"plan": "",
+"name": "Futbol sala",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Técnico Deportivo Superior",
+"kind": "kirol",
+"code": "902",
+"plan": "",
+"name": "Atletismo",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Técnico Deportivo Superior",
+"kind": "kirol",
+"code": "903",
+"plan": "",
+"name": "Baloncesto",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Técnico Deportivo Superior",
+"kind": "kirol",
+"code": "904",
+"plan": "",
+"name": "Balonmano",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Técnico Deportivo Superior",
+"kind": "kirol",
+"code": "905",
+"plan": "",
+"name": "Alta montaña",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Técnico Deportivo Superior",
+"kind": "kirol",
+"code": "906",
+"plan": "",
+"name": "Escalada",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Técnico Deportivo Superior",
+"kind": "kirol",
+"code": "907",
+"plan": "",
+"name": "Esquí de montaña",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Técnico Deportivo Superior",
+"kind": "kirol",
+"code": "908",
+"plan": "",
+"name": "Esquí Alpino",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Técnico Deportivo Superior",
+"kind": "kirol",
+"code": "909",
+"plan": "",
+"name": "Esquí de fondo",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Técnico Deportivo Superior",
+"kind": "kirol",
+"code": "910",
+"plan": "",
+"name": "Snowboard",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Técnico Deportivo Superior",
+"kind": "kirol",
+"code": "911",
+"plan": "",
+"name": "Hípica",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Técnico Deportivo Superior",
+"kind": "kirol",
+"code": "912",
+"plan": "",
+"name": "Vela con aparejo fijo",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Técnico Deportivo Superior",
+"kind": "kirol",
+"code": "913",
+"plan": "",
+"name": "Vela con aparejo libre",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Técnico Deportivo Superior",
+"kind": "kirol",
+"code": "914",
+"plan": "",
+"name": "Judo y defensa personal",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Técnico Deportivo Superior",
+"kind": "kirol",
+"code": "915",
+"plan": "",
+"name": "Salvamento y socorrismo",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Técnico Deportivo Superior",
+"kind": "kirol",
+"code": "916",
+"plan": "",
+"name": "Piragüismo en aguas bravas",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Técnico Deportivo Superior",
+"kind": "kirol",
+"code": "917",
+"plan": "",
+"name": "Piragüismo en aguas tranquilas",
+"r": [
+3,
+4
+]
+},
+{
+"fam": "Técnico Deportivo Superior",
+"kind": "kirol",
+"code": "918",
+"plan": "",
+"name": "Esgrima",
+"r": [
+3,
+4
+]
+}
+]

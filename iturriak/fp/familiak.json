@@ -1,0 +1,1572 @@
+[
+ {
+  "code": "401",
+  "name": "Actividades Físicas y Deportivas",
+  "cycles": [
+   {
+    "code": "503",
+    "plan": "Logse",
+    "name": "Animación de actividades físicas y deportivas",
+    "r": [
+     3,
+     4
+    ]
+   },
+   {
+    "code": "732",
+    "plan": "LOE",
+    "name": "Acondicionamiento físico",
+    "r": [
+     3,
+     4
+    ]
+   },
+   {
+    "code": "733",
+    "plan": "LOE",
+    "name": "Enseñanza y animación sociodeportiva",
+    "r": [
+     3,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "code": "402",
+  "name": "Administración y Gestión/ Administración",
+  "cycles": [
+   {
+    "code": "729",
+    "plan": "LOE",
+    "name": "Administración y finanzas",
+    "r": [
+     4
+    ]
+   },
+   {
+    "code": "738",
+    "plan": "LOE",
+    "name": "Asistencia a la Dirección",
+    "r": [
+     4
+    ]
+   },
+   {
+    "code": "507",
+    "plan": "Logse",
+    "name": "Administración y finanzas",
+    "r": [
+     4
+    ]
+   },
+   {
+    "code": "508",
+    "plan": "Logse",
+    "name": "Secretariado",
+    "r": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "code": "403",
+  "name": "Agraria/ Actividades Agrarias",
+  "cycles": [
+   {
+    "code": "501",
+    "plan": "Logse",
+    "name": "Gestión y organización de empresas Agropecuarias",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "502",
+    "plan": "Logse",
+    "name": "Gestión y organización de los recursos naturales y paisajísticos",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "765",
+    "plan": "LOE",
+    "name": "Ganadería y asistencia en sanidad animal",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "751",
+    "plan": "LOE",
+    "name": "Gestión forestal y del medio natural",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "756",
+    "plan": "LOE",
+    "name": "Paisajismo y medio rural",
+    "r": [
+     2,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "code": "404",
+  "name": "Artes Gráficas",
+  "cycles": [
+   {
+    "code": "509",
+    "plan": "Logse",
+    "name": "Diseño y producción editorial",
+    "r": []
+   },
+   {
+    "code": "510",
+    "plan": "Logse",
+    "name": "Producción en industrial de artes gráficas",
+    "r": [
+     1,
+     4,
+     5
+    ]
+   },
+   {
+    "code": "768",
+    "plan": "LOE",
+    "name": "Diseño y edición de publicaciones impresas y multimedia",
+    "r": [
+     1,
+     4,
+     5
+    ]
+   },
+   {
+    "code": "769",
+    "plan": "LOE",
+    "name": "Diseño y gestión de la producción gráfica",
+    "r": [
+     1,
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "code": "405",
+  "name": "Artes y Artesanías",
+  "cycles": [
+   {
+    "code": "736",
+    "plan": "LOE",
+    "name": "Artista fallero y construcción de escenografías",
+    "r": [
+     1,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "code": "406",
+  "name": "Comercio y Márketing",
+  "cycles": [
+   {
+    "code": "511",
+    "plan": "Logse",
+    "name": "Comercio internacional",
+    "r": [
+     4
+    ]
+   },
+   {
+    "code": "742",
+    "plan": "LOE",
+    "name": "Comercio internacional",
+    "r": [
+     4
+    ]
+   },
+   {
+    "code": "512",
+    "plan": "Logse",
+    "name": "Gestión comercial y marketing",
+    "r": [
+     4
+    ]
+   },
+   {
+    "code": "513",
+    "plan": "Logse",
+    "name": "Gestión del transporte",
+    "r": [
+     4
+    ]
+   },
+   {
+    "code": "514",
+    "plan": "Logse",
+    "name": "Servicios al consumidor",
+    "r": [
+     4
+    ]
+   },
+   {
+    "code": "750",
+    "plan": "LOE",
+    "name": "Gestión de ventas y espacios comerciales",
+    "r": [
+     4
+    ]
+   },
+   {
+    "code": "754",
+    "plan": "LOE",
+    "name": "Marketing y publicidad",
+    "r": [
+     4
+    ]
+   },
+   {
+    "code": "764",
+    "plan": "LOE",
+    "name": "Transporte y logística",
+    "r": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "code": "407",
+  "name": "Edificación y Obra Civil",
+  "cycles": [
+   {
+    "code": "519",
+    "plan": "Logse",
+    "name": "Desarrollo de proyectos urbanísticos y operaciones topográficas",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "520",
+    "plan": "Logse",
+    "name": "Desarrollo y aplicación de proyectos de construcción",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "521",
+    "plan": "Logse",
+    "name": "Realización y planes de obra",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "702",
+    "plan": "LOE",
+    "name": "Proyectos de edificación",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "760",
+    "plan": "LOE",
+    "name": "Proyectos de obra civil",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "770",
+    "plan": "LOE",
+    "name": "Organización y control de obras de construcción 1 Grado Superior",
+    "r": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "code": "408",
+  "name": "Electricidad y Electrónica",
+  "cycles": [
+   {
+    "code": "522",
+    "plan": "Logse",
+    "name": "Desarrollo de productos electrónicos",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "523",
+    "plan": "Logse",
+    "name": "Instalaciones electrotécnicas",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "524",
+    "plan": "Logse",
+    "name": "Sistemas de regulación y control automáticos",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "525",
+    "plan": "Logse",
+    "name": "Sistemas de telecomunicación e informáticos",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "708",
+    "plan": "LOE",
+    "name": "Sistemas de telecomunicaciones e informáticos",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "739",
+    "plan": "LOE",
+    "name": "Automatización y robótica industrial",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "783",
+    "plan": "LOE",
+    "name": "Electromedicina clínica",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "753",
+    "plan": "LOE",
+    "name": "Mantenimiento electrónico",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "730",
+    "plan": "LOE",
+    "name": "Sistemas electrotécnicos y automatizados",
+    "r": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "code": "409",
+  "name": "Energía y Agua",
+  "cycles": [
+   {
+    "code": "741",
+    "plan": "LOE",
+    "name": "Centrales eléctricas",
+    "r": []
+   },
+   {
+    "code": "705",
+    "plan": "LOE",
+    "name": "Eficiencia energética y energía solar térmica",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "747",
+    "plan": "LOE",
+    "name": "Energias renovables",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "785",
+    "plan": "LOE",
+    "name": "Gestión del agua",
+    "r": [
+     2,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "code": "410",
+  "name": "Fabricación Mecánica",
+  "cycles": [
+   {
+    "code": "526",
+    "plan": "Logse",
+    "name": "Construcciones metálicas",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "701",
+    "plan": "LOE",
+    "name": "Construcciones metálicas",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "527",
+    "plan": "Logse",
+    "name": "Desarrollo de proyectos mecánicos",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "575",
+    "plan": "Logse",
+    "name": "Óptica de anteojería",
+    "r": [
+     2,
+     3,
+     5
+    ]
+   },
+   {
+    "code": "528",
+    "plan": "Logse",
+    "name": "Producción por fundición y pulvimetalurgia",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "529",
+    "plan": "Logse",
+    "name": "Producción por mecanizado",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "709",
+    "plan": "LOE",
+    "name": "Diseño en fabricación mecánica",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "711",
+    "plan": "LOE",
+    "name": "Programación de la producción en fabricación mecánica",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "758",
+    "plan": "LOE",
+    "name": "Programación de la producción en moldeo de metales y polímeros",
+    "r": [
+     2,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "code": "411",
+  "name": "Hosteleria y Turismo",
+  "cycles": [
+   {
+    "code": "530",
+    "plan": "Logse",
+    "name": "Agencias de viajes",
+    "r": [
+     1,
+     4
+    ]
+   },
+   {
+    "code": "531",
+    "plan": "Logse",
+    "name": "Alojamiento",
+    "r": [
+     1,
+     4
+    ]
+   },
+   {
+    "code": "576",
+    "plan": "Logse",
+    "name": "Animación turística",
+    "r": [
+     1,
+     4
+    ]
+   },
+   {
+    "code": "532",
+    "plan": "Logse",
+    "name": "Información y comercialización turística",
+    "r": [
+     1,
+     4
+    ]
+   },
+   {
+    "code": "533",
+    "plan": "Logse",
+    "name": "Restauración",
+    "r": [
+     4
+    ]
+   },
+   {
+    "code": "713",
+    "plan": "LOE",
+    "name": "Agencias de viajes y gestión de eventos",
+    "r": [
+     1,
+     4
+    ]
+   },
+   {
+    "code": "714",
+    "plan": "LOE",
+    "name": "Dirección de cocina",
+    "r": [
+     4
+    ]
+   },
+   {
+    "code": "716",
+    "plan": "LOE",
+    "name": "Dirección de servicios de restauración",
+    "r": [
+     4
+    ]
+   },
+   {
+    "code": "706",
+    "plan": "LOE",
+    "name": "Gestión de alojamientos turísticos",
+    "r": [
+     1,
+     4
+    ]
+   },
+   {
+    "code": "710",
+    "plan": "LOE",
+    "name": "Guía, información y asistencias turísticas",
+    "r": [
+     1,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "code": "412",
+  "name": "Imagen Personal",
+  "cycles": [
+   {
+    "code": "534",
+    "plan": "Logse",
+    "name": "Asesoría de imagen personal",
+    "r": [
+     2,
+     3
+    ]
+   },
+   {
+    "code": "535",
+    "plan": "Logse",
+    "name": "Estética",
+    "r": [
+     2,
+     3
+    ]
+   },
+   {
+    "code": "737",
+    "plan": "LOE",
+    "name": "Asesoría de imagen personal y corporativa",
+    "r": [
+     2,
+     3
+    ]
+   },
+   {
+    "code": "766",
+    "plan": "LOE",
+    "name": "Caracterización y maquillaje profesional",
+    "r": [
+     3,
+     4
+    ]
+   },
+   {
+    "code": "748",
+    "plan": "LOE",
+    "name": "Estética integral y bienestar",
+    "r": [
+     2,
+     3
+    ]
+   },
+   {
+    "code": "749",
+    "plan": "LOE",
+    "name": "Estilismo y dirección de peluquería",
+    "r": [
+     2,
+     3
+    ]
+   },
+   {
+    "code": "791",
+    "plan": "LOE",
+    "name": "Termalismo y Bienestar",
+    "r": [
+     2,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "code": "413",
+  "name": "Imagen y Sonido/ Comunicación, Imagen y Sonido",
+  "cycles": [
+   {
+    "code": "515",
+    "plan": "Logse",
+    "name": "Imagen",
+    "r": [
+     1,
+     4,
+     5
+    ]
+   },
+   {
+    "code": "516",
+    "plan": "Logse",
+    "name": "Producción de audiovisuales, radio y espectáculos",
+    "r": [
+     1,
+     4,
+     5
+    ]
+   },
+   {
+    "code": "517",
+    "plan": "Logse",
+    "name": "Realización de audiovisuales y espectáculos",
+    "r": [
+     1,
+     4,
+     5
+    ]
+   },
+   {
+    "code": "518",
+    "plan": "Logse",
+    "name": "Sonido",
+    "r": [
+     1,
+     4,
+     5
+    ]
+   },
+   {
+    "code": "735",
+    "plan": "LOE",
+    "name": "Animación 3D, juegos y entornos interactivos 2 Grado Superior",
+    "r": [
+     1,
+     4,
+     5
+    ]
+   },
+   {
+    "code": "752",
+    "plan": "LOE",
+    "name": "Iluminación, captación y tratamiento de imagen",
+    "r": [
+     1,
+     4,
+     5
+    ]
+   },
+   {
+    "code": "757",
+    "plan": "LOE",
+    "name": "Producción de audiovisuales y espectáculos",
+    "r": [
+     1,
+     4,
+     5
+    ]
+   },
+   {
+    "code": "761",
+    "plan": "LOE",
+    "name": "Realización de proyectos audiovisuales y espectáculos",
+    "r": [
+     1,
+     4,
+     5
+    ]
+   },
+   {
+    "code": "762",
+    "plan": "LOE",
+    "name": "Sonido para audiovisuales y espectáculos",
+    "r": [
+     1,
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "code": "414",
+  "name": "Industrias Alimentarias",
+  "cycles": [
+   {
+    "code": "536",
+    "plan": "Logse",
+    "name": "Industria alimentaria",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "718",
+    "plan": "LOE",
+    "name": "Procesos y calidad en la industria alimentaria",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "717",
+    "plan": "LOE",
+    "name": "Vitivinicultura",
+    "r": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "code": "415",
+  "name": "Industrias Extractivas",
+  "cycles": []
+ },
+ {
+  "code": "416",
+  "name": "Informática y Comunicaciones/ Informática",
+  "cycles": [
+   {
+    "code": "537",
+    "plan": "Logse",
+    "name": "Administración de sistemas informáticos",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "538",
+    "plan": "Logse",
+    "name": "Desarrollo de aplicaciones informáticas",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "720",
+    "plan": "LOE",
+    "name": "Administración de sistemas informáticos en red",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "719",
+    "plan": "LOE",
+    "name": "Desarrollo de aplicaciones multiplataforma",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "721",
+    "plan": "LOE",
+    "name": "Desarrollo de aplicaciones web",
+    "r": [
+     2,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "code": "417",
+  "name": "Instalación y Mantenimiento/ Mantenimiento y servicios a la Producción",
+  "cycles": [
+   {
+    "code": "544",
+    "plan": "Logse",
+    "name": "Desarrollo del proyectos de instalaciones de fluidos, térmicas y de manutención",
+    "r": []
+   },
+   {
+    "code": "545",
+    "plan": "Logse",
+    "name": "Mantenimiento de equipo industrial",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "546",
+    "plan": "Logse",
+    "name": "Mantenimiento y montaje de instalaciones de edificio y proceso",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "577",
+    "plan": "Logse",
+    "name": "Prevención de riesgos profesionales",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "703",
+    "plan": "LOE",
+    "name": "Desarrollo de proyectos de instalaciones térmicas y de fluidos",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "722",
+    "plan": "LOE",
+    "name": "Mantenimiento de intalaciones térmicas y de fluidos",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "755",
+    "plan": "LOE",
+    "name": "Mecatrónica industrial",
+    "r": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "code": "418",
+  "name": "Madera, Mueble y Corcho/ Madera y Mueble",
+  "cycles": [
+   {
+    "code": "539",
+    "plan": "Logse",
+    "name": "Desarrollo de productos en carpintería y mueble",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "540",
+    "plan": "Logse",
+    "name": "Producción de madera y mueble",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "745",
+    "plan": "LOE",
+    "name": "Diseño y amueblamiento",
+    "r": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "code": "419",
+  "name": "Marítimo-Pesquera/ Actividades Marítimo-Pesqueras.",
+  "cycles": [
+   {
+    "code": "505",
+    "plan": "Logse",
+    "name": "Navegación, pesca y transporte marítimo",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "504",
+    "plan": "Logse",
+    "name": "Producción acuícola",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "506",
+    "plan": "Logse",
+    "name": "Supervisión y control de máquinas e instalaciones del buque",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "723",
+    "plan": "LOE",
+    "name": "Acuicultura 767 Organización del mantenimineto de maquinaria de buques y embarcaciones",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "763",
+    "plan": "LOE",
+    "name": "Transporte marítimo y pesca de altura",
+    "r": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "code": "420",
+  "name": "Química",
+  "cycles": [
+   {
+    "code": "500",
+    "plan": "Logse",
+    "name": "Análisis y control",
+    "r": [
+     2
+    ]
+   },
+   {
+    "code": "547",
+    "plan": "Logse",
+    "name": "Fabricación de productos farmaceúticos y afines",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "548",
+    "plan": "Logse",
+    "name": "Industrias de proceso de pasta y papel",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "549",
+    "plan": "Logse",
+    "name": "Industrias de proceso químico",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "550",
+    "plan": "Logse",
+    "name": "Plásticos y caucho",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "551",
+    "plan": "Logse",
+    "name": "Química ambiental",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "771",
+    "plan": "LOE",
+    "name": "Fabricación de productos farmaceúticos , biotecnológicos y afines",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "707",
+    "plan": "LOE",
+    "name": "Laboratorio de análisis y de control de calidad",
+    "r": [
+     2
+    ]
+   },
+   {
+    "code": "725",
+    "plan": "LOE",
+    "name": "Química industrial 3 Grado Superior",
+    "r": [
+     2,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "code": "421",
+  "name": "Sanidad",
+  "cycles": [
+   {
+    "code": "574",
+    "plan": "Logse",
+    "name": "Audioprótesis",
+    "r": [
+     3,
+     5
+    ]
+   },
+   {
+    "code": "726",
+    "plan": "LOE",
+    "name": "Audiología protésica",
+    "r": [
+     3,
+     5
+    ]
+   },
+   {
+    "code": "553",
+    "plan": "Logse",
+    "name": "Anatomía patológica y citología",
+    "r": [
+     2,
+     3
+    ]
+   },
+   {
+    "code": "774",
+    "plan": "LOE",
+    "name": "Anatomia patológica y citodiagnóstico",
+    "r": [
+     2,
+     3
+    ]
+   },
+   {
+    "code": "554",
+    "plan": "Logse",
+    "name": "Dietética",
+    "r": [
+     2,
+     3
+    ]
+   },
+   {
+    "code": "555",
+    "plan": "Logse",
+    "name": "Documentación sanitaria",
+    "r": [
+     3,
+     4
+    ]
+   },
+   {
+    "code": "778",
+    "plan": "LOE",
+    "name": "Documentación y administración sanitarias",
+    "r": [
+     3,
+     4
+    ]
+   },
+   {
+    "code": "556",
+    "plan": "Logse",
+    "name": "Higiene bucodental",
+    "r": [
+     3
+    ]
+   },
+   {
+    "code": "777",
+    "plan": "LOE",
+    "name": "Higiene bucodental",
+    "r": [
+     3
+    ]
+   },
+   {
+    "code": "557",
+    "plan": "Logse",
+    "name": "Imagen para el diagnóstico",
+    "r": [
+     2,
+     3
+    ]
+   },
+   {
+    "code": "775",
+    "plan": "LOE",
+    "name": "Imagen para el diagnóstico y medicina nuclear",
+    "r": [
+     2,
+     3
+    ]
+   },
+   {
+    "code": "558",
+    "plan": "Logse",
+    "name": "Laboratorio de diagnóstico clínico",
+    "r": [
+     2,
+     3
+    ]
+   },
+   {
+    "code": "773",
+    "plan": "LOE",
+    "name": "Laboratorio clínico y biomédico",
+    "r": [
+     2,
+     3
+    ]
+   },
+   {
+    "code": "552",
+    "plan": "Logse",
+    "name": "Ortoprotésica",
+    "r": [
+     3,
+     5
+    ]
+   },
+   {
+    "code": "772",
+    "plan": "LOE",
+    "name": "Ortoprótesis y productos de apoyo",
+    "r": [
+     3,
+     5
+    ]
+   },
+   {
+    "code": "559",
+    "plan": "Logse",
+    "name": "Prótesis dentales",
+    "r": [
+     3
+    ]
+   },
+   {
+    "code": "759",
+    "plan": "LOE",
+    "name": "Prótesis dentales",
+    "r": [
+     3
+    ]
+   },
+   {
+    "code": "560",
+    "plan": "Logse",
+    "name": "Radioterapia",
+    "r": [
+     2,
+     3
+    ]
+   },
+   {
+    "code": "776",
+    "plan": "LOE",
+    "name": "Radioterapia y dosimetría",
+    "r": [
+     2,
+     3
+    ]
+   },
+   {
+    "code": "561",
+    "plan": "Logse",
+    "name": "Salud ambiental",
+    "r": [
+     2,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "code": "422",
+  "name": "Seguridad y Medio Ambiente",
+  "cycles": [
+   {
+    "code": "746",
+    "plan": "LOE",
+    "name": "Educación y contról ambiental",
+    "r": [
+     2
+    ]
+   },
+   {
+    "code": "779",
+    "plan": "LOE",
+    "name": "Coordinación de emergencias y protección civil",
+    "r": [
+     3,
+     4
+    ]
+   },
+   {
+    "code": "784",
+    "plan": "LOE",
+    "name": "Química y salud Ambiental",
+    "r": [
+     2,
+     3,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "code": "423",
+  "name": "Servicios Socioculturales y a la Comunidad",
+  "cycles": [
+   {
+    "code": "562",
+    "plan": "Logse",
+    "name": "Animación sociocultural",
+    "r": [
+     4
+    ]
+   },
+   {
+    "code": "734",
+    "plan": "LOE",
+    "name": "Animación sociocultural y turística",
+    "r": [
+     4
+    ]
+   },
+   {
+    "code": "564",
+    "plan": "Logse",
+    "name": "Educación infantil",
+    "r": [
+     4
+    ]
+   },
+   {
+    "code": "704",
+    "plan": "LOE",
+    "name": "Educación infantil",
+    "r": [
+     4
+    ]
+   },
+   {
+    "code": "792",
+    "plan": "LOE",
+    "name": "Formación para la movilidad segura y sostenible",
+    "r": [
+     4,
+     5
+    ]
+   },
+   {
+    "code": "565",
+    "plan": "Logse",
+    "name": "Integración social",
+    "r": [
+     4
+    ]
+   },
+   {
+    "code": "731",
+    "plan": "LOE",
+    "name": "Integración social",
+    "r": [
+     4
+    ]
+   },
+   {
+    "code": "781",
+    "plan": "LOE",
+    "name": "Mediación comunicativa",
+    "r": [
+     1,
+     4
+    ]
+   },
+   {
+    "code": "782",
+    "plan": "LOE",
+    "name": "Promoción de igualdad de género",
+    "r": [
+     1,
+     3,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "code": "424",
+  "name": "Textil, Confección y Piel",
+  "cycles": [
+   {
+    "code": "566",
+    "plan": "Logse",
+    "name": "Curtidos",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "567",
+    "plan": "Logse",
+    "name": "Patronaje",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "568",
+    "plan": "Logse",
+    "name": "Procesos de confección industrial",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "569",
+    "plan": "Logse",
+    "name": "Procesos de ennoblecimiento textil",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "570",
+    "plan": "Logse",
+    "name": "Procesos textiles de hilatura y tejeduría de calada",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "571",
+    "plan": "Logse",
+    "name": "Procesos textiles de tejeduría de punto",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "744",
+    "plan": "LOE",
+    "name": "Diseño técnico en textil y piel",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "728",
+    "plan": "LOE",
+    "name": "Diseño y producción de calzado y complementos",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "727",
+    "plan": "LOE",
+    "name": "Patronaje y moda",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "724",
+    "plan": "LOE",
+    "name": "Vestuario a medida y de espectáculos 4 Grado Superior",
+    "r": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "code": "425",
+  "name": "Transporte y Mantenimiento de Vehículos/ Mantenimiento de Vehículos Autopropulsados",
+  "cycles": [
+   {
+    "code": "541",
+    "plan": "Logse",
+    "name": "Automoción",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "740",
+    "plan": "LOE",
+    "name": "Automoción",
+    "r": []
+   },
+   {
+    "code": "542",
+    "plan": "Logse",
+    "name": "Mantenimiento aeromecánico",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "543",
+    "plan": "Logse",
+    "name": "Mantenimiento de aviónica",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "786",
+    "plan": "LOE",
+    "name": "Mantenimiento aeromecánico de aviones con motor de piston",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "787",
+    "plan": "LOE",
+    "name": "Mantenimiento aeromecánico de aviones con motor de turbina",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "788",
+    "plan": "LOE",
+    "name": "Mantenimiento aeromecánico de helicópteros con motor de piston",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "789",
+    "plan": "LOE",
+    "name": "Mantenimiento aeromecánico de helicópteros con motor deturbina",
+    "r": [
+     2,
+     5
+    ]
+   },
+   {
+    "code": "790",
+    "plan": "LOE",
+    "name": "Mantenimiento de sistemas electrónicos y aviónicos en aeronaves",
+    "r": [
+     2,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "code": "426",
+  "name": "Vidrio y Cerámica Técnico Superior de Artes Plasticas Escultura 405 Artes aplicadas a la Indumentaria Artes aplicadas al Libro Artes Aplicadas al Muro Arte Floral Cerámica Artística Comunicación Gráfica y Audiovisual Diseño Industrial Diseño de Interiores Esmaltes Artísticos Joyería de Arte Textiles Artísticos Vidrio Artístico Técnico Deportivo Superior de cualquier modalidad o especialidad deportiva",
+  "cycles": [
+   {
+    "code": "572",
+    "plan": "Logse",
+    "name": "Desarrollo y fabricación de productos cerámicos",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "743",
+    "plan": "LOE",
+    "name": "Desarrollo y fabricación de productos cerámicos",
+    "r": [
+     5
+    ]
+   },
+   {
+    "code": "573",
+    "plan": "Logse",
+    "name": "Fabricación y transformación de productos de vidrio y Diseño 5 Artes plásticas y Diseño 6 Técnico Deportivo Superior 7",
+    "r": [
+     5
+    ]
+   }
+  ]
+ }
+]

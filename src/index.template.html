@@ -244,6 +244,9 @@ details summary { cursor: pointer; color: var(--accent); font-weight: 700; }
 .wtag.have { box-shadow: 0 0 0 2px var(--marker); }
 .note { font-size: .86rem; padding: 7px 10px; border-radius: 8px; background: var(--paper); }
 .note.prio { background: var(--warn-bg); color: var(--warn); }
+.note.good { background: var(--good-bg); color: var(--good); }
+.field.cyc { margin-top: 8px; }
+.field.cyc .hint { margin: 2px 0 0; }
 .note.req { background: var(--warn-bg); color: var(--ink); border-left: 3px solid var(--warn); }
 .note.req a { color: var(--accent); }
 .tag.req { border-color: var(--warn); color: var(--warn); margin-left: 2px; }
@@ -350,6 +353,13 @@ footer a { color: var(--accent); }
       fpPrioLink: 'Familiak eta adarrak (EHU)',
       ramak: { 1: 'Arte eta Humanitateak', 2: 'Zientziak', 3: 'Osasun Zientziak', 4: 'Gizarte eta Lege Zientziak', 5: 'Ingeniaritza eta Arkitektura' },
       wiNAU: 'Zikloaren nota',
+      fpCyc: 'Zure zikloa (lehentasuna egiaztatzeko)', fpCycPick: 'Aukeratu zikloa…',
+      fpCycHint: 'EHUren zerrenda (2018-11-28), izen ofizialak gaztelaniaz. Zure zikloa ez badago, galdetu EHUri.',
+      fpCycR: r => `Zure zikloaren adarrak: ${r}.`,
+      kinds: { fp: 'LH', arte: 'Arte Plastikoak eta Diseinua', kirol: 'Kirol Teknikaria' },
+      prioYes: (c, r) => `Lehentasuna duzu: zure zikloa (${c}) gradu honen adarrari (${r}) lotuta dago.`,
+      prioNo: (c, r) => `Ez duzu lehentasunik: zure zikloa (${c}) ez dago gradu honen adarrari (${r}) lotuta. Lehentasuna dutenak zure aurretik doaz, eta ebaki-notek ez dute hori islatzen.`,
+      prioPick: 'Aukeratu zure zikloa (01) lehentasuna duzun jakiteko.', tagNoPrio: 'Lehentasunik ez',
       sampleBanner: 'Adibideko notak dira.', sampleBanner2: 'Aldatu zureak jartzeko, edo hasi hutsetik.',
       clear: 'Hutsetik hasi', example: 'Adibidea kargatu',
       s1: 'Batxilergoa', s1hint: 'Ikasgai guztien batez besteko aritmetikoa, bi kurtsoetakoa. Erlijioa ez da kontatzen.',
@@ -482,6 +492,13 @@ footer a { color: var(--accent); }
       fpPrioLink: 'Familias y ramas (EHU)',
       ramak: { 1: 'Artes y Humanidades', 2: 'Ciencias', 3: 'Ciencias de la Salud', 4: 'Ciencias Sociales y Jurídicas', 5: 'Ingeniería y Arquitectura' },
       wiNAU: 'Nota del ciclo',
+      fpCyc: 'Tu ciclo (para comprobar la prioridad)', fpCycPick: 'Elige ciclo…',
+      fpCycHint: 'Lista de la EHU (28-11-2018). Si tu ciclo no aparece, pregunta a la EHU.',
+      fpCycR: r => `Ramas de tu ciclo: ${r}.`,
+      kinds: { fp: 'FP', arte: 'Artes Plásticas y Diseño', kirol: 'Técnico Deportivo' },
+      prioYes: (c, r) => `Tienes prioridad: tu ciclo (${c}) está vinculado a la rama de este grado (${r}).`,
+      prioNo: (c, r) => `Sin prioridad: tu ciclo (${c}) no está vinculado a la rama de este grado (${r}). Quienes tienen prioridad van por delante, y las notas de corte no lo reflejan.`,
+      prioPick: 'Elige tu ciclo (01) para saber si tienes prioridad.', tagNoPrio: 'Sin prioridad',
       sampleBanner: 'Son notas de ejemplo.', sampleBanner2: 'Cámbialas por las tuyas o empieza de cero.',
       clear: 'Empezar de cero', example: 'Cargar ejemplo',
       s1: 'Bachillerato', s1hint: 'Media aritmética de todas las materias de los dos cursos. Religión no cuenta.',
@@ -653,6 +670,9 @@ footer a { color: var(--accent); }
   const LANGS = ['ingelesa', 'atzerri1', 'atzerri2'];
   const FP_URL = 'https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/vias-de-acceso/bachillerato-y-ciclos-formativos-de-grado-superior/acceso-desde-ciclos-formativos-grado-superior';
   const FP = () => S.via === 'fp';
+  const CYC = Object.fromEntries((D.cycles || []).map(c => [c.c, c]));
+  const myCycle = () => FP() && S.fp && CYC[S.fp.cyc] || null;
+  const hasPrio = (d, cy) => d.rama.some(r => cy.r.includes(r));
   const examOf = id => ({ ids: id === 'ingelesa' ? ['ingelesa', 'atzerri1'] : [id] });
 
   // ---------------------------------------------------------------- helpers
@@ -785,6 +805,19 @@ footer a { color: var(--accent); }
       <button type="button" class="x" data-act="delrow" data-k="${key}" data-i="${i}" aria-label="${L.remove}: ${esc(r.n)}">×</button></div>`).join('');
     return head + rows + `<button type="button" class="btn quiet" data-act="addrow" data-k="${key}">${L.addRow}</button>`;
   }
+  function cycleField() {
+    const L = t(), groups = [];
+    for (const c of D.cycles || []) {
+      const lbl = `${L.kinds[c.k]} · ${c.f}`;
+      let g = groups.find(x => x.lbl === lbl);
+      if (!g) groups.push(g = { lbl, cs: [] });
+      g.cs.push(c);
+    }
+    const cy = myCycle();
+    return `<div class="field cyc"><label class="lbl" for="fp-cyc">${L.fpCyc}</label>
+      <select id="fp-cyc" data-bind="fp.cyc"><option value="">${L.fpCycPick}</option>${groups.map(g => `<optgroup label="${esc(g.lbl)}">${g.cs.map(c => `<option value="${c.c}"${S.fp.cyc === c.c ? ' selected' : ''}>${esc(c.n)}${c.p ? ` (${c.p})` : ''}</option>`).join('')}</optgroup>`).join('')}</select>
+      <p class="hint">${cy ? `<b>${L.fpCycR(cy.r.map(r => L.ramak[r]).join(', '))}</b> ` : ''}${L.fpCycHint} <a href="${D.sources.cycles}" target="_blank" rel="noopener">PDF</a></p></div>`;
+  }
   function sheetHTML() {
     const L = t(), f = S.sf;
     const opt = (obj, sel) => Object.entries(obj).map(([k, v]) => `<option value="${k}"${k === sel ? ' selected' : ''}>${esc(v)}</option>`).join('');
@@ -812,6 +845,7 @@ footer a { color: var(--accent); }
       <h2 id="h-s1"><span class="step">01</span>${L.fpS}</h2>
       <p class="hint">${L.fpHint}</p>
       <div class="row two"><label class="lbl" for="fp-nmc">${L.fpNmc}</label>${gradeInput('fp-nmc', S.fp.nmc, 'data-bind="fp.nmc"')}</div>
+      ${cycleField()}
     </section>` : '';
     return via + s1 + (fp ? '' : `
     <section class="sec" aria-labelledby="h-s1">
@@ -1077,7 +1111,12 @@ footer a { color: var(--accent); }
     const notes = [];
     if (d.w.length > 1) notes.push(`<div class="note">${L.double}</div>`);
     if (!ctx.fp && d.prio && S.mota !== 'zt') notes.push(`<div class="note prio">${L.prio}</div>`);
-    if (ctx.fp && d.rama) notes.push(`<div class="note">${L.fpPrio(d.rama.map(r => L.ramak[r]).join(' / '))} <a href="${FP_URL}" target="_blank" rel="noopener">${L.fpPrioLink}</a></div>`);
+    if (ctx.fp && d.rama) {
+      const cy = myCycle(), rn = d.rama.map(r => L.ramak[r]).join(' / ');
+      const link = ` <a href="${FP_URL}" target="_blank" rel="noopener">${L.fpPrioLink}</a>`;
+      if (cy) notes.unshift(`<div class="note ${hasPrio(d, cy) ? 'good' : 'prio'}">${hasPrio(d, cy) ? L.prioYes(esc(cy.n), rn) : L.prioNo(esc(cy.n), rn)}${link}</div>`);
+      else notes.push(`<div class="note">${L.fpPrio(rn)} ${L.prioPick}${link}</div>`);
+    }
     if (ys.length < YEARS.length) notes.push(`<div class="note">${L.newDeg}</div>`);
     const prev = d.h[LAST - 1];
     if (prev && prev.p && last.p) {
@@ -1132,7 +1171,7 @@ footer a { color: var(--accent); }
       if (x.nag != null) { const df = x.nag - c; col = `<span class="diff ${df >= 0 ? 'pos' : 'neg'}">${df >= 0 ? '+' : '−'}${fmt(Math.abs(df))}</span>`; }
       else col = ctx.fp ? needText(needNAU(c, x.bon.b)) : ctx.bn != null ? needText(needSF(c, ctx.bn, x.bon.b)) : L.missing;
       return `<tr><td class="rk">${i + 1}</td>
-        <td class="dn"><a href="#gradua-${i + 1}">${esc(nm(x.d))}</a><small>${L.campus[x.d.campus]}${reqsOf(x.d.id).length ? ` <span class="tag req">${L.reqTag}</span>` : ''}</small></td>
+        <td class="dn"><a href="#gradua-${i + 1}">${esc(nm(x.d))}</a><small>${L.campus[x.d.campus]}${reqsOf(x.d.id).length ? ` <span class="tag req">${L.reqTag}</span>` : ''}${myCycle() && !hasPrio(x.d, myCycle()) ? ` <span class="tag req">${L.tagNoPrio}</span>` : ''}</small></td>
         <td class="num">${x.nag == null ? L.missing : fmt(x.nag)}${x.nag != null && ctx.prov ? `<small>${L.prov}</small>` : ''}</td>
         <td class="num cut">${fmt(c)}${h.f ? '<sup class="flag">*</sup>' : ''}${(tr => tr ? `<span class="tr ${tr.sl > 0 ? 'up' : 'down'}" title="${tr.sl > 0 ? L.trUp : L.trDown}" aria-label="${tr.sl > 0 ? L.trUp : L.trDown}">${tr.sl > 0 ? '▲' : '▼'}</span>` : '')(trendOf(x.d))}</td>
         <td class="num">${col}</td>
@@ -1315,7 +1354,7 @@ footer a { color: var(--accent); }
     const d = new Date();
     return `<section class="printonly"><p><b>${L.pDate}:</b> ${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}${WI ? ` · <b>${L.simTag}</b> (${L.simTag2})` : ''}</p>
       <h2>${L.pGrades}</h2>
-      <ul>${ctx.fp ? `<li>${L.fpNmc}: <b class="num">${fmt(ctx.nau)}</b></li>` : `<li>${L.b1}: <b>${WI ? fmt(WI.bn, 2) : course('b1')}</b> · ${L.b2}: <b>${WI ? fmt(WI.bn, 2) : course('b2')}</b> → ${L.bn}: <b class="num">${fmt(ctx.bn, 2)}</b></li>
+      <ul>${ctx.fp ? `<li>${L.fpNmc}: <b class="num">${fmt(ctx.nau)}</b>${myCycle() ? ` · ${esc(myCycle().n)}` : ''}</li>` : `<li>${L.b1}: <b>${WI ? fmt(WI.bn, 2) : course('b1')}</b> · ${L.b2}: <b>${WI ? fmt(WI.bn, 2) : course('b2')}</b> → ${L.bn}: <b class="num">${fmt(ctx.bn, 2)}</b></li>
       <li>${acc.join(' · ')} → ${L.sf}: <b class="num">${fmt(ctx.sf)}</b></li>`}
       <li>${L.pAdm}: ${adm.length ? adm.join(' · ') : L.pNone}</li></ul></section>`;
   }

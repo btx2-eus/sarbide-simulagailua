@@ -243,10 +243,14 @@ data = {
     'subjects': [{'id': i, 'eus': e, 'cas': c} for i, e, c in SUBJ if i in used or i in ('gaztelania', 'euskara', 'ingelesa')],
     'weights': {k: v['w'] for k, v in W.items()},
     'degrees': degrees,
+    # FP / arts / sports cycles and their linked branches (EHU, 28.11.2018), from tresnak/fp_familiak.py
+    'cycles': [{'f': c['fam'], 'k': c['kind'], 'c': c['code'], 'p': c['plan'], 'n': c['name'], 'r': c['r']}
+               for c in json.load(open('iturriak/fp/zikloak.json'))],
     'sources': {
         'cuts': 'https://www.ehu.eus/eu/web/unibertsitaterako-sarbidea/sarbideak/gutxieneko-notak',
         'weights': 'https://www.ehu.eus/documents/d/unibertsitaterako-sarbidea/parametros2026_cast',
         'guide': 'https://www.ehu.eus/documents/d/unibertsitaterako-sarbidea/guia-acceso-upv-ehu-26-27-eusk-pr3-dig',
+        'cycles': 'https://www.ehu.eus/documents/38889400/40410507/ramas+conocimineto-familias-ciclos+superiores+28.11.2018.pdf/40382802-b236-cab5-6919-1e1c5babee28',
     },
 }
 out = os.path.join(ROOT, 'datuak.js')
