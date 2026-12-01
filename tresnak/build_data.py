@@ -221,6 +221,21 @@ for y in range(2022, 2027):
         if cut is not None and cut < 5: cut = 5.0
         hist.setdefault((c, k), {})[y] = {'p': int(places), 'c': cut, 'f': flag}
 
+# EHU publishes each year's list twice (EUS and CAS). They agree except in these cells (checked 2026-12-01,
+# row by row: CAS 2026 from its text layer, CAS 2022-2025 by OCR, every hit confirmed by eye on both images).
+# We keep the higher value, so the simulator never makes a cut look easier than either document says.
+DISAGREE = {
+    ('A', 'lh_hiru', 2026): (9.840, 9.304),
+    ('A', 'lh_eus', 2025): (9.488, 9.528),
+    ('G', 'krimino', 2025): (10.169, 10.174),
+    ('G', 'indelek', 2024): (6.024, 6.042),
+}
+for (c, k, y), (eu, es) in DISAGREE.items():
+    h = hist[(c, k)][y]
+    assert abs(h['c'] - eu) < 1e-9, (c, k, y, h)  # our CSV is the EUS transcription
+    h['c'] = max(eu, es)
+    h['d'] = [eu, es]
+
 degrees = []
 for (c, k), h in hist.items():
     if 2026 not in h:

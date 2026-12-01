@@ -471,6 +471,7 @@ footer a { color: var(--accent); }
       thYear: 'Ikasturtea', thPlaces: 'Plazak', thCut: 'Ebaki-nota', thIn: 'Sartu?', thDiff: 'Aldea',
       cap: 'Kupo orokorra (Batxilergoa + LH), EHUk argitaratutako gutxieneko notak.',
       flagStar: 'Plazak ez ziren bete: 5 nahikoa zen.',
+      flagDiff: (eu, es) => `EHUren bi zerrendek ez datoz bat: ${eu} euskarazkoan eta ${es} gaztelaniazkoan. Altuena hartu dugu.`,
       flagE: v => `Ohiko deialdian plazak ez ziren bete (5 nahikoa). ${v} ezohiko deialdiko nota da.`,
       legYou: 'Zure nota', legLast: `${LAST}-${(LAST + 1) % 100}`, legOld: 'Aurreko urteak', legBand: 'Bost urteetako tartea',
       ovTitle: 'Zure zerrenda', ovDeg: 'Gradua', ovYou: 'Zure nota', ovCut: 'Ebaki-nota', ovNeed: 'SF behar', ovRes: 'Emaitza',
@@ -610,6 +611,7 @@ footer a { color: var(--accent); }
       thYear: 'Curso', thPlaces: 'Plazas', thCut: 'Nota de corte', thIn: '¿Entras?', thDiff: 'Diferencia',
       cap: 'Cupo general (Bachillerato + FP), notas mínimas publicadas por la EHU.',
       flagStar: 'Quedaron plazas libres: bastaba un 5.',
+      flagDiff: (eu, es) => `Las dos listas de la EHU no coinciden: ${eu} en la de euskera y ${es} en la de castellano. Usamos la más alta.`,
       flagE: v => `En la convocatoria ordinaria quedaron plazas libres (bastaba un 5). ${v} es la nota de la extraordinaria.`,
       legYou: 'Tu nota', legLast: `${LAST}-${(LAST + 1) % 100}`, legOld: 'Años anteriores', legBand: 'Rango de los cinco años',
       ovTitle: 'Tu lista', ovDeg: 'Grado', ovYou: 'Tu nota', ovCut: 'Corte', ovNeed: 'FA necesaria', ovRes: 'Resultado',
@@ -1138,7 +1140,7 @@ footer a { color: var(--accent); }
     const rows = ys.slice().reverse().map(y => {
       const h = d.h[y], c = effCut(h);
       const inn = nag != null ? nag >= c : null;
-      const flag = h.f ? `<sup class="flag">${h.f}</sup>` : '';
+      const flag = (h.f ? `<sup class="flag">${h.f}</sup>` : '') + (h.d ? '<sup class="flag">≠</sup>' : '');
       const diff = nag != null ? nag - c : null;
       return `<tr class="${y === LAST ? 'last' : ''}"><td>${y}-${String((y + 1) % 100).padStart(2, '0')}</td><td class="num">${h.p}</td>
         <td class="num">${fmt(c)}${flag}</td>
@@ -1221,9 +1223,10 @@ footer a { color: var(--accent); }
   }
   function flagNotes(d, ys) {
     const L = t();
-    const li = ys.filter(y => d.h[y].f).reverse().map(y => {
+    const li = ys.filter(y => d.h[y].f || d.h[y].d).reverse().map(y => {
       const h = d.h[y];
-      return `<li><b>${h.f}</b> ${yrLabel(y)}: ${h.f === '*' ? L.flagStar : L.flagE(fmt(h.c))}</li>`;
+      return (h.f ? `<li><b>${h.f}</b> ${yrLabel(y)}: ${h.f === '*' ? L.flagStar : L.flagE(fmt(h.c))}</li>` : '')
+        + (h.d ? `<li><b>≠</b> ${yrLabel(y)}: ${L.flagDiff(fmt(h.d[0]), fmt(h.d[1]))}</li>` : '');
     });
     return li.length ? `<ul class="flags">${li.join('')}</ul>` : '';
   }
