@@ -1,0 +1,2230 @@
+{
+"c0001": [
+"Arqueología",
+"Arqueología (UCM)"
+],
+"c0002": [
+"Bellas Artes",
+"Bellas Artes (UCM)"
+],
+"c0004": [
+"Conservación y Restauración del Patrimonio Cultural",
+"Conservación y Restauración del Patrimonio Cultural (UCM)"
+],
+"c0005": [
+"Diseño",
+"Diseño (UCM)"
+],
+"c0006": [
+"Español: Lengua y Literatura",
+"Español: Lengua y Literatura (UCM)"
+],
+"c0007": [
+"Estudios Ingleses",
+"Estudios Ingleses (UCM)"
+],
+"c0008": [
+"Estudios Semíticos e Islámicos",
+"Estudios Semíticos e Islámicos (UCM)"
+],
+"c0009": [
+"Filología Clásica",
+"Filología Clásica (UCM)"
+],
+"c0010": [
+"Filosofía",
+"Filosofía (UCM)"
+],
+"c0011": [
+"Historia",
+"Historia (UCM)"
+],
+"c0012": [
+"Historia del Arte",
+"Historia del Arte (UCM)"
+],
+"c0013": [
+"Lenguas Modernas y sus Literaturas",
+"Lenguas Modernas y sus Literaturas (UCM)"
+],
+"c0014": [
+"Traducción e Interpretación",
+"Traducción e Interpretación (UCM)"
+],
+"c0015": [
+"Lingüística y Lenguas Aplicadas",
+"Lingüística y Lenguas Aplicadas (UCM)"
+],
+"c0016": [
+"Musicología",
+"Musicología (UCM)"
+],
+"c0018": [
+"Literatura General y Comparada",
+"Literatura General y Comparada (UCM)"
+],
+"c0019": [
+"Ciencias de las Religiones",
+"Ciencias de las Religiones (UCM)"
+],
+"c0020": [
+"Estudios Teatrales",
+"Estudios Teatrales (UCM)"
+],
+"c0021": [
+"Filosofía, Política y Economía",
+"Filosofía, Política y Economía (UCM)"
+],
+"c0030": [
+"Biología",
+"Biología (UCM)"
+],
+"c0031": [
+"Bioquímica",
+"Bioquímica (UCM)"
+],
+"c0032": [
+"Física",
+"Física (UCM)"
+],
+"c0033": [
+"Geología",
+"Geología (UCM)"
+],
+"c0034": [
+"Matemáticas",
+"Matemáticas (UCM)"
+],
+"c0036": [
+"Química",
+"Química (UCM)"
+],
+"c0037": [
+"Ciencia y Tecnología de los Alimentos",
+"Ciencia y Tecnología de los Alimentos (UCM)"
+],
+"c0038": [
+"Matemáticas y Ciencia de Datos",
+"Matemáticas y Ciencia de Datos (UCM)"
+],
+"c0039": [
+"Biotecnología",
+"Biotecnología (UCM)"
+],
+"c0050": [
+"Enfermería",
+"Enfermería (UCM)"
+],
+"c0051": [
+"Farmacia",
+"Farmacia (UCM)"
+],
+"c0052": [
+"Fisioterapia",
+"Fisioterapia (UCM)"
+],
+"c0053": [
+"Logopedia",
+"Logopedia (UCM)"
+],
+"c0054": [
+"Medicina",
+"Medicina (UCM)"
+],
+"c0055": [
+"Nutrición Humana y Dietética",
+"Nutrición Humana y Dietética (UCM)"
+],
+"c0056": [
+"Odontología",
+"Odontología (UCM)"
+],
+"c0057": [
+"Óptica y Optometría",
+"Óptica y Optometría (UCM)"
+],
+"c0058": [
+"Podología",
+"Podología (UCM)"
+],
+"c0059": [
+"Psicología",
+"Psicología (UCM)"
+],
+"c0060": [
+"Terapia Ocupacional",
+"Terapia Ocupacional (UCM)"
+],
+"c0061": [
+"Veterinaria",
+"Veterinaria (UCM)"
+],
+"c0080": [
+"Ingeniería de Computadores",
+"Ingeniería de Computadores (UCM)"
+],
+"c0081": [
+"Ingeniería del Software",
+"Ingeniería del Software (UCM)"
+],
+"c0082": [
+"Ingeniería Informática",
+"Ingeniería Informática (UCM)"
+],
+"c0083": [
+"Ingeniería Geológica",
+"Ingeniería Geológica (UCM)"
+],
+"c0084": [
+"Ingeniería Matemática",
+"Ingeniería Matemática (UCM)"
+],
+"c0085": [
+"Ingeniería Química",
+"Ingeniería Química (UCM)"
+],
+"c0086": [
+"Ingeniería de Materiales",
+"Ingeniería en Materiales (UCM)"
+],
+"c0087": [
+"Ingeniería Electrónica de Comunicaciones",
+"Ingeniería Electrónica de Comunicaciones (UCM)"
+],
+"c0088": [
+"Desarrollo de Videojuegos",
+"Desarrollo de Videojuegos (UCM)"
+],
+"c0089": [
+"Ingeniería de Datos e Inteligencia Artificial",
+"Ingeniería de Datos e Inteligencia Artificial (UCM)"
+],
+"c0100": [
+"Administración y Dirección de Empresas",
+"Administración y Dirección de Empresas (UCM) (Opción inglés)"
+],
+"c0101": [
+"Antropología Social y Cultural",
+"Antropología Social y Cultural (UCM)"
+],
+"c0102": [
+"Ciencias Políticas",
+"Ciencias Políticas (UCM)"
+],
+"c0103": [
+"Comercio",
+"Comercio (UCM)"
+],
+"c0104": [
+"Comunicación Audiovisual",
+"Comunicación Audiovisual (UCM)"
+],
+"c0106": [
+"Derecho",
+"Derecho (UCM)"
+],
+"c0107": [
+"Titulación Internacional en Derecho (UCM-Sorbona)",
+"Derecho (UCM - Sorbona- Título Internacional)"
+],
+"c0108": [
+"Economía",
+"Economía (UCM) (Opción inglés)"
+],
+"c0109": [
+"Educación Social",
+"Educación Social (UCM)"
+],
+"c0110": [
+"Estadística Aplicada",
+"Estadística Aplicada (UCM)"
+],
+"c0111": [
+"Geografía y Ordenación del Territorio",
+"Geografía y Ordenación del Territorio (UCM)"
+],
+"c0112": [
+"Gestión y Administración Pública",
+"Gestión y Administración Pública (UCM)"
+],
+"c0113": [
+"Ciencias de la Actividad Física y el Deporte",
+"Ciencias de la Actividad Física y del Deporte (UCM)"
+],
+"c0114": [
+"Información y Documentación",
+"Información y Documentación (UCM)"
+],
+"c0115": [
+"Maestro de Educación Infantil",
+"Maestro en Educación Infantil (UCM)"
+],
+"c0116": [
+"Maestro de Educación Primaria",
+"Maestro en Educación Primaria (UCM)"
+],
+"c0117": [
+"Pedagogía",
+"Pedagogía (UCM)"
+],
+"c0118": [
+"Periodismo",
+"Periodismo (UCM)"
+],
+"c0119": [
+"Publicidad y Relaciones Públicas",
+"Publicidad y Relaciones Públicas (UCM)"
+],
+"c0120": [
+"Relaciones Internacionales",
+"Relaciones Internacionales (UCM)"
+],
+"c0121": [
+"Relaciones Laborales y Recursos Humanos",
+"Relaciones Laborales y Recursos Humanos (UCM)"
+],
+"c0122": [
+"Sociología",
+"Sociología (UCM)"
+],
+"c0123": [
+"Trabajo Social",
+"Trabajo Social (UCM)"
+],
+"c0124": [
+"Turismo",
+"Turismo (UCM)"
+],
+"c0125": [
+"Ciencia de los Datos Aplicada",
+"Ciencia de los Datos Aplicada (UCM)"
+],
+"c0126": [
+"Criminología",
+"Criminología (UCM)"
+],
+"c0127": [
+"Finanzas, Banca y Seguros",
+"Finanzas, Banca y Seguros (UCM)"
+],
+"c0128": [
+"Administración y Dirección de Empresas (en inglés)",
+"Administración y Dirección de Empresas (UCM) (Opción inglés)"
+],
+"c0129": [
+"Economía (en inglés)",
+"Economía (UCM) (Opción inglés)"
+],
+"c0130": [
+"ADE - Ingeniería Informática",
+"Administración y Dirección de Empresas - Ingeniería Informática (UCM)"
+],
+"c0131": [
+"Maestro de Educación Infantil - Maestro de Educación Primaria",
+"Maestro en Educación Infantil - Maestro en Educación Primaria (UCM)"
+],
+"c0132": [
+"Maestro de Educación Infantil - Pedagogía",
+"Maestro en Educación Infantil - Pedagogía (UCM)"
+],
+"c0133": [
+"Maestro de Educación Primaria - Pedagogía",
+"Maestro en Educación Primaria - Pedagogía (UCM)"
+],
+"c0134": [
+"Economía - Relaciones Internacionales",
+"Economía - Relaciones Internacionales (UCM)"
+],
+"c0135": [
+"Gestión y Administración Pública - Economía",
+"Gestión y Administración Pública - Economía (UCM)"
+],
+"c0136": [
+"Química - Bioquímica",
+"Química- Bioquímica (UCM)"
+],
+"c0137": [
+"Economía - Matemáticas y Ciencia de Datos",
+"Economía - Matemáticas y Ciencia de Datos (UCM)"
+],
+"c0138": [
+"Titulación Internacional en ADE (UCM- HWR Berlín)",
+"Administración y Dirección de Empresas (UCM-HWR Berlín- Título Internacional)"
+],
+"c0139": [
+"Titulación Internacional en Economía (UCM-Sorbona)",
+"Economía (UCM-Sorbona- Título Internacional)"
+],
+"c0140": [
+"Derecho - ADE",
+"Derecho - Administración y Dirección de Empresas (UCM)"
+],
+"c0141": [
+"Derecho - Relaciones Laborales y Recursos Humanos",
+"Derecho - Relaciones Laborales y Recursos Humanos (UCM)"
+],
+"c0142": [
+"Ingeniería Informática - Matemáticas",
+"Ingeniería Informática - Matemáticas (UCM)"
+],
+"c0143": [
+"Derecho - Ciencias Políticas",
+"Derecho - Ciencias Políticas (UCM)"
+],
+"c0144": [
+"Matemáticas - Física",
+"Matemáticas - Física (UCM)"
+],
+"c0145": [
+"Derecho - Filosofía",
+"Derecho - Filosofía (UCM)"
+],
+"c0147": [
+"Historia - Filología Clásica",
+"Historia - Filología Clásica (UCM)"
+],
+"c0148": [
+"Ciencias Políticas - Filosofía",
+"Ciencias Políticas - Filosofía (UCM)"
+],
+"c0149": [
+"Sociología - Relaciones Internacionales",
+"Sociología - Relaciones Internacionales (UCM)"
+],
+"c0194": [
+"Derecho - Estudios Jurídico Militares",
+"Derecho - Estudios Jurídico Militares (UCM)"
+],
+"c0196": [
+"Bachelor of Arts in European Studies",
+"European Studies (UCM)"
+],
+"c0197": [
+"Psicología - Logopedia",
+"Psicología - Logopedia (UCM)"
+],
+"c0198": [
+"Turismo - Comercio",
+"Turismo - Comercio (UCM)"
+],
+"c0199": [
+"Farmacia - Nutrición Humana y Dietética",
+"Farmacia- Nutrición Humana y Dietética (UCM)"
+],
+"c0200": [
+"Estudios Clásicos y de la Antigüedad",
+"Estudios Clásicos y de la Antigüedad (UAM)"
+],
+"c0201": [
+"Estudios de Asia y África (Árabe)",
+"Estudios de Asia y África - Árabe, Chino y Japonés (UAM)"
+],
+"c0202": [
+"Estudios de Asia y África (Chino)",
+"Estudios de Asia y África - Árabe, Chino y Japonés (UAM)"
+],
+"c0203": [
+"Estudios de Asia y África (Japonés)",
+"Estudios de Asia y África - Árabe, Chino y Japonés (UAM)"
+],
+"c0204": [
+"Estudios Hispánicos: Lengua Española y sus Literaturas",
+"Estudios Hispánicos: Lengua Española y sus Literaturas (UAM)"
+],
+"c0205": [
+"Estudios Ingleses",
+"Estudios Ingleses (UAM)"
+],
+"c0206": [
+"Filosofía",
+"Filosofía (UAM)"
+],
+"c0207": [
+"Historia",
+"Historia (UAM)"
+],
+"c0208": [
+"Historia del Arte",
+"Historia del Arte (UAM)"
+],
+"c0209": [
+"Historia y Ciencias de la Música y Tecnología Musical",
+"Historia y Ciencias de la Música Y Tecnología Musical (UAM)"
+],
+"c0210": [
+"Lenguas Modernas, Cultura y Comunicación-Español",
+"Lenguas Modernas, Cultura y Comunicación (UAM)"
+],
+"c0211": [
+"Lenguas Modernas, Cultura y Comunicación-Francés",
+"Lenguas Modernas, Cultura y Comunicación (UAM)"
+],
+"c0212": [
+"Lenguas Modernas, Cultura y Comunicación-Inglés",
+"Lenguas Modernas, Cultura y Comunicación (UAM)"
+],
+"c0213": [
+"Traducción e Interpretación (Francés)",
+"Traducción e Interpretación (UAM)"
+],
+"c0214": [
+"Traducción e Interpretación (Inglés)",
+"Traducción e Interpretación (UAM)"
+],
+"c0215": [
+"Antropología Social y Cultural",
+"Antropología Social y Cultural (UAM)"
+],
+"c0216": [
+"Estudios Internacionales",
+"Estudios Internacionales (UAM)"
+],
+"c0217": [
+"Ciencia, Tecnología y Humanidades (UAB, UAM y UC3M)",
+"Ciencia, Tecnología y Humanidades (Conjunto U. Autónoma de Barcelona, UAM, UC3M) - UAM"
+],
+"c0218": [
+"Arqueología",
+"Arqueología (UAM)"
+],
+"c0219": [
+"Geografía, Historia e Historia del Arte",
+"Geografía, Historia e Historia del Arte (UAM)"
+],
+"c0220": [
+"Biología",
+"Biología (UAM)"
+],
+"c0221": [
+"Bioquímica",
+"Bioquímica (UAM)"
+],
+"c0222": [
+"Ciencias Ambientales",
+"Ciencias Ambientales (UAM)"
+],
+"c0223": [
+"Ciencia y Tecnología de los Alimentos",
+"Ciencia y Tecnología de los Alimentos (UAM)"
+],
+"c0224": [
+"Física",
+"Física (UAM)"
+],
+"c0225": [
+"Matemáticas",
+"Matemáticas (UAM)"
+],
+"c0226": [
+"Química",
+"Química (UAM)"
+],
+"c0227": [
+"Ciencias (UAB, UAM y UC3M)",
+"Ciencias (Conjunto U. Autónoma de Barcelona, UAM, UC3M)"
+],
+"c0228": [
+"Nutrición Humana y Dietética - Ciencia y Tecnología de los Alimentos",
+"Nutrición Humana y Dietética- Ciencia y Tecnología de los Alimentos (UAM)"
+],
+"c0229": [
+"Química (grupo bilingüe: español/inglés)",
+"Química (UAM)"
+],
+"c0230": [
+"Enfermería (Facultad Medicina UAM)",
+"Enfermería (UAM)"
+],
+"c0235": [
+"Medicina",
+"Medicina (UAM)"
+],
+"c0236": [
+"Nutrición Humana y Dietética",
+"Nutrición Humana y Dietética (UAM)"
+],
+"c0237": [
+"Psicología",
+"Psicología (UAM)"
+],
+"c0247": [
+"Ingeniería Biomédica",
+"Ingeniería Biomédica (UAM)"
+],
+"c0250": [
+"Ingeniería Informática",
+"Ingeniería Informática (UAM)"
+],
+"c0251": [
+"Ingeniería Química",
+"Ingeniería Química (UAM)"
+],
+"c0252": [
+"Ingeniería de Tecnologías de Telecomunicación",
+"Ingeniería de Tecnologías de Telecomunicación (UAM)"
+],
+"c0253": [
+"PARS-IA en Máster en Ingeniería de Telecomunicación vía grado en Ingeniería de Tecnologías de Telecomunicación",
+"Ingeniería de Tecnologías de Telecomunicación (UAM)"
+],
+"c0254": [
+"Ciencia e Ingeniería de Datos",
+"Ciencia e Ingeniería de Datos (UAM)"
+],
+"c0259": [
+"Comunicación e Industrias Culturales",
+"Comunicación e Industrias Culturales (UAM)"
+],
+"c0260": [
+"Administración y Dirección de Empresas",
+"Administración y Dirección de Empresas (UAM)"
+],
+"c0261": [
+"Ciencia Política y Administración Pública",
+"Ciencia Política y Administración Pública (UAM)"
+],
+"c0262": [
+"Ciencias de la Actividad Física y del Deporte",
+"Ciencias de la Actividad Física y del Deporte (UAM)"
+],
+"c0263": [
+"Derecho",
+"Derecho (UAM)"
+],
+"c0264": [
+"Economía",
+"Economía (UAM)"
+],
+"c0265": [
+"Economía y Finanzas / Economics and Finance",
+"Economía y Finanzas / Economics and Finance (UAM)"
+],
+"c0266": [
+"Geografía, Geotecnologías y Sostenibilidad Territorial",
+"Geografía, Geotecnologías y Sostenibilidad Territorial (UAM)"
+],
+"c0267": [
+"Gestión Aeronáutica",
+"Gestión Aeronáutica (UAM)"
+],
+"c0268": [
+"Maestro en Educación Infantil",
+"Maestro en Educación Infantil (UAM)"
+],
+"c0269": [
+"Maestro en Educación Primaria",
+"Maestro en Educación Primaria (UAM)"
+],
+"c0270": [
+"Turismo",
+"Turismo (UAM)"
+],
+"c0272": [
+"Análisis de Datos en la Empresa / Business Analytics",
+"Análisis de Datos en la Empresa / Business Analytics (UAM)"
+],
+"c0273": [
+"Derecho - Mención en Derecho de la energía y del medio ambiente",
+"Derecho (UAM)"
+],
+"c0274": [
+"Derecho - Mención en Derecho de los negocios internacionales",
+"Derecho (UAM)"
+],
+"c0275": [
+"Derecho - Mención en Derecho digital y de las tecnologías",
+"Derecho (UAM)"
+],
+"c0276": [
+"Derecho - Mención en Derechos humanos y justicia social",
+"Derecho (UAM)"
+],
+"c0277": [
+"Ciencia Política y Administración Pública - Mención en Gobierno y dirección pública",
+"Ciencia Política y Administración Pública (UAM)"
+],
+"c0278": [
+"Ciencia Política y Administración Pública - Mención en Relaciones internacionales y Unión Europea",
+"Ciencia Política y Administración Pública (UAM)"
+],
+"c0279": [
+"Economía (Grupo bilingüe: español/inglés)",
+"Economía (UAM)"
+],
+"c0280": [
+"Derecho - Administración y Dirección de Empresas",
+"Derecho - Administración y Dirección de Empresas (UAM)"
+],
+"c0281": [
+"Derecho - Ciencia Política y Administración Pública",
+"Derecho - Ciencia Política y Administración Pública (UAM)"
+],
+"c0282": [
+"Ingeniería Informática - Matemáticas",
+"Ingeniería Informática - Matemáticas (UAM)"
+],
+"c0283": [
+"Ciencias Ambientales - Geografía, Geotecnologías y Sostenibilidad Territorial",
+"Ciencias Ambientales - Geografía, Geotecnologías y Sostenibilidad Territorial (UAM)"
+],
+"c0284": [
+"Historia del Arte - Estudios Clásicos y de la Antigüedad",
+"Historia del Arte - Estudios Clásicos y de la Antigüedad (UAM)"
+],
+"c0285": [
+"Filosofia, Política y Economía (UAB, UAM, UC3M y UPF)",
+"Filosofía, Política y Economía (Conjunto U. Pompeu Fabra de Barcelona, UAM, UC3M) UAM"
+],
+"c0286": [
+"Filosofía - Historia y CC. de la Música y Tecnología Musical",
+"Filosofía - Historia y Ciencias de la Música y Tecnología Musical (UAM)"
+],
+"c0287": [
+"Maestro en Educación Infantil - Maestro en Educación Primaria",
+"Maestro en Educación Infantil - Maestro en Educación Primaria (UAM)"
+],
+"c0288": [
+"Estudios Internacionales - Estudios de Asia y África (árabe)",
+"Estudios Internacionales - Estudios de Asia y África (Árabe) (UAM)"
+],
+"c0296": [
+"Filosofía - Historia",
+"Filosofía - Historia (UAM)"
+],
+"c0297": [
+"Historia - Estudios Internacionales",
+"Historia - Estudios Internacionales (UAM)"
+],
+"c0298": [
+"Historia del Arte - Historia",
+"Historia del Arte - Historia (UAM)"
+],
+"c0299": [
+"Traducción e Interpretación (Francés) - Lenguas Modernas, Cultura y Comunicación (Francés)",
+"Traducción e Interpretación - LL Modernas, Cult. y Comunicación (Francés) (UAM)"
+],
+"c0300": [
+"Fundamentos de la Arquitectura",
+"Fundamentos de la Arquitectura (UPM)"
+],
+"c0301": [
+"Ingeniería Aeroespacial",
+"Ingeniería Aeroespacial (UPM)"
+],
+"c0302": [
+"Ingeniería Agrícola",
+"Ingeniería Agrícola (UPM)"
+],
+"c0303": [
+"Ingeniería Agroambiental",
+"Ingeniería Agroambiental (UPM)"
+],
+"c0304": [
+"Ingeniería Alimentaria",
+"Ingeniería Alimentaria (UPM)"
+],
+"c0306": [
+"Ingeniería Civil y Territorial (Moncloa)",
+"Ingeniería Civil y Territorial (UPM)"
+],
+"c0307": [
+"Ingeniería de Computadores",
+"Ingeniería de Computadores (UPM)"
+],
+"c0308": [
+"Edificación",
+"Edificación (UPM)"
+],
+"c0309": [
+"Ingeniería de la Energía",
+"Ingeniería de la Energía (UPM)"
+],
+"c0310": [
+"Ingeniería de Materiales",
+"Ingeniería de Materiales (UPM)"
+],
+"c0311": [
+"Ingeniería de Sistemas de Telecomunicación",
+"Ingeniería de Sistemas de Telecomunicación (UPM)"
+],
+"c0312": [
+"Ingeniería de Sonido e Imagen",
+"Ingeniería de Sonido e Imagen (UPM)"
+],
+"c0313": [
+"Ingeniería de Tecnologías de Telecomunicación",
+"Ingeniería de Tecnologías de Telecomunicación (UPM)"
+],
+"c0314": [
+"Ingeniería del Medio Natural",
+"Ingeniería del Medio Natural (UPM)"
+],
+"c0315": [
+"Ingeniería del Software",
+"Ingeniería del Software (UPM)"
+],
+"c0316": [
+"Ingeniería Eléctrica",
+"Ingeniería Eléctrica (UPM)"
+],
+"c0317": [
+"Ingeniería Electrónica de Comunicaciones",
+"Ingeniería Electrónica de Comunicaciones (UPM)"
+],
+"c0318": [
+"Ingeniería Electrónica Industrial y Automática",
+"Ingeniería Electrónica Industrial y Automática (UPM)"
+],
+"c0319": [
+"Ingeniería en Diseño Industrial y Desarrollo de Producto",
+"Ingeniería en Diseño Industrial y Desarrollo de Producto (UPM)"
+],
+"c0320": [
+"Ingeniería en Tecnología Minera / Ing. Geológica / Ing. Mineralúrgica y Metalúrgica de las Materias Primas / Ing. en Recursos Energéticos, Combustibles y Explosivos",
+"Ingeniería en Tecnología Minera/ Ingeniería Geológica/ Ingeniería Mineralúrgica y Metalúrgica de las Materias Primas/Ingeniería en Recursos Energéticos, Combustibles y Explosivos (UPM)"
+],
+"c0321": [
+"Ingeniería en Tecnologías Industriales",
+"Ingeniería en Tecnologías Industriales (UPM)"
+],
+"c0322": [
+"Ingeniería Forestal",
+"Ingeniería Forestal (UPM)"
+],
+"c0323": [
+"Ingeniería Geomática",
+"Ingeniería Geomática (UPM)"
+],
+"c0324": [
+"Ingeniería Informática",
+"Ingeniería Informática (UPM)"
+],
+"c0325": [
+"Arquitectura Naval / Ingeniería Marítima",
+"Arquitectura Naval/ Ingeniería Marítima (UPM)"
+],
+"c0326": [
+"Ingeniería Mecánica",
+"Ingeniería Mecánica (UPM)"
+],
+"c0327": [
+"Ingeniería Química (Castellana)",
+"Ingeniería Química (UPM)"
+],
+"c0328": [
+"Ingeniería Química (Embajadores)",
+"Ingeniería Química (UPM)"
+],
+"c0329": [
+"Ingeniería Telemática",
+"Ingeniería Telemática (UPM)"
+],
+"c0330": [
+"Ciencias Agrarias y Bioeconomía",
+"Ciencias Agrarias y Bioeconomía (UPM)"
+],
+"c0331": [
+"Matemáticas e Informática",
+"Matemáticas e Informática (UPM)"
+],
+"c0332": [
+"Tecnologías para la Sociedad de la Información",
+"Ingeniería en Tecnologías para la Sociedad de la Información (UPM)"
+],
+"c0333": [
+"Biotecnología",
+"Biotecnología (UPM)"
+],
+"c0334": [
+"Ingeniería Biomédica",
+"Ingeniería Biomédica (UPM)"
+],
+"c0335": [
+"Sistemas de Información",
+"Sistemas de Información (UPM)"
+],
+"c0336": [
+"Ingeniería de Organización",
+"Ingeniería de Organización (UPM)"
+],
+"c0337": [
+"Ingeniería en Tecnologías Ambientales",
+"Ingeniería en Tecnologías Ambientales (UPM)"
+],
+"c0338": [
+"Gestión y Operaciones del Transporte Aéreo",
+"Gestión y Operaciones del Transporte Aéreo (UPM)"
+],
+"c0339": [
+"Ingeniería de las Tecnologías de la Información Geoespacial",
+"Ingeniería de las Tecnologías de la Información Geoespacial (UPM)"
+],
+"c0341": [
+"Ingeniería y Sistemas de datos (Campus Moncloa)",
+"Ingeniería y Sistemas de Datos (UPM)"
+],
+"c0343": [
+"Ciencia de Datos e Inteligencia Artificial (Campus de Montegancedo)",
+"Ciencia de Datos e Inteligencia Artificial (UPM)"
+],
+"c0344": [
+"Ciencia de Datos e Inteligencia Artificial (Campus Sur)",
+"Ciencia de Datos e Inteligencia Artificial (UPM)"
+],
+"c0345": [
+"Matemáticas",
+"Matemáticas (UPM)"
+],
+"c0346": [
+"Ingeniería Civil y Territorial (Retiro)",
+"Ingeniería Civil y Territorial (UPM)"
+],
+"c0347": [
+"Ingeniería en Tecnologías Aeroespaciales",
+"Ingeniería en Tecnologías Aeroespaciales (UPM)"
+],
+"c0350": [
+"Ciencias de la Actividad Física y del Deporte (INEF)",
+"Ciencias de la Actividad Física y del Deporte (UPM)"
+],
+"c0359": [
+"Ingeniería y Sistemas de Datos e Ingeniería Telemática (Campus Sur)",
+"Ingeniería y Sistemas de Datos - Ingeniería Telemática (UPM)"
+],
+"c0360": [
+"Ingeniería en Diseño Industrial y Desarrollo de Producto - Ingeniería Mecánica",
+"Ingeniería en Diseño Industrial y Desarrollo de Producto - Ing. Mecánica (UPM)"
+],
+"c0361": [
+"Edificación - Administración y Dirección de Empresas",
+"Edificación - Administración y Dirección de Empresas (UPM)"
+],
+"c0362": [
+"Ingeniería Eléctrica - Ingeniería Electrónica Industrial y Automática",
+"Ingeniería Eléctrica - Ingeniería Electrónica Industrial y Automática (UPM)"
+],
+"c0365": [
+"Ingeniería Informática - Administración y Dirección de Empresas",
+"Ingeniería Informática - Administración y Dirección de Empresas (UPM)"
+],
+"c0366": [
+"Ingeniería Civil y Territorial - ADE",
+"Ingeniería Civil y Territorial - Administración y Dirección de Empresas (UPM)"
+],
+"c0367": [
+"Ingeniería Electrónica de Comunicaciones - Ingeniería Telemática",
+"Ingeniería Electrónica de Comunicaciones - Ingeniería Telemática (UPM)"
+],
+"c0368": [
+"Diseño de Moda (UPM) y Comercio (UCM)",
+"Diseño de Moda - Comercio (Interuniversitario UPM - UCM)"
+],
+"c0369": [
+"Ingeniería Geomática e Ingeniería de las Tecnologías de la Información Geoespacial (Campus Sur)",
+"Ingeniería Geomática - Tecnologías de la Información Geoespacial (UPM)"
+],
+"c0371": [
+"Ingeniero/a de Montes (PARS)",
+"Ingeiero/a de Montes PARS (*) (UPM)"
+],
+"c0372": [
+"Ingeniero/a del Software (PARS)",
+"Ingeniero/a del Software PARS (*) (UPM)"
+],
+"c0373": [
+"Ingeniero/a Sistemas Informáticos Distribuidos y Embebidos (PARS)",
+"Ingeniero/a de Sistemas Informáticos Distribuidos y Embebidos PARS (*) (UPM)"
+],
+"c0375": [
+"Ingeniero/a de Caminos, Canales y Puertos (PARS)",
+"Ingeniero de Caminos, Canales y Puertos PARS (*) (UPM)"
+],
+"c0376": [
+"Ingeniero/a Informática (PARS)",
+"Ingeniero/a en Informática PARS (*) (UPM)"
+],
+"c0377": [
+"Ingeniero/a de Telecomunicación (PARS)",
+"Ingeniero/a de Telecomunicación PARS (*) (UPM)"
+],
+"c0378": [
+"Ingeniero/a Agrónomo/a (PARS)",
+"Ingeniero/a Agrónomo PARS (*) (UPM)"
+],
+"c0380": [
+"Ingeniero/a de Minas (PARS)",
+"Ingeniero/a de Minas PARS (*) (UPM)"
+],
+"c0381": [
+"Arquitecto/a (PARS)",
+"Arquitecto PARS (*) (UPM)"
+],
+"c0385": [
+"Ingeniero/a de Materiales (PARS)",
+"Ingeniero/a de Materiales PARS (*) (UPM)"
+],
+"c0386": [
+"Ingeniero/a Industrial (PARS)",
+"Ingeniero Industrial PARS (*) (UPM)"
+],
+"c0387": [
+"Ingeniero/a Naval y Oceánica (PARS)",
+"Ingeniero/a Naval y Oceánica PARS (*) (UPM)"
+],
+"c0388": [
+"Ingeniero/a Biomédico/a (PARS)",
+"Ingeniero/a Biomédico PARS (*) (UPM)"
+],
+"c0389": [
+"Ingeniero/a Aeronáutico/a (PARS)",
+"Ingeniero Aeronáutico PARS (*) (UPM)"
+],
+"c0390": [
+"Ingeniería en Diseño Industrial (PARS)",
+"Ingeniero/a en Diseño Industrial PARS (*) (UPM)"
+],
+"c0391": [
+"Ingeniería Geomática (PARS)",
+"Ingeniero/a en Geomática PARS (*) (UPM)"
+],
+"c0400": [
+"Estudios Hispánicos",
+"Estudios Hispánicos (UAH)"
+],
+"c0401": [
+"Estudios Ingleses",
+"Estudios Ingleses (UAH)"
+],
+"c0402": [
+"Historia",
+"Historia (UAH)"
+],
+"c0403": [
+"Humanidades",
+"Humanidades (UAH)"
+],
+"c0404": [
+"Lenguas Modernas y Traducción",
+"Lenguas Modernas y Traducción (UAH)"
+],
+"c0405": [
+"Lenguas Modernas y Traducción",
+"Lenguas Modernas y Traducción (UAH)"
+],
+"c0407": [
+"Industrias del Español y sus Culturas",
+"Industria del Español y sus Culturas (UAH)"
+],
+"c0410": [
+"Biología",
+"Biología (UAH)"
+],
+"c0411": [
+"Ciencias Ambientales",
+"Ciencias Ambientales (UAH)"
+],
+"c0412": [
+"Química",
+"Química (UAH)"
+],
+"c0413": [
+"Criminalística: Ciencias y Tecnologías Forenses",
+"Criminalística: Ciencias y Tecnologías Forenses (UAH)"
+],
+"c0415": [
+"Física e Instrumentación Espacial",
+"Física e Instrumentación Espacial (UAH)"
+],
+"c0420": [
+"Biología Sanitaria",
+"Biología Sanitaria (UAH)"
+],
+"c0421": [
+"Ciencias de la Actividad Física y del Deporte",
+"Ciencias de la Actividad Física y del Deporte (UAH)"
+],
+"c0422": [
+"Enfermería",
+"Enfermería (UAH)"
+],
+"c0423": [
+"Enfermería",
+"Enfermería (UAH)"
+],
+"c0424": [
+"Farmacia",
+"Farmacia (UAH)"
+],
+"c0425": [
+"Fisioterapia",
+"Fisioterapia (UAH)"
+],
+"c0426": [
+"Medicina",
+"Medicina (UAH)"
+],
+"c0427": [
+"Enfermería",
+"Enfermería (UAH)"
+],
+"c0428": [
+"Fisioterapia",
+"Fisioterapia (UAH)"
+],
+"c0430": [
+"Fundamentos de Arquitectura y Urbanismo + Máster Universitario en Arquitectura",
+"Fundamentos de Arquitectura y Urbanismo (UAH)"
+],
+"c0439": [
+"Matemáticas y Computación",
+"Matemáticas y Computación (UAH)"
+],
+"c0440": [
+"Fundamentos de Arquitectura y Urbanismo",
+"Fundamentos de Arquitectura y Urbanismo (UAH)"
+],
+"c0441": [
+"Ingeniería de Computadores",
+"Ingeniería de Computadores (UAH)"
+],
+"c0442": [
+"Arquitectura Técnica y Edificación",
+"Arquitectura Técnica y Edificación (UAH)"
+],
+"c0443": [
+"Ingeniería Electrónica y Automática Industrial",
+"Ingeniería Electrónica y Automática Industrial (UAH)"
+],
+"c0444": [
+"Ingeniería Electrónica de Comunicaciones",
+"Ingeniería Electrónica de Comunicaciones (UAH)"
+],
+"c0445": [
+"Ingeniería Informática",
+"Ingeniería Informática (UAH)"
+],
+"c0446": [
+"Ingeniería en Tecnologías de Telecomunicación + Master Universitario en Ingeniería de Telecomunicaciones",
+"Ingeniería en Tecnologías de la Telecomunicación (UAH)"
+],
+"c0447": [
+"Ingeniería en Sistemas de Telecomunicación",
+"Ingeniería en Sistemas de Telecomunicación (UAH)"
+],
+"c0448": [
+"Ingeniería Telemática",
+"Ingeniería Telemática (UAH)"
+],
+"c0449": [
+"Ingeniería en Sistemas de Información",
+"Ingeniería en Sistemas de Información (UAH)"
+],
+"c0450": [
+"Ingeniería en Tecnologías Industriales",
+"Ingeniería en Tecnologías Industriales (UAH)"
+],
+"c0451": [
+"Ingeniería en Tecnologías de Telecomunicación",
+"Ingeniería en Tecnologías de la Telecomunicación (UAH)"
+],
+"c0452": [
+"Ingeniería en Tecnologías Industriales + Master Universitario en Ingeniería Industrial",
+"Ingeniería en Tecnologías Industriales (UAH)"
+],
+"c0460": [
+"Administración y Dirección de Empresas",
+"Administración y Dirección de Empresas (UAH)"
+],
+"c0461": [
+"Administración y Dirección de Empresas",
+"Administración y Dirección de Empresas (UAH)"
+],
+"c0462": [
+"Comunicación Audiovisual",
+"Comunicación Audiovisual (UAH)"
+],
+"c0463": [
+"Finanzas",
+"Finanzas (UAH)"
+],
+"c0464": [
+"Derecho",
+"Derecho (UAH)"
+],
+"c0465": [
+"Economía",
+"Economía (UAH)"
+],
+"c0466": [
+"Economía y Negocios Internacionales",
+"Economía y Negocios Internacionales (UAH)"
+],
+"c0467": [
+"Magisterio de Educación Primaria (bilingüe) (docencia en inglés)",
+"Magisterio en Educación Primaria (UAH)"
+],
+"c0468": [
+"Magisterio de Educación Infantil",
+"Magisterio en Educación Infantil (UAH)"
+],
+"c0469": [
+"Magisterio de Educación Primaria",
+"Magisterio en Educación Primaria (UAH)"
+],
+"c0470": [
+"Turismo",
+"Turismo (UAH)"
+],
+"c0471": [
+"Economía y Negocios Internaciones (docencia en inglés)",
+"Economía y Negocios Internacionales (UAH)"
+],
+"c0480": [
+"Derecho - Administración y Dirección de Empresas",
+"Administración y Dirección de Empresas - Derecho (UAH)"
+],
+"c0481": [
+"Turismo - Admón. y Dirección de Empresas",
+"Turismo - Administración y Dirección de Empresas (UAH)"
+],
+"c0482": [
+"Humanidades - Magisterio en Educación Primaria",
+"Humanidades - Magisterio en Educación Primaria (UAH)"
+],
+"c0483": [
+"Magisterio de Educación Infantil - Magisterio de Educación Primaria",
+"Maestro en Educación Infantil - Maestro en Educación Primaria (UAH)"
+],
+"c0484": [
+"Ingeniería Informática - Administración y Dirección de Empresas",
+"Ingeniería Informática - Administración y Dirección de Empresas (UAH)"
+],
+"c0485": [
+"Ingeniería Electrónica de Comunicaciones - Ing. Electrónica y Automática Industrial",
+"Ingeniería Electrónica de Comunicaciones - Ingeniería Electrónica y Automática Industrial (UAH)"
+],
+"c0486": [
+"Estudios Ingleses - Lenguas Modernas y Traducción",
+"Estudios Ingleses - Lenguas Modernas y Traducción (UAH)"
+],
+"c0500": [
+"Humanidades digitales",
+"Humanidades Digitales (UC3M)"
+],
+"c0502": [
+"Estudios Culturales (bilingüe)",
+"Estudios Culturales (UC3M)"
+],
+"c0505": [
+"Educación Primaria",
+"Educación Primaria (UC3M)"
+],
+"c0510": [
+"Ingeniería Aeroespacial (en inglés)",
+"Ingeniería Aeroespacial (UC3M)"
+],
+"c0511": [
+"Ingeniería Biomédica (en inglés)",
+"Ingeniería Biomédica (UC3M)"
+],
+"c0512": [
+"Ingeniería Eléctrica (español o bilingüe)",
+"Ingeniería Eléctrica (UC3M)"
+],
+"c0513": [
+"Ingeniería Electrónica Industrial y Automática (español o bilingüe)",
+"Ingeniería Electrónica Industrial y Automática (UC3M)"
+],
+"c0514": [
+"Ingeniería Informática (español, bilingüe o inglés)",
+"Ingeniería Informática (UC3M)"
+],
+"c0515": [
+"Ingeniería Informática",
+"Ingeniería Informática (UC3M)"
+],
+"c0516": [
+"Ingeniería Mecánica (español o bilingüe)",
+"Ingeniería Mecánica (UC3M)"
+],
+"c0517": [
+"Ingeniería de Sonido e Imagen (español o bilingüe)",
+"Ingeniería de Sonido e Imagen (UC3M)"
+],
+"c0518": [
+"Ingeniería de Comunicaciones Móviles y Espaciales (español o bilingüe)",
+"Ingeniería de Comunicaciones Móviles y Espaciales (UC3M)"
+],
+"c0519": [
+"Ingeniería en Tecnologías Industriales (español o bilingüe)",
+"Ingeniería en Tecnologías Industriales (UC3M)"
+],
+"c0520": [
+"Ingeniería en Tecnologías de Telecomunicación (español o bilingüe)",
+"Ingeniería en Tecnologías de Telecomunicación (UC3M)"
+],
+"c0521": [
+"Ingeniería de Internet",
+"Ingeniería de Internet (UC3M)"
+],
+"c0522": [
+"Ingeniería de la Energía (en inglés)",
+"Ingeniería de la Energía (UC3M)"
+],
+"c0524": [
+"Ciencia e Ingeniería de Datos (en inglés)",
+"Ciencia e Ingeniería de Datos (UC3M)"
+],
+"c0525": [
+"Ingeniería Física (en inglés)",
+"Ingeniería Física (UC3M)"
+],
+"c0526": [
+"Matemáticas y Computación (en inglés)",
+"Matemáticas y Computación (UC3M)"
+],
+"c0527": [
+"Ingeniería Robótica (en inglés)",
+"Ingeniería Robótica (UC3M)"
+],
+"c0528": [
+"Inteligencia Artificial",
+"Inteligencia Artificial (UC3M)"
+],
+"c0529": [
+"Matemática Aplicada",
+"Matemática Aplicada (UC3M)"
+],
+"c0530": [
+"Inteligencia Artificial",
+"Inteligencia Artificial (UC3M)"
+],
+"c0531": [
+"Ingeniería en Tecnologías Cuánticas",
+"Ingeniería de Tecnologías Cuánticas (UC3M)"
+],
+"c0535": [
+"Neurociencia (en inglés)",
+"Neurociencia (UC3M)"
+],
+"c0540": [
+"Administración de Empresas (español o inglés)",
+"Administración de Empresas (UC3M)"
+],
+"c0541": [
+"Administración de Empresas",
+"Administración de Empresas (UC3M)"
+],
+"c0542": [
+"Ciencias Políticas (español o bilingüe)",
+"Ciencias Políticas (UC3M)"
+],
+"c0543": [
+"Comunicación Audiovisual (español o bilingüe)",
+"Comunicación Audiovisual (UC3M)"
+],
+"c0544": [
+"Derecho",
+"Derecho (UC3M)"
+],
+"c0545": [
+"Derecho",
+"Derecho (UC3M)"
+],
+"c0546": [
+"Economía (español o inglés)",
+"Economía (UC3M)"
+],
+"c0547": [
+"Análisis de datos para la Empresa",
+"Análisis de Datos para la Empresa (UC3M)"
+],
+"c0548": [
+"Finanzas y Contabilidad (español o inglés)",
+"Finanzas y Contabilidad (UC3M)"
+],
+"c0551": [
+"Periodismo (español o bilingüe)",
+"Periodismo (UC3M)"
+],
+"c0552": [
+"Relaciones Laborales y Empleo",
+"Relaciones Laborales y Empleo (UC3M)"
+],
+"c0553": [
+"Sociología (español o bilingüe)",
+"Sociología (UC3M)"
+],
+"c0554": [
+"Turismo",
+"Turismo (UC3M)"
+],
+"c0555": [
+"Estudios Internacionales (en inglés)",
+"Estudios Internacionales (UC3M)"
+],
+"c0557": [
+"Gestión de la Informacion y Contenidos Digitales",
+"Gestión de la Información y Contenidos Digitales (UC3M)"
+],
+"c0558": [
+"Empresa y Tecnología (en inglés)",
+"Empresa y Tecnología (UC3M)"
+],
+"c0559": [
+"Historia y Política (bilingüe)",
+"Historia y Política (UC3M)"
+],
+"c0560": [
+"Sostenibilidad Urbana (Grado de la Alianza Europea YUFE)",
+"Sostenibilidad Urbana (Urban Sustainability Studies) (Alianza YUFE) (UC3M)"
+],
+"c0561": [
+"Doble Titulación Internacional en Administración de Empresas (UC3M y ESCP)",
+"Administración de Empresas (UC3M)"
+],
+"c0570": [
+"Ciencias Políticas y Sociología",
+"Ciencias Políticas - Sociología (UC3M)"
+],
+"c0571": [
+"Derecho y Administración de Empresas (español o bilingüe)",
+"Derecho - Administración de Empresas (UC3M)"
+],
+"c0572": [
+"Derecho y Administración de Empresas",
+"Derecho - Administración de Empresas (UC3M)"
+],
+"c0573": [
+"Derecho y Ciencias Políticas",
+"Derecho - Ciencias Políticas (UC3M)"
+],
+"c0574": [
+"Derecho y Economía (español o bilingüe)",
+"Derecho - Economía (UC3M)"
+],
+"c0575": [
+"Periodismo y Comunicación Audiovisual (español o bilingüe)",
+"Periodismo - Comunicación Audiovisual (UC3M)"
+],
+"c0576": [
+"Ingeniería Informática y Administración de Empresas",
+"Ingeniería Informática - Administración de Empresas (UC3M)"
+],
+"c0577": [
+"Periodismo y Humanidades",
+"Periodismo - Humanidades Digitales (UC3M)"
+],
+"c0578": [
+"Estudios Internacionales y Administración de Empresas (en inglés)",
+"Estudios Internacionales - Administración de Empresas (UC3M)"
+],
+"c0579": [
+"Estudios Internacionales y Ciencias Políticas (bilingüe)",
+"Estudios Internacionales - Ciencias Políticas (UC3M)"
+],
+"c0580": [
+"Filosofía, Política y Economía (bilingüe) (UAB, UAM, UC3M y UPF)",
+"Filosofía, Política y Economía (Conjunto U. Pompeu Fabra de Barcelona, UAM, UC3M)- UC3M"
+],
+"c0581": [
+"Estudios Internacionales y Derecho (bilingue)",
+"Estudios Internacionales - Derecho (UC3M)"
+],
+"c0582": [
+"Estudios Internacionales y Economía (en inglés)",
+"Estudios Internacionales - Economía (UC3M)"
+],
+"c0583": [
+"Ciencia e Ingeniería de Datos e Ingeniería en Tecnologías de Telecomunicación (bilingüe)",
+"Ciencia e Ingeniería de Datos - Ing. En Tecnologías de Telecomunicación (UC3M)"
+],
+"c0584": [
+"Ingeniería Física e Ingeniería en Tecnologías Industriales (bilingüe)",
+"Ingeniería Física - Ing. En Tecnologías Industriales (UC3M)"
+],
+"c0585": [
+"Ingeniería Informática y Administración de Empresas (Leganes- Getafe)",
+"Ingeniería Informática - Administración de Empresas (UC3M)"
+],
+"c0590": [
+"Ciencias (UAB, UAM y UC3M)",
+"Ciencias (Conjunto U. Autónoma de Barcelona, UAM, UC3M)"
+],
+"c0591": [
+"Ciencia, Tecnología y Humanidades (UAB, UAM y UC3M)",
+"Ciencia, Tecnología y Humanidades (Conjunto U. Autónoma de Barcelona, UAM, UC3M) - UC3M"
+],
+"c0597": [
+"Programa Académico de Ingeniería Informática vía Grado en Ing. Informática (bilingüe)",
+"Ingeniería Informática PARS (*) (UC3M)"
+],
+"c0598": [
+"Programa Académico de Ingeniería de Telecomunicación vía Grado en Ing. en Tecnologías de Telecomunicación (bilingüe)",
+"Ingeniería en Tecnologías de Telecomunicación PARS (*) (UC3M)"
+],
+"c0599": [
+"Programa Académico de Ingeniería Industrial vía Grado en Ing. en Tecnologías Industriales (bilingüe-español)",
+"Ingeniería en Tecnologías Industriales PARS (*) (UC3M)"
+],
+"c0601": [
+"Diseño y Gestión de Moda",
+"Diseño y Gestión de Moda (URJC)"
+],
+"c0610": [
+"Biología",
+"Biología (URJC)"
+],
+"c0611": [
+"Ciencia y Tecnología de los Alimentos",
+"Ciencia y Tecnología de los Alimentos (URJC)"
+],
+"c0612": [
+"Ciencias Ambientales",
+"Ciencias Ambientales (URJC)"
+],
+"c0613": [
+"Ciencias Experimentales",
+"Ciencias Experimentales (URJC)"
+],
+"c0620": [
+"Enfermería",
+"Enfermería (URJC)"
+],
+"c0621": [
+"Fisioterapia",
+"Fisioterapia (URJC)"
+],
+"c0622": [
+"Medicina",
+"Medicina (URJC)"
+],
+"c0623": [
+"Odontología",
+"Odontología (URJC)"
+],
+"c0624": [
+"Psicología",
+"Psicología (URJC)"
+],
+"c0625": [
+"Terapia Ocupacional",
+"Terapia Ocupacional (URJC)"
+],
+"c0630": [
+"Ingeniería Ambiental",
+"Ingeniería Ambiental (URJC)"
+],
+"c0631": [
+"Ingeniería de Computadores",
+"Ingeniería de Computadores (URJC)"
+],
+"c0632": [
+"Ingeniería del Software",
+"Ingeniería del Software (URJC)"
+],
+"c0633": [
+"Ingeniería de la Energía",
+"Ingeniería de la Energía (URJC)"
+],
+"c0634": [
+"Ingeniería de Materiales",
+"Ingeniería de Materiales (URJC)"
+],
+"c0637": [
+"Ingeniería en Tecnologías de la Telecomunicación",
+"Ingeniería en Tecnologías de Telecomunicación (URJC)"
+],
+"c0639": [
+"Ingeniería Informática",
+"Ingeniería Informática (URJC)"
+],
+"c0640": [
+"Ingeniería Informática",
+"Ingeniería Informática (URJC)"
+],
+"c0642": [
+"Ingeniería Química",
+"Ingeniería Química (URJC)"
+],
+"c0643": [
+"Fundamentos de la Arquitectura",
+"Fundamentos de la Arquitectura (URJC)"
+],
+"c0645": [
+"Ingeniería en Organización Industrial",
+"Ingeniería en Organización Industrial (URJC)"
+],
+"c0646": [
+"Ingeniería en Tecnologías Industriales",
+"Ingeniería en Tecnologías Industriales (URJC)"
+],
+"c0647": [
+"Ingeniería Aeroespacial",
+"Ingeniería Aeroespacial (URJC)"
+],
+"c0648": [
+"Ingeniería en Organización Industrial",
+"Ingeniería en Organización Industrial (URJC)"
+],
+"c0660": [
+"Administración y Dirección de Empresas",
+"Administración y Dirección de Empresas (URJC) (presencial / a distancia) (Opción Inglés)"
+],
+"c0661": [
+"Administración y Dirección de Empresas (Inglés)",
+"Administración y Dirección de Empresas (URJC) (presencial / a distancia) (Opción Inglés)"
+],
+"c0662": [
+"Administración y Direccion de Empresas",
+"Administración y Dirección de Empresas (URJC) (presencial / a distancia) (Opción Inglés)"
+],
+"c0663": [
+"Administración y Dirección de Empresas",
+"Administración y Dirección de Empresas (URJC) (presencial / a distancia) (Opción Inglés)"
+],
+"c0664": [
+"Administración y Dirección de Empresas (A Distancia)",
+"Administración y Dirección de Empresas (URJC) (presencial / a distancia) (Opción Inglés)"
+],
+"c0665": [
+"Ciencia Política y Gestión Pública",
+"Ciencia Política y Gestión Pública (URJC)"
+],
+"c0667": [
+"Comunicación Audiovisual",
+"Comunicación Audiovisual (URJC)"
+],
+"c0668": [
+"Comunicación Audiovisual",
+"Comunicación Audiovisual (URJC)"
+],
+"c0669": [
+"Criminología",
+"Criminología (URJC)"
+],
+"c0670": [
+"Derecho",
+"Derecho (URJC) (presencial / semipresencial)"
+],
+"c0671": [
+"Derecho",
+"Derecho (URJC) (presencial / semipresencial)"
+],
+"c0672": [
+"Derecho",
+"Derecho (URJC) (presencial / semipresencial)"
+],
+"c0673": [
+"Derecho (Semipresencial)",
+"Derecho (URJC) (presencial / semipresencial)"
+],
+"c0674": [
+"Economía",
+"Economía (URJC) (Opción inglés)"
+],
+"c0675": [
+"Economía",
+"Economía (URJC) (Opción inglés)"
+],
+"c0676": [
+"Economía Financiera y Actuarial",
+"Economía Financiera y Actuarial (URJC)"
+],
+"c0678": [
+"Educación Infantil",
+"Educación Infantil (URJC) (presencial/ Semipresencial/ Inglés)"
+],
+"c0679": [
+"Educación Infantil",
+"Educación Infantil (URJC) (presencial/ Semipresencial/ Inglés)"
+],
+"c0680": [
+"Educación Infantil (Semipresencial)",
+"Educación Infantil (URJC) (presencial/ Semipresencial/ Inglés)"
+],
+"c0681": [
+"Educación Primaria y Educación Primaria mención Educación Física",
+"Educación Primaria (URJC) (con menciones/ inglés/ semipresencial)"
+],
+"c0682": [
+"Educación Primaria y Educación Primaria mención Educación Musical, Educación Física, Ciencias y Matemáticas",
+"Educación Primaria (URJC) (con menciones/ inglés/ semipresencial)"
+],
+"c0683": [
+"Educación Primaria y Educación Primaria mención Lengua Extranjera Inglés",
+"Educación Primaria (URJC) (con menciones/ inglés/ semipresencial)"
+],
+"c0686": [
+"Marketing",
+"Marketing (URJC) (Opción Inglés)"
+],
+"c0687": [
+"Marketing (Inglés)",
+"Marketing (URJC) (Opción Inglés)"
+],
+"c0688": [
+"Marketing",
+"Marketing (URJC) (Opción Inglés)"
+],
+"c0689": [
+"Periodismo",
+"Periodismo (URJC) (Presencial / Semipresencial)"
+],
+"c0690": [
+"Periodismo",
+"Periodismo (URJC) (Presencial / Semipresencial)"
+],
+"c0691": [
+"Periodismo (Semipresencial)",
+"Periodismo (URJC) (Presencial / Semipresencial)"
+],
+"c0692": [
+"Publicidad y Relaciones Públicas",
+"Publicidad y Relaciones Públicas (URJC) (Presencial / Semipresencial)"
+],
+"c0693": [
+"Publicidad y Relaciones Públicas",
+"Publicidad y Relaciones Públicas (URJC) (Presencial / Semipresencial)"
+],
+"c0694": [
+"Publicidad y Relaciones Públicas (Semipresencial)",
+"Publicidad y Relaciones Públicas (URJC) (Presencial / Semipresencial)"
+],
+"c0695": [
+"Relaciones Laborales y Recursos Humanos",
+"Relaciones Laborales y Recursos Humanos (URJC)"
+],
+"c0696": [
+"Relaciones Laborales y Recursos Humanos",
+"Relaciones Laborales y Recursos Humanos (URJC)"
+],
+"c0698": [
+"Turismo",
+"Turismo (URJC) (presencial / semipresencial/ inglés)"
+],
+"c0699": [
+"Turismo (Inglés)",
+"Turismo (URJC) (presencial / semipresencial/ inglés)"
+],
+"c0700": [
+"Turismo",
+"Turismo (URJC) (presencial / semipresencial/ inglés)"
+],
+"c0702": [
+"Contabilidad y Finanzas",
+"Contabilidad y Finanzas (URJC) (presencial / a distancia)"
+],
+"c0705": [
+"Educación Primaria (Semipresencial)",
+"Educación Primaria (URJC) (con menciones/ inglés/ semipresencial)"
+],
+"c0707": [
+"Contabilidad y Finanzas",
+"Contabilidad y Finanzas (URJC) (presencial / a distancia)"
+],
+"c0708": [
+"Criminología",
+"Criminología (URJC)"
+],
+"c0710": [
+"Administración y Dirección de Empresas - Derecho",
+"Administración y Dirección de Empresas - Derecho (URJC)"
+],
+"c0712": [
+"Administración y Dirección de Empresas - Derecho",
+"Administración y Dirección de Empresas - Derecho (URJC)"
+],
+"c0713": [
+"Comunicación Audiovisual - ADE",
+"Comunicación Audiovisual - Administración y Dirección de Empresas (URJC)"
+],
+"c0714": [
+"Ciencia Política y Gestión Pública - Derecho",
+"Ciencia Política y Gestión Pública - Derecho (URJC)"
+],
+"c0715": [
+"Derecho - Periodismo",
+"Derecho - Periodismo (URJC)"
+],
+"c0716": [
+"Derecho - Relaciones Laborales y Recursos Humanos",
+"Derecho - Relaciones Laborales y Recursos Humanos (URJC)"
+],
+"c0717": [
+"Economía - Derecho",
+"Economía - Derecho (URJC)"
+],
+"c0718": [
+"Economía - Derecho",
+"Economía - Derecho (URJC)"
+],
+"c0719": [
+"Economía - Periodismo",
+"Economía - Periodismo (URJC)"
+],
+"c0720": [
+"Historia",
+"Historia (URJC)"
+],
+"c0721": [
+"Lengua y Literatura Española",
+"Lengua y Literatura Española (URJC)"
+],
+"c0722": [
+"Paisajismo",
+"Paisajismo (URJC)"
+],
+"c0723": [
+"Ingeniería de la Energía - Ingeniería Ambiental",
+"Ingeniería de la Energía - Ingeniería Ambiental (URJC)"
+],
+"c0724": [
+"Ingeniería de Materiales - Ingeniería de la Energía",
+"Ingeniería de Materiales - Ingeniería de la Energía (URJC)"
+],
+"c0726": [
+"Ingeniería del Software - Matemáticas",
+"Ingeniería del Software - Matemáticas (URJC)"
+],
+"c0727": [
+"Ingeniería Informática - Ingeniería de Computadores",
+"Ingeniería Informática - Ingeniería de Computadores (URJC)"
+],
+"c0728": [
+"Ingeniería Informática - Ingeniería del Software",
+"Ingeniería Informática - Ingeniería de Software (URJC)"
+],
+"c0729": [
+"Ingeniería Informática - Matemáticas",
+"Ingeniería Informática - Matemáticas (URJC)"
+],
+"c0730": [
+"Ingeniería Informática - ADE",
+"Ingeniería Informática - Administración y Dirección de Empresas (URJC)"
+],
+"c0732": [
+"Ingeniería Química - Ingeniería Ambiental",
+"Ingeniería Química - Ingeniería Ambiental (URJC)"
+],
+"c0733": [
+"Ingeniería Química - Ingeniería de la Energía",
+"Ingeniería Química - Ingeniería de la Energía (URJC)"
+],
+"c0734": [
+"Periodismo - Comunicación Audiovisual",
+"Periodismo - Comunicación Audiovisual (URJC)"
+],
+"c0735": [
+"Periodismo - Comunicación Audiovisual",
+"Periodismo - Comunicación Audiovisual (URJC)"
+],
+"c0736": [
+"Publicidad y Relaciones Públicas - ADE",
+"Publicidad y Relaciones Públicas - Administración y Dirección de Empresas (URJC)"
+],
+"c0737": [
+"Turismo - Administración y Dirección de Empresas",
+"Turismo - Administración y Dirección de Empresas (URJC)"
+],
+"c0738": [
+"Turismo - Administración y Dirección de Empresas",
+"Turismo - Administración y Dirección de Empresas (URJC)"
+],
+"c0739": [
+"Ciencia Política y Gestión Pública - Economía",
+"Ciencia Política y Gestión Pública - Economia (URJC)"
+],
+"c0740": [
+"Ciencia Política y Gestión Pública - Periodismo",
+"Ciencia Política y Gestión Pública - Periodismo (URJC)"
+],
+"c0742": [
+"Contabilidad y Finanzas - Relaciones Laborales y RR.HH.",
+"Contabilidad y Finanzas- Relaciones Laborales y Recursos Humanos (URJC)"
+],
+"c0743": [
+"Criminología - Derecho",
+"Criminología- Derecho (URJC)"
+],
+"c0745": [
+"Economía Financiera y Actuarial - ADE",
+"Economía Financiera y Actuarial - Administración y Dirección de Empresas (URJC)"
+],
+"c0746": [
+"Economía Financiera y Actuarial - Economía",
+"Economía Financiera y Actuarial - Economia (URJC)"
+],
+"c0747": [
+"Ingeniería Ambiental - Ingeniería en Organización Industrial",
+"Ingeniería Ambiental - Ingeniería en Organización Industrial (URJC)"
+],
+"c0748": [
+"Ingeniería de la Energia - Ingeniería en Organización Industrial",
+"Ingeniería de la Energía - Ingeniería en Organización Industrial (URJC)"
+],
+"c0749": [
+"Ingeniería de Materiales - Ingeniería en Organización Industrial",
+"Ingeniería de Materiales - Ingeniería en Organización Industrial (URJC)"
+],
+"c0756": [
+"Ingeniería Química - Ingeniería en Organización Industrial",
+"Ingeniería Química - Ingeniería en Organización Industrial (URJC)"
+],
+"c0759": [
+"Relaciones Internacionales (Inglés)",
+"Relaciones Internacionales (URJC) (Opción inglés)"
+],
+"c0760": [
+"Relaciones Internacionales",
+"Relaciones Internacionales (URJC) (Opción inglés)"
+],
+"c0761": [
+"Contabilidad y Finanzas",
+"Contabilidad y Finanzas (URJC) (presencial / a distancia)"
+],
+"c0762": [
+"Marketing",
+"Marketing (URJC) (Opción Inglés)"
+],
+"c0773": [
+"Publicidad y Relaciones Públicas - Marketing",
+"Publicidad y Relaciones Públicas - Marketing (URJC)"
+],
+"c0774": [
+"Relaciones Internacionales - Periodismo",
+"Relaciones Internacionales - Periodismo (URJC)"
+],
+"c0778": [
+"Relaciones Internacionales - Economia",
+"Relaciones Internacionales - Economía (URJC)"
+],
+"c0779": [
+"Ingeniería en Tecnología de Telecomunicación (Mención Sistema de Telecomunicación) - Ingeniería Aeroespacial (Mención Aeronavegación)",
+"Ingeniería en Tecnologías de Telecomunicación - Ingeniería Aeroespacial (URJC)"
+],
+"c0802": [
+"Bellas Artes",
+"Bellas Artes (TAI / URJC)"
+],
+"c0806": [
+"Diseño Integral y Gestión de la Imagen",
+"Diseño Integral y Gestión de la Imagen (URJC)"
+],
+"c0808": [
+"Marketing",
+"Marketing (URJC) (Opción Inglés)"
+],
+"c0812": [
+"Ciencia Política y Gestión Pública",
+"Ciencia Política y Gestión Pública (URJC)"
+],
+"c0813": [
+"Ciencia, Gestión e Ingeniería de Servicios",
+"Gestión e Ingeniería de Servicios (URJC) (presencial/ semipresencial) (URJC)"
+],
+"c0815": [
+"Diseño y Desarrollo de Videojuegos",
+"Diseño y Desarrollo de Videojuegos (URJC)"
+],
+"c0816": [
+"Ciencia Política y Gestión Pública - Economía",
+"Ciencia Política y Gestión Pública - Economia (URJC)"
+],
+"c0817": [
+"Ciencia Política y Gestión Pública - Periodismo",
+"Ciencia Política y Gestión Pública - Periodismo (URJC)"
+],
+"c0819": [
+"Criminología - Psicología",
+"Criminología - Psicología (URJC)"
+],
+"c0820": [
+"Ciencia Política y Gestión Pública - Derecho",
+"Ciencia Política y Gestión Pública - Derecho (URJC)"
+],
+"c0821": [
+"Derecho - Relaciones Internacionales",
+"Derecho - Relaciones Internacionales (URJC) (Opción inglés)"
+],
+"c0823": [
+"Educación Infantil - Educación Primaria",
+"Educación Infantil - Educación Primaria (URJC)"
+],
+"c0825": [
+"Relaciones Internacionales - Ciencia Política y Gestión Pública",
+"Relaciones Internacionales - Ciencia Política y Gestión Pública (URJC)"
+],
+"c0826": [
+"Diseño y Desarrollo de Videojuegos - Ing. de Computadores",
+"Diseño y Desarrollo de Videojuegos - Ingeniería de Computadores (URJC)"
+],
+"c0829": [
+"Educación Infantil (Inglés)",
+"Educación Infantil (URJC) (presencial/ Semipresencial/ Inglés)"
+],
+"c0830": [
+"Matemáticas",
+"Matemáticas (URJC)"
+],
+"c0831": [
+"Protocolo, Organización de Eventos y Com. Corporativa",
+"Protocolo, Organización de Eventos y Comunicación Corporativa (URJC) (Opción inglés)"
+],
+"c0832": [
+"Trabajo Social",
+"Trabajo Social (URJC)"
+],
+"c0833": [
+"Traducción e Interpretación",
+"Traducción e Interpretación (URJC)"
+],
+"c0834": [
+"Ingeniería Biomédica",
+"Ingeniería Biomédica (URJC) (Opción inglés)"
+],
+"c0835": [
+"Ciencia e Ingeniería de Datos",
+"Ciencia e Ingeniería de Datos (URJC)"
+],
+"c0836": [
+"Relaciones Internacionales (inglés) - Protocolo, Organización de Eventos y Comunicación Corporativa",
+"Relaciones Internacionales (Inglés) - Protocolo, Organización de eventos y Comunicación Corporativa (URJC)"
+],
+"c0845": [
+"Ciencia, Gestión e Ingeniería de Servicios (Semipresencial)",
+"Gestión e Ingeniería de Servicios (URJC) (presencial/ semipresencial) (URJC)"
+],
+"c0849": [
+"Economía (Inglés)",
+"Economía (URJC) (Opción inglés)"
+],
+"c0851": [
+"Lengua de Signos Española y Comunidad Sorda",
+"Lengua de Signos Española y Comunidad Sorda (URJC)"
+],
+"c0852": [
+"Lengua de Signos Española y Comunidad Sorda",
+"Lengua de Signos Española y Comunidad Sorda (URJC)"
+],
+"c0853": [
+"Protocolo, Organización de Eventos y Com. Corporativa (Inglés)",
+"Protocolo, Organización de Eventos y Comunicación Corporativa (URJC) (Opción inglés)"
+],
+"c0854": [
+"Turismo (Semipresencial)",
+"Turismo (URJC) (presencial / semipresencial/ inglés)"
+],
+"c0855": [
+"Bellas Artes (Presencial) - Turismo (Semipresencial)",
+"Bellas Artes - Turismo (URJC)"
+],
+"c0856": [
+"Bellas Artes - Diseño Integral y Gestión de la Imagen",
+"Bellas Artes - Diseño Integral y Gestión de la Imagen (URJC)"
+],
+"c0857": [
+"Diseño y Gestión de Moda - Bellas Artes",
+"Diseño y Gestión de Moda - Bellas Artes (URJC)"
+],
+"c0858": [
+"Diseño y Gestión de Moda - Diseño Integral y Gest de la Imagen",
+"Diseño y Gestión de Moda - Diseño Integral y Gestión de la Imagen (URJC)"
+],
+"c0859": [
+"Economía - Historia",
+"Economía - Historia (URJC)"
+],
+"c0861": [
+"Fundamentos de la Arquitectura - Paisajismo",
+"Fundamentos de la Arquitectura - Paisajismo (URJC)"
+],
+"c0865": [
+"Historia - Turismo",
+"Historia - Turismo (URJC)"
+],
+"c0866": [
+"Inteligencia Artificial",
+"Inteligencia Artificial (URJC)"
+],
+"c0869": [
+"Criminología - Ingeniería Informática",
+"Criminología - Ingeniería Informática (URJC)"
+],
+"c0870": [
+"Ingeniería Informática (Presencial) - Administración y Dirección de Empresas (A distancia)",
+"Ingeniería Informática - Administración y Dirección de Empresas (URJC)"
+],
+"c0871": [
+"ADE (Presencial) - Ciencia, Gestión e Ingeniería de Servicios (Semipresencial)",
+"Administración y Dirección de Empresas - Ciencia, Gestión e Ingeniería de Servicios (URJC)"
+],
+"c0872": [
+"ADE (A distancia) - Ciencia, Gestión e Ingeniería de Servicios (Presencial)",
+"Administración y Dirección de Empresas - Ciencia, Gestión e Ingeniería de Servicios (URJC)"
+],
+"c0873": [
+"Administración y Dirección de Empresas - Derecho",
+"Administración y Dirección de Empresas - Derecho (URJC)"
+],
+"c0874": [
+"Ciencia, Gestión e Ingeniería de Servicios (Semipresencial) - Marketing (Presencial)",
+"Ciencia, Gestión e Ingeniería de Servicios - Marketing (URJC)"
+],
+"c0875": [
+"Ciencia, Gestión e Ingeniería de Servicios (Semipresencial) - Turismo (Presencial)",
+"Ciencia, Gestión e Ingeniería de Servicios - Turismo (URJC)"
+],
+"c0876": [
+"Criminología - Trabajo Social",
+"Criminología - Trabajo Social (URJC)"
+],
+"c0877": [
+"Derecho (Semipresencial) - Relac. Internac. (Inglés) (Presencial)",
+"Derecho - Relaciones Internacionales (URJC) (Opción inglés)"
+],
+"c0881": [
+"Relaciones Laborales y RR.HH - Trabajo Social",
+"Relaciones Laborales y Recursos Humanos - Trabajo Social (URJC)"
+],
+"c0884": [
+"Diseño Integral y Gestión de la Imagen",
+"Diseño Integral y Gestión de la Imagen (URJC)"
+],
+"c0886": [
+"Diseño y Desarrollo de Videojuegos",
+"Diseño y Desarrollo de Videojuegos (URJC)"
+],
+"c0887": [
+"Administración y Dirección de Empresas - Derecho",
+"Administración y Dirección de Empresas - Derecho (URJC)"
+],
+"c0890": [
+"Administración y Dirección de Empresas - Marketing",
+"Administración y Dirección de Empresas - Marketing (URJC)"
+],
+"c0893": [
+"Ciencias de la Actividad Física y del Deporte",
+"Ciencias de la Actividad Física y del Deporte (URJC)"
+],
+"c0895": [
+"Contabilidad y Finanzas (A Distancia)",
+"Contabilidad y Finanzas (URJC) (presencial / a distancia)"
+],
+"c0898": [
+"Dirección y Gestión de Empresas en el Ámbito Digital",
+"Dirección y Gestión de Empresas en el Ámbito Digital (URJC)"
+],
+"c0899": [
+"Economía",
+"Economía (URJC) (Opción inglés)"
+],
+"c0900": [
+"Economía Financiera y Actuarial",
+"Economía Financiera y Actuarial (URJC)"
+],
+"c0901": [
+"Economía Financiera y Actuarial - ADE",
+"Economía Financiera y Actuarial - Administración y Dirección de Empresas (URJC)"
+],
+"c0902": [
+"Economía Financiera y Actuarial - Economía",
+"Economía Financiera y Actuarial - Economia (URJC)"
+],
+"c0903": [
+"Economía - Derecho",
+"Economía - Derecho (URJC)"
+],
+"c0904": [
+"Economía - Matemáticas",
+"Economía - Matemáticas (URJC)"
+],
+"c0905": [
+"Filosofía - Ciencia Política y Gestión Pública",
+"Filosofía - Ciencia Política y Gestión Pública (URJC)"
+],
+"c0906": [
+"Filosofía - Economía",
+"Filosofía - Economía (URJC)"
+],
+"c0907": [
+"Nanociencia y Nanotecnología",
+"Nanociencia y Nanotecnología (URJC)"
+],
+"c0908": [
+"Filosofía",
+"Filosofía (URJC)"
+],
+"c0913": [
+"Ingeniería Biomédica (inglés)",
+"Ingeniería Biomédica (URJC) (Opción inglés)"
+],
+"c0914": [
+"Ingeniería Mecánica",
+"Ingeniería Mecánica (URJC)"
+],
+"c0916": [
+"Relaciones Internacionales",
+"Relaciones Internacionales (URJC) (Opción inglés)"
+],
+"c0921": [
+"Ingeniería de la Ciberseguridad",
+"Ingeniería de la Ciberseguridad (URJC)"
+],
+"c0922": [
+"Ingeniería de Robótica Software",
+"Ingeniería de Robótica Software (URJC)"
+],
+"c0932": [
+"Farmacia",
+"Farmacia (URJC)"
+],
+"c0934": [
+"Ingeniería Electrónica Industrial y Automática",
+"Ingeniería Electrónica Industrial y Automática (URJC)"
+],
+"c0935": [
+"Ciencia y Tecnología del Agua",
+"Ciencia y Tecnología del Agua (URJC)"
+],
+"c0936": [
+"Turismo - Marketing",
+"Turismo - Marketing (URJC)"
+],
+"c0944": [
+"Derecho - Relaciones Internacionales (Inglés)",
+"Derecho - Relaciones Internacionales (URJC) (Opción inglés)"
+],
+"c0946": [
+"Comunicación Digital",
+"Comunicación Digital (URJC)"
+],
+"c0947": [
+"Historia (Presencial) - Turismo (Semipresencial)",
+"Historia - Turismo (URJC)"
+],
+"c0948": [
+"Turismo (Semipresencial) - Marketing (Presencial)",
+"Turismo - Marketing (URJC)"
+],
+"c0949": [
+"Gastronomía",
+"Gastronomía (URJC)"
+],
+"c0950": [
+"HIstoria del Arte y Patrimonio Cultural",
+"Historia del Arte y Patrimonio Cultural (URJC)"
+],
+"c0951": [
+"Traducción e Interpretación",
+"Traducción e Interpretación (URJC)"
+],
+"c0952": [
+"Inteligencia, Seguridad y Diplomacia",
+"Inteligencia, Seguridad y Diplomacia (URJC)"
+],
+"c0953": [
+"Lengua y Literatura Española - Traducción e Interpretación",
+"Lengua y Literatura Española - Traducción e Interpretración (URJC)"
+]
+}

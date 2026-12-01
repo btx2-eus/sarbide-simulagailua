@@ -397,6 +397,10 @@ footer a { color: var(--accent); }
   const UNIS = D.unis || { ehu: { short: 'EHU', max: 8, src: {} } };
   const PACKS = Object.keys(UNIS).filter(k => k !== 'ehu').sort();
   const uniOf = d => d.uni || 'ehu';
+  // short name: a string, or {eus, cas} (e.g. Madril / Madrid); pub: who publishes the cut-offs, for the table caption
+  const lc = v => typeof v === 'string' ? v : (S.lang === 'eu' ? v.eus : v.cas);
+  const uShort = u => lc(UNIS[u].short);
+  const uPub = u => UNIS[u].pub ? lc(UNIS[u].pub) : (S.lang === 'eu' ? uShort(u) + 'k' : 'la ' + uShort(u));
   const uniName = code => UNIS[code] ? (S.lang === 'eu' ? UNIS[code].name.eus : UNIS[code].name.cas) : code;
   const groupRank = id => { const d = DEG[id]; const u = d ? uniOf(d) : 'ehu'; return u === 'ehu' ? 0 : 1 + PACKS.indexOf(u); };
   function sortDegs() {  // keep each university's degrees together (EHU first), preserving the order inside each
@@ -433,7 +437,7 @@ footer a { color: var(--accent); }
     const L = t();
     if (d.custom) return esc(d.ul || L.cUniNone);
     if (uniOf(d) === 'ehu') return L.campus[d.campus];
-    return `${esc(UNIS[d.uni].short)} · ${esc(S.lang === 'eu' ? d.campus.eus : d.campus.cas)}`;
+    return `${esc(uShort(d.uni))} · ${esc(S.lang === 'eu' ? d.campus.eus : d.campus.cas)}`;
   }
 
   // ---------------------------------------------------------------- texts
@@ -532,7 +536,7 @@ footer a { color: var(--accent); }
         : `Ebaki-nota berdintzen edo gainditzen duzu datuak dituzten ${n} ikasturteetatik ${({ 1: 'batean', 2: 'bitan', 3: 'hirutan', 4: 'lautan', 5: 'bostetan' })[k] || k + 'etan'}.`,
       thinMsg: n => `Ikasturte ${n === 1 ? 'bakarreko' : n + 'ko'} datuak baino ez daude: ez da nahikoa orientatzeko.`,
       thYear: 'Ikasturtea', thPlaces: 'Plazak', thCut: 'Ebaki-nota', thIn: 'Sartu?', thDiff: 'Aldea',
-      cap: u => u ? `Kupo orokorra (Batxilergoa + LH), ${u}k argitaratutako gutxieneko notak.` : 'Zuk sartutako ebaki-notak.',
+      cap: u => u ? `Kupo orokorra (Batxilergoa + LH), ${u} argitaratutako gutxieneko notak.` : 'Zuk sartutako ebaki-notak.',
       flagStar: 'Plazak ez ziren bete: 5 nahikoa zen.',
       flagDiff: (eu, es) => `EHUren bi zerrendek ez datoz bat: ${eu} euskarazkoan eta ${es} gaztelaniazkoan. Altuena hartu dugu.`,
       flagE: v => `Ohiko deialdian plazak ez ziren bete (5 nahikoa). ${v} ezohiko deialdiko nota da.`,
@@ -557,6 +561,7 @@ footer a { color: var(--accent); }
       needBN: 'Lehenik, sartu batxilergoko notak.',
       needNote: '“Azterketa guztietan”: sarbide-faseko 5 azterketetan eta gradu honetan gehien haztatzen duten bi ikasgaietan nota bera aterako bazenu.',
       wsum: 'Haztapena', wnone: 'Ez duzu gradu honetan haztatzen duen ikasgairik (≥ 5) oraindik.',
+      admOnly: 'onarpen-fasean bakarrik',
       wHow: 'Zein ikasgaik haztatzen dute gradu honetan?', w2: '0,2', w1: '0,1', wHave: 'Horiz inguratuta: zuk badituzu.',
       double: 'Gradu bikoitza: bi graduen haztapenak kalkulatzen dira eta altuena hartzen da.',
       prio: 'Lehentasunezko batxilergoa: Zientzia eta Teknologia. Beste batxilergo batetik bazatoz, ZT ikasleak lehenago esleitzen dira; ebaki-notak ez dizu bermatzen plaza.',
@@ -685,7 +690,7 @@ footer a { color: var(--accent); }
       yearsK: (k, n) => `Igualas o superas el corte en ${k} de ${n} ${n === 1 ? 'curso' : 'cursos'} con datos.`,
       thinMsg: n => `Solo hay datos de ${n === 1 ? 'un curso' : n + ' cursos'}: no basta para orientarse.`,
       thYear: 'Curso', thPlaces: 'Plazas', thCut: 'Nota de corte', thIn: '¿Entras?', thDiff: 'Diferencia',
-      cap: u => u ? `Cupo general (Bachillerato + FP), notas mínimas publicadas por la ${u}.` : 'Notas de corte introducidas por ti.',
+      cap: u => u ? `Cupo general (Bachillerato + FP), notas mínimas publicadas por ${u}.` : 'Notas de corte introducidas por ti.',
       flagStar: 'Quedaron plazas libres: bastaba un 5.',
       flagDiff: (eu, es) => `Las dos listas de la EHU no coinciden: ${eu} en la de euskera y ${es} en la de castellano. Usamos la más alta.`,
       flagE: v => `En la convocatoria ordinaria quedaron plazas libres (bastaba un 5). ${v} es la nota de la extraordinaria.`,
@@ -710,6 +715,7 @@ footer a { color: var(--accent); }
       needBN: 'Primero, introduce tus notas de bachillerato.',
       needNote: '«En todos los exámenes»: si sacaras la misma nota en los 5 exámenes de acceso y en las dos materias que más ponderan en este grado.',
       wsum: 'Ponderación', wnone: 'Aún no tienes ninguna materia (≥ 5) que pondere en este grado.',
+      admOnly: 'solo en la fase de admisión',
       wHow: '¿Qué materias ponderan en este grado?', w2: '0,2', w1: '0,1', wHave: 'Recuadro amarillo: las que tienes.',
       double: 'Doble grado: se calculan las ponderaciones de ambos grados y se toma la más alta.',
       prio: 'Bachillerato prioritario: Ciencias y Tecnología. Si vienes de otra modalidad, primero se adjudica al alumnado de CyT; la nota de corte no te garantiza plaza.',
@@ -913,7 +919,11 @@ footer a { color: var(--accent); }
   const myCycle = () => FP() && S.fp && CYC[S.fp.cyc] || null;
   const cyN = c => S.lang === 'eu' && c.ne || c.n, cyF = c => S.lang === 'eu' && c.fe || c.f;
   const hasPrio = (d, cy) => d.rama.some(r => cy.r.includes(r));
-  const examOf = id => ({ ids: id === 'ingelesa' ? ['ingelesa', 'atzerri1'] : [id] });
+  // Admission-phase exams also match '<id>@adm' weights (subjects some universities weight only when taken
+  // in the admission phase, e.g. Madrid: Historia de la Filosofía / de España).
+  const examOf = id => { const ids = id === 'ingelesa' ? ['ingelesa', 'atzerri1'] : [id]; return { ids: ids.concat(ids.map(i => i + '@adm')) }; };
+  const baseId = id => id.replace(/@adm$/, '');
+  const wSubs = degs => [...new Set(degs.flatMap(d => d.w.flatMap(r => Object.keys(D.weights[r]).map(baseId))))];
 
 
   // ---------------------------------------------------------------- helpers
@@ -1134,7 +1144,7 @@ footer a { color: var(--accent); }
       <h2 id="h-s4"><span class="step">${fp ? '03' : '04'}</span>${L.s4} <span class="small num">${countUni('ehu')}/8</span></h2>
       <p class="hint">${L.s4hint}</p>
       <div class="chips" role="group">
-        ${['all', 'araba', 'bizkaia', 'gipuzkoa', ...PACKS.map(u => 'u:' + u)].map(c => `<button type="button" class="chip" data-act="campus" data-v="${c}" aria-pressed="${campusFilter === c}">${c === 'all' ? L.all : c.startsWith('u:') ? esc(UNIS[c.slice(2)].short) : L.campus[c]}</button>`).join('')}
+        ${['all', 'araba', 'bizkaia', 'gipuzkoa', ...PACKS.map(u => 'u:' + u)].map(c => `<button type="button" class="chip" data-act="campus" data-v="${c}" aria-pressed="${campusFilter === c}">${c === 'all' ? L.all : c.startsWith('u:') ? esc(uShort(c.slice(2))) : L.campus[c]}</button>`).join('')}
       </div>
       <div class="picker">
         <input type="search" id="deg-search" placeholder="${esc(L.search)}" autocomplete="off" aria-label="${esc(L.search)}" aria-controls="deg-list" ${allFull() ? 'disabled' : ''}>
@@ -1206,10 +1216,11 @@ footer a { color: var(--accent); }
     const have = new Set(cands.flatMap(c => c.ids));
     const merged = {};
     for (const row of d.w) for (const [id, v] of Object.entries(D.weights[row])) merged[id] = Math.max(merged[id] || 0, v);
-    const list = Object.entries(merged).sort((a, b) => b[1] - a[1] || sname(a[0]).localeCompare(sname(b[0]), S.lang));
+    const wname = id => sname(baseId(id)) + (id.endsWith('@adm') ? ` (${L.admOnly})` : '');
+    const list = Object.entries(merged).sort((a, b) => b[1] - a[1] || wname(a[0]).localeCompare(wname(b[0]), S.lang));
     if (!list.length) return '';
     return `<details><summary>${L.wHow}</summary><div class="wgrid">${list.map(([id, v]) =>
-      `<span class="wtag ${v === 0.2 ? 'w2' : 'w1'}${have.has(id) ? ' have' : ''}">${esc(sname(id))} · ${v === 0.2 ? L.w2 : L.w1}</span>`).join('')}</div>
+      `<span class="wtag ${v === 0.2 ? 'w2' : 'w1'}${have.has(id) ? ' have' : ''}">${esc(wname(id))} · ${v === 0.2 ? L.w2 : L.w1}</span>`).join('')}</div>
       <p class="small">${L.wHave}</p></details>`;
   }
   // Lowest access-phase grade x that meets every rule at once: x >= 4, 0,6·BN + 0,4·x >= 5, and NAG >= cut.
@@ -1274,8 +1285,7 @@ footer a { color: var(--accent); }
   function bestFor() {
     const degs = pickedDegs();
     if (!degs.length) return null;
-    const subs = [...new Set(degs.flatMap(d => d.w.flatMap(r => Object.keys(D.weights[r]))))];
-    return bestCombo(degs, accessExams(), subs);
+    return bestCombo(degs, accessExams(), wSubs(degs));
   }
   function startWI() {
     const b = calcBN(), sf = calcSF(), st = admStatus();
@@ -1423,7 +1433,7 @@ footer a { color: var(--accent); }
       ${verdict}
       <div>${rulerHTML(d, nag)}
         <div class="legend"><span><i class="lg-you"></i>${L.legYou}</span><span><i class="lg-last"></i>${L.legLast}</span><span><i class="lg-old"></i>${L.legOld}</span><span><i class="lg-band"></i>${L.legBand}</span></div></div>
-      <div class="tbl-wrap"><table class="yrs"><caption>${L.cap(d.custom ? '' : UNIS[uniOf(d)].short)}</caption>
+      <div class="tbl-wrap"><table class="yrs"><caption>${L.cap(d.custom ? '' : uPub(uniOf(d)))}</caption>
         <thead><tr><th scope="col">${L.thYear}</th><th scope="col">${L.thPlaces}</th><th scope="col">${L.thCut}</th><th scope="col">${L.thIn}</th><th scope="col">${L.thDiff}</th></tr></thead>
         <tbody>${rows}</tbody></table></div>
       ${flagNotes(d, ys)}
@@ -1535,8 +1545,8 @@ footer a { color: var(--accent); }
     const accIds = new Set(acc.flatMap(e => e.ids));
     const ast = admStatus();
     const admIds = WI ? new Set() : new Set(S.adm.filter((r, i) => r.s && ast[i] === 'ok').map(r => r.s));
-    const coef = (d, id) => Math.max(...d.w.map(r => D.weights[r][id] || 0));
-    const subs = [...new Set(degs.flatMap(d => d.w.flatMap(r => Object.keys(D.weights[r]))))];
+    const coef = (d, id) => Math.max(...d.w.map(r => Math.max(D.weights[r][id] || 0, accIds.has(id) ? 0 : D.weights[r][id + '@adm'] || 0)));
+    const subs = wSubs(degs);
     const best = bestCombo(degs, acc, subs);
     const pick = new Set(best.combo);
     const rows = subs.map(id => {
@@ -1662,7 +1672,7 @@ footer a { color: var(--accent); }
       <div><h3>${L.howT2}</h3>${li(L.how2)}</div>
       <div><h3>${L.howT3}</h3>${li(L.how3)}</div></section>
       <footer><span>${L.disclaimer} ${L.saved}</span>
-      <span>${L.src}: <a href="${D.sources.cuts}" target="_blank" rel="noopener">${L.srcCuts}</a> · <a href="${D.sources.weights}" target="_blank" rel="noopener">${L.srcW}</a> · <a href="${D.sources.guide}" target="_blank" rel="noopener">${L.srcGuide}</a>${[...new Set(S.degrees.map(id => uniOf(DEG[id])).filter(u => u !== 'ehu'))].map(u => ` · ${esc(UNIS[u].short)}: <a href="${UNIS[u].src.cuts}" target="_blank" rel="noopener">${L.srcCutsU}</a>, <a href="${UNIS[u].src.weights}" target="_blank" rel="noopener">${L.srcWU}</a>`).join('')}</span></footer>`;
+      <span>${L.src}: <a href="${D.sources.cuts}" target="_blank" rel="noopener">${L.srcCuts}</a> · <a href="${D.sources.weights}" target="_blank" rel="noopener">${L.srcW}</a> · <a href="${D.sources.guide}" target="_blank" rel="noopener">${L.srcGuide}</a>${[...new Set(S.degrees.map(id => uniOf(DEG[id])).filter(u => u !== 'ehu'))].map(u => ` · ${esc(uShort(u))}: <a href="${UNIS[u].src.cuts}" target="_blank" rel="noopener">${L.srcCutsU}</a>, <a href="${UNIS[u].src.weights}" target="_blank" rel="noopener">${L.srcWU}</a>`).join('')}</span></footer>`;
   }
   const app = document.getElementById('app');
   function renderAll() {

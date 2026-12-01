@@ -1,0 +1,603 @@
+{"code": "0001", "uni": "UCM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Arqueología", "c": 5.0, "star": false}
+{"code": "0002", "uni": "UCM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Bellas Artes", "c": 10.115, "star": false}
+{"code": "0019", "uni": "UCM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Ciencias de las Religiones", "c": 5.0, "star": false}
+{"code": "0004", "uni": "UCM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Conservación y Restauración del Patrimonio Cultural", "c": 10.1, "star": false}
+{"code": "0005", "uni": "UCM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Diseño", "c": 11.818, "star": false}
+{"code": "0006", "uni": "UCM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Español: Lengua y Literatura", "c": 5.0, "star": false}
+{"code": "0007", "uni": "UCM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Estudios Ingleses", "c": 7.578, "star": false}
+{"code": "0008", "uni": "UCM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Estudios Semíticos e Islámicos", "c": 5.0, "star": false}
+{"code": "0020", "uni": "UCM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Estudios Teatrales", "c": 5.982, "star": false}
+{"code": "0009", "uni": "UCM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Filología Clásica", "c": 5.0, "star": false}
+{"code": "0010", "uni": "UCM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Filosofía", "c": 7.454, "star": false}
+{"code": "0011", "uni": "UCM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Historia", "c": 5.0, "star": false}
+{"code": "0012", "uni": "UCM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Historia del Arte", "c": 5.0, "star": false}
+{"code": "0013", "uni": "UCM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Lenguas Modernas y sus Literaturas", "c": 5.0, "star": false}
+{"code": "0015", "uni": "UCM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Lingüística y Lenguas Aplicadas", "c": 5.0, "star": false}
+{"code": "0018", "uni": "UCM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Literatura General y Comparada", "c": 5.0, "star": false}
+{"code": "0016", "uni": "UCM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Musicología", "c": 6.084, "star": false}
+{"code": "0014", "uni": "UCM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Traducción e Interpretación", "c": 7.127, "star": false}
+{"code": "0030", "uni": "UCM", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Biología", "c": 10.339, "star": false}
+{"code": "0031", "uni": "UCM", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Bioquímica", "c": 12.523, "star": false}
+{"code": "0037", "uni": "UCM", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Ciencia y Tecnología de los Alimentos", "c": 8.728, "star": false}
+{"code": "0032", "uni": "UCM", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Física", "c": 12.06, "star": false}
+{"code": "0033", "uni": "UCM", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Geología", "c": 5.0, "star": false}
+{"code": "0034", "uni": "UCM", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Matemáticas", "c": 12.3, "star": false}
+{"code": "0038", "uni": "UCM", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Matemáticas y Ciencia de Datos", "c": 11.965, "star": false}
+{"code": "0036", "uni": "UCM", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Química", "c": 10.136, "star": false}
+{"code": "0050", "uni": "UCM", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Enfermería", "c": 11.774, "star": false}
+{"code": "0051", "uni": "UCM", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Farmacia", "c": 11.784, "star": false}
+{"code": "0052", "uni": "UCM", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Fisioterapia", "c": 11.678, "star": false}
+{"code": "0053", "uni": "UCM", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Logopedia", "c": 9.475, "star": false}
+{"code": "0054", "uni": "UCM", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Medicina", "c": 13.265, "star": false}
+{"code": "0055", "uni": "UCM", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Nutrición Humana y Dietética", "c": 10.462, "star": false}
+{"code": "0056", "uni": "UCM", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Odontología", "c": 12.777, "star": false}
+{"code": "0057", "uni": "UCM", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Óptica y Optometría", "c": 7.667, "star": false}
+{"code": "0058", "uni": "UCM", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Podología", "c": 9.11, "star": false}
+{"code": "0059", "uni": "UCM", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Psicología", "c": 10.289, "star": false}
+{"code": "0060", "uni": "UCM", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Terapia Ocupacional", "c": 9.536, "star": false}
+{"code": "0061", "uni": "UCM", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Veterinaria", "c": 12.075, "star": false}
+{"code": "0088", "uni": "UCM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Desarrollo de Videojuegos", "c": 10.264, "star": false}
+{"code": "0080", "uni": "UCM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de Computadores", "c": 9.689, "star": false}
+{"code": "0089", "uni": "UCM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de Datos e Inteligencia Artificial", "c": 12.678, "star": false}
+{"code": "0086", "uni": "UCM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de Materiales", "c": 8.886, "star": false}
+{"code": "0081", "uni": "UCM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería del Software", "c": 10.4, "star": false}
+{"code": "0087", "uni": "UCM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Electrónica de Comunicaciones", "c": 8.867, "star": false}
+{"code": "0083", "uni": "UCM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Geológica", "c": 5.0, "star": false}
+{"code": "0082", "uni": "UCM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Informática", "c": 10.914, "star": false}
+{"code": "0084", "uni": "UCM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Matemática", "c": 12.491, "star": false}
+{"code": "0085", "uni": "UCM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Química", "c": 11.154, "star": false}
+{"code": "0100", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Administración y Dirección de Empresas", "c": 10.385, "star": false}
+{"code": "0128", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Administración y Dirección de Empresas (en inglés)", "c": 11.157, "star": false}
+{"code": "0101", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Antropología Social y Cultural", "c": 5.0, "star": false}
+{"code": "0125", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Ciencia de los Datos Aplicada", "c": 11.304, "star": false}
+{"code": "0102", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Ciencias Políticas", "c": 5.0, "star": false}
+{"code": "0103", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Comercio", "c": 8.261, "star": false}
+{"code": "0104", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Comunicación Audiovisual", "c": 10.486, "star": false}
+{"code": "0126", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Criminología", "c": 11.599, "star": false}
+{"code": "0106", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Derecho", "c": 8.875, "star": false}
+{"code": "0108", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Economía", "c": 9.211, "star": false}
+{"code": "0129", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Economía (en inglés)", "c": 10.25, "star": false}
+{"code": "0109", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Educación Social", "c": 8.939, "star": false}
+{"code": "0110", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Estadística Aplicada", "c": 9.111, "star": false}
+{"code": "0127", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Finanzas, Banca y Seguros", "c": 9.828, "star": false}
+{"code": "0111", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Geografía y Ordenación del Territorio", "c": 5.0, "star": false}
+{"code": "0112", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Gestión y Administración Pública", "c": 5.011, "star": false}
+{"code": "0114", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Información y Documentación", "c": 5.0, "star": false}
+{"code": "0115", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Maestro de Educación Infantil", "c": 9.46, "star": false}
+{"code": "0116", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Maestro de Educación Primaria", "c": 10.511, "star": false}
+{"code": "0117", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Pedagogía", "c": 9.2, "star": false}
+{"code": "0118", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Periodismo", "c": 7.574, "star": false}
+{"code": "0119", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Publicidad y Relaciones Públicas", "c": 10.833, "star": false}
+{"code": "0120", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Relaciones Internacionales", "c": 11.878, "star": false}
+{"code": "0121", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Relaciones Laborales y Recursos Humanos", "c": 8.086, "star": false}
+{"code": "0122", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Sociología", "c": 5.0, "star": false}
+{"code": "0123", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Trabajo Social", "c": 7.593, "star": false}
+{"code": "0124", "uni": "UCM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Turismo", "c": 5.0, "star": false}
+{"code": "0130", "uni": "UCM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "ADE - Ingeniería Informática", "c": 11.689, "star": false}
+{"code": "0148", "uni": "UCM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ciencias Políticas - Filosofía", "c": 5.0, "star": false}
+{"code": "0140", "uni": "UCM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Derecho - ADE", "c": 10.95, "star": false}
+{"code": "0143", "uni": "UCM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Derecho - Ciencias Políticas", "c": 10.329, "star": false}
+{"code": "0194", "uni": "UCM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Derecho - Estudios Jurídico Militares", "c": 9.889, "star": false}
+{"code": "0145", "uni": "UCM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Derecho - Filosofía", "c": 8.075, "star": false}
+{"code": "0141", "uni": "UCM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Derecho - Relaciones Laborales y Recursos Humanos", "c": 10.018, "star": false}
+{"code": "0137", "uni": "UCM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Economía - Matemáticas y Ciencia de Datos", "c": 12.975, "star": false}
+{"code": "0134", "uni": "UCM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Economía - Relaciones Internacionales", "c": 12.97, "star": false}
+{"code": "0199", "uni": "UCM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Farmacia - Nutrición Humana y Dietética", "c": 12.588, "star": false}
+{"code": "0135", "uni": "UCM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Gestión y Administración Pública - Economía", "c": 8.9, "star": false}
+{"code": "0147", "uni": "UCM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Historia - Filología Clásica", "c": 5.668, "star": false}
+{"code": "0142", "uni": "UCM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Informática - Matemáticas", "c": 13.525, "star": false}
+{"code": "0131", "uni": "UCM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Maestro de Ed. Infantil - Maestro de Ed. Primaria", "c": 11.746, "star": false}
+{"code": "0132", "uni": "UCM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Maestro de Educación Infantil - Pedagogía", "c": 9.911, "star": false}
+{"code": "0133", "uni": "UCM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Maestro de Educación Primaria - Pedagogía", "c": 11.761, "star": false}
+{"code": "0144", "uni": "UCM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Matemáticas - Física", "c": 13.736, "star": false}
+{"code": "0197", "uni": "UCM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Psicología - Logopedia", "c": 10.602, "star": false}
+{"code": "0136", "uni": "UCM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Química - Bioquímica", "c": 12.978, "star": false}
+{"code": "0149", "uni": "UCM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Sociología - Relaciones Internacionales", "c": 11.219, "star": false}
+{"code": "0198", "uni": "UCM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Turismo - Comercio", "c": 7.478, "star": false}
+{"code": "0196", "uni": "UCM", "sec": "Grados Interuniversitarios", "adsc": false, "centre": null, "name": "Bachelor of Arts in European Studies", "c": 8.73, "star": false}
+{"code": "0368", "uni": "UCM", "sec": "Grados Interuniversitarios", "adsc": false, "centre": null, "name": "Diseño de Moda (UPM) y Comercio (UCM)", "c": 5.0, "star": false}
+{"code": "0138", "uni": "UCM", "sec": "Grados Interuniversitarios", "adsc": false, "centre": null, "name": "Titulación Internacional en ADE (UCM-HWR Berlín)", "c": 11.498, "star": false}
+{"code": "0107", "uni": "UCM", "sec": "Grados Interuniversitarios", "adsc": false, "centre": null, "name": "Titulación Internacional en Derecho (UCM-Sorbona)", "c": 9.687, "star": false}
+{"code": "0139", "uni": "UCM", "sec": "Grados Interuniversitarios", "adsc": false, "centre": null, "name": "Titulación Internacional en Economía (UCM-Sorbona) Estudios sin plazas para el Grupo de acceso y convocatoria", "c": 12.161, "star": false}
+{"code": "0150", "uni": "UCM", "sec": null, "adsc": true, "centre": "CES Cardenal Cisneros", "name": "Administración y Dirección de Empresas", "c": 5.0, "star": false}
+{"code": "0151", "uni": "UCM", "sec": null, "adsc": true, "centre": "CES Cardenal Cisneros", "name": "Derecho", "c": 5.0, "star": false}
+{"code": "0153", "uni": "UCM", "sec": null, "adsc": true, "centre": "CES Cardenal Cisneros", "name": "Derecho - ADE", "c": 5.0, "star": false}
+{"code": "0152", "uni": "UCM", "sec": null, "adsc": true, "centre": "CES Cardenal Cisneros", "name": "Psicología", "c": 5.0, "star": false}
+{"code": "0160", "uni": "UCM", "sec": null, "adsc": true, "centre": "CES Don Bosco", "name": "Educación Social", "c": 5.0, "star": false}
+{"code": "0161", "uni": "UCM", "sec": null, "adsc": true, "centre": "CES Don Bosco", "name": "Maestro de Educación Infantil", "c": 5.0, "star": false}
+{"code": "0169", "uni": "UCM", "sec": null, "adsc": true, "centre": "CES Don Bosco", "name": "Maestro de Educación Infantil - Maestro de Educación Primaria", "c": 5.0, "star": false}
+{"code": "0162", "uni": "UCM", "sec": null, "adsc": true, "centre": "CES Don Bosco", "name": "Maestro de Educación Primaria", "c": 5.0, "star": false}
+{"code": "0168", "uni": "UCM", "sec": null, "adsc": true, "centre": "CES Don Bosco", "name": "Maestro de Educación Primaria - Pedagogía", "c": 5.0, "star": false}
+{"code": "0163", "uni": "UCM", "sec": null, "adsc": true, "centre": "CES Don Bosco", "name": "Pedagogía", "c": 5.0, "star": false}
+{"code": "0180", "uni": "UCM", "sec": null, "adsc": true, "centre": "CES IEB", "name": "Derecho", "c": 5.0, "star": false}
+{"code": "0195", "uni": "UCM", "sec": null, "adsc": true, "centre": "ISDE", "name": "Derecho", "c": 5.0, "star": false}
+{"code": "0218", "uni": "UAM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Arqueología", "c": 5.0, "star": false}
+{"code": "0200", "uni": "UAM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Estudios Clásicos y de la Antigüedad", "c": 5.0, "star": false}
+{"code": "0201", "uni": "UAM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Estudios de Asia y África (Árabe)", "c": 5.0, "star": false}
+{"code": "0202", "uni": "UAM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Estudios de Asia y África (Chino)", "c": 5.0, "star": false}
+{"code": "0203", "uni": "UAM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Estudios de Asia y África (Japonés)", "c": 5.0, "star": false}
+{"code": "0204", "uni": "UAM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Estudios Hispánicos: Lengua Española y sus Literaturas", "c": 5.0, "star": false}
+{"code": "0205", "uni": "UAM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Estudios Ingleses", "c": 5.0, "star": false}
+{"code": "0206", "uni": "UAM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Filosofía", "c": 5.517, "star": false}
+{"code": "0207", "uni": "UAM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Historia", "c": 5.0, "star": false}
+{"code": "0208", "uni": "UAM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Historia del Arte", "c": 5.0, "star": false}
+{"code": "0209", "uni": "UAM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Historia y Ciencias de la Música y Tecnología Musical", "c": 8.46, "star": false}
+{"code": "0210", "uni": "UAM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Lenguas Modernas, Cultura y Comunicación-Español", "c": 5.0, "star": false}
+{"code": "0211", "uni": "UAM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Lenguas Modernas, Cultura y Comunicación-Francés", "c": 5.0, "star": false}
+{"code": "0212", "uni": "UAM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Lenguas Modernas, Cultura y Comunicación-Inglés", "c": 5.0, "star": false}
+{"code": "0213", "uni": "UAM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Traducción e Interpretación (Francés)", "c": 5.91, "star": false}
+{"code": "0214", "uni": "UAM", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Traducción e Interpretación (Inglés)", "c": 9.561, "star": false}
+{"code": "0220", "uni": "UAM", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Biología", "c": 9.943, "star": false}
+{"code": "0221", "uni": "UAM", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Bioquímica", "c": 12.318, "star": false}
+{"code": "0223", "uni": "UAM", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Ciencia y Tecnología de los Alimentos", "c": 8.864, "star": false}
+{"code": "0222", "uni": "UAM", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Ciencias Ambientales", "c": 7.299, "star": false}
+{"code": "0224", "uni": "UAM", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Física", "c": 12.061, "star": false}
+{"code": "0225", "uni": "UAM", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Matemáticas", "c": 11.988, "star": false}
+{"code": "0226", "uni": "UAM", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Química", "c": 9.961, "star": false}
+{"code": "0230", "uni": "UAM", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Enfermería (Facultad Medicina UAM)", "c": 11.831, "star": false}
+{"code": "0235", "uni": "UAM", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Medicina", "c": 13.148, "star": false}
+{"code": "0236", "uni": "UAM", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Nutrición Humana y Dietética", "c": 10.2, "star": false}
+{"code": "0237", "uni": "UAM", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Psicología", "c": 10.739, "star": false}
+{"code": "0260", "uni": "UAM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Administración y Dirección de Empresas", "c": 10.667, "star": false}
+{"code": "0272", "uni": "UAM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Análisis de Datos en la Empresa / Business Analytics", "c": 11.91, "star": false}
+{"code": "0215", "uni": "UAM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Antropología Social y Cultural", "c": 5.0, "star": false}
+{"code": "0262", "uni": "UAM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Ciencias de la Actividad Física y del Deporte", "c": 11.0, "star": false}
+{"code": "0261", "uni": "UAM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Ciencia Política y Administración Pública", "c": 8.315, "star": false}
+{"code": "0277", "uni": "UAM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Ciencia Política y Administración Pública - Mención en Gobierno y dirección pública", "c": 8.98, "star": false}
+{"code": "0278", "uni": "UAM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Ciencia Política y Administración Pública - Mención en Relaciones internacionales y Unión Europea", "c": 12.178, "star": false}
+{"code": "0263", "uni": "UAM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Derecho", "c": 10.226, "star": false}
+{"code": "0273", "uni": "UAM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Derecho - Mención en Derecho de la energía y del medio ambiente", "c": 9.137, "star": false}
+{"code": "0274", "uni": "UAM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Derecho - Mención en Derecho de los negocios internacionales", "c": 11.582, "star": false}
+{"code": "0275", "uni": "UAM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Derecho - Mención en Derecho digital y de las tecnologías", "c": 11.128, "star": false}
+{"code": "0276", "uni": "UAM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Derecho - Mención en Derechos humanos y justicia social", "c": 10.289, "star": false}
+{"code": "0264", "uni": "UAM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Economía", "c": 9.811, "star": false}
+{"code": "0279", "uni": "UAM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Economía (Grupo bilingüe: español/inglés)", "c": 8.889, "star": false}
+{"code": "0265", "uni": "UAM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Economía y Finanzas", "c": 11.423, "star": false}
+{"code": "0216", "uni": "UAM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Estudios Internacionales", "c": 11.41, "star": false}
+{"code": "0266", "uni": "UAM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Geografía, Geotecnologías y Sostenibilidad Territorial", "c": 5.0, "star": false}
+{"code": "0267", "uni": "UAM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Gestión Aeronáutica", "c": 10.864, "star": false}
+{"code": "0268", "uni": "UAM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Maestro en Educación Infantil", "c": 9.15, "star": false}
+{"code": "0269", "uni": "UAM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Maestro en Educación Primaria", "c": 10.177, "star": false}
+{"code": "0270", "uni": "UAM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Turismo", "c": 5.0, "star": false}
+{"code": "0254", "uni": "UAM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ciencia e Ingeniería de Datos", "c": 11.203, "star": false}
+{"code": "0247", "uni": "UAM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Biomédica", "c": 12.611, "star": false}
+{"code": "0252", "uni": "UAM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de Tecnologías y Servicios de Telecomunicacion", "c": 9.714, "star": false}
+{"code": "0250", "uni": "UAM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Informática", "c": 10.864, "star": false}
+{"code": "0251", "uni": "UAM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Química", "c": 10.545, "star": false}
+{"code": "0253", "uni": "UAM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Programa Académico en Master en Ingeniería de Telecomunicación vía Grado en Ingeniería de Tecnologías y Servicios de Telecomunicación", "c": 10.465, "star": false}
+{"code": "0248", "uni": "UAM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Programa Académico en Master en Ingeniería Informática vía Grado en Ingeniería Informática", "c": 11.65, "star": false}
+{"code": "0283", "uni": "UAM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ciencias Ambientales - Geografía y Ordenación del Territorio", "c": 6.218, "star": false}
+{"code": "0280", "uni": "UAM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Derecho - Administración y Dirección de Empresas", "c": 11.475, "star": false}
+{"code": "0281", "uni": "UAM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Derecho - Ciencia Política y Administración Pública", "c": 8.582, "star": false}
+{"code": "0288", "uni": "UAM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Estudios Internacionales - Estudios de Asia y África (árabe)", "c": 9.847, "star": false}
+{"code": "0296", "uni": "UAM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Filosofía - Historia", "c": 12.234, "star": false}
+{"code": "0286", "uni": "UAM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Filosofía - Historia y CC. de la Música y Tecnología Musical", "c": 9.22, "star": false}
+{"code": "0297", "uni": "UAM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Historia - Estudios Internacionales", "c": 13.104, "star": false}
+{"code": "0284", "uni": "UAM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Historia del Arte - Estudios Clásicos y de la Antigüedad", "c": 6.52, "star": false}
+{"code": "0298", "uni": "UAM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Historia del Arte - Historia", "c": 12.456, "star": false}
+{"code": "0282", "uni": "UAM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Informática - Matemáticas", "c": 13.239, "star": false}
+{"code": "0287", "uni": "UAM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Maestro en Educación Infantil - Maestro en Educación Primaria", "c": 10.91, "star": false}
+{"code": "0228", "uni": "UAM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Nutrición Humana y Dietética - Ciencia y Tecnología de los Alimentos", "c": 11.322, "star": false}
+{"code": "0299", "uni": "UAM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Traducción e Interpretación (Francés) - Lenguas Modernas, Cultura y Comunicación (Francés)", "c": 12.578, "star": false}
+{"code": "0217", "uni": "UAM", "sec": "Grados conjuntos", "adsc": false, "centre": null, "name": "Ciencia, Tecnología y Humanidades (UAB, UAM y UC3M)", "c": 5.0, "star": false}
+{"code": "0227", "uni": "UAM", "sec": "Grados conjuntos", "adsc": false, "centre": null, "name": "Ciencias (UAB, UAM y UC3M)", "c": 8.05, "star": false}
+{"code": "0285", "uni": "UAM", "sec": "Grados conjuntos", "adsc": false, "centre": null, "name": "Filosofia, Política y Economía (UAB, UAM, UC3M y UPF)", "c": 12.222, "star": false}
+{"code": "0271", "uni": "UAM", "sec": null, "adsc": true, "centre": "CES Universitario \"La Salle\"", "name": "Diseño y Gestión de Proyectos Transmedia", "c": 5.0, "star": false}
+{"code": "0290", "uni": "UAM", "sec": null, "adsc": true, "centre": "CES Universitario \"La Salle\"", "name": "Educación Social", "c": 5.0, "star": false}
+{"code": "0291", "uni": "UAM", "sec": null, "adsc": true, "centre": "CES Universitario \"La Salle\"", "name": "Fisioterapia", "c": 5.0, "star": false}
+{"code": "0292", "uni": "UAM", "sec": null, "adsc": true, "centre": "CES Universitario \"La Salle\"", "name": "Maestro en Educación Infantil", "c": 5.0, "star": false}
+{"code": "0293", "uni": "UAM", "sec": null, "adsc": true, "centre": "CES Universitario \"La Salle\"", "name": "Maestro en Educación Primaria", "c": 5.0, "star": false}
+{"code": "0238", "uni": "UAM", "sec": null, "adsc": true, "centre": "CES Universitario \"La Salle\"", "name": "Podología", "c": 6.43, "star": false}
+{"code": "0294", "uni": "UAM", "sec": null, "adsc": true, "centre": "CES Universitario \"La Salle\"", "name": "Terapia Ocupacional", "c": 5.0, "star": false}
+{"code": "0295", "uni": "UAM", "sec": null, "adsc": true, "centre": "CES Universitario \"La Salle\"", "name": "Trabajo Social", "c": 5.0, "star": false}
+{"code": "0233", "uni": "UAM", "sec": null, "adsc": true, "centre": "E.U. Enfermería Cruz Roja", "name": "Enfermería", "c": 10.964, "star": false}
+{"code": "0234", "uni": "UAM", "sec": null, "adsc": true, "centre": "E.U. Enfermería Fundación Jiménez Díaz", "name": "Enfermería", "c": 10.777, "star": false}
+{"code": "0231", "uni": "UAM", "sec": null, "adsc": true, "centre": "E.U. Enfermería Fundación Jiménez Díaz", "name": "Enfermería (Campus Villalba)", "c": 10.683, "star": false}
+{"code": "0400", "uni": "UAH", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Estudios Hispánicos", "c": 5.0, "star": false}
+{"code": "0401", "uni": "UAH", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Estudios Ingleses", "c": 7.02, "star": false}
+{"code": "0402", "uni": "UAH", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Historia", "c": 5.0, "star": false}
+{"code": "0403", "uni": "UAH", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Humanidades", "c": 5.0, "star": false}
+{"code": "0404", "uni": "UAH", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Lenguas Modernas y Traducción", "c": 6.386, "star": false}
+{"code": "0405", "uni": "UAH", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Lenguas Modernas y Traducción (Guadalajara)", "c": 5.0, "star": false}
+{"code": "0410", "uni": "UAH", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Biología", "c": 10.925, "star": false}
+{"code": "0411", "uni": "UAH", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Ciencias Ambientales", "c": 5.489, "star": false}
+{"code": "0413", "uni": "UAH", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Criminalística: Ciencias y Tecnologías Forenses", "c": 12.374, "star": false}
+{"code": "0415", "uni": "UAH", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Física e Instrumentación Espacial", "c": 12.025, "star": false}
+{"code": "0412", "uni": "UAH", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Química", "c": 10.285, "star": false}
+{"code": "0420", "uni": "UAH", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Biología Sanitaria", "c": 12.5, "star": false}
+{"code": "0421", "uni": "UAH", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Ciencias de la Actividad Física y del Deporte", "c": 10.89, "star": false}
+{"code": "0422", "uni": "UAH", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Enfermería", "c": 11.76, "star": false}
+{"code": "0423", "uni": "UAH", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Enfermería (Guadalajara)", "c": 11.614, "star": false}
+{"code": "0424", "uni": "UAH", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Farmacia", "c": 11.61, "star": false}
+{"code": "0425", "uni": "UAH", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Fisioterapia", "c": 11.425, "star": false}
+{"code": "0426", "uni": "UAH", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Medicina", "c": 13.102, "star": false}
+{"code": "0460", "uni": "UAH", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Administración y Dirección de Empresas", "c": 10.311, "star": false}
+{"code": "0461", "uni": "UAH", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Administración y Dirección de Empresas (Guadalajara)", "c": 8.842, "star": false}
+{"code": "0462", "uni": "UAH", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Comunicación Audiovisual (Guadalajara)", "c": 8.959, "star": false}
+{"code": "0463", "uni": "UAH", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Finanzas", "c": 8.6, "star": false}
+{"code": "0464", "uni": "UAH", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Derecho", "c": 8.865, "star": false}
+{"code": "0465", "uni": "UAH", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Economía", "c": 8.902, "star": false}
+{"code": "0466", "uni": "UAH", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Economía y Negocios Internacionales", "c": 11.918, "star": false}
+{"code": "0471", "uni": "UAH", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Economía y Negocios Internaciones (docencia en inglés)", "c": 10.814, "star": false}
+{"code": "0468", "uni": "UAH", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Magisterio de Educación Infantil (Guadalajara)", "c": 8.753, "star": false}
+{"code": "0467", "uni": "UAH", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Magisterio de Educación Primaria (bilingüe) (docencia en inglés) (Guadalajara)", "c": 8.591, "star": false}
+{"code": "0469", "uni": "UAH", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Magisterio de Educación Primaria (Guadalajara)", "c": 9.528, "star": false}
+{"code": "0470", "uni": "UAH", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Turismo (Guadalajara)", "c": 5.0, "star": false}
+{"code": "0442", "uni": "UAH", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Arquitectura Técnica y Edificación (Guadalajara)", "c": 8.464, "star": false}
+{"code": "0440", "uni": "UAH", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Fundamentos de Arquitectura y Urbanismo", "c": 10.725, "star": false}
+{"code": "0441", "uni": "UAH", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de Computadores", "c": 9.186, "star": false}
+{"code": "0444", "uni": "UAH", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Electrónica de Comunicaciones", "c": 8.07, "star": false}
+{"code": "0443", "uni": "UAH", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Electrónica y Automática Industrial", "c": 10.186, "star": false}
+{"code": "0449", "uni": "UAH", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería en Sistemas de Información", "c": 8.9, "star": false}
+{"code": "0447", "uni": "UAH", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería en Sistemas de Telecomunicación", "c": 8.271, "star": false}
+{"code": "0451", "uni": "UAH", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería en Tecnologías de Telecomunicación", "c": 7.93, "star": false}
+{"code": "0446", "uni": "UAH", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería en Tecnologías de Telecomunicación + Master Universitario en Ingeniería de Telecomunicaciones", "c": 10.075, "star": false}
+{"code": "0450", "uni": "UAH", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería en Tecnologías Industriales", "c": 10.613, "star": false}
+{"code": "0452", "uni": "UAH", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería en Tecnologías Industriales + Master Universitario en Ingeniería Industrial", "c": 11.539, "star": false}
+{"code": "0445", "uni": "UAH", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Informática", "c": 10.886, "star": false}
+{"code": "0448", "uni": "UAH", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Telemática", "c": 8.014, "star": false}
+{"code": "0439", "uni": "UAH", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Matemáticas y Computación (Guadalajara)", "c": 11.349, "star": false}
+{"code": "0480", "uni": "UAH", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Derecho - Administración y Dirección de Empresas", "c": 11.011, "star": false}
+{"code": "0482", "uni": "UAH", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Humanidades - Magisterio en Educación Primaria", "c": 10.54, "star": false}
+{"code": "0484", "uni": "UAH", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Informática - Administración y Dirección de Empresas", "c": 11.427, "star": false}
+{"code": "0485", "uni": "UAH", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Electrónica de Comunicaciones - Ing. Electrónica y Automática Industrial", "c": 9.591, "star": false}
+{"code": "0483", "uni": "UAH", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Magisterio de Educación Infantil - Magisterio de Educación Primaria (Guadalajara)", "c": 10.753, "star": false}
+{"code": "0481", "uni": "UAH", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Turismo - Admón. y Dirección de Empresas (Guadalajara)", "c": 7.516, "star": false}
+{"code": "0490", "uni": "UAH", "sec": null, "adsc": true, "centre": "Centro Universitario Cardenal Cisneros", "name": "Educación Social", "c": 5.0, "star": false}
+{"code": "0491", "uni": "UAH", "sec": null, "adsc": true, "centre": "Centro Universitario Cardenal Cisneros", "name": "Magisterio de Educación Infantil", "c": 5.0, "star": false}
+{"code": "0492", "uni": "UAH", "sec": null, "adsc": true, "centre": "Centro Universitario Cardenal Cisneros", "name": "Magisterio de Educación Infantil (bilingüe) (docencia en inglés)", "c": 5.0, "star": false}
+{"code": "0495", "uni": "UAH", "sec": null, "adsc": true, "centre": "Centro Universitario Cardenal Cisneros", "name": "Magisterio de Educación Infantil (semipresencial)", "c": 5.0, "star": false}
+{"code": "0493", "uni": "UAH", "sec": null, "adsc": true, "centre": "Centro Universitario Cardenal Cisneros", "name": "Magisterio de Educación Primaria", "c": 8.141, "star": false}
+{"code": "0494", "uni": "UAH", "sec": null, "adsc": true, "centre": "Centro Universitario Cardenal Cisneros", "name": "Magisterio de Educación Primaria (bilingüe) (docencia en inglés)", "c": 5.0, "star": false}
+{"code": "0496", "uni": "UAH", "sec": null, "adsc": true, "centre": "Centro Universitario Cardenal Cisneros", "name": "Magisterio de Educación Primaria (semipresencial)", "c": 5.0, "star": false}
+{"code": "0497", "uni": "UAH", "sec": null, "adsc": true, "centre": "Centro Universitario Cardenal Cisneros", "name": "Psicología", "c": 9.814, "star": false}
+{"code": "0502", "uni": "UC3M", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Estudios Culturales (bilingüe)", "c": 5.0, "star": false}
+{"code": "0500", "uni": "UC3M", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Humanidades", "c": 5.0, "star": false}
+{"code": "0535", "uni": "UC3M", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Neurociencia (en inglés)", "c": 13.184, "star": false}
+{"code": "0540", "uni": "UC3M", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Administración de Empresas (español o inglés)", "c": 12.066, "star": false}
+{"code": "0541", "uni": "UC3M", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Administración de Empresas (Colmenarejo)", "c": 11.45, "star": false}
+{"code": "0542", "uni": "UC3M", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Ciencias Políticas (español o bilingüe)", "c": 9.86, "star": false}
+{"code": "0543", "uni": "UC3M", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Comunicación Audiovisual (español o bilingüe)", "c": 10.951, "star": false}
+{"code": "0544", "uni": "UC3M", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Derecho", "c": 11.975, "star": false}
+{"code": "0545", "uni": "UC3M", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Derecho (Colmenarejo)", "c": 11.237, "star": false}
+{"code": "0546", "uni": "UC3M", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Economía (español o inglés)", "c": 11.647, "star": false}
+{"code": "0558", "uni": "UC3M", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Empresa y Tecnología (en inglés)", "c": 12.71, "star": false}
+{"code": "0547", "uni": "UC3M", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Estadística y Empresa", "c": 11.733, "star": false}
+{"code": "0555", "uni": "UC3M", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Estudios Internacionales (en inglés)", "c": 12.7, "star": false}
+{"code": "0548", "uni": "UC3M", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Finanzas y Contabilidad (español o inglés)", "c": 11.469, "star": false}
+{"code": "0557", "uni": "UC3M", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Gestión de la Informacion y Contenidos Digitales", "c": 10.639, "star": false}
+{"code": "0559", "uni": "UC3M", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Historia y Política (bilingüe)", "c": 9.974, "star": false}
+{"code": "0551", "uni": "UC3M", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Periodismo (español o bilingüe)", "c": 9.5, "star": false}
+{"code": "0552", "uni": "UC3M", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Relaciones Laborales y Empleo", "c": 8.889, "star": false}
+{"code": "0553", "uni": "UC3M", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Sociología (español o bilingüe)", "c": 7.466, "star": false}
+{"code": "0554", "uni": "UC3M", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Turismo", "c": 7.403, "star": false}
+{"code": "0524", "uni": "UC3M", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ciencia e Ingeniería de Datos (en inglés)", "c": 11.458, "star": false}
+{"code": "0510", "uni": "UC3M", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Aeroespacial (en inglés)", "c": 13.3, "star": false}
+{"code": "0511", "uni": "UC3M", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Biomédica (en inglés)", "c": 12.825, "star": false}
+{"code": "0518", "uni": "UC3M", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de Comunicaciones Móviles y Espaciales (español o bilingüe)", "c": 10.3, "star": false}
+{"code": "0522", "uni": "UC3M", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de la Energía (en inglés)", "c": 11.606, "star": false}
+{"code": "0517", "uni": "UC3M", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de Sonido e Imagen (español o bilingüe)", "c": 9.566, "star": false}
+{"code": "0512", "uni": "UC3M", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Eléctrica (español o bilingüe)", "c": 10.887, "star": false}
+{"code": "0513", "uni": "UC3M", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Electrónica Industrial y Automática (español o bilingüe)", "c": 10.839, "star": false}
+{"code": "0520", "uni": "UC3M", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería en Tecnologías de Telecomunicación (español o bilingüe)", "c": 10.764, "star": false}
+{"code": "0519", "uni": "UC3M", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería en Tecnologías Industriales (español o bilingüe)", "c": 11.891, "star": false}
+{"code": "0525", "uni": "UC3M", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Física (en inglés)", "c": 13.188, "star": false}
+{"code": "0514", "uni": "UC3M", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Informática (español, bilingüe o inglés)", "c": 10.98, "star": false}
+{"code": "0515", "uni": "UC3M", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Informática (Colmenarejo)", "c": 10.586, "star": false}
+{"code": "0516", "uni": "UC3M", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Mecánica (español o bilingüe)", "c": 11.678, "star": false}
+{"code": "0527", "uni": "UC3M", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Robótica (en inglés)", "c": 11.964, "star": false}
+{"code": "0521", "uni": "UC3M", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Telemática (español o bilingüe)", "c": 9.936, "star": false}
+{"code": "0526", "uni": "UC3M", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Matemática Aplicada y Computación (en inglés)", "c": 12.641, "star": false}
+{"code": "0597", "uni": "UC3M", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Programa Académico de Ingeniería Informática vía Grado en Ing. Informática (bilingüe)", "c": 11.839, "star": false}
+{"code": "0598", "uni": "UC3M", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Programa Académico de Ingeniería de Telecomunicación vía Grado en Ing. en Tecnologías de Telecomunicación (bilingüe)", "c": 12.45, "star": false}
+{"code": "0599", "uni": "UC3M", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Programa Académico de Ingeniería Industrial vía Grado en Ing. en Tecnologías Industriales (bilingüe-español)", "c": 13.259, "star": false}
+{"code": "0570", "uni": "UC3M", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ciencias Políticas y Sociología", "c": 8.764, "star": false}
+{"code": "0583", "uni": "UC3M", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ciencia e Ingeniería de Datos e Ingeniería en Tecnologías de Telecomunicación (bilingüe)", "c": 12.052, "star": false}
+{"code": "0571", "uni": "UC3M", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Derecho y Administración de Empresas (español o bilingüe)", "c": 13.036, "star": false}
+{"code": "0572", "uni": "UC3M", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Derecho y Administración de Empresas (Colmenarejo)", "c": 11.837, "star": false}
+{"code": "0573", "uni": "UC3M", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Derecho y Ciencias Políticas", "c": 11.8, "star": false}
+{"code": "0574", "uni": "UC3M", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Derecho y Economía (español o bilingüe)", "c": 12.739, "star": false}
+{"code": "0578", "uni": "UC3M", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Estudios Internacionales y Administración de Empresas (en inglés)", "c": 13.363, "star": false}
+{"code": "0579", "uni": "UC3M", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Estudios Internacionales y Ciencias Políticas (bilingüe)", "c": 12.964, "star": false}
+{"code": "0581", "uni": "UC3M", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Estudios Internacionales y Derecho (bilingue)", "c": 13.425, "star": false}
+{"code": "0582", "uni": "UC3M", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Estudios Internacionales y Economía (en inglés)", "c": 13.132, "star": false}
+{"code": "0584", "uni": "UC3M", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Física e Ingeniería en Tecnologías Industriales (bilingüe)", "c": 13.288, "star": false}
+{"code": "0576", "uni": "UC3M", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Informática y Administración de Empresas (Colmenarejo)", "c": 11.797, "star": false}
+{"code": "0585", "uni": "UC3M", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Informática y Administración de Empresas (Leganes-Getafe)", "c": 12.397, "star": false}
+{"code": "0575", "uni": "UC3M", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Periodismo y Comunicación Audiovisual (español o bilingüe)", "c": 11.728, "star": false}
+{"code": "0577", "uni": "UC3M", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Periodismo y Humanidades", "c": 7.999, "star": false}
+{"code": "0591", "uni": "UC3M", "sec": "Grados conjuntos", "adsc": false, "centre": null, "name": "Ciencia, Tecnología y Humanidades (UAB, UAM y UC3M)", "c": 5.0, "star": false}
+{"code": "0590", "uni": "UC3M", "sec": "Grados conjuntos", "adsc": false, "centre": null, "name": "Ciencias (UAB, UAM y UC3M)", "c": 9.539, "star": false}
+{"code": "0580", "uni": "UC3M", "sec": "Grados conjuntos", "adsc": false, "centre": null, "name": "Filosofía, Política y Economía (bilingüe) (UAB, UAM, UC3M y UPF)", "c": 12.764, "star": false}
+{"code": "0330", "uni": "UPM", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Ciencias Agrarias y Bioeconomía", "c": 6.053, "star": false}
+{"code": "0345", "uni": "UPM", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Matemáticas", "c": 12.085, "star": false}
+{"code": "0350", "uni": "UPM", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Ciencias de la Actividad Física y del Deporte (INEF)", "c": 9.439, "star": false}
+{"code": "0381", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Arquitecto/a (PARS)", "c": 12.9, "star": false}
+{"code": "0325", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Arquitectura Naval / Ingeniería Marítima", "c": 10.55, "star": false}
+{"code": "0333", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Biotecnología", "c": 12.925, "star": false}
+{"code": "0343", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ciencia de Datos e Inteligencia Artificial (Campus de Montegancedo)", "c": 11.736, "star": false}
+{"code": "0344", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ciencia de Datos e Inteligencia Artificial (Campus Sur)", "c": 12.025, "star": false}
+{"code": "0308", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Edificación", "c": 7.27, "star": false}
+{"code": "0300", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Fundamentos de la Arquitectura", "c": 11.336, "star": false}
+{"code": "0338", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Gestión y Operaciones del Transporte Aéreo", "c": 11.514, "star": false}
+{"code": "0301", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Aeroespacial", "c": 12.425, "star": false}
+{"code": "0389", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniero/a Aeronáutico/a (PARS)", "c": 13.178, "star": false}
+{"code": "0302", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Agrícola", "c": 8.978, "star": false}
+{"code": "0378", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniero/a Agrónomo/a (PARS)", "c": 11.203, "star": false}
+{"code": "0303", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Agroambiental", "c": 5.0, "star": false}
+{"code": "0304", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Alimentaria", "c": 6.255, "star": false}
+{"code": "0334", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Biomédica", "c": 12.704, "star": false}
+{"code": "0388", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniero/a Biomédico/a (PARS)", "c": 13.184, "star": false}
+{"code": "0306", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Civil y Territorial", "c": 9.85, "star": false}
+{"code": "0346", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Civil y Territorial (Retiro)", "c": 9.286, "star": false}
+{"code": "0375", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniero/a de Caminos, Canales y Puertos (PARS)", "c": 11.614, "star": false}
+{"code": "0307", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de Computadores", "c": 9.539, "star": false}
+{"code": "0309", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de la Energía", "c": 11.069, "star": false}
+{"code": "0339", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de las Tecnologías de la Información Geoespacial", "c": 6.886, "star": false}
+{"code": "0310", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de Materiales", "c": 9.136, "star": false}
+{"code": "0385", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniero/a de Materiales (PARS)", "c": 10.113, "star": false}
+{"code": "0380", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniero/a de Minas (PARS)", "c": 10.103, "star": false}
+{"code": "0371", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniero/a de Montes (PARS)", "c": 8.603, "star": false}
+{"code": "0336", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de Organización", "c": 12.483, "star": false}
+{"code": "0311", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de Sistemas de Telecomunicación", "c": 9.103, "star": false}
+{"code": "0312", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de Sonido e Imagen", "c": 7.726, "star": false}
+{"code": "0313", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de Tecnologías y Servicios de Telecomunicación", "c": 9.28, "star": false}
+{"code": "0377", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniero/a de Telecomunicación (PARS)", "c": 11.688, "star": false}
+{"code": "0314", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería del Medio Natural", "c": 5.0, "star": false}
+{"code": "0315", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería del Software", "c": 10.125, "star": false}
+{"code": "0372", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniero/a del Software (PARS)", "c": 11.675, "star": false}
+{"code": "0316", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Eléctrica", "c": 10.415, "star": false}
+{"code": "0317", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Electrónica de Comunicaciones", "c": 8.564, "star": false}
+{"code": "0318", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Electrónica Industrial y Automática", "c": 10.825, "star": false}
+{"code": "0319", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería en Diseño Industrial y Desarrollo de Producto", "c": 12.414, "star": false}
+{"code": "0373", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniero/a Sistemas Informáticos Distribuidos y Embebidos (PARS)", "c": 9.114, "star": false}
+{"code": "0320", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería en Tecnología Minera / Ing. Geológica / Ing. Mineralúrgica y Metalúrgica de las Materias Primas / Ing. en Recursos Energéticos, Combustibles y Explosivos", "c": 8.114, "star": false}
+{"code": "0347", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería en Tecnologías Aeroespaciales", "c": 12.275, "star": false}
+{"code": "0337", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería en Tecnologías Ambientales", "c": 5.0, "star": false}
+{"code": "0321", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería en Tecnologías Industriales", "c": 11.978, "star": false}
+{"code": "0322", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Forestal", "c": 5.0, "star": false}
+{"code": "0323", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Geomática", "c": 5.0, "star": false}
+{"code": "0386", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniero/a Industrial (PARS)", "c": 13.328, "star": false}
+{"code": "0324", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Informática", "c": 10.311, "star": false}
+{"code": "0376", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniero/a Informática (PARS)", "c": 11.675, "star": false}
+{"code": "0326", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Mecánica", "c": 11.875, "star": false}
+{"code": "0387", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniero/a Naval y Oceánica (PARS)", "c": 11.886, "star": false}
+{"code": "0327", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Química (Castellana)", "c": 11.749, "star": false}
+{"code": "0328", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Química (Embajadores)", "c": 11.053, "star": false}
+{"code": "0329", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Telemática", "c": 8.902, "star": false}
+{"code": "0341", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería y Sistemas de datos (Campus Moncloa)", "c": 11.41, "star": false}
+{"code": "0331", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Matemáticas e Informática", "c": 11.714, "star": false}
+{"code": "0335", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Sistemas de Información", "c": 9.25, "star": false}
+{"code": "0332", "uni": "UPM", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Tecnologías para la Sociedad de la Información", "c": 8.75, "star": false}
+{"code": "0361", "uni": "UPM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Edificación - Administración y Dirección de Empresas", "c": 8.261, "star": false}
+{"code": "0366", "uni": "UPM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Civil y Territorial - Administración y Dirección de Empresas", "c": 10.9, "star": false}
+{"code": "0362", "uni": "UPM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Eléctrica - Ingeniería Electrónica Industrial y Automática", "c": 11.514, "star": false}
+{"code": "0367", "uni": "UPM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Electrónica de Comunicaciones - Ingeniería Telemática", "c": 8.872, "star": false}
+{"code": "0360", "uni": "UPM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería en Diseño Industrial y Desarrollo de Producto - Ingeniería Mecánica", "c": 12.896, "star": false}
+{"code": "0369", "uni": "UPM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Geomática e Ingeniería de las Tecnologías de la Información Geoespacial (Campus Sur)", "c": 5.0, "star": false}
+{"code": "0365", "uni": "UPM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Informática - Administración y Dirección de Empresas", "c": 11.809, "star": false}
+{"code": "0359", "uni": "UPM", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería y Sistemas de Datos e Ingeniería Telemática (Campus Sur)", "c": 8.628, "star": false}
+{"code": "0368", "uni": "UPM", "sec": "Grados Conjuntos", "adsc": false, "centre": null, "name": "Diseño de Moda (UPM) y Comercio (UCM)", "c": 5.0, "star": false}
+{"code": "0340", "uni": "UPM", "sec": null, "adsc": true, "centre": "Centro Superior de Diseño de Moda", "name": "Diseño de Moda", "c": 5.0, "star": false}
+{"code": "0600", "uni": "URJC", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Artes Visuales y Danza (Fuenlabrada)", "c": 5.0, "star": false}
+{"code": "0802", "uni": "URJC", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Bellas Artes (Aranjuez)", "c": 9.414, "star": false}
+{"code": "0806", "uni": "URJC", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Diseño Integral y Gestión de la Imagen (Aranjuez)", "c": 10.825, "star": false}
+{"code": "0884", "uni": "URJC", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Diseño Integral y Gestión de la Imagen (Madrid)", "c": 11.884, "star": false}
+{"code": "0601", "uni": "URJC", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Diseño y Gestión de Moda (Aranjuez)", "c": 10.544, "star": false}
+{"code": "0908", "uni": "URJC", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Filosofía (Fuenlabrada)", "c": 6.417, "star": false}
+{"code": "0720", "uni": "URJC", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Historia (Fuenlabrada)", "c": 5.0, "star": false}
+{"code": "0721", "uni": "URJC", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Lengua y Literatura Española (Fuenlabrada)", "c": 5.0, "star": false}
+{"code": "0722", "uni": "URJC", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Paisajismo (Fuenlabrada)", "c": 6.613, "star": false}
+{"code": "0833", "uni": "URJC", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Traducción e Interpretación (Aranjuez)", "c": 5.0, "star": false}
+{"code": "0885", "uni": "URJC", "sec": "Artes y Humanidades", "adsc": false, "centre": null, "name": "Traducción e Interpretación (Móstoles)", "c": 5.0, "star": false}
+{"code": "0610", "uni": "URJC", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Biología (Móstoles)", "c": 10.028, "star": false}
+{"code": "0611", "uni": "URJC", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Ciencia y Tecnología de los Alimentos (Móstoles)", "c": 7.69, "star": false}
+{"code": "0612", "uni": "URJC", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Ciencias Ambientales (Móstoles)", "c": 6.139, "star": false}
+{"code": "0613", "uni": "URJC", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Ciencias Experimentales (Móstoles)", "c": 7.324, "star": false}
+{"code": "0830", "uni": "URJC", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Matemáticas (Móstoles)", "c": 11.811, "star": false}
+{"code": "0907", "uni": "URJC", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Nanociencia y Nanotecnología (Móstoles)", "c": 11.636, "star": false}
+{"code": "0935", "uni": "URJC", "sec": "Ciencias", "adsc": false, "centre": null, "name": "Recursos Hídricos (Móstoles)", "c": 5.0, "star": false}
+{"code": "0620", "uni": "URJC", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Enfermería (Alcorcón)", "c": 11.85, "star": false}
+{"code": "0932", "uni": "URJC", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Farmacia (Alcorcón)", "c": 12.0, "star": false}
+{"code": "0621", "uni": "URJC", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Fisioterapia (Alcorcón)", "c": 11.214, "star": false}
+{"code": "0622", "uni": "URJC", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Medicina (Alcorcón)", "c": 13.082, "star": false}
+{"code": "0623", "uni": "URJC", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Odontología (Alcorcón)", "c": 12.734, "star": false}
+{"code": "0624", "uni": "URJC", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Psicología (Alcorcón)", "c": 10.61, "star": false}
+{"code": "0625", "uni": "URJC", "sec": "Ciencias de la Salud", "adsc": false, "centre": null, "name": "Terapia Ocupacional (Alcorcón)", "c": 9.35, "star": false}
+{"code": "0835", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ciencia e Ingeniería de Datos (Fuenlabrada)", "c": 10.539, "star": false}
+{"code": "0886", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Diseño y Desarrollo de Videojuegos (Madrid)", "c": 10.214, "star": false}
+{"code": "0815", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Diseño y Desarrollo de Videojuegos (Móstoles)", "c": 9.967, "star": false}
+{"code": "0643", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Fundamentos de la Arquitectura (Fuenlabrada)", "c": 10.553, "star": false}
+{"code": "0647", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Aeroespacial en Aeronavegación (Fuenlabrada)", "c": 12.054, "star": false}
+{"code": "0933", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Aeroespacial en Transporte y Aeropuertos (Fuenlabrada)", "c": 11.93, "star": false}
+{"code": "0912", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Aeroespacial en Vehículos Aeroespaciales (Fuenlabrada)", "c": 12.242, "star": false}
+{"code": "0630", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Ambiental (Móstoles)", "c": 8.315, "star": false}
+{"code": "0834", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Biomédica (Fuenlabrada)", "c": 12.511, "star": false}
+{"code": "0913", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Biomédica (inglés) (Fuenlabrada)", "c": 12.186, "star": false}
+{"code": "0631", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de Computadores (Móstoles)", "c": 9.428, "star": false}
+{"code": "0921", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de la Ciberseguridad (Móstoles)", "c": 10.853, "star": false}
+{"code": "0633", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de la Energía (Móstoles)", "c": 10.5, "star": false}
+{"code": "0634", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de Materiales (Móstoles)", "c": 9.064, "star": false}
+{"code": "0922", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de Robótica Software (Fuenlabrada)", "c": 10.436, "star": false}
+{"code": "0646", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería de Tecnologías Industriales (Móstoles)", "c": 10.964, "star": false}
+{"code": "0632", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería del Software (Móstoles)", "c": 10.09, "star": false}
+{"code": "0934", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Electrónica Industrial y Automática (Móstoles)", "c": 10.164, "star": false}
+{"code": "0648", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería en Organización Industrial (Móstoles)", "c": 11.225, "star": false}
+{"code": "0645", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería en Organización Industrial (Vicalvaro)", "c": 11.108, "star": false}
+{"code": "0635", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería en Sistemas Audiovisuales y Multimedia (Fuenlabrada)", "c": 7.65, "star": false}
+{"code": "0636", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería en Sistemas de Telecomunicación (Fuenlabrada)", "c": 9.203, "star": false}
+{"code": "0637", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería en Tecnologías de la Telecomunicación (Fuenlabrada)", "c": 9.587, "star": false}
+{"code": "0638", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería en Telemática (Fuenlabrada)", "c": 8.914, "star": false}
+{"code": "0639", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Informática (Móstoles)", "c": 10.655, "star": false}
+{"code": "0640", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Informática (Vicalvaro)", "c": 10.278, "star": false}
+{"code": "0914", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Mecánica (Móstoles)", "c": 11.23, "star": false}
+{"code": "0642", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Ingeniería Química (Móstoles)", "c": 10.639, "star": false}
+{"code": "0866", "uni": "URJC", "sec": "Ingeniería y Arquitectura", "adsc": false, "centre": null, "name": "Inteligencia Artificial (Móstoles)", "c": 10.4, "star": false}
+{"code": "0660", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Administración y Dirección de Empresas (Fuenlabrada)", "c": 9.7, "star": false}
+{"code": "0661", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Administración y Dirección de Empresas (Inglés) (Vicalvaro)", "c": 9.092, "star": false}
+{"code": "0662", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Administración y Direccion de Empresas (Móstoles)", "c": 9.414, "star": false}
+{"code": "0663", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Administración y Dirección de Empresas (Vicalvaro)", "c": 9.4, "star": false}
+{"code": "0664", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Administración y Dirección de Empresas (A Distancia) (Vicalvaro)", "c": 9.0, "star": false}
+{"code": "0812", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Ciencia Política y Gestión Pública (Fuenlabrada)", "c": 5.0, "star": false}
+{"code": "0665", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Ciencia Política y Gestión Pública (Vicalvaro)", "c": 5.865, "star": false}
+{"code": "0813", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Ciencia, Gestión e Ingeniería de Servicios (Madrid)", "c": 8.574, "star": false}
+{"code": "0845", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Ciencia, Gestión e Ingeniería de Servicios (Semipresencial) (Vicalvaro)", "c": 8.014, "star": false}
+{"code": "0893", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Ciencias de la Actividad Física y del Deporte (Fuenlabrada)", "c": 11.073, "star": false}
+{"code": "0667", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Comunicación Audiovisual (Fuenlabrada)", "c": 9.264, "star": false}
+{"code": "0668", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Comunicación Audiovisual (Vicalvaro)", "c": 9.65, "star": false}
+{"code": "0946", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Comunicación Digital (Fuenlabrada)", "c": 9.39, "star": false}
+{"code": "0761", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Contabilidad y Finanzas (Fuenlabrada)", "c": 8.68, "star": false}
+{"code": "0707", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Contabilidad y Finanzas (Móstoles)", "c": 8.949, "star": false}
+{"code": "0895", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Contabilidad y Finanzas (A Distancia) (Vicálvaro)", "c": 8.0, "star": false}
+{"code": "0702", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Contabilidad y Finanzas (Vicalvaro)", "c": 9.15, "star": false}
+{"code": "0708", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Criminología (Alcorcón)", "c": 10.803, "star": false}
+{"code": "0669", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Criminología (Vicalvaro)", "c": 11.068, "star": false}
+{"code": "0670", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Derecho (Fuenlabrada)", "c": 10.089, "star": false}
+{"code": "0671", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Derecho (Móstoles)", "c": 9.434, "star": false}
+{"code": "0672", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Derecho (Vicalvaro)", "c": 9.378, "star": false}
+{"code": "0673", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Derecho (Semipresencial) (Vicalvaro)", "c": 8.27, "star": false}
+{"code": "0898", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Dirección y Gestión de Empresas en el Ámbito Digital (Vicálvaro)", "c": 10.711, "star": false}
+{"code": "0674", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Economía (Fuenlabrada)", "c": 9.2, "star": false}
+{"code": "0849", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Economía (Inglés) (Madrid)", "c": 5.189, "star": false}
+{"code": "0899", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Economía (Móstoles)", "c": 9.091, "star": false}
+{"code": "0675", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Economía (Vicalvaro)", "c": 9.265, "star": false}
+{"code": "0900", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Economía Financiera y Actuarial (Móstoles)", "c": 8.828, "star": false}
+{"code": "0676", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Economía Financiera y Actuarial (Vicalvaro)", "c": 9.512, "star": false}
+{"code": "0678", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Educación Infantil (Fuenlabrada)", "c": 9.21, "star": false}
+{"code": "0829", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Educación Infantil (Inglés) (Vicalvaro)", "c": 5.0, "star": false}
+{"code": "0679", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Educación Infantil (Móstoles)", "c": 9.211, "star": false}
+{"code": "0680", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Educación Infantil (Semipresencial) (Vicalvaro)", "c": 8.93, "star": false}
+{"code": "0681", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Educación Primaria y Educación Primaria mención Educación Física (Fuenlabrada)", "c": 9.989, "star": false}
+{"code": "0682", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Educación Primaria y Educación Primaria mención Educación Musical, Educación Física, Ciencias y Matemáticas (Móstoles)", "c": 10.153, "star": false}
+{"code": "0683", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Educación Primaria y Educación Primaria mención Lengua Extranjera Inglés (Vicalvaro)", "c": 8.627, "star": false}
+{"code": "0705", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Educación Primaria (Semipresencial) (Vicalvaro)", "c": 9.653, "star": false}
+{"code": "0851", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Lengua de Signos Española y Comunidad Sorda (Alcorcón)", "c": 5.0, "star": false}
+{"code": "0852", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Lengua de Signos Española y Comunidad Sorda (Madrid)", "c": 5.0, "star": false}
+{"code": "0808", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Marketing (Aranjuez)", "c": 9.434, "star": false}
+{"code": "0686", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Marketing (Fuenlabrada)", "c": 10.653, "star": false}
+{"code": "0762", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Marketing (Móstoles)", "c": 10.453, "star": false}
+{"code": "0687", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Marketing (Inglés) (Vicalvaro)", "c": 9.203, "star": false}
+{"code": "0688", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Marketing (Vicalvaro)", "c": 11.317, "star": false}
+{"code": "0689", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Periodismo (Fuenlabrada)", "c": 8.717, "star": false}
+{"code": "0691", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Periodismo (Semipresencial) (Fuenlabrada)", "c": 7.282, "star": false}
+{"code": "0690", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Periodismo (Vicalvaro)", "c": 8.578, "star": false}
+{"code": "0853", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Protocolo, Organización de Eventos y Com. Corporativa (Inglés) (Madrid)", "c": 7.703, "star": false}
+{"code": "0831", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Protocolo, Organización de Eventos y Com. Corporativa (Vicalvaro)", "c": 10.195, "star": false}
+{"code": "0692", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Publicidad y Relaciones Públicas (Fuenlabrada)", "c": 10.427, "star": false}
+{"code": "0694", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Publicidad y Relaciones Públicas (Semipresencial) (Fuenlabrada)", "c": 9.229, "star": false}
+{"code": "0693", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Publicidad y Relaciones Públicas (Vicalvaro)", "c": 10.332, "star": false}
+{"code": "0916", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Relaciones Internacionales (Aranjuez)", "c": 10.965, "star": false}
+{"code": "0760", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Relaciones Internacionales (Fuenlabrada)", "c": 11.725, "star": false}
+{"code": "0759", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Relaciones Internacionales (Inglés) (Vicalvaro)", "c": 11.286, "star": false}
+{"code": "0695", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Relaciones Laborales y Recursos Humanos (Alcorcón)", "c": 8.036, "star": false}
+{"code": "0696", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Relaciones Laborales y Recursos Humanos (Vicalvaro)", "c": 7.939, "star": false}
+{"code": "0832", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Trabajo Social (Alcorcón)", "c": 8.589, "star": false}
+{"code": "0698", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Turismo (Fuenlabrada)", "c": 5.0, "star": false}
+{"code": "0699", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Turismo (Inglés) (Vicalvaro)", "c": 5.0, "star": false}
+{"code": "0700", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Turismo (Vicalvaro)", "c": 5.0, "star": false}
+{"code": "0854", "uni": "URJC", "sec": "Ciencias Sociales y Jurídicas", "adsc": false, "centre": null, "name": "Turismo (Semipresencial) (Vicalvaro)", "c": 5.0, "star": false}
+{"code": "0872", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "ADE (A distancia) (Vicálvaro) - Ciencia, Gestión e Ingeniería de Servicios (Presencial) (Madrid)", "c": 9.304, "star": false}
+{"code": "0871", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "ADE (Presencial) - Ciencia, Gestión e Ingeniería de Servicios (Semipresencial) (Vicalvaro)", "c": 10.686, "star": false}
+{"code": "0887", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Administración y Dirección de Empresas - Derecho (Fuenlabrada)", "c": 9.5, "star": false}
+{"code": "0873", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Administración y Dirección de Empresas - Derecho (Madrid)", "c": 10.114, "star": false}
+{"code": "0710", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Administración y Dirección de Empresas - Derecho (Móstoles)", "c": 9.375, "star": false}
+{"code": "0712", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Administración y Dirección de Empresas - Derecho (Vicalvaro)", "c": 10.211, "star": false}
+{"code": "0890", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Administración y Dirección de Empresas - Marketing (Vicálvaro)", "c": 12.486, "star": false}
+{"code": "0856", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Bellas Artes - Diseño Integral y Gestión de la Imagen (Aranjuez)", "c": 12.478, "star": false}
+{"code": "0855", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Bellas Artes (Presencial) (Aranjuez) - Turismo (Semipresencial) (Vicalvaro)", "c": 8.314, "star": false}
+{"code": "0820", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ciencia Política y Gestión Pública - Derecho (Fuenlabrada)", "c": 10.186, "star": false}
+{"code": "0714", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ciencia Política y Gestión Pública - Derecho (Vicalvaro)", "c": 9.975, "star": false}
+{"code": "0816", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ciencia Política y Gestión Pública - Economía (Fuenlabrada)", "c": 7.9, "star": false}
+{"code": "0739", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ciencia Política y Gestión Pública - Economía (Vicalvaro)", "c": 9.936, "star": false}
+{"code": "0817", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ciencia Política y Gestión Pública - Periodismo (Fuenlabrada)", "c": 6.919, "star": false}
+{"code": "0740", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ciencia Política y Gestión Pública - Periodismo (Vicalvaro)", "c": 9.994, "star": false}
+{"code": "0868", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ciencia, Gestión e Ingeniería de Servicios (Semipresencial) - Ingeniería en Organización Industrial (Presencial) (Vicalvaro)", "c": 10.5, "star": false}
+{"code": "0874", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ciencia, Gestión e Ingeniería de Servicios (Semipresencial) - Marketing (Presencial) (Vicalvaro)", "c": 10.403, "star": false}
+{"code": "0875", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ciencia, Gestión e Ingeniería de Servicios (Semipresencial) - Turismo (Presencial) (Vicalvaro)", "c": 6.164, "star": false}
+{"code": "0894", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ciencias de la Actividad Física y del Deporte (Presencial) (Fuenlabrada) - Educacion Primaria Mención Educación Física (Semipresencial) (Vicálvaro)", "c": 11.98, "star": false}
+{"code": "0713", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Comunicación Audiovisual - ADE (Fuenlabrada)", "c": 9.568, "star": false}
+{"code": "0742", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Contabilidad y Finanzas - Relaciones Laborales y RR.HH. (Vicalvaro)", "c": 9.8, "star": false}
+{"code": "0743", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Criminología - Derecho (Vicalvaro)", "c": 12.852, "star": false}
+{"code": "0869", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Criminología - Ingeniería Informática (Vicalvaro)", "c": 11.45, "star": false}
+{"code": "0819", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Criminología - Psicología (Alcorcón)", "c": 12.855, "star": false}
+{"code": "0876", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Criminología - Trabajo Social (Alcorcón)", "c": 12.553, "star": false}
+{"code": "0715", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Derecho - Periodismo (Vicalvaro)", "c": 12.075, "star": false}
+{"code": "0821", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Derecho - Relaciones Internacionales (Fuenlabrada)", "c": 13.554, "star": false}
+{"code": "0944", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Derecho - Relaciones Internacionales (Inglés) (Vicálvaro)", "c": 13.428, "star": false}
+{"code": "0716", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Derecho - Relaciones Laborales y Recursos Humanos (Vicalvaro)", "c": 9.653, "star": false}
+{"code": "0877", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Derecho (Semipresencial) - Relac. Internac. (Inglés) (Presencial) (Vicalvaro)", "c": 12.966, "star": false}
+{"code": "0826", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Diseño y Desarrollo de Videojuegos - Ing. de Computadores (Móstoles)", "c": 10.068, "star": false}
+{"code": "0857", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Diseño y Gestión de Moda - Bellas Artes (Aranjuez)", "c": 11.464, "star": false}
+{"code": "0858", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Diseño y Gestión de Moda - Diseño Integral y Gest de la Imagen (Aranjuez)", "c": 11.85, "star": false}
+{"code": "0717", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Economía - Derecho (Fuenlabrada)", "c": 12.086, "star": false}
+{"code": "0903", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Economía - Derecho (Móstoles)", "c": 11.7, "star": false}
+{"code": "0718", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Economía - Derecho (Vicalvaro)", "c": 12.19, "star": false}
+{"code": "0859", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Economía - Historia (Fuenlabrada)", "c": 10.765, "star": false}
+{"code": "0904", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Economía - Matemáticas (Móstoles)", "c": 12.764, "star": false}
+{"code": "0719", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Economía - Periodismo (Vicalvaro)", "c": 11.264, "star": false}
+{"code": "0901", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Economía Financiera y Actuarial - ADE (Móstoles)", "c": 11.461, "star": false}
+{"code": "0745", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Economía Financiera y Actuarial - ADE (Vicalvaro)", "c": 11.986, "star": false}
+{"code": "0902", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Economía Financiera y Actuarial - Economía (Móstoles)", "c": 10.889, "star": false}
+{"code": "0746", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Economía Financiera y Actuarial - Economía (Vicalvaro)", "c": 11.553, "star": false}
+{"code": "0823", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Educación Infantil - Educación Primaria (Fuenlabrada)", "c": 12.225, "star": false}
+{"code": "0905", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Filosofía - Ciencia Política y Gestión Pública (Fuenlabrada)", "c": 5.375, "star": false}
+{"code": "0906", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Filosofía - Economía (Fuenlabrada)", "c": 11.323, "star": false}
+{"code": "0861", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Fundamentos de la Arquitectura - Paisajismo (Fuenlabrada)", "c": 10.543, "star": false}
+{"code": "0865", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Historia - Turismo (Fuenlabrada)", "c": 5.0, "star": false}
+{"code": "0947", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Historia (Presencial) (Fuenlabrada) - Turismo (Semipresencial) (Vicálvaro)", "c": 5.0, "star": false}
+{"code": "0747", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Ambiental - Ingeniería en Organización Industrial (Móstoles)", "c": 9.861, "star": false}
+{"code": "0723", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería de la Energía - Ingeniería Ambiental (Móstoles)", "c": 10.214, "star": false}
+{"code": "0748", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería de la Energia - Ingeniería en Organización Industrial (Móstoles)", "c": 11.207, "star": false}
+{"code": "0724", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería de Materiales - Ingeniería de la Energía (Móstoles)", "c": 9.911, "star": false}
+{"code": "0749", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería de Materiales - Ingeniería en Organización Industrial (Móstoles)", "c": 10.203, "star": false}
+{"code": "0726", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería del Software - Matemáticas (Móstoles)", "c": 12.8, "star": false}
+{"code": "0779", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería en Tecnología de Telecomunicación - Ingeniería Aeroespacial en", "c": 12.602, "star": false}
+{"code": "0730", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Informática - ADE (Móstoles)", "c": 11.575, "star": false}
+{"code": "0727", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Informática - Ingeniería de Computadores (Móstoles)", "c": 10.575, "star": false}
+{"code": "0728", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Informática - Ingeniería del Software (Móstoles)", "c": 11.386, "star": false}
+{"code": "0729", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Informática - Matemáticas (Móstoles)", "c": 13.148, "star": false}
+{"code": "0870", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Informática (Presencial) - Administración y Dirección de Empresas (A distancia) (Vicalvaro)", "c": 10.989, "star": false}
+{"code": "0756", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Química - Ingeniería en Organización Industrial (Móstoles)", "c": 11.233, "star": false}
+{"code": "0732", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Química - Ingeniería Ambiental (Móstoles)", "c": 10.561, "star": false}
+{"code": "0733", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Química - Ingeniería de la Energía (Móstoles)", "c": 10.949, "star": false}
+{"code": "0725", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Ingeniería Sistemas de Telecomunicación - ADE (Fuenlabrada)", "c": 10.975, "star": false}
+{"code": "0915", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Lengua de Signos Española y Comunidad Sorda - Terapia Ocupacional (Alcorcón)", "c": 10.164, "star": false}
+{"code": "0880", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Lengua de Signos Española y Comunidad Sorda - Trabajo Social (Alcorcón)", "c": 8.414, "star": false}
+{"code": "0879", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Lengua de Signos Española y Comunidad Sorda (Presencial) (Alcorcón) - Educación Primaria (Semipresencial) (Vicálvaro)", "c": 9.14, "star": false}
+{"code": "0734", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Periodismo - Comunicación Audiovisual (Fuenlabrada)", "c": 9.787, "star": false}
+{"code": "0735", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Periodismo - Comunicación Audiovisual (Vicalvaro)", "c": 10.223, "star": false}
+{"code": "0736", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Publicidad y Relaciones Públicas - ADE (Fuenlabrada)", "c": 11.636, "star": false}
+{"code": "0773", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Publicidad y Relaciones Públicas - Marketing (Fuenlabrada)", "c": 13.089, "star": false}
+{"code": "0825", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Relaciones Internacionales - Ciencia Política y Gestión Pública (Fuenlabrada)", "c": 12.688, "star": false}
+{"code": "0778", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Relaciones Internacionales - Economia (Fuenlabrada)", "c": 12.267, "star": false}
+{"code": "0774", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Relaciones Internacionales - Periodismo (Fuenlabrada)", "c": 12.801, "star": false}
+{"code": "0836", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Relaciones Internacionales (inglés) - Protocolo, Organización de Eventos y Comunicación Corporativa (Vicalvaro)", "c": 13.127, "star": false}
+{"code": "0881", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Relaciones Laborales y RR.HH - Trabajo Social (Alcorcón)", "c": 9.928, "star": false}
+{"code": "0737", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Turismo - Administración y Dirección de Empresas (Fuenlabrada)", "c": 8.261, "star": false}
+{"code": "0738", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Turismo - Administración y Dirección de Empresas (Vicalvaro)", "c": 8.07, "star": false}
+{"code": "0936", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Turismo - Marketing (Vicalvaro)", "c": 10.728, "star": false}
+{"code": "0948", "uni": "URJC", "sec": "Dobles Grados", "adsc": false, "centre": null, "name": "Turismo (Semipresencial) - Marketing (Presencial) (Vicálvaro)", "c": 8.375, "star": false}
+{"code": "0750", "uni": "URJC", "sec": null, "adsc": true, "centre": "CES Escuela Superior Empresarial Relaciones Públicas-ESERP", "name": "Administración y Dirección de Empresas", "c": 5.0, "star": false}
+{"code": "0888", "uni": "URJC", "sec": null, "adsc": true, "centre": "CES Escuela Superior Empresarial Relaciones Públicas-ESERP", "name": "Administración y Dirección de Empresas - Derecho", "c": 5.0, "star": false}
+{"code": "0795", "uni": "URJC", "sec": null, "adsc": true, "centre": "CES Escuela Superior Empresarial Relaciones Públicas-ESERP", "name": "Criminología", "c": 5.0, "star": false}
+{"code": "0889", "uni": "URJC", "sec": null, "adsc": true, "centre": "CES Escuela Superior Empresarial Relaciones Públicas-ESERP", "name": "Criminología - Derecho", "c": 5.0, "star": false}
+{"code": "0846", "uni": "URJC", "sec": null, "adsc": true, "centre": "CES Escuela Superior Empresarial Relaciones Públicas-ESERP", "name": "Derecho", "c": 5.0, "star": false}
+{"code": "0941", "uni": "URJC", "sec": null, "adsc": true, "centre": "CES Escuela Superior Empresarial Relaciones Públicas-ESERP", "name": "Educación Infantil", "c": 5.0, "star": false}
+{"code": "0752", "uni": "URJC", "sec": null, "adsc": true, "centre": "CES Escuela Superior Empresarial Relaciones Públicas-ESERP", "name": "Marketing", "c": 5.0, "star": false}
+{"code": "0790", "uni": "URJC", "sec": null, "adsc": true, "centre": "Escuela Superior de Artes Escénicas y Espectáculos-TAI", "name": "Artes Escénicas - Interpretación Audiovisual", "c": 5.0, "star": false}
+{"code": "0929", "uni": "URJC", "sec": null, "adsc": true, "centre": "Escuela Superior de Artes Escénicas y Espectáculos-TAI", "name": "Artes Escénicas e Interpretación Audiovisual (inglés)", "c": 5.0, "star": false}
+{"code": "0792", "uni": "URJC", "sec": null, "adsc": true, "centre": "Escuela Superior de Artes Escénicas y Espectáculos-TAI", "name": "Bellas Artes", "c": 5.0, "star": false}
+{"code": "0793", "uni": "URJC", "sec": null, "adsc": true, "centre": "Escuela Superior de Artes Escénicas y Espectáculos-TAI", "name": "Cinematografía", "c": 5.0, "star": false}
+{"code": "0945", "uni": "URJC", "sec": null, "adsc": true, "centre": "Escuela Superior de Artes Escénicas y Espectáculos-TAI", "name": "Cinematografía (inglés)", "c": 5.0, "star": false}
+{"code": "0937", "uni": "URJC", "sec": null, "adsc": true, "centre": "Escuela Superior de Artes Escénicas y Espectáculos-TAI", "name": "Composición Musical", "c": 5.0, "star": false}
+{"code": "0930", "uni": "URJC", "sec": null, "adsc": true, "centre": "Escuela Superior de Artes Escénicas y Espectáculos-TAI", "name": "Composición Musical (inglés)", "c": 5.0, "star": false}
+{"code": "0939", "uni": "URJC", "sec": null, "adsc": true, "centre": "Escuela Superior de Artes Escénicas y Espectáculos-TAI", "name": "Fotografía y Creación Audiovisual", "c": 5.0, "star": false}
+{"code": "0796", "uni": "URJC", "sec": null, "adsc": true, "centre": "CES IEB", "name": "Administración y Dirección de Empresas", "c": 5.0, "star": false}
+{"code": "0839", "uni": "URJC", "sec": null, "adsc": true, "centre": "CEDEU", "name": "Administración y Dirección de Empresas", "c": 5.0, "star": false}
+{"code": "0840", "uni": "URJC", "sec": null, "adsc": true, "centre": "CEDEU", "name": "Administración y Dirección de Empresas (A distancia)", "c": 5.0, "star": false}
+{"code": "0841", "uni": "URJC", "sec": null, "adsc": true, "centre": "CEDEU", "name": "Derecho", "c": 5.0, "star": false}
+{"code": "0842", "uni": "URJC", "sec": null, "adsc": true, "centre": "CEDEU", "name": "Derecho (Semipresencial)", "c": 5.0, "star": false}
+{"code": "0931", "uni": "URJC", "sec": null, "adsc": true, "centre": "CEDEU", "name": "Marketing", "c": 5.0, "star": false}
+{"code": "0924", "uni": "URJC", "sec": null, "adsc": true, "centre": "CEDEU", "name": "Protocolo, Organización de Eventos y Comunicación Corporativa", "c": 5.0, "star": false}
+{"code": "0942", "uni": "URJC", "sec": null, "adsc": true, "centre": "IUNIT", "name": "Administración y Dirección de Empresas", "c": 5.0, "star": false}
+{"code": "0943", "uni": "URJC", "sec": null, "adsc": true, "centre": "IUNIT", "name": "Administración y Dirección de Empresas (A distancia)", "c": 5.0, "star": false}

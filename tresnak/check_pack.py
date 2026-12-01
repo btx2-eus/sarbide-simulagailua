@@ -18,6 +18,7 @@ def check(pack, subject_ids, years=YEARS):
         err.append(f'uni.code not valid: {code!r}')
     for k in ('short', 'name', 'comm', 'src', 'checked'):
         if not u.get(k): err.append(f'uni.{k} missing')
+    if isinstance(u.get('short'), dict) and not all(u['short'].get(l) for l in ('eus', 'cas')): err.append('uni.short needs eus and cas')
     for k in ('name', 'comm'):
         if not all((u.get(k) or {}).get(l) for l in ('eus', 'cas')): err.append(f'uni.{k} needs eus and cas')
     for k in ('cuts', 'weights', 'prein'):
@@ -26,7 +27,7 @@ def check(pack, subject_ids, years=YEARS):
     W = pack.get('weights') or {}
     for row, w in W.items():
         for s, v in w.items():
-            if s not in subject_ids: err.append(f'weights.{row}: unknown subject {s!r}')
+            if s.removesuffix('@adm') not in subject_ids: err.append(f'weights.{row}: unknown subject {s!r}')  # '@adm': only when taken in the admission phase
             if v not in COEFS: err.append(f'weights.{row}.{s}: coefficient {v} not 0.1/0.2')
     keys = set()
     last = str(years[-1])

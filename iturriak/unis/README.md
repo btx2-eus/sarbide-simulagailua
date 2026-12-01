@@ -53,4 +53,7 @@ Azken urteko ebaki-notak QEDUrekin alderatu (Ministerioa, unibertsitate publikoa
   Gradu bikoitzetan, `w`-n bi errenkada (altuena hartzen da).
 - `rama`: jakintza-adarra(k), 1 Arte eta Humanitateak, 2 Zientziak, 3 Osasun Zientziak, 4 Gizarte eta Lege Zientziak, 5 Ingeniaritza eta Arkitektura (LHko lehentasunerako).
 - `h`: urtea → `p` plazak (ezezaguna bada `null`), `c` ebaki-nota (5–14), `f`: `""`, `"*"` (plazak bete gabe, `c: null`) edo `"E"`. Azken urtea derrigorrezkoa.
+- `short`: testua edo `{"eus", "cas"}` (adib. Madril / Madrid). `pub` (aukerakoa, `{"eus", "cas"}`): nork argitaratzen dituen notak, taularen oharrerako ("Madrilgo Erkidegoak" / "la Comunidad de Madrid"); bestela `<short>k` / `la <short>`.
+- Haztapen-gakoa `<id>@adm`: ikasgaia onarpen-fasean egiten bada bakarrik haztatzen du (adib. Madril: Filosofiaren / Espainiako Historia).
+- Eskaera bakarra unibertsitate batzuentzat (Madrilgo barruti bakarra): pakete bakarra, eta unibertsitatea campusean.
 - `req` / `note` (aukerakoak): `{"eus": "…", "cas": "…"}` testua, txartelean agertzen da.

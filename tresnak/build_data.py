@@ -272,7 +272,7 @@ for pf in sorted(glob.glob(os.path.join(IT, 'unis', '*', 'pack.json'))):
     if problems:
         raise SystemExit(f'{pf}:\n  - ' + '\n  - '.join(problems))
     u = pack['uni']; code = u['code']
-    UNIS[code] = {k: u[k] for k in ('short', 'name', 'comm', 'max', 'src', 'checked')}
+    UNIS[code] = {k: u[k] for k in ('short', 'name', 'comm', 'max', 'src', 'checked', 'pub') if k in u}
     for row, w in pack['weights'].items():
         W[f'{code}:{row}'] = {'w': w, 'prio': False, 'rama': None}
     for d in pack['degrees']:
@@ -284,7 +284,7 @@ for pf in sorted(glob.glob(os.path.join(IT, 'unis', '*', 'pack.json'))):
         degrees.append(deg)
     print('pack', code, len(pack['degrees']), 'degrees')
 
-used = {s for r in W.values() for s in r['w']}
+used = {s.removesuffix('@adm') for r in W.values() for s in r['w']}
 CYC_EU = json.load(open('iturriak/fp/zikloak_eu.json'))
 data = {
     'years': [2022, 2023, 2024, 2025, 2026],
