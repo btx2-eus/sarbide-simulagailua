@@ -177,7 +177,48 @@ table.yrs tr.last td { font-weight: 700; }
 .mk { display: inline-block; min-width: 22px; text-align: center; border-radius: 4px; font-weight: 700; }
 .mk.y { color: var(--good); }
 .mk.n { color: var(--bad); }
-.flag { font-size: .72rem; color: var(--muted); margin-left: 4px; }
+.flag { font-size: .7rem; color: var(--muted); margin-left: 2px; font-weight: 700; }
+ul.flags { list-style: none; margin: -4px 0 0; padding: 0; display: grid; gap: 2px; font-size: .8rem; color: var(--muted); }
+ul.flags b { color: var(--ink); margin-right: 2px; }
+.deg { scroll-margin-top: 150px; }
+@media (max-width: 920px) { .deg { scroll-margin-top: 12px; } }
+
+.panel { background: var(--sheet); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px; display: grid; gap: 8px; min-width: 0; }
+.panel h2 { font-size: 1.12rem; font-weight: 700; }
+.panel p { margin: 0; }
+.vp { display: inline-block; font-size: .76rem; font-weight: 700; padding: 1px 9px; border-radius: 999px; white-space: nowrap; }
+.mini { font-family: var(--f-num); font-size: .74rem; color: var(--muted); }
+.ovsum { display: flex; flex-wrap: wrap; gap: 6px; }
+table.ovt { width: 100%; border-collapse: collapse; font-size: .88rem; }
+table.ovt th, table.ovt td { padding: 6px 6px; border-bottom: 1px solid var(--line); text-align: right; vertical-align: middle; }
+table.ovt th { font-size: .7rem; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; font-weight: 700; white-space: nowrap; }
+table.ovt td.num { font-family: var(--f-num); white-space: nowrap; }
+table.ovt td.rk { font-family: var(--f-num); font-weight: 600; color: var(--accent); text-align: center; }
+table.ovt th:nth-child(2), table.ovt td.dn { text-align: left; }
+table.ovt td.dn a { color: var(--ink); font-weight: 700; text-decoration: none; }
+table.ovt td.dn a:hover { text-decoration: underline; }
+table.ovt td.dn small { display: block; color: var(--muted); font-size: .76rem; }
+table.ovt td.res { white-space: nowrap; }
+table.mx { border-collapse: separate; border-spacing: 3px; font-size: .84rem; }
+table.mx th { font-family: var(--f-num); font-size: .74rem; color: var(--muted); font-weight: 600; text-align: center; }
+table.mx th.sn { font-family: var(--f-body); text-align: left; font-weight: 400; color: var(--ink); min-width: 150px; max-width: 240px; padding-right: 6px; line-height: 1.25; }
+table.mx thead th.sn { font-size: .7rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); font-weight: 700; }
+table.mx tr.pick th.sn span { background: linear-gradient(transparent 55%, var(--marker) 55%); }
+table.mx td.c { width: 34px; min-width: 34px; height: 26px; text-align: center; border-radius: 4px; font-family: var(--f-num); font-size: .72rem; background: var(--paper); }
+table.mx td.c2 { background: var(--ink); color: var(--sheet); }
+table.mx td.c1 { background: #c9d6d0; color: var(--ink); }
+.tag { display: inline-block; font-size: .66rem; font-weight: 700; border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; margin-left: 4px; color: var(--muted); vertical-align: 1px; }
+.tag.best { background: var(--marker); border-color: var(--marker); color: var(--ink); }
+.tag.mine { border-color: var(--accent); color: var(--accent); }
+@media (max-width: 520px) {
+  table.ovt .cut { display: none; }
+  table.ovt { font-size: .8rem; } table.ovt th, table.ovt td { padding: 5px 3px; }
+  table.ovt td.res .vp { font-size: .7rem; padding: 1px 6px; }
+  table.ovt td.res .mini { display: none; }
+  table.ovt td.dn { hyphens: auto; }
+  table.mx th.sn { min-width: 120px; }
+  table.mx td.c { width: 28px; min-width: 28px; }
+}
 .diff.pos { color: var(--good); }
 .diff.neg { color: var(--bad); }
 
@@ -189,6 +230,8 @@ table.needt th { text-align: right; font-size: .74rem; color: var(--muted); font
 table.needt th:first-child, table.needt td:first-child { text-align: left; }
 table.needt td { padding: 4px 6px; border-top: 1px solid rgba(13, 107, 87, .18); text-align: right; }
 table.needt td.num { font-family: var(--f-num); font-weight: 600; font-size: .98rem; white-space: nowrap; }
+td.num small { display: block; font-family: var(--f-body); font-size: .7rem; font-weight: 400; color: var(--muted); }
+table.needt td:first-child .num { white-space: nowrap; }
 .tile.main .v.blank, .nag .v.blank { background: none; }
 .small { font-size: .84rem; color: var(--muted); }
 .wlist { font-size: .86rem; }
@@ -284,11 +327,22 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       flagStar: 'Plazak ez ziren bete: 5 nahikoa zen.',
       flagE: v => `Ohiko deialdian plazak ez ziren bete (5 nahikoa). ${v} ezohiko deialdiko nota da.`,
       legYou: 'Zure nota', legLast: `${LAST}-${(LAST + 1) % 100}`, legOld: 'Aurreko urteak', legBand: 'Bost urteetako tartea',
+      ovTitle: 'Zure zerrenda', ovDeg: 'Gradua', ovYou: 'Zure nota', ovCut: 'Ebaki-nota', ovNeed: 'SF behar', ovRes: 'Emaitza',
+      ovNoNag: 'USaPeko notak sartzean, hemen ikusiko duzu gradu bakoitzean sartuko zinatekeen. Bitartean, “SF behar”: azken ebaki-notara iristeko sarbide-fasean behar duzuna, orain dituzun haztapenekin.',
+      ovStar: '* Plazak ez ziren bete: 5 nahikoa zen.',
+      subjTitle: 'Zein ikasgai aurkeztu onarpen-fasean?',
+      subjBest: (list, k, n) => `Zure graduetarako konbinazio onena: <b>${list}</b>. Horrekin, haztapen osoa (0,2 + 0,2) lortuko zenuke <b>${k}/${n}</b> gradutan.`,
+      subjNone: (k, n) => `Sarbide-faseko azterketekin dagoeneko lortzen duzu ahal den haztapenik onena (osoa ${k}/${n} gradutan).`,
+      subjNow: (k, n) => `Orain aukeratuta dituzun ikasgaiekin: haztapen osoa ${k}/${n} gradutan.`,
+      subjNote: 'Onarpen-fasean gehienez 3 ikasgai + bigarren atzerriko hizkuntza; 5 edo gehiago atera behar da kontatzeko, eta gradu bakoitzean bi haztapen onenak bakarrik kontatzen dira. Normalean hobe da batxilergoan landu dituzun ikasgaiak aukeratzea.',
+      subjCol: 'Ikasgaia', subjLegend: 'Zutabeak: zure zerrendako graduak (1–8). Iluna = 0,2 · argia = 0,1.',
+      tagSF: 'SF', tagSFt: 'Sarbide-fasean dagoeneko', tagMine: '✓', tagMinet: 'Zuk aukeratua', tagBest: '★', tagBestt: 'Konbinazio onena',
+      more: n => `Erakutsi denak (${n})`, less: 'Gutxiago erakutsi',
       needTitle: 'Zenbat behar duzu?',
       needGoal: 'Helburua', needLastRow: yr => `${yr}ko ebaki-nota`, needMaxRow: 'Bost urteetako altuena',
       needColA: b => `Sarbide-fasean<small>${b > 0 ? 'orain dituzun haztapenekin' : 'haztapenik gabe'}</small>`,
       needColB: c => `Azterketa guztietan<small>haztapenak: ${c}</small>`,
-      needMin: '4 (gutxienekoa)',
+      needMin: '4 <small>gutxienekoa</small>',
       needOver: '> 10',
       needBN: 'Lehenik, sartu batxilergoko notak.',
       needNote: '“Azterketa guztietan”: sarbide-faseko 5 azterketetan eta gradu honetan gehien haztatzen duten bi ikasgaietan nota bera aterako bazenu.',
@@ -363,11 +417,22 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       flagStar: 'Quedaron plazas libres: bastaba un 5.',
       flagE: v => `En la convocatoria ordinaria quedaron plazas libres (bastaba un 5). ${v} es la nota de la extraordinaria.`,
       legYou: 'Tu nota', legLast: `${LAST}-${(LAST + 1) % 100}`, legOld: 'Años anteriores', legBand: 'Rango de los cinco años',
+      ovTitle: 'Tu lista', ovDeg: 'Grado', ovYou: 'Tu nota', ovCut: 'Corte', ovNeed: 'FA necesaria', ovRes: 'Resultado',
+      ovNoNag: 'Cuando metas las notas de la PAU verás aquí si habrías entrado en cada grado. Mientras tanto, «FA necesaria»: lo que necesitas en la fase de acceso para llegar al último corte, con tus ponderaciones actuales.',
+      ovStar: '* Quedaron plazas libres: bastaba un 5.',
+      subjTitle: '¿Qué materias presentar en la fase de admisión?',
+      subjBest: (list, k, n) => `La mejor combinación para tus grados: <b>${list}</b>. Con ella tendrías la ponderación completa (0,2 + 0,2) en <b>${k}/${n}</b> grados.`,
+      subjNone: (k, n) => `Con los exámenes de la fase de acceso ya consigues la mejor ponderación posible (completa en ${k}/${n} grados).`,
+      subjNow: (k, n) => `Con las materias que has elegido: ponderación completa en ${k}/${n} grados.`,
+      subjNote: 'En la fase de admisión, hasta 3 materias + segunda lengua extranjera; hay que sacar 5 o más para que cuenten, y en cada grado solo cuentan las dos mejores ponderaciones. Normalmente conviene elegir materias que hayas cursado.',
+      subjCol: 'Materia', subjLegend: 'Columnas: los grados de tu lista (1–8). Oscuro = 0,2 · claro = 0,1.',
+      tagSF: 'FA', tagSFt: 'Ya en la fase de acceso', tagMine: '✓', tagMinet: 'Elegida por ti', tagBest: '★', tagBestt: 'Mejor combinación',
+      more: n => `Mostrar todas (${n})`, less: 'Mostrar menos',
       needTitle: '¿Cuánto necesitas?',
       needGoal: 'Objetivo', needLastRow: yr => `Corte ${yr}`, needMaxRow: 'El más alto de los cinco años',
       needColA: b => `En la fase de acceso<small>${b > 0 ? 'con tus ponderaciones actuales' : 'sin ponderaciones'}</small>`,
       needColB: c => `En todos los exámenes<small>ponderaciones: ${c}</small>`,
-      needMin: '4 (mínimo)',
+      needMin: '4 <small>mínimo</small>',
       needOver: '> 10',
       needBN: 'Primero, introduce tus notas de bachillerato.',
       needNote: '«En todos los exámenes»: si sacaras la misma nota en los 5 exámenes de acceso y en las dos materias que más ponderan en este grado.',
@@ -638,17 +703,27 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     }
     return best;
   }
+  function degStats(d, ctx) {
+    const bon = bonusFor(d, ctx.cands);
+    const nag = ctx.nau != null && ctx.nau >= 5 && ctx.sf >= 4 ? Math.min(14, r3(ctx.nau + bon.b)) : null;
+    const ys = YEARS.filter(y => d.h[y]);
+    let k = null, cls = 'none';
+    if (nag != null) {
+      k = ys.filter(y => nag >= effCut(d.h[y])).length;
+      cls = k === ys.length ? 'good' : k * 2 > ys.length ? 'ok' : k > 0 ? 'warn' : 'bad';
+    }
+    return { bon, nag, ys, k, cls };
+  }
+  const yrLabel = y => `${y}-${String((y + 1) % 100).padStart(2, '0')}`;
   function cardHTML(d, i, ctx) {
     const L = t();
-    const { bn, nau, cands } = ctx;
-    const bon = bonusFor(d, cands);
-    const nag = nau != null && nau >= 5 && ctx.sf >= 4 ? Math.min(14, r3(nau + bon.b)) : null;
-    const ys = YEARS.filter(y => d.h[y]);
+    const { bn, cands } = ctx;
+    const { bon, nag, ys, k, cls } = degStats(d, ctx);
     const last = d.h[LAST];
     const rows = ys.slice().reverse().map(y => {
       const h = d.h[y], c = effCut(h);
       const inn = nag != null ? nag >= c : null;
-      const flag = h.f === '*' ? `<span class="flag" title="${esc(L.flagStar)}">*</span>` : h.f === 'E' ? `<span class="flag" title="${esc(L.flagE(fmt(h.c)))}">E ${fmt(h.c)}</span>` : '';
+      const flag = h.f ? `<sup class="flag">${h.f}</sup>` : '';
       const diff = nag != null ? nag - c : null;
       return `<tr class="${y === LAST ? 'last' : ''}"><td>${y}-${String((y + 1) % 100).padStart(2, '0')}</td><td class="num">${h.p}</td>
         <td class="num">${fmt(c)}${flag}</td>
@@ -659,8 +734,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     if (nag == null) {
       verdict = `<div class="verdict v-none"><span class="pill">${L.v.none}</span></div>`;
     } else {
-      const k = ys.filter(y => nag >= effCut(d.h[y])).length, n = ys.length;
-      const cls = k === n ? 'good' : k * 2 > n ? 'ok' : k > 0 ? 'warn' : 'bad';
+      const n = ys.length;
       const msg = k === n ? L.yearsInAll(n) : k === 0 ? L.yearsIn0(n) : L.yearsIn(k, n);
       verdict = `<div class="verdict v-${cls}"><span class="pill">${L.v[cls]}</span><span>${msg}</span>
         <span class="ticks" aria-hidden="true">${ys.map(y => `<span class="${nag >= effCut(d.h[y]) ? 'y' : ''}" title="${y}"></span>`).join('')}</span></div>`;
@@ -686,7 +760,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     if (d.prio && S.mota !== 'zt') notes.push(`<div class="note prio">${L.prio}</div>`);
     if (ys.length < YEARS.length) notes.push(`<div class="note">${L.newDeg}</div>`);
     if (d.note) notes.push(`<div class="note">${esc(S.lang === 'eu' ? d.note.eus : d.note.cas)}</div>`);
-    return `<article class="deg" aria-labelledby="dh-${i}">
+    return `<article class="deg" id="gradua-${i + 1}" aria-labelledby="dh-${i}">
       <div class="deg-h"><span class="rank">${i + 1}</span>
         <div><h3 id="dh-${i}">${esc(nm(d))}</h3><div class="meta">${L.campus[d.campus]} · <span class="num">${last.p}</span> ${L.places} (${LAST}-${(LAST + 1) % 100})</div></div>
         <div class="nag"><div class="k">${L.yourNag}</div><span class="v${nag == null ? ' blank' : ''}">${nag == null ? L.missing : fmt(nag)}</span></div></div>
@@ -696,12 +770,136 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       <div class="tbl-wrap"><table class="yrs"><caption>${L.cap}</caption>
         <thead><tr><th scope="col">${L.thYear}</th><th scope="col">${L.thPlaces}</th><th scope="col">${L.thCut}</th><th scope="col">${L.thIn}</th><th scope="col">${L.thDiff}</th></tr></thead>
         <tbody>${rows}</tbody></table></div>
+      ${flagNotes(d, ys)}
       ${need}
       ${wline}
       ${weightTags(d, cands)}
       ${notes.join('')}
     </article>`;
   }
+  function flagNotes(d, ys) {
+    const L = t();
+    const li = ys.filter(y => d.h[y].f).reverse().map(y => {
+      const h = d.h[y];
+      return `<li><b>${h.f}</b> ${yrLabel(y)}: ${h.f === '*' ? L.flagStar : L.flagE(fmt(h.c))}</li>`;
+    });
+    return li.length ? `<ul class="flags">${li.join('')}</ul>` : '';
+  }
+  function overviewHTML(ctx) {
+    const L = t();
+    if (!S.degrees.length) return '';
+    const st = S.degrees.map(id => ({ d: DEG[id], ...degStats(DEG[id], ctx) }));
+    const haveNag = st.some(x => x.nag != null);
+    const counts = { good: 0, ok: 0, warn: 0, bad: 0 };
+    st.forEach(x => { if (x.cls in counts) counts[x.cls]++; });
+    let star = false;
+    const rows = st.map((x, i) => {
+      const h = x.d.h[LAST], c = effCut(h);
+      if (h.f) star = true;
+      let col;
+      if (x.nag != null) { const df = x.nag - c; col = `<span class="diff ${df >= 0 ? 'pos' : 'neg'}">${df >= 0 ? '+' : '−'}${fmt(Math.abs(df))}</span>`; }
+      else col = ctx.bn != null ? needText(needSF(c, ctx.bn, x.bon.b)) : L.missing;
+      return `<tr><td class="rk">${i + 1}</td>
+        <td class="dn"><a href="#gradua-${i + 1}">${esc(nm(x.d))}</a><small>${L.campus[x.d.campus]}</small></td>
+        <td class="num">${x.nag == null ? L.missing : fmt(x.nag)}</td>
+        <td class="num cut">${fmt(c)}${h.f ? '<sup class="flag">*</sup>' : ''}</td>
+        <td class="num">${col}</td>
+        <td class="res">${x.nag == null ? '' : `<span class="vp v-${x.cls}">${L.v[x.cls]}</span> <span class="mini">${x.k}/${x.ys.length}</span>`}</td></tr>`;
+    }).join('');
+    const top = haveNag
+      ? `<p class="ovsum">${['good', 'ok', 'warn', 'bad'].filter(k => counts[k]).map(k => `<span class="vp v-${k}">${counts[k]} · ${L.v[k]}</span>`).join('')}</p>`
+      : `<p class="small">${L.ovNoNag}</p>`;
+    return `<section class="panel ov" aria-labelledby="ov-h"><h2 id="ov-h">${L.ovTitle}</h2>${top}
+      <div class="tbl-wrap"><table class="ovt"><thead><tr><th scope="col">#</th><th scope="col">${L.ovDeg}</th><th scope="col">${L.ovYou}</th>
+      <th scope="col" class="cut">${L.ovCut} ${yrLabel(LAST)}</th><th scope="col">${haveNag ? L.thDiff : L.ovNeed}</th><th scope="col">${L.ovRes}</th></tr></thead>
+      <tbody>${rows}</tbody></table></div>${star ? `<p class="small">${L.ovStar}</p>` : ''}</section>`;
+  }
+
+  // ---- admission-phase subject advice
+  function accessExams() {
+    const f = S.sf, ex = [{ ids: ['gaztelania'] }];
+    if (!f.euskEx) ex.push({ ids: ['euskara'] });
+    ex.push({ ids: f.lang === 'ingelesa' ? ['ingelesa', 'atzerri1'] : ['atzerri1'] });
+    ex.push({ ids: [f.hist] }, { ids: [f.mod] });
+    return ex;
+  }
+  function top2(w, exams) {
+    const cs = exams.map(e => Math.max(0, ...e.ids.map(id => w[id] || 0))).sort((a, b) => b - a);
+    return (cs[0] || 0) + (cs[1] || 0);
+  }
+  function coverage(degs, exams) {
+    let full = 0, sum = 0;
+    for (const d of degs) {
+      const v = Math.max(...d.w.map(r => top2(D.weights[r], exams)));
+      sum += v;
+      if (v > 0.399) full++;
+    }
+    return { full, sum: Math.round(sum * 10) };
+  }
+  let comboCache = { key: '', best: null };
+  function bestCombo(degs, acc, subs) {
+    const key = JSON.stringify([S.degrees, acc]);
+    if (comboCache.key === key) return comboCache.best;
+    const accIds = new Set(acc.flatMap(e => e.ids));
+    const cand = subs.filter(id => !accIds.has(id) && !['gaztelania', 'euskara', 'ingelesa', 'atzerri1', 'atzerri2'].includes(id));
+    const l2 = subs.includes('atzerri2');
+    let best = null;
+    const consider = combo => {
+      const c = coverage(degs, acc.concat(combo.map(id => ({ ids: [id] }))));
+      if (!best || c.full > best.full || (c.full === best.full && (c.sum > best.sum || (c.sum === best.sum && combo.length < best.combo.length)))) best = { ...c, combo };
+    };
+    const tryWith = combo => { consider(combo); if (l2) consider(combo.concat('atzerri2')); };
+    tryWith([]);
+    for (let a = 0; a < cand.length; a++) {
+      tryWith([cand[a]]);
+      for (let b = a + 1; b < cand.length; b++) {
+        tryWith([cand[a], cand[b]]);
+        for (let c = b + 1; c < cand.length; c++) tryWith([cand[a], cand[b], cand[c]]);
+      }
+    }
+    comboCache = { key, best };
+    return best;
+  }
+  let showAllSubj = false;
+  function subjectsHTML() {
+    const L = t();
+    const degs = S.degrees.map(id => DEG[id]);
+    if (!degs.length) return '';
+    const acc = accessExams();
+    const accIds = new Set(acc.flatMap(e => e.ids));
+    const admIds = new Set(S.adm.map(r => r.s).filter(Boolean));
+    const coef = (d, id) => Math.max(...d.w.map(r => D.weights[r][id] || 0));
+    const subs = [...new Set(degs.flatMap(d => d.w.flatMap(r => Object.keys(D.weights[r]))))];
+    const best = bestCombo(degs, acc, subs);
+    const pick = new Set(best.combo);
+    const rows = subs.map(id => {
+      const cs = degs.map(d => coef(d, id));
+      return { id, cs, n2: cs.filter(c => c === 0.2).length, n1: cs.filter(c => c === 0.1).length };
+    }).filter(r => r.n2 + r.n1 > 0)
+      .sort((a, b) => (pick.has(b.id) - pick.has(a.id)) || b.n2 - a.n2 || b.n1 - a.n1 || sname(a.id).localeCompare(sname(b.id), S.lang));
+    const LIMIT = 10;
+    const shown = showAllSubj ? rows : rows.slice(0, LIMIT);
+    const label = id => id === 'atzerri1' ? sname(id) : sname(id);
+    const tr = r => {
+      const tags = [];
+      if (pick.has(r.id)) tags.push(`<span class="tag best" title="${L.tagBestt}">${L.tagBest}</span>`);
+      if (accIds.has(r.id)) tags.push(`<span class="tag" title="${L.tagSFt}">${L.tagSF}</span>`);
+      if (admIds.has(r.id)) tags.push(`<span class="tag mine" title="${L.tagMinet}">${L.tagMine}</span>`);
+      return `<tr class="${pick.has(r.id) ? 'pick' : ''}"><th scope="row" class="sn"><span>${esc(label(r.id))}</span>${tags.join('')}</th>
+        ${r.cs.map((c, i) => `<td class="c${c === 0.2 ? ' c2' : c === 0.1 ? ' c1' : ''}" aria-label="${i + 1}: ${c ? fmt(c, 1) : '—'}">${c ? fmt(c, 1) : ''}</td>`).join('')}</tr>`;
+    };
+    const names = best.combo.map(id => esc(sname(id))).join(' + ');
+    const head = best.combo.length ? L.subjBest(names, best.full, degs.length) : L.subjNone(best.full, degs.length);
+    const now = admIds.size ? `<p class="small">${L.subjNow(coverage(degs, acc.concat([...admIds].map(id => ({ ids: [id] })))).full, degs.length)}</p>` : '';
+    return `<section class="panel subj" aria-labelledby="sj-h"><h2 id="sj-h">${L.subjTitle}</h2>
+      <p>${head}</p>${now}
+      <div class="tbl-wrap"><table class="mx"><thead><tr><th scope="col" class="sn">${L.subjCol}</th>${degs.map((d, i) => `<th scope="col" title="${esc(nm(d))}">${i + 1}</th>`).join('')}</tr></thead>
+      <tbody>${shown.map(tr).join('')}</tbody></table></div>
+      ${rows.length > LIMIT ? `<div><button type="button" class="btn quiet" data-act="moresubj">${showAllSubj ? L.less : L.more(rows.length)}</button></div>` : ''}
+      <p class="small">${L.subjLegend} <span class="tag best">${L.tagBest}</span> ${L.tagBestt} · <span class="tag">${L.tagSF}</span> ${L.tagSFt} · <span class="tag mine">${L.tagMine}</span> ${L.tagMinet}</p>
+      <p class="small">${L.subjNote}</p></section>`;
+  }
+
   function resultsHTML() {
     const L = t();
     const b = calcBN(), sf = calcSF();
@@ -719,7 +917,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     const cards = S.degrees.length
       ? S.degrees.map((id, i) => cardHTML(DEG[id], i, ctx)).join('')
       : `<div class="empty-res">${L.noDeg}</div>`;
-    return tiles + `<div class="cards">${cards}</div>`;
+    return tiles + `<div class="cards">${overviewHTML(ctx)}${subjectsHTML()}${cards}</div>`;
   }
 
   // ---------------------------------------------------------------- page
@@ -822,6 +1020,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       case 'down': if (i < S.degrees.length - 1) [S.degrees[i + 1], S.degrees[i]] = [S.degrees[i], S.degrees[i + 1]]; break;
       case 'deldeg': S.degrees.splice(i, 1); break;
       case 'adddeg': addDeg(b.dataset.v); return;
+      case 'moresubj': showAllSubj = !showAllSubj; break;
       case 'clear': S = blank(S.lang); break;
       case 'example': S = sample(S.lang); break;
       default: return;
