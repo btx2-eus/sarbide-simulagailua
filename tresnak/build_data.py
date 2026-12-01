@@ -253,13 +253,16 @@ for (c, k), h in hist.items():
 degrees.sort(key=lambda d: (d['campus'], d['eus'].lower()))
 
 used = {s for r in W.values() for s in r['w']}
+CYC_EU = json.load(open('iturriak/fp/zikloak_eu.json'))
 data = {
     'years': [2022, 2023, 2024, 2025, 2026],
     'subjects': [{'id': i, 'eus': e, 'cas': c} for i, e, c in SUBJ if i in used or i in ('gaztelania', 'euskara', 'ingelesa')],
     'weights': {k: v['w'] for k, v in W.items()},
     'degrees': degrees,
     # FP / arts / sports cycles and their linked branches (EHU, 28.11.2018), from tresnak/fp_familiak.py
-    'cycles': [{'f': c['fam'], 'k': c['kind'], 'c': c['code'], 'p': c['plan'], 'n': c['name'], 'r': c['r']}
+    # Basque names (fe, ne) from tresnak/zikloak_eu.py
+    'cycles': [{'f': c['fam'], 'fe': CYC_EU['fam'][c['fam']], 'k': c['kind'], 'c': c['code'], 'p': c['plan'],
+                'n': c['name'], 'ne': CYC_EU['name'][str(c['code'])], 'r': c['r']}
                for c in json.load(open('iturriak/fp/zikloak.json'))],
     'sources': {
         'cuts': 'https://www.ehu.eus/eu/web/unibertsitaterako-sarbidea/sarbideak/gutxieneko-notak',

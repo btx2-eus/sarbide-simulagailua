@@ -399,7 +399,7 @@ footer a { color: var(--accent); }
       ramak: { 1: 'Arte eta Humanitateak', 2: 'Zientziak', 3: 'Osasun Zientziak', 4: 'Gizarte eta Lege Zientziak', 5: 'Ingeniaritza eta Arkitektura' },
       wiNAU: 'Zikloaren nota',
       fpCyc: 'Zure zikloa (lehentasuna egiaztatzeko)', fpCycPick: 'Aukeratu zikloa…',
-      fpCycHint: 'EHUren zerrenda (2018-11-28), izen ofizialak gaztelaniaz. Zure zikloa ez badago, galdetu EHUri.',
+      fpCycHint: 'EHUren zerrenda (2018-11-28). EHUk gaztelaniaz argitaratzen du; izenak Eusko Jaurlaritzaren terminologiarekin euskaratu dira. Zure zikloa ez badago, galdetu EHUri.',
       fpCycR: r => `Zure zikloaren adarrak: ${r}.`,
       kinds: { fp: 'LH', arte: 'Arte Plastikoak eta Diseinua', kirol: 'Kirol Teknikaria' },
       prioYes: (c, r) => `Lehentasuna duzu: zure zikloa (${c}) gradu honen adarrari (${r}) lotuta dago.`,
@@ -753,6 +753,7 @@ footer a { color: var(--accent); }
   const FP = () => S.via === 'fp';
   const CYC = Object.fromEntries((D.cycles || []).map(c => [c.c, c]));
   const myCycle = () => FP() && S.fp && CYC[S.fp.cyc] || null;
+  const cyN = c => S.lang === 'eu' && c.ne || c.n, cyF = c => S.lang === 'eu' && c.fe || c.f;
   const hasPrio = (d, cy) => d.rama.some(r => cy.r.includes(r));
   const examOf = id => ({ ids: id === 'ingelesa' ? ['ingelesa', 'atzerri1'] : [id] });
 
@@ -889,15 +890,18 @@ footer a { color: var(--accent); }
   }
   function cycleField() {
     const L = t(), groups = [];
+    const kOrd = ['fp', 'arte', 'kirol'], cmp = (a, b) => a.localeCompare(b, S.lang);
     for (const c of D.cycles || []) {
-      const lbl = `${L.kinds[c.k]} · ${c.f}`;
+      const lbl = `${L.kinds[c.k]} · ${cyF(c)}`;
       let g = groups.find(x => x.lbl === lbl);
-      if (!g) groups.push(g = { lbl, cs: [] });
+      if (!g) groups.push(g = { lbl, k: c.k, f: cyF(c), cs: [] });
       g.cs.push(c);
     }
+    groups.sort((a, b) => kOrd.indexOf(a.k) - kOrd.indexOf(b.k) || cmp(a.f, b.f));
+    for (const g of groups) g.cs.sort((a, b) => cmp(cyN(a), cyN(b)) || cmp(a.p, b.p));
     const cy = myCycle();
     return `<div class="field cyc"><label class="lbl" for="fp-cyc">${L.fpCyc}</label>
-      <select id="fp-cyc" data-bind="fp.cyc"><option value="">${L.fpCycPick}</option>${groups.map(g => `<optgroup label="${esc(g.lbl)}">${g.cs.map(c => `<option value="${c.c}"${S.fp.cyc === c.c ? ' selected' : ''}>${esc(c.n)}${c.p ? ` (${c.p})` : ''}</option>`).join('')}</optgroup>`).join('')}</select>
+      <select id="fp-cyc" data-bind="fp.cyc"><option value="">${L.fpCycPick}</option>${groups.map(g => `<optgroup label="${esc(g.lbl)}">${g.cs.map(c => `<option value="${c.c}"${S.fp.cyc === c.c ? ' selected' : ''}>${esc(cyN(c))}${c.p ? ` (${c.p})` : ''}</option>`).join('')}</optgroup>`).join('')}</select>
       <p class="hint">${cy ? `<b>${L.fpCycR(cy.r.map(r => L.ramak[r]).join(', '))}</b> ` : ''}${L.fpCycHint} <a href="${D.sources.cycles}" target="_blank" rel="noopener">PDF</a></p></div>`;
   }
   function sheetHTML() {
@@ -1197,7 +1201,7 @@ footer a { color: var(--accent); }
     if (ctx.fp && d.rama) {
       const cy = myCycle(), rn = d.rama.map(r => L.ramak[r]).join(' / ');
       const link = ` <a href="${FP_URL}" target="_blank" rel="noopener">${L.fpPrioLink}</a>`;
-      if (cy) notes.unshift(`<div class="note ${hasPrio(d, cy) ? 'good' : 'prio'}">${hasPrio(d, cy) ? L.prioYes(esc(cy.n), rn) : L.prioNo(esc(cy.n), rn)}${link}</div>`);
+      if (cy) notes.unshift(`<div class="note ${hasPrio(d, cy) ? 'good' : 'prio'}">${hasPrio(d, cy) ? L.prioYes(esc(cyN(cy)), rn) : L.prioNo(esc(cyN(cy)), rn)}${link}</div>`);
       else notes.push(`<div class="note">${L.fpPrio(rn)} ${L.prioPick}${link}</div>`);
     }
     if (ys.length < YEARS.length) notes.push(`<div class="note">${L.newDeg}</div>`);
@@ -1438,7 +1442,7 @@ footer a { color: var(--accent); }
     const d = new Date();
     return `<section class="printonly"><p><b>${L.pDate}:</b> ${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}${WI ? ` · <b>${L.simTag}</b> (${L.simTag2})` : ''}</p>
       <h2>${L.pGrades}</h2>
-      <ul>${ctx.fp ? `<li>${L.fpNmc}: <b class="num">${fmt(ctx.nau)}</b>${myCycle() ? ` · ${esc(myCycle().n)}` : ''}</li>` : `<li>${L.b1}: <b>${WI ? fmt(WI.bn, 2) : course('b1')}</b> · ${L.b2}: <b>${WI ? fmt(WI.bn, 2) : course('b2')}</b> → ${L.bn}: <b class="num">${fmt(ctx.bn, 2)}</b></li>
+      <ul>${ctx.fp ? `<li>${L.fpNmc}: <b class="num">${fmt(ctx.nau)}</b>${myCycle() ? ` · ${esc(cyN(myCycle()))}` : ''}</li>` : `<li>${L.b1}: <b>${WI ? fmt(WI.bn, 2) : course('b1')}</b> · ${L.b2}: <b>${WI ? fmt(WI.bn, 2) : course('b2')}</b> → ${L.bn}: <b class="num">${fmt(ctx.bn, 2)}</b></li>
       <li>${acc.join(' · ')} → ${L.sf}: <b class="num">${fmt(ctx.sf)}</b></li>`}
       <li>${L.pAdm}: ${adm.length ? adm.join(' · ') : L.pNone}</li></ul></section>`;
   }
