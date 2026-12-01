@@ -31,3 +31,7 @@ BTX2ko ikasleentzako (eta tutore, orientatzaile eta familientzako) tresna: batxi
 - BN = BTX1 + BTX2ko ikasgai guztien batez bestekoa (Erlijioa kanpo), 2 hamartar.
 - SF = sarbide-faseko 5 azterketen batez bestekoa (4, euskaratik salbuetsita), 3 hamartar; gutxienez 4.
 - NAG = 0,6·BN + 0,4·SF + a·M1 + b·M2 (bi haztapen onenak, ≥ 5 diren azterketetatik; sarbide-fasekoak barne). Gradu bikoitzetan, bi graduen haztapenetatik altuena.
+- Onarpen-fasea: gehienez 3 ikasgai, sarbide-fasekoen desberdinak, + 2. atzerriko hizkuntza; ikasgai bakoitza behin bakarrik kontatzen da (`admStatus`).
+- "Zenbat behar duzu?": helburuak arau guztiak batera betetzen ditu: SF ≥ 4, 0,6·BN + 0,4·SF ≥ 5, haztatzen duen ikasgaia ≥ 5, eta NAG ≥ ebaki-nota.
+- Emaitzak iragana deskribatzen du, ez iragarpena: "k/n ikasturtetan berdintzen edo gainditzen duzu". 3 ikasturte baino datu gutxiagorekin ez da emaitzarik ematen.
+- Baldintza gehigarriak (EHUren aurre-matrikulako galderak, 2027): `reqsOf()` txantiloian (Medikuntza euskaraz, Haur/Lehen Hezkuntza: euskara B2; Biomedical Engineering: ingelesa B2; Logopedia: ingelesa + euskara B2; JFKZ: proba espezifikoa). Urtero berrikusi.
