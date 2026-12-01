@@ -617,7 +617,9 @@ footer a { color: var(--accent); }
   const nOK = v => /^\s*\d+\s*$/.test(String(v ?? '')) && parseInt(v, 10) > 0;
   // Modality exam of the access phase allowed for each Bachillerato type (EHU access guide 2026-27)
   const MODS = { zt: ['matematika', 'mate_gz'], ggz: ['latina', 'mate_gz'], arteak: ['marrazketa_artistikoa', 'musika_analisia', 'arte_eszenikoak'], orokorra: ['zientzia_orokorrak'] };
-  function fixMod() { const ok = MODS[S.mota] || MODS.zt; if (!ok.includes(S.sf.mod)) S.sf.mod = ok[0]; }
+  // the modality subject must exist in the chosen Bachillerato type; when it is swapped for another
+  // subject its grade belonged to the old one, so it is cleared instead of carried over
+  function fixMod() { const ok = MODS[S.mota] || MODS.zt; if (!ok.includes(S.sf.mod)) { S.sf.mod = ok[0]; S.sf.modG = ''; } }
   const MINE = STORE + '-mine';
   function getMine() { try { return JSON.parse(localStorage.getItem(MINE) || 'null'); } catch (e) { return null; } }
   function setMine(v) { try { if (v) localStorage.setItem(MINE, JSON.stringify(v)); else localStorage.removeItem(MINE); } catch (e) { /* storage unavailable */ } }
@@ -645,13 +647,25 @@ footer a { color: var(--accent); }
   }
   let S;
   try { S = JSON.parse(localStorage.getItem(STORE) || 'null'); } catch (e) { S = null; }
-  if (S && S.sample && getMine()) { S = getMine(); setMine(null); }
+  function normalize() {
+    S.via = S.via === 'fp' ? 'fp' : 'btx';
+    S.fp = S.fp && typeof S.fp === 'object' ? S.fp : { nmc: '' };
+    fixMod();
+    S.degrees = (S.degrees || []).filter(id => DEG[id]);
+  }
+  // bring back the user's own data saved before the example was loaded; the backup is removed
+  // only after the restored data is stored, so a reload can never lose both copies
+  function restoreMine() {
+    const m = getMine();
+    if (!m || !m.b1 || !m.sf) { setMine(null); return false; }
+    S = m; normalize();
+    if (save()) setMine(null);
+    return true;
+  }
+  if (S && S.sample && getMine()) restoreMine();
   if (!S || !S.b1 || !S.sf || S.sample) S = blank(S && S.lang === 'es' ? 'es' : 'eu');
-  S.via = S.via === 'fp' ? 'fp' : 'btx';
-  S.fp = S.fp && typeof S.fp === 'object' ? S.fp : { nmc: '' };
-  fixMod();
-  S.degrees = (S.degrees || []).filter(id => DEG[id]);
-  function save() { try { localStorage.setItem(STORE, JSON.stringify(S)); } catch (e) { /* storage unavailable */ } }
+  normalize();
+  function save() { try { localStorage.setItem(STORE, JSON.stringify(S)); return true; } catch (e) { return false; } }
 
   let campusFilter = 'all';
   const t = () => T[S.lang];
@@ -1477,7 +1491,7 @@ footer a { color: var(--accent); }
       case 'moresubj': showAllSubj = !showAllSubj; break;
       case 'clear': S = blank(S.lang); WI = null; break;
       case 'example': if (!S.sample && !isEmpty() && !getMine()) setMine(S); S = sample(S.lang); WI = null; break;
-      case 'restore': { const m = getMine(); if (m) { S = m; setMine(null); S.via = S.via === 'fp' ? 'fp' : 'btx'; S.fp = S.fp || { nmc: '' }; S.degrees = (S.degrees || []).filter(id => DEG[id]); fixMod(); } WI = null; break; }
+      case 'restore': restoreMine(); WI = null; break;
       case 'dropmine': setMine(null); break;
       case 'wion': startWI(); renderAll(); { const n = document.getElementById(FP() ? 'wi-nau' : 'wi-sf'); if (n) n.focus(); } return;
       case 'via': S.via = b.dataset.v; WI = null; break;
