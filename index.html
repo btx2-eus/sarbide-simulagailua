@@ -411,7 +411,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       prioPick: 'Aukeratu zure zikloa (01) lehentasuna duzun jakiteko.', tagNoPrio: 'Lehentasunik ez',
       sampleBanner: 'Adibideko notak dira.', sampleBanner2: 'Aldatu zureak jartzeko, edo hasi hutsetik.',
       clear: 'Hutsetik hasi', example: 'Adibidea kargatu',
-      goGrades: 'Sartu notak', goDegs: 'Bilatu graduak', exampleOr: 'edo ikusi adibide bat',
+      goGrades: 'Sartu notak', goDegs: 'Bilatu graduak', exampleBtn: 'Adibide bat ikusi',
       navL: 'Atalak', navGrades: 'Notak', navDegs: 'Graduak', navRes: 'Emaitzak',
       ovYouCut: 'Zu / ebakia', histShort: (k, n) => `${k}/${n} ikasturte`,
       s1: 'Batxilergoa', s1hint: 'Ikasgai guztien batez besteko aritmetikoa, bi kurtsoetakoa. Erlijioa ez da kontatzen.',
@@ -435,7 +435,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       admAcc: 'Sarbide-fasean egin duzu: han ateratako notarekin haztatzen du, ez da bi aldiz kontatzen.',
       admDup: 'Errepikatuta: behin bakarrik kontatzen da.',
       admOver: 'Gehienez 3 ikasgai (+ 2. atzerriko hizkuntza): hau ez da kontatzen.',
-      intro: 'Oraindik ez dago notarik.', intro2: 'Hasi dakizunetik: zure notak edo interesatzen zaizkizun graduak.',
+      intro: 'Oraindik ez dago notarik.', intro2: 'Inprimakia hutsik dago. Hasi zure notekin edo graduekin, edo ikusi adibide bat (zure datuak ez dira galtzen).',
       prov: 'behin-behinekoa', provT: 'Emaitza behin-behinekoa.', missT: 'Falta da:',
       missCourse: (c, k, n) => `${c}: ${k}/${n} ikasgairen nota`, missAvg: c => `${c}: batez bestekoa`,
       missBad: 'nota okerren bat (0–10, gehienez 3 hamartar)', missN: c => `${c}: ikasgai kopurua (zenbaki osoa)`,
@@ -554,7 +554,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       prioPick: 'Elige tu ciclo (01) para saber si tienes prioridad.', tagNoPrio: 'Sin prioridad',
       sampleBanner: 'Son notas de ejemplo.', sampleBanner2: 'Cámbialas por las tuyas o empieza de cero.',
       clear: 'Empezar de cero', example: 'Cargar ejemplo',
-      goGrades: 'Introducir notas', goDegs: 'Buscar grados', exampleOr: 'o ver un ejemplo',
+      goGrades: 'Introducir notas', goDegs: 'Buscar grados', exampleBtn: 'Ver un ejemplo',
       navL: 'Secciones', navGrades: 'Notas', navDegs: 'Grados', navRes: 'Resultados',
       ovYouCut: 'Tú / corte', histShort: (k, n) => `${k} de ${n} ${n === 1 ? 'curso' : 'cursos'}`,
       s1: 'Bachillerato', s1hint: 'Media aritmética de todas las materias de los dos cursos. Religión no cuenta.',
@@ -578,7 +578,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       admAcc: 'Ya la hiciste en la fase de acceso: pondera con esa nota, no cuenta dos veces.',
       admDup: 'Repetida: solo cuenta una vez.',
       admOver: 'Máximo 3 materias (+ 2.ª lengua extranjera): esta no cuenta.',
-      intro: 'Todavía no hay notas.', intro2: 'Empieza por lo que ya sabes: tus notas o los grados que te interesan.',
+      intro: 'Todavía no hay notas.', intro2: 'El formulario está vacío. Empieza por tus notas o por los grados, o mira un ejemplo (tus datos no se pierden).',
       prov: 'provisional', provT: 'Resultado provisional.', missT: 'Falta:',
       missCourse: (c, k, n) => `${c}: nota de ${k} de ${n} materias`, missAvg: c => `${c}: la media`,
       missBad: 'alguna nota no válida (0–10, hasta 3 decimales)', missN: c => `${c}: el número de materias (entero)`,
@@ -696,8 +696,8 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     const t = T[lang];
     return {
       lang, sample: false, mota: 'zt',
-      b1: { mode: 'avg', avg: '', n: '9', rows: t.b1rows.map(n => ({ n, g: '' })) },
-      b2: { mode: 'rows', avg: '', n: '9', rows: t.b2rows.map(n => ({ n, g: '' })) },
+      b1: { mode: 'avg', avg: '', n: '', rows: t.b1rows.map(() => ({ n: '', g: '' })) },
+      b2: { mode: 'rows', avg: '', n: '', rows: t.b2rows.map(() => ({ n: '', g: '' })) },
       sf: { gazt: '', eusk: '', euskEx: false, lang: 'ingelesa', langG: '', hist: 'espainiako_historia', histG: '', mod: 'matematika', modG: '' },
       adm: [], degrees: [], via: 'btx', fp: { nmc: '' },
     };
@@ -879,10 +879,11 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
         <div class="field"><label class="lbl" for="${key}-avg">${L.avg}</label>${gradeInput(key + '-avg', c.avg, `data-bind="${key}.avg"`)}</div>
         <div class="field"><label class="lbl" for="${key}-n">${L.nsub}</label><input type="text" inputmode="numeric" id="${key}-n" class="g${String(c.n ?? '').trim() && !nOK(c.n) ? ' bad' : ''}" value="${esc(c.n)}" data-bind="${key}.n" data-int="1"></div></div>`;
     }
-    const rows = c.rows.map((r, i) => `<div class="row">
-      <input type="text" id="${key}-r${i}-n" value="${esc(r.n)}" aria-label="${L.subject} ${i + 1}" data-bind="${key}.rows.${i}.n">
-      ${gradeInput(`${key}-r${i}-g`, r.g, `aria-label="${L.grade}: ${esc(r.n)}" data-bind="${key}.rows.${i}.g"`)}
-      <button type="button" class="x" data-act="delrow" data-k="${key}" data-i="${i}" aria-label="${L.remove}: ${esc(r.n)}">×</button></div>`).join('');
+    const ph = L[key + 'rows'] || [];
+    const rows = c.rows.map((r, i) => { const nm = r.n || ph[i] || `${L.subject} ${i + 1}`; return `<div class="row">
+      <input type="text" id="${key}-r${i}-n" value="${esc(r.n)}" placeholder="${esc(ph[i] || L.subject)}" aria-label="${L.subject} ${i + 1}" data-bind="${key}.rows.${i}.n">
+      ${gradeInput(`${key}-r${i}-g`, r.g, `aria-label="${L.grade}: ${esc(nm)}" data-bind="${key}.rows.${i}.g"`)}
+      <button type="button" class="x" data-act="delrow" data-k="${key}" data-i="${i}" aria-label="${L.remove}: ${esc(nm)}">×</button></div>`; }).join('');
     return head + rows + `<button type="button" class="btn quiet" data-act="addrow" data-k="${key}">${L.addRow}</button>`;
   }
   function cycleField() {
@@ -1463,7 +1464,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
           <button type="button" data-act="lang" data-v="es" aria-pressed="${S.lang === 'es'}">CAS</button></div></header>
       ${getMine() ? `<div class="banner"><span><b>${L.exMine}</b> ${L.exMine2}</span><span class="bbtns"><button type="button" class="btn solid" data-act="restore">${L.exBack}</button><button type="button" class="btn quiet" data-act="dropmine">${L.exDrop}</button></span></div>`
         : S.sample ? `<div class="banner"><span><b>${L.sampleBanner}</b> ${L.sampleBanner2}</span><button type="button" class="btn solid" data-act="clear">${L.clear}</button></div>`
-        : isEmpty() ? `<div class="banner intro"><span><b>${L.intro}</b> ${L.intro2}</span><span class="bbtns"><button type="button" class="btn solid" data-act="gogrades">${L.goGrades}</button><button type="button" class="btn solid" data-act="godegs">${L.goDegs}</button><button type="button" class="linkbtn" data-act="example">${L.exampleOr}</button></span></div>` : ''}
+        : isEmpty() ? `<div class="banner intro"><span><b>${L.intro}</b> ${L.intro2}</span><span class="bbtns"><button type="button" class="btn solid" data-act="gogrades">${L.goGrades}</button><button type="button" class="btn solid" data-act="godegs">${L.goDegs}</button><button type="button" class="btn quiet" data-act="example">${L.exampleBtn}</button></span></div>` : ''}
       <nav class="jump" aria-label="${L.navL}"><a href="#sheet">${L.navGrades}</a><a href="#sec-degs">${L.navDegs} <span class="num">${S.degrees.length}/8</span></a><a href="#rcol">${L.navRes}</a></nav>
       <div class="grid">
         <form class="sheet" id="sheet" autocomplete="off">${sheetHTML()}</form>
