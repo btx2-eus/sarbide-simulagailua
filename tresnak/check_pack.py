@@ -1,0 +1,66 @@
+"""Check one university data pack (iturriak/unis/<code>/pack.json). See iturriak/unis/README.md.
+
+Usage: python3 tresnak/check_pack.py iturriak/unis/upna/pack.json
+build_data.py runs the same checks on every pack before building.
+"""
+import json, re, sys
+
+YEARS = [2022, 2023, 2024, 2025, 2026]
+COEFS = {0.1, 0.2}
+
+
+def check(pack, subject_ids, years=YEARS):
+    """Return a list of problems (empty = OK)."""
+    err = []
+    u = pack.get('uni') or {}
+    code = u.get('code', '')
+    if not re.fullmatch(r'[a-z][a-z0-9]{1,15}', code) or code in ('ehu', 'x'):
+        err.append(f'uni.code not valid: {code!r}')
+    for k in ('short', 'name', 'comm', 'src', 'checked'):
+        if not u.get(k): err.append(f'uni.{k} missing')
+    for k in ('name', 'comm'):
+        if not all((u.get(k) or {}).get(l) for l in ('eus', 'cas')): err.append(f'uni.{k} needs eus and cas')
+    for k in ('cuts', 'weights', 'prein'):
+        if not str((u.get('src') or {}).get(k, '')).startswith('https://'): err.append(f'uni.src.{k} must be an https URL')
+    if not isinstance(u.get('max'), int) or not 1 <= u['max'] <= 30: err.append('uni.max (number of choices in its preinscription) missing')
+    W = pack.get('weights') or {}
+    for row, w in W.items():
+        for s, v in w.items():
+            if s not in subject_ids: err.append(f'weights.{row}: unknown subject {s!r}')
+            if v not in COEFS: err.append(f'weights.{row}.{s}: coefficient {v} not 0.1/0.2')
+    keys = set()
+    last = str(years[-1])
+    for i, d in enumerate(pack.get('degrees') or []):
+        k = d.get('key', '')
+        where = f'degrees[{i}] {k}'
+        if not re.fullmatch(r'[a-z0-9_]+', k): err.append(f'{where}: key not valid')
+        if (k, json.dumps(d.get('campus'))) in keys: err.append(f'{where}: duplicate key+campus')
+        keys.add((k, json.dumps(d.get('campus'))))
+        if not d.get('eus') or not d.get('cas'): err.append(f'{where}: eus/cas name missing')
+        if not all((d.get('campus') or {}).get(l) for l in ('eus', 'cas')): err.append(f'{where}: campus needs eus and cas')
+        if not d.get('w') or any(r not in W for r in d['w']): err.append(f'{where}: weight rows missing or unknown')
+        if any(r not in (1, 2, 3, 4, 5) for r in d.get('rama', [])): err.append(f'{where}: rama must be 1..5')
+        h = d.get('h') or {}
+        if last not in h: err.append(f'{where}: no cut-off for {last}')
+        for y, v in h.items():
+            if not y.isdigit() or int(y) not in years: err.append(f'{where}: year {y} outside {years}')
+            f, c = v.get('f', ''), v.get('c')
+            if f not in ('', '*', 'E'): err.append(f'{where} {y}: flag must be "", "*" or "E"')
+            if f != '*' and (not isinstance(c, (int, float)) or not 5 <= c <= 14): err.append(f'{where} {y}: cut-off {c} not in 5..14')
+            if v.get('p') is not None and (not isinstance(v['p'], int) or v['p'] < 1): err.append(f'{where} {y}: places not a positive integer')
+    if not pack.get('degrees'): err.append('no degrees')
+    return err
+
+
+if __name__ == '__main__':
+    import os
+    src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'build_data.py')).read()
+    block = src[src.index('SUBJ = ['):src.index(']', src.index('SUBJ = ['))]
+    ids = set(re.findall(r"\('([a-z0-9_]+)', '", block))  # subject ids, without running the build
+    bad = 0
+    for p in sys.argv[1:]:
+        e = check(json.load(open(p)), ids)
+        print(p, 'OK' if not e else f'{len(e)} problems')
+        for x in e: print('  -', x)
+        bad += bool(e)
+    sys.exit(1 if bad else 0)

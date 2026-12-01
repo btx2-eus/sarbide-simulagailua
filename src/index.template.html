@@ -85,6 +85,17 @@ button, input, select { font: inherit; color: inherit; }
 
 .row { display: grid; grid-template-columns: minmax(0, 1fr) 84px 32px; gap: 6px; align-items: center; margin-bottom: 6px; }
 .row.two { grid-template-columns: minmax(0, 1fr) 84px; }
+.grp { font-weight: 700; margin: 14px 0 4px; }
+.csec { margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--line); }
+.cdeg { border: 1px solid var(--line-strong); border-radius: 10px; padding: 12px; margin: 10px 0; display: grid; gap: 8px; background: var(--surface); }
+.cdeg .row { margin-bottom: 0; grid-template-columns: minmax(0, 1fr) 70px 32px; }
+.cdeg-h { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.two-even { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }
+.cuts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.cuts .cy { display: grid; gap: 2px; font-size: .78rem; color: var(--muted); }
+.cuts .cy input { width: 100%; min-width: 0; }
+.bad-t { color: var(--bad); }
+@media (max-width: 520px) { .two-even { grid-template-columns: 1fr; } .cuts { grid-template-columns: repeat(3, minmax(0, 1fr)); } .cdeg .row { grid-template-columns: minmax(0, 1fr) 70px 44px; } }
 .row .subj { display: grid; gap: 4px; min-width: 0; }
 .row .subj select { width: 100%; min-width: 0; text-overflow: ellipsis; }
 .row.three { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 84px; }
@@ -380,6 +391,51 @@ footer a { color: var(--accent); }
   const DEG = Object.fromEntries(D.degrees.map(d => [d.id, d]));
   const SUBJ = Object.fromEntries(D.subjects.map(s => [s.id, s]));
 
+  // ---------------------------------------------------------------- universities
+  // EHU data plus one pack per extra university (iturriak/unis/<code>/pack.json), and degrees typed in by hand
+  // ("custom", ids x1, x2…). The student's access grade is the same everywhere; weights and cut-offs change.
+  const UNIS = D.unis || { ehu: { short: 'EHU', max: 8, src: {} } };
+  const PACKS = Object.keys(UNIS).filter(k => k !== 'ehu').sort();
+  const uniOf = d => d.uni || 'ehu';
+  const uniName = code => UNIS[code] ? (S.lang === 'eu' ? UNIS[code].name.eus : UNIS[code].name.cas) : code;
+  const groupRank = id => { const d = DEG[id]; const u = d ? uniOf(d) : 'ehu'; return u === 'ehu' ? 0 : 1 + PACKS.indexOf(u); };
+  function sortDegs() {  // keep each university's degrees together (EHU first), preserving the order inside each
+    S.degrees = S.degrees.map((id, i) => [id, i]).sort((a, b) => groupRank(a[0]) - groupRank(b[0]) || a[1] - b[1]).map(x => x[0]);
+  }
+  const countUni = u => S.degrees.filter(id => uniOf(DEG[id]) === u).length;
+  const uniFull = u => countUni(u) >= (UNIS[u] && UNIS[u].max || 8);
+  function parseCut(v) {
+    if (v == null) return null;
+    const s = String(v).trim().replace(',', '.');
+    if (s === '') return null;
+    if (!/^\d{1,2}(\.\d{0,3})?$/.test(s)) return NaN;
+    const n = parseFloat(s);
+    return n >= 5 && n <= 14 ? n : NaN;
+  }
+  // a hand-typed degree becomes a normal degree object; its weights live in D.weights under 'x:<id>'
+  function customDeg(c) {
+    const h = {};
+    for (const y of YEARS) { const v = parseCut(c.h[y]); if (v != null && !isNaN(v)) h[y] = { p: null, c: v, f: '' }; }
+    if (!h[LAST]) return null;
+    const w = {};
+    for (const r of c.w) if (r.s && SUBJ[r.s]) w[r.s] = Math.max(w[r.s] || 0, r.v === '0.1' ? 0.1 : 0.2);
+    D.weights['x:' + c.id] = w;
+    const name = c.n.trim() || t().cDefName;
+    return { id: c.id, uni: 'x', custom: true, ul: c.u.trim(), eus: name, cas: name, w: ['x:' + c.id], prio: false, rama: [], h };
+  }
+  const pickedDegs = () => [...S.degrees.map(id => DEG[id]).filter(Boolean), ...S.custom.map(customDeg).filter(Boolean)];
+  function rankOf(d) {
+    if (d.custom) return S.custom.findIndex(c => c.id === d.id) + 1;
+    const u = uniOf(d);
+    return S.degrees.filter(id => uniOf(DEG[id]) === u).indexOf(d.id) + 1;
+  }
+  function placeOf(d) {
+    const L = t();
+    if (d.custom) return esc(d.ul || L.cUniNone);
+    if (uniOf(d) === 'ehu') return L.campus[d.campus];
+    return `${esc(UNIS[d.uni].short)} · ${esc(S.lang === 'eu' ? d.campus.eus : d.campus.cas)}`;
+  }
+
   // ---------------------------------------------------------------- texts
   const T = {
     eu: {
@@ -505,6 +561,17 @@ footer a { color: var(--accent); }
       double: 'Gradu bikoitza: bi graduen haztapenak kalkulatzen dira eta altuena hartzen da.',
       prio: 'Lehentasunezko batxilergoa: Zientzia eta Teknologia. Beste batxilergo batetik bazatoz, ZT ikasleak lehenago esleitzen dira; ebaki-notak ez dizu bermatzen plaza.',
       newDeg: 'Gradu berria: urte gutxiagoko datuak daude.',
+      grpEhu: 'EHU · aurre-matrikulako ordena', cSec: 'Beste unibertsitate batzuk (eskuz)',
+      cHint: 'Zure sarbide-notak Espainia osoan balio du; aldatzen direnak unibertsitate bakoitzaren haztapenak eta ebaki-notak dira. Bilatu “notas de corte” eta “parámetros de ponderación” unibertsitatearen webgunean, edo ebaki-notak <a href="https://www.ciencia.gob.es/Universidades/QEDU.html" target="_blank" rel="noopener">QEDUn</a> (Ministerioa).',
+      cAdd: '+ Beste unibertsitate bateko gradua', cTitle: 'Eskuz sartutako gradua', cName: 'Gradua', cNamePh: 'adib. Medikuntza',
+      cUni: 'Unibertsitatea', cUniPh: 'adib. Nafarroako Unibertsitate Publikoa',
+      cCuts: 'Ebaki-notak (kupo orokorra). Azken ikasturtekoa derrigorrezkoa da; zenbat eta urte gehiago, hobe.',
+      cW: 'Haztapenak unibertsitate horretan', cAddW: '+ Haztapena', cDel: 'Kendu gradu hau', cDelW: 'Kendu haztapena',
+      cDefName: 'Gradua (eskuz)', cUniNone: 'Unibertsitatea (eskuz)', cMax: 'Gehienez 8 gradu eskuz.',
+      cMissCut: y => `Idatzi ${y} ikasturteko ebaki-nota (5–14) emaitzak ikusteko.`,
+      cNote: 'Zuk sartutako datuekin kalkulatuta: egiaztatu iturrian. Unibertsitate horretako aurre-matrikula bereizia da, EHUkoaz gain egin behar da.',
+      oUni: (u, url) => `${u}: zure sarbide-nota bera da, baina haztapenak eta ebaki-notak unibertsitate honenak dira. Aurre-matrikula bereizia da: <a href="${url}" target="_blank" rel="noopener">informazioa</a>.`,
+      tagManual: 'eskuz', srcCutsU: 'ebaki-notak', srcWU: 'haztapenak',
       howT1: 'Nola kalkulatzen da?', howT2: 'Nola irakurri emaitza', howT3: 'Kontuan izan',
       how1: [
         'Batxilergoko nota (BN): BTX1 eta BTX2ko ikasgai guztien batez bestekoa (Erlijioa kanpo), bi hamartarrekin.',
@@ -647,6 +714,17 @@ footer a { color: var(--accent); }
       double: 'Doble grado: se calculan las ponderaciones de ambos grados y se toma la más alta.',
       prio: 'Bachillerato prioritario: Ciencias y Tecnología. Si vienes de otra modalidad, primero se adjudica al alumnado de CyT; la nota de corte no te garantiza plaza.',
       newDeg: 'Grado nuevo: hay datos de menos años.',
+      grpEhu: 'EHU · orden de preinscripción', cSec: 'Otras universidades (a mano)',
+      cHint: 'Tu nota de acceso vale en toda España; lo que cambia son las ponderaciones y las notas de corte de cada universidad. Busca «notas de corte» y «parámetros de ponderación» en la web de la universidad, o las notas de corte en <a href="https://www.ciencia.gob.es/Universidades/QEDU.html" target="_blank" rel="noopener">QEDU</a> (Ministerio).',
+      cAdd: '+ Grado de otra universidad', cTitle: 'Grado introducido a mano', cName: 'Grado', cNamePh: 'p. ej. Medicina',
+      cUni: 'Universidad', cUniPh: 'p. ej. Universidad Pública de Navarra',
+      cCuts: 'Notas de corte (cupo general). La del último curso es obligatoria; cuantos más años, mejor.',
+      cW: 'Ponderaciones en esa universidad', cAddW: '+ Ponderación', cDel: 'Quitar este grado', cDelW: 'Quitar ponderación',
+      cDefName: 'Grado (a mano)', cUniNone: 'Universidad (a mano)', cMax: 'Como máximo 8 grados a mano.',
+      cMissCut: y => `Escribe la nota de corte de ${y} (5–14) para ver resultados.`,
+      cNote: 'Calculado con los datos que has introducido: compruébalos en la fuente. La preinscripción en esa universidad es aparte y hay que hacerla además de la de la EHU.',
+      oUni: (u, url) => `${u}: tu nota de acceso es la misma, pero las ponderaciones y notas de corte son las de esta universidad. La preinscripción es aparte: <a href="${url}" target="_blank" rel="noopener">información</a>.`,
+      tagManual: 'a mano', srcCutsU: 'notas de corte', srcWU: 'ponderaciones',
       howT1: '¿Cómo se calcula?', howT2: 'Cómo leer el resultado', howT3: 'Ten en cuenta',
       how1: [
         'Nota de bachillerato (NB): media de todas las materias de 1.º y 2.º (sin Religión), con dos decimales.',
@@ -775,7 +853,7 @@ footer a { color: var(--accent); }
       b1: { mode: 'avg', avg: '8,30', n: '9', rows: startRows('b1') },
       b2: { mode: 'rows', avg: '', n: '9', rows: ['gaz2', 'eus2', 'atz2', 'hist', 'filoh', 'mat2', 'bio', 'kim', 'psik'].map((s, i) => ({ s, n: '', g: ['8', '8', '9', '8', '7', '9', '8', '8', '9'][i] })) },
       sf: { gazt: '7,5', eusk: '7,75', euskEx: false, lang: 'ingelesa', langG: '8,5', hist: 'espainiako_historia', histG: '7', mod: 'matematika', modG: '7,25' },
-      adm: [{ s: 'biologia', g: '8' }, { s: 'kimika', g: '7,5' }], via: 'btx', fp: { nmc: '' },
+      adm: [{ s: 'biologia', g: '8' }, { s: 'kimika', g: '7,5' }], via: 'btx', fp: { nmc: '' }, custom: [],
       degrees: ['gipuzkoa_erizaintza', 'bizkaia_biologia', 'gipuzkoa_psikologia', 'araba_historia'],
     };
   }
@@ -785,7 +863,7 @@ footer a { color: var(--accent); }
       b1: { mode: 'avg', avg: '', n: '', rows: startRows('b1') },
       b2: { mode: 'rows', avg: '', n: '', rows: startRows('b2') },
       sf: { gazt: '', eusk: '', euskEx: false, lang: 'ingelesa', langG: '', hist: 'espainiako_historia', histG: '', mod: 'matematika', modG: '' },
-      adm: [], degrees: [], via: 'btx', fp: { nmc: '' },
+      adm: [], degrees: [], via: 'btx', fp: { nmc: '' }, custom: [],
     };
   }
   let S;
@@ -796,6 +874,9 @@ footer a { color: var(--accent); }
     fixMod();
     for (const k of ['b1', 'b2']) if (S[k] && Array.isArray(S[k].rows)) S[k].rows = migrateRows(k, S[k].rows);
     S.degrees = (S.degrees || []).filter(id => DEG[id]);
+    S.custom = (Array.isArray(S.custom) ? S.custom : []).filter(c => c && /^x\d+$/.test(c.id)).slice(0, 8)
+      .map(c => ({ id: c.id, n: String(c.n || ''), u: String(c.u || ''), h: c.h && typeof c.h === 'object' ? c.h : {}, w: Array.isArray(c.w) ? c.w : [] }));
+    sortDegs();
   }
   // bring back the user's own data saved before the example was loaded; the backup is removed
   // only after the restored data is stored, so a reload can never lose both copies
@@ -833,6 +914,7 @@ footer a { color: var(--accent); }
   const cyN = c => S.lang === 'eu' && c.ne || c.n, cyF = c => S.lang === 'eu' && c.fe || c.f;
   const hasPrio = (d, cy) => d.rama.some(r => cy.r.includes(r));
   const examOf = id => ({ ids: id === 'ingelesa' ? ['ingelesa', 'atzerri1'] : [id] });
+
 
   // ---------------------------------------------------------------- helpers
   function parseG(v) {
@@ -1049,21 +1131,53 @@ footer a { color: var(--accent); }
       ${S.adm.length < 4 ? `<button type="button" class="btn quiet" data-act="addadm">${L.addAdm}</button>` : ''}
     </section>
     <section class="sec" id="sec-degs" aria-labelledby="h-s4">
-      <h2 id="h-s4"><span class="step">${fp ? '03' : '04'}</span>${L.s4} <span class="small num">${S.degrees.length}/8</span></h2>
+      <h2 id="h-s4"><span class="step">${fp ? '03' : '04'}</span>${L.s4} <span class="small num">${countUni('ehu')}/8</span></h2>
       <p class="hint">${L.s4hint}</p>
       <div class="chips" role="group">
-        ${['all', 'araba', 'bizkaia', 'gipuzkoa'].map(c => `<button type="button" class="chip" data-act="campus" data-v="${c}" aria-pressed="${campusFilter === c}">${c === 'all' ? L.all : L.campus[c]}</button>`).join('')}
+        ${['all', 'araba', 'bizkaia', 'gipuzkoa', ...PACKS.map(u => 'u:' + u)].map(c => `<button type="button" class="chip" data-act="campus" data-v="${c}" aria-pressed="${campusFilter === c}">${c === 'all' ? L.all : c.startsWith('u:') ? esc(UNIS[c.slice(2)].short) : L.campus[c]}</button>`).join('')}
       </div>
       <div class="picker">
-        <input type="search" id="deg-search" placeholder="${esc(L.search)}" autocomplete="off" aria-label="${esc(L.search)}" aria-controls="deg-list" ${S.degrees.length >= 8 ? 'disabled' : ''}>
+        <input type="search" id="deg-search" placeholder="${esc(L.search)}" autocomplete="off" aria-label="${esc(L.search)}" aria-controls="deg-list" ${allFull() ? 'disabled' : ''}>
         <ul class="list" id="deg-list" role="listbox" hidden></ul>
       </div>
-      ${S.degrees.length >= 8 ? `<p class="hint">${L.full}</p>` : ''}
-      <ol class="picked">
-        ${S.degrees.map((id, i) => { const d = DEG[id]; return `<li><span class="n">${i + 1}</span><span class="nm">${esc(nm(d))}<small>${L.campus[d.campus]}</small></span>
-          <span class="ops"><button type="button" class="x" data-act="up" data-i="${i}" aria-label="${L.up}" ${i === 0 ? 'disabled' : ''}>↑</button><button type="button" class="x" data-act="down" data-i="${i}" aria-label="${L.down}" ${i === S.degrees.length - 1 ? 'disabled' : ''}>↓</button><button type="button" class="x" data-act="deldeg" data-i="${i}" aria-label="${L.remove}">×</button></span></li>`; }).join('')}
-      </ol>
+      ${uniFull('ehu') ? `<p class="hint">${L.full}</p>` : ''}
+      ${pickedHTML()}
+      ${customHTML()}
     </section>`;
+  }
+
+  const allFull = () => ['ehu', ...PACKS].every(uniFull);
+  // chosen degrees, one ordered list per university (the order is that university's preinscription order)
+  function pickedHTML() {
+    const L = t(), same = (a, b) => b >= 0 && b < S.degrees.length && uniOf(DEG[S.degrees[a]]) === uniOf(DEG[S.degrees[b]]);
+    const groups = [];
+    S.degrees.forEach((id, i) => { const u = uniOf(DEG[id]); let g = groups[groups.length - 1]; if (!g || g.u !== u) groups.push(g = { u, items: [] }); g.items.push(i); });
+    const head = g => PACKS.length && groups.length > 1 ? `<p class="grp">${g.u === 'ehu' ? L.grpEhu : esc(uniName(g.u))} <span class="num">${g.items.length}/${UNIS[g.u].max}</span></p>` : '';
+    return groups.map(g => `${head(g)}<ol class="picked">${g.items.map((i, k) => { const d = DEG[S.degrees[i]]; return `<li><span class="n">${k + 1}</span><span class="nm">${esc(nm(d))}<small>${placeOf(d)}</small></span>
+          <span class="ops"><button type="button" class="x" data-act="up" data-i="${i}" aria-label="${L.up}" ${same(i, i - 1) ? '' : 'disabled'}>↑</button><button type="button" class="x" data-act="down" data-i="${i}" aria-label="${L.down}" ${same(i, i + 1) ? '' : 'disabled'}>↓</button><button type="button" class="x" data-act="deldeg" data-i="${i}" aria-label="${L.remove}">×</button></span></li>`; }).join('')}</ol>`).join('');
+  }
+  // degrees of any other university, typed in by hand
+  function customHTML() {
+    const L = t();
+    const subs = D.subjects.slice().sort((a, b) => sname(a.id).localeCompare(sname(b.id), S.lang));
+    const eds = S.custom.map((c, j) => {
+      const ok = parseCut(c.h[LAST]);
+      const cuts = YEARS.slice().reverse().map(y => { const v = parseCut(c.h[y]); return `<label class="cy"><span>${yrLabel(y)}</span><input type="text" inputmode="decimal" class="g${v != null && isNaN(v) ? ' bad' : ''}" id="c-${c.id}-y${y}" value="${esc(c.h[y] ?? '')}" placeholder="5–14" autocomplete="off" data-bind="custom.${j}.h.${y}" data-cut="1"></label>`; }).join('');
+      const ws = c.w.map((r, k) => `<div class="row"><select id="c-${c.id}-w${k}" data-bind="custom.${j}.w.${k}.s" aria-label="${L.subject}"><option value="">${L.pick}</option>${subs.map(x => `<option value="${x.id}"${r.s === x.id ? ' selected' : ''}>${esc(sname(x.id))}</option>`).join('')}</select>
+          <select id="c-${c.id}-v${k}" data-bind="custom.${j}.w.${k}.v" aria-label="${L.cW}"><option value="0.2"${r.v !== '0.1' ? ' selected' : ''}>0,2</option><option value="0.1"${r.v === '0.1' ? ' selected' : ''}>0,1</option></select>
+          <button type="button" class="x" data-act="delcw" data-v="${c.id}" data-i="${k}" aria-label="${L.cDelW}">×</button></div>`).join('');
+      return `<div class="cdeg" role="group" aria-labelledby="c-${c.id}-t"><div class="cdeg-h"><b id="c-${c.id}-t">${L.cTitle} ${j + 1}</b><button type="button" class="x" data-act="delcustom" data-v="${c.id}" aria-label="${L.cDel}">×</button></div>
+        <div class="two-even"><div class="field"><label class="lbl" for="c-${c.id}-n">${L.cName}</label><input type="text" id="c-${c.id}-n" value="${esc(c.n)}" placeholder="${L.cNamePh}" data-bind="custom.${j}.n"></div>
+          <div class="field"><label class="lbl" for="c-${c.id}-u">${L.cUni}</label><input type="text" id="c-${c.id}-u" value="${esc(c.u)}" placeholder="${L.cUniPh}" data-bind="custom.${j}.u"></div></div>
+        <div class="lbl">${L.cCuts}</div><div class="cuts">${cuts}</div>
+        <p class="hint bad-t" id="c-${c.id}-miss"${ok != null && !isNaN(ok) ? ' hidden' : ''}>${L.cMissCut(yrLabel(LAST))}</p>
+        <div class="lbl">${L.cW}</div>${ws}<button type="button" class="btn quiet" data-act="addcw" data-v="${c.id}">${L.cAddW}</button></div>`;
+    }).join('');
+    return `<div class="csec"><p class="grp">${L.cSec}</p><p class="hint">${L.cHint}</p>${eds}
+      ${S.custom.length < 8 ? `<button type="button" class="btn quiet" data-act="addcustom" id="c-add">${L.cAdd}</button>` : `<p class="hint">${L.cMax}</p>`}</div>`;
+  }
+  function customHints() {
+    for (const c of S.custom) { const e = document.getElementById(`c-${c.id}-miss`); if (e) { const v = parseCut(c.h[LAST]); e.hidden = v != null && !isNaN(v); } }
   }
 
   // ---------------------------------------------------------------- render: results
@@ -1158,7 +1272,7 @@ footer a { color: var(--accent); }
   let WI = null;
   const PAGE_URL = 'https://btx2-eus.github.io/sarbide-simulagailua/';
   function bestFor() {
-    const degs = S.degrees.map(id => DEG[id]);
+    const degs = pickedDegs();
     if (!degs.length) return null;
     const subs = [...new Set(degs.flatMap(d => d.w.flatMap(r => Object.keys(D.weights[r]))))];
     return bestCombo(degs, accessExams(), subs);
@@ -1244,7 +1358,7 @@ footer a { color: var(--accent); }
       const inn = nag != null ? nag >= c : null;
       const flag = (h.f ? `<sup class="flag">${h.f}</sup>` : '') + (h.d ? '<sup class="flag">≠</sup>' : '');
       const diff = nag != null ? nag - c : null;
-      return `<tr class="${y === LAST ? 'last' : ''}"><td>${y}-${String((y + 1) % 100).padStart(2, '0')}</td><td class="num">${h.p}</td>
+      return `<tr class="${y === LAST ? 'last' : ''}"><td>${y}-${String((y + 1) % 100).padStart(2, '0')}</td><td class="num">${h.p ?? '—'}</td>
         <td class="num">${fmt(c)}${flag}</td>
         <td>${inn == null ? '' : `<span class="mk ${inn ? 'y' : 'n'}">${inn ? '✓' : '✗'}</span>`}</td>
         <td class="num">${diff == null ? '' : `<span class="diff ${diff >= 0 ? 'pos' : 'neg'}">${diff >= 0 ? '+' : '−'}${fmt(Math.abs(diff))}</span>`}</td></tr>`;
@@ -1286,13 +1400,15 @@ footer a { color: var(--accent); }
     const notes = [];
     if (d.w.length > 1) notes.push(`<div class="note">${L.double}</div>`);
     if (!ctx.fp && d.prio && S.mota !== 'zt') notes.push(`<div class="note prio">${L.prio}</div>`);
-    if (ctx.fp && d.rama) {
+    if (ctx.fp && d.rama && d.rama.length) {
       const cy = myCycle(), rn = d.rama.map(r => L.ramak[r]).join(' / ');
       const link = ` <a href="${FP_URL}" target="_blank" rel="noopener">${L.fpPrioLink}</a>`;
       if (cy) notes.unshift(`<div class="note ${hasPrio(d, cy) ? 'good' : 'prio'}">${hasPrio(d, cy) ? L.prioYes(esc(cyN(cy)), rn) : L.prioNo(esc(cyN(cy)), rn)}${link}</div>`);
       else notes.push(`<div class="note">${L.fpPrio(rn)} ${L.prioPick}${link}</div>`);
     }
-    if (ys.length < YEARS.length) notes.push(`<div class="note">${L.newDeg}</div>`);
+    if (ys.length < YEARS.length && !d.custom) notes.push(`<div class="note">${L.newDeg}</div>`);
+    if (d.custom) notes.unshift(`<div class="note prio">${L.cNote}</div>`);
+    else if (uniOf(d) !== 'ehu') notes.unshift(`<div class="note">${L.oUni(esc(uniName(d.uni)), UNIS[d.uni].src.prein)}</div>`);
     const prev = d.h[LAST - 1];
     if (prev && prev.p && last.p) {
       const ch = (last.p - prev.p) / prev.p;
@@ -1300,8 +1416,8 @@ footer a { color: var(--accent); }
     }
     if (d.note) notes.push(`<div class="note">${esc(S.lang === 'eu' ? d.note.eus : d.note.cas)}</div>`);
     return `<article class="deg" id="gradua-${i + 1}" aria-labelledby="dh-${i}">
-      <div class="deg-h"><span class="rank">${i + 1}</span>
-        <div><h3 id="dh-${i}">${esc(nm(d))}</h3><div class="meta">${L.campus[d.campus]} · <span class="num">${last.p}</span> ${L.places} (${LAST}-${(LAST + 1) % 100})</div></div>
+      <div class="deg-h"><span class="rank">${rankOf(d)}</span>
+        <div><h3 id="dh-${i}">${esc(nm(d))}</h3><div class="meta">${placeOf(d)}${last.p != null ? ` · <span class="num">${last.p}</span> ${L.places} (${LAST}-${(LAST + 1) % 100})` : ''}</div></div>
         <div class="nag"><div class="k">${L.yourNag}</div><span class="v${nag == null ? ' blank' : ''}">${nag == null ? L.missing : fmt(nag)}</span>${nag != null && ctx.prov ? `<div class="k prov">${L.prov}</div>` : ''}</div></div>
       ${reqHTML(d)}
       ${verdict}
@@ -1320,6 +1436,7 @@ footer a { color: var(--accent); }
   }
   function reqHTML(d) {
     const L = t(), r = reqsOf(d.id);
+    if (d.req) return `<div class="note req"><b>${L.reqT}:</b> ${esc(S.lang === 'eu' ? d.req.eus : d.req.cas)}</div>`;
     if (!r.length) return '';
     return `<div class="note req"><b>${L.reqT}:</b> ${r.map(k => L.req[k]).join(' ')} <a href="${REQ_URL}" target="_blank" rel="noopener">${L.reqSrc}</a></div>`;
   }
@@ -1334,8 +1451,8 @@ footer a { color: var(--accent); }
   }
   function overviewHTML(ctx) {
     const L = t();
-    if (!S.degrees.length) return '';
-    const st = S.degrees.map(id => ({ d: DEG[id], ...degStats(DEG[id], ctx) }));
+    const st = pickedDegs().map(d => ({ d, ...degStats(d, ctx) }));
+    if (!st.length) return '';
     const haveNag = st.some(x => x.nag != null);
     const counts = { good: 0, ok: 0, warn: 0, bad: 0 };
     st.forEach(x => { if (x.cls in counts) counts[x.cls]++; });
@@ -1346,8 +1463,8 @@ footer a { color: var(--accent); }
       let col;
       if (x.nag != null) { const df = x.nag - c; col = `<span class="diff ${df >= 0 ? 'pos' : 'neg'}">${df >= 0 ? '+' : '−'}${fmt(Math.abs(df))}</span>`; }
       else col = ctx.fp ? needText(needNAU(c, x.bon.b)) : ctx.bn != null ? needText(needSF(c, ctx.bn, x.bon.b)) : L.missing;
-      return `<tr><td class="rk">${i + 1}</td>
-        <td class="dn"><a href="#gradua-${i + 1}">${esc(nm(x.d))}</a><small>${L.campus[x.d.campus]}${reqsOf(x.d.id).length ? ` <span class="tag req">${L.reqTag}</span>` : ''}${myCycle() && !hasPrio(x.d, myCycle()) ? ` <span class="tag req">${L.tagNoPrio}</span>` : ''}</small></td>
+      return `<tr><td class="rk">${rankOf(x.d)}</td>
+        <td class="dn"><a href="#gradua-${i + 1}">${esc(nm(x.d))}</a><small>${placeOf(x.d)}${x.d.custom ? ` <span class="tag">${L.tagManual}</span>` : ''}${reqsOf(x.d.id).length || x.d.req ? ` <span class="tag req">${L.reqTag}</span>` : ''}${myCycle() && x.d.rama.length && !hasPrio(x.d, myCycle()) ? ` <span class="tag req">${L.tagNoPrio}</span>` : ''}</small></td>
         <td class="num you">${x.nag == null ? L.missing : fmt(x.nag)}<span class="mob"> / ${fmt(c)}${h.f ? '<sup class="flag">*</sup>' : ''}</span>${x.nag != null ? `<small class="mob">${col.replace(/<[^>]+>/g, '')} · ${L.histShort(x.k, x.ys.length)}</small>` : ''}${x.nag != null && ctx.prov ? `<small>${L.prov}</small>` : ''}</td>
         <td class="num cut">${fmt(c)}${h.f ? '<sup class="flag">*</sup>' : ''}${(tr => tr ? `<span class="tr ${tr.sl > 0 ? 'up' : 'down'}" title="${tr.sl > 0 ? L.trUp : L.trDown}" aria-label="${tr.sl > 0 ? L.trUp : L.trDown}">${tr.sl > 0 ? '▲' : '▼'}</span>` : '')(trendOf(x.d))}</td>
         <td class="num dcol">${col}</td>
@@ -1387,7 +1504,7 @@ footer a { color: var(--accent); }
   let comboCache = { key: '', best: null };
   function bestCombo(degs, acc, subs) {
     const fp = FP();
-    const key = JSON.stringify([S.degrees, acc, fp]);
+    const key = JSON.stringify([degs.map(d => d.id), degs.filter(d => d.custom).map(d => D.weights[d.w[0]]), acc, fp]);
     if (comboCache.key === key) return comboCache.best;
     const accIds = new Set(acc.flatMap(e => e.ids));
     const cand = subs.filter(id => !accIds.has(id) && !(fp ? LANGS : ['gaztelania', 'euskara', ...LANGS]).includes(id));
@@ -1412,7 +1529,7 @@ footer a { color: var(--accent); }
   let showAllSubj = false;
   function subjectsHTML() {
     const L = t();
-    const degs = S.degrees.map(id => DEG[id]);
+    const degs = pickedDegs();
     if (!degs.length) return '';
     const acc = accessExams();
     const accIds = new Set(acc.flatMap(e => e.ids));
@@ -1486,9 +1603,9 @@ footer a { color: var(--accent); }
   function isEmpty() {
     const any = c => c.mode === 'avg' ? String(c.avg || '').trim() : c.rows.some(r => String(r.g || '').trim());
     const f = S.sf;
-    if (FP()) return !String(S.fp.nmc || '').trim() && !S.adm.some(r => String(r.g || '').trim()) && !S.degrees.length;
+    if (FP()) return !String(S.fp.nmc || '').trim() && !S.adm.some(r => String(r.g || '').trim()) && !S.degrees.length && !S.custom.length;
     return !any(S.b1) && !any(S.b2) && ![f.gazt, f.eusk, f.langG, f.histG, f.modG].some(v => String(v || '').trim())
-      && !S.adm.some(r => String(r.g || '').trim()) && !S.degrees.length;
+      && !S.adm.some(r => String(r.g || '').trim()) && !S.degrees.length && !S.custom.length;
   }
   function resultsHTML() {
     const L = t();
@@ -1512,8 +1629,9 @@ footer a { color: var(--accent); }
       <div class="tile"><div class="k">${L.tSF}</div><div class="v">${fmt(sf)}</div><div class="s">${L.tSFs}</div></div>
       <div class="tile main"><div class="k">${L.tNAU}</div><div>${nau == null ? `<span class="v blank">${L.missing}</span>` : `<span class="v">${fmt(nau)}</span>`}</div><div class="s">${L.tNAUs}</div></div>
     </div>${warn}`;
-    const cards = S.degrees.length
-      ? S.degrees.map((id, i) => cardHTML(DEG[id], i, ctx)).join('')
+    const picked = pickedDegs();
+    const cards = picked.length
+      ? picked.map((d, i) => cardHTML(d, i, ctx)).join('')
       : `<div class="empty-res">${L.noDeg}</div>`;
     return { head: tiles, body: printHead(ctx) + `<div class="cards">${overviewHTML(ctx)}${subjectsHTML()}${cards}</div>` };
   }
@@ -1544,7 +1662,7 @@ footer a { color: var(--accent); }
       <div><h3>${L.howT2}</h3>${li(L.how2)}</div>
       <div><h3>${L.howT3}</h3>${li(L.how3)}</div></section>
       <footer><span>${L.disclaimer} ${L.saved}</span>
-      <span>${L.src}: <a href="${D.sources.cuts}" target="_blank" rel="noopener">${L.srcCuts}</a> · <a href="${D.sources.weights}" target="_blank" rel="noopener">${L.srcW}</a> · <a href="${D.sources.guide}" target="_blank" rel="noopener">${L.srcGuide}</a></span></footer>`;
+      <span>${L.src}: <a href="${D.sources.cuts}" target="_blank" rel="noopener">${L.srcCuts}</a> · <a href="${D.sources.weights}" target="_blank" rel="noopener">${L.srcW}</a> · <a href="${D.sources.guide}" target="_blank" rel="noopener">${L.srcGuide}</a>${[...new Set(S.degrees.map(id => uniOf(DEG[id])).filter(u => u !== 'ehu'))].map(u => ` · ${esc(UNIS[u].short)}: <a href="${UNIS[u].src.cuts}" target="_blank" rel="noopener">${L.srcCutsU}</a>, <a href="${UNIS[u].src.weights}" target="_blank" rel="noopener">${L.srcWU}</a>`).join('')}</span></footer>`;
   }
   const app = document.getElementById('app');
   function renderAll() {
@@ -1560,7 +1678,7 @@ footer a { color: var(--accent); }
         : getUndo() ? `<div class="banner undo"><span><b>${L.wiped}</b> ${L.wiped2}</span><span class="bbtns"><button type="button" class="btn solid" data-act="undo">${L.undo}</button><button type="button" class="btn quiet" data-act="dropundo">${L.undoDrop}</button></span></div>`
         : S.sample ? `<div class="banner"><span><b>${L.sampleBanner}</b> ${L.sampleBanner2}</span><button type="button" class="btn solid" data-act="clear">${L.clear}</button></div>`
         : isEmpty() ? `<div class="banner intro"><span><b>${L.intro}</b> ${L.intro2}</span><span class="bbtns"><button type="button" class="btn solid" data-act="gogrades">${L.goGrades}</button><button type="button" class="btn solid" data-act="godegs">${L.goDegs}</button><button type="button" class="btn quiet" data-act="example">${L.exampleBtn}</button></span></div>` : ''}
-      <nav class="jump" aria-label="${L.navL}"><a href="#sheet">${L.navGrades}</a><a href="#sec-degs">${L.navDegs} <span class="num">${S.degrees.length}/8</span></a><a href="#rcol">${L.navRes}</a></nav>
+      <nav class="jump" aria-label="${L.navL}"><a href="#sheet">${L.navGrades}</a><a href="#sec-degs">${L.navDegs} <span class="num">${countUni('ehu')}/8</span></a><a href="#rcol">${L.navRes}</a></nav>
       <div class="grid">
         <form class="sheet" id="sheet" autocomplete="off">${sheetHTML()}</form>
         <div class="rcol" id="rcol">${withView(() => { const r = resultsHTML(); return `<div class="summary" id="summary"><div id="tiles">${r.head}</div><div id="whatif">${whatifHTML()}</div></div><div id="results">${r.body}</div>`; })}</div>
@@ -1612,7 +1730,8 @@ footer a { color: var(--accent); }
     const p = el.dataset.bind;
     if (!p || el.tagName === 'SELECT' || el.type === 'checkbox') return;
     setPath(p, el.type === 'checkbox' ? el.checked : el.value);
-    if (el.classList.contains('g')) {
+    if (el.dataset.cut) { const v = parseCut(el.value); el.classList.toggle('bad', v != null && isNaN(v)); customHints(); }
+    else if (el.classList.contains('g')) {
       const g = parseG(el.value);
       el.classList.toggle('bad', el.dataset.int ? el.value.trim() !== '' && !nOK(el.value) : g != null && isNaN(g));
     }
@@ -1651,8 +1770,19 @@ footer a { color: var(--accent); }
       case 'addadm': S.adm.push({ s: '', g: '' }); break;
       case 'deladm': S.adm.splice(i, 1); dropSample(); break;
       case 'campus': campusFilter = b.dataset.v; renderAll(); const s = document.getElementById('deg-search'); if (s) { s.focus(); showList(); } return;
-      case 'up': if (i > 0) [S.degrees[i - 1], S.degrees[i]] = [S.degrees[i], S.degrees[i - 1]]; break;
-      case 'down': if (i < S.degrees.length - 1) [S.degrees[i + 1], S.degrees[i]] = [S.degrees[i], S.degrees[i + 1]]; break;
+      case 'up': if (i > 0 && groupRank(S.degrees[i - 1]) === groupRank(S.degrees[i])) [S.degrees[i - 1], S.degrees[i]] = [S.degrees[i], S.degrees[i - 1]]; break;
+      case 'down': if (i < S.degrees.length - 1 && groupRank(S.degrees[i + 1]) === groupRank(S.degrees[i])) [S.degrees[i + 1], S.degrees[i]] = [S.degrees[i], S.degrees[i + 1]]; break;
+      case 'addcustom': {
+        if (S.custom.length >= 8) return;
+        const id = 'x' + (Math.max(0, ...S.custom.map(c => +c.id.slice(1))) + 1);
+        S.custom.push({ id, n: '', u: '', h: {}, w: [{ s: '', v: '0.2' }, { s: '', v: '0.2' }] });
+        dropSample(); save(); renderAll();
+        const n = document.getElementById(`c-${id}-n`); if (n) n.focus();
+        return;
+      }
+      case 'delcustom': S.custom = S.custom.filter(c => c.id !== b.dataset.v); delete D.weights['x:' + b.dataset.v]; dropSample(); { save(); renderAll(); const n = document.getElementById('c-add'); if (n) n.focus(); } return;
+      case 'addcw': { const c = S.custom.find(x => x.id === b.dataset.v); if (c) c.w.push({ s: '', v: '0.2' }); break; }
+      case 'delcw': { const c = S.custom.find(x => x.id === b.dataset.v); if (c) c.w.splice(i, 1); dropSample(); break; }
       case 'deldeg': S.degrees.splice(i, 1); break;
       case 'adddeg': addDeg(b.dataset.v); return;
       case 'moresubj': showAllSubj = !showAllSubj; break;
@@ -1679,7 +1809,8 @@ footer a { color: var(--accent); }
   let listIdx = 0, listItems = [];
   function matches(q) {
     const f = fold(q.trim());
-    return D.degrees.filter(d => !S.degrees.includes(d.id) && (campusFilter === 'all' || d.campus === campusFilter)
+    return D.degrees.filter(d => !S.degrees.includes(d.id) && !uniFull(uniOf(d))
+      && (campusFilter === 'all' || (campusFilter.startsWith('u:') ? uniOf(d) === campusFilter.slice(2) : uniOf(d) === 'ehu' && d.campus === campusFilter))
       && (!f || fold(d.eus).includes(f) || fold(d.cas).includes(f)))
       .sort((a, b) => nm(a).localeCompare(nm(b), S.lang));
   }
@@ -1690,7 +1821,7 @@ footer a { color: var(--accent); }
     listIdx = 0;
     const L = t();
     ul.innerHTML = listItems.length
-      ? listItems.map((d, i) => `<li role="option" aria-selected="${i === 0}"><button type="button" data-act="adddeg" data-v="${d.id}" class="${i === 0 ? 'on' : ''}"><span>${esc(nm(d))}</span><span class="meta">${L.campus[d.campus]} · ${fmt(effCut(d.h[LAST]))}</span></button></li>`).join('')
+      ? listItems.map((d, i) => `<li role="option" aria-selected="${i === 0}"><button type="button" data-act="adddeg" data-v="${d.id}" class="${i === 0 ? 'on' : ''}"><span>${esc(nm(d))}</span><span class="meta">${placeOf(d)} · ${fmt(effCut(d.h[LAST]))}</span></button></li>`).join('')
       : `<li class="empty">${L.noMatch}</li>`;
     ul.hidden = false;
     inp.setAttribute('aria-expanded', 'true');
@@ -1701,8 +1832,9 @@ footer a { color: var(--accent); }
     if (inp) inp.setAttribute('aria-expanded', 'false');
   }
   function addDeg(id) {
-    if (!DEG[id] || S.degrees.includes(id) || S.degrees.length >= 8) return;
+    if (!DEG[id] || S.degrees.includes(id) || uniFull(uniOf(DEG[id]))) return;
     S.degrees.push(id);
+    sortDegs();
     dropSample();
     save();
     renderAll();

@@ -1,6 +1,6 @@
 """Builds datuak.js from the transcribed cut-off CSVs (iturriak/tYYYY.csv)
 and the weighting grid extracted from the EHU PDF (iturriak/param_raw.json)."""
-import json, re, unicodedata, os
+import json, re, unicodedata, os, glob, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IT = os.path.join(ROOT, 'iturriak')
@@ -244,13 +244,42 @@ for (c, k), h in hist.items():
     w = {}
     for r in rows:  # double degree: keep both tables, app takes the max NAG
         w[r] = W[r]['w']
-    deg = {'id': f'{CAMPUS[c]}_{k}', 'campus': CAMPUS[c], 'eus': eus, 'cas': cas, 'w': rows,
+    deg = {'id': f'{CAMPUS[c]}_{k}', 'uni': 'ehu', 'campus': CAMPUS[c], 'eus': eus, 'cas': cas, 'w': rows,
            'prio': any(W[r]['prio'] for r in rows),
            'rama': sorted({W[r]['rama'] for r in rows}),
            'h': {str(y): h[y] for y in sorted(h)}}
     if (c, k) in NOTE: deg['note'] = NOTE[(c, k)]
     degrees.append(deg)
 degrees.sort(key=lambda d: (d['campus'], d['eus'].lower()))
+
+# ---------- other universities: one data pack per university (iturriak/unis/<code>/pack.json) ----------
+# Format and checks: iturriak/unis/README.md, tresnak/check_pack.py. Degree ids are '<code>_<key>' and
+# weight rows '<code>:<ROW>', so they never collide with EHU's.
+sys.path.insert(0, os.path.join(ROOT, 'tresnak'))
+from check_pack import check as check_pack  # noqa: E402
+UNIS = {'ehu': {'short': 'EHU', 'name': {'eus': 'Euskal Herriko Unibertsitatea (UPV/EHU)', 'cas': 'Universidad del País Vasco (UPV/EHU)'},
+                'comm': {'eus': 'Euskadi', 'cas': 'Euskadi'}, 'max': 8,
+                'src': {'cuts': 'https://www.ehu.eus/eu/web/unibertsitaterako-sarbidea/sarbideak/gutxieneko-notak',
+                        'weights': 'https://www.ehu.eus/documents/d/unibertsitaterako-sarbidea/parametros2026_cast',
+                        'prein': 'https://www.ehu.eus/es/web/unibertsitaterako-sarbidea/preguntas-frecuentes/preinscripcion'}}}
+YEARS = [2022, 2023, 2024, 2025, 2026]
+for pf in sorted(glob.glob(os.path.join(IT, 'unis', '*', 'pack.json'))):
+    pack = json.load(open(pf))
+    problems = check_pack(pack, {i for i, _, _ in SUBJ}, YEARS)
+    if problems:
+        raise SystemExit(f'{pf}:\n  - ' + '\n  - '.join(problems))
+    u = pack['uni']; code = u['code']
+    UNIS[code] = {k: u[k] for k in ('short', 'name', 'comm', 'max', 'src', 'checked')}
+    for row, w in pack['weights'].items():
+        W[f'{code}:{row}'] = {'w': w, 'prio': False, 'rama': None}
+    for d in pack['degrees']:
+        deg = {'id': f"{code}_{d['key']}", 'uni': code, 'campus': d['campus'], 'eus': d['eus'], 'cas': d['cas'],
+               'w': [f'{code}:{r}' for r in d['w']], 'prio': False, 'rama': sorted(d.get('rama', [])),
+               'h': {y: {'p': v.get('p'), 'c': v.get('c') if v.get('f') != '*' else None, 'f': v.get('f', '')} for y, v in sorted(d['h'].items())}}
+        if d.get('req'): deg['req'] = d['req']
+        if d.get('note'): deg['note'] = d['note']
+        degrees.append(deg)
+    print('pack', code, len(pack['degrees']), 'degrees')
 
 used = {s for r in W.values() for s in r['w']}
 CYC_EU = json.load(open('iturriak/fp/zikloak_eu.json'))
@@ -259,6 +288,7 @@ data = {
     'subjects': [{'id': i, 'eus': e, 'cas': c} for i, e, c in SUBJ if i in used or i in ('gaztelania', 'euskara', 'ingelesa')],
     'weights': {k: v['w'] for k, v in W.items()},
     'degrees': degrees,
+    'unis': UNIS,
     # FP / arts / sports cycles and their linked branches (EHU, 28.11.2018), from tresnak/fp_familiak.py
     # Basque names (fe, ne) from tresnak/zikloak_eu.py
     'cycles': [{'f': c['fam'], 'fe': CYC_EU['fam'][c['fam']], 'k': c['kind'], 'c': c['code'], 'p': c['plan'],
