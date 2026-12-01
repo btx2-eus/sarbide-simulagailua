@@ -1,0 +1,879 @@
+[
+{
+"page": 1,
+"cols": [
+"en Biotecnología la",
+"Ciencias",
+"Ciencia Datos",
+"Ingeniería Agroalimentaria Medio Rural",
+"Innovación Procesos Productos Alimentarios",
+"Agroalimentaria Medio Rural Innovación Procesos Productos",
+"Doble Grado Ciencia Datos Administración Dirección Empresas",
+"Doble Grado Ciencia Datos Biotecnología"
+],
+"rows": {
+"Lengua Extranjera II": {
+"6": 0.1
+},
+"Matemáticas II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2,
+"6": 0.2,
+"7": 0.2
+},
+"Matemáticas Aplicadas a las Ciencias Sociales II": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.2,
+"3": 0.1,
+"4": 0.1,
+"5": 0.1,
+"6": 0.2,
+"7": 0.2
+},
+"Latín II": {
+"6": 0.1
+},
+"Ciencias Generales": {
+"1": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Diseño": {
+"2": 0.1,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2,
+"6": 0.1,
+"7": 0.1
+},
+"Biología": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2,
+"6": 0.2,
+"7": 0.2
+},
+"Dibujo Técnico II": {
+"1": 0.1,
+"2": 0.1,
+"3": 0.2,
+"4": 0.1,
+"5": 0.2,
+"6": 0.1,
+"7": 0.1
+},
+"Física": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2,
+"6": 0.2,
+"7": 0.2
+},
+"Geología y Ciencias Ambientales": {
+"0": 0.1,
+"1": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2,
+"6": 0.1,
+"7": 0.1
+},
+"Química": {
+"0": 0.2,
+"1": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2,
+"6": 0.1,
+"7": 0.2,
+"2": 0.1
+},
+"Tecnología e Ingeniería II": {
+"0": 0.1,
+"3": 0.2,
+"4": 0.1,
+"5": 0.2,
+"6": 0.1,
+"7": 0.1,
+"2": 0.1
+},
+"Empresa y Diseño de Modelos de Negocio": {
+"0": 0.2,
+"3": 0.1,
+"4": 0.2,
+"5": 0.2,
+"6": 0.2,
+"7": 0.2,
+"2": 0.2
+},
+"Geografía": {
+"3": 0.1,
+"5": 0.1,
+"6": 0.1
+},
+"Griego II": {
+"6": 0.1
+},
+"Historia del Arte": {
+"6": 0.1
+}
+}
+},
+{
+"page": 2,
+"cols": [
+"Ingeniería Biomédica",
+"Ingeniería Eléctrica Electrónica",
+"Ingeniería Diseño Mecánico",
+"Ingeniería Informática",
+"Ingeniería Tecnologías Telecomunicación",
+"Ingeniería Tecnologías Industriales",
+"Ingeniería Térmica",
+"Ingeniería Mecánica",
+"Doble Grado Ingeniería Tecnologías Telecomunicación Ingeniería Biomédica"
+],
+"rows": {
+"Matemáticas II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2,
+"6": 0.2,
+"7": 0.2,
+"8": 0.2
+},
+"Matemáticas Aplicadas a las Ciencias Sociales II": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1,
+"3": 0.1,
+"4": 0.1,
+"5": 0.1,
+"6": 0.1,
+"7": 0.1,
+"8": 0.1
+},
+"Biología": {
+"0": 0.2,
+"1": 0.1,
+"2": 0.1,
+"3": 0.1,
+"4": 0.1,
+"5": 0.1,
+"6": 0.1,
+"7": 0.1,
+"8": 0.2
+},
+"Dibujo Técnico II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2,
+"6": 0.2,
+"7": 0.2,
+"8": 0.2
+},
+"Física": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2,
+"6": 0.2,
+"7": 0.2,
+"8": 0.2
+},
+"Química": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.1,
+"4": 0.1,
+"5": 0.2,
+"6": 0.2,
+"7": 0.2,
+"8": 0.2
+},
+"Tecnología e Ingeniería II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2,
+"6": 0.2,
+"7": 0.2,
+"8": 0.2
+},
+"Empresa y Diseño de Modelos de Negocio": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1,
+"3": 0.1,
+"4": 0.1,
+"5": 0.1,
+"6": 0.1,
+"7": 0.1,
+"8": 0.1
+},
+"Diseño": {
+"0": 0.1,
+"1": 0.2,
+"2": 0.2,
+"3": 0.1,
+"4": 0.1,
+"5": 0.2,
+"6": 0.2,
+"7": 0.2,
+"8": 0.1
+}
+}
+},
+{
+"page": 3,
+"cols": [
+"Administración Dirección Empresas",
+"Economía",
+"Doble Grado Administración Dirección Empresas Economía*",
+"Doble Grado Administración Dirección Empresas Derecho",
+"Doble Grado Ciencia Datos Administración Dirección Empresas"
+],
+"rows": {
+"Lengua Castellana y Literatura II": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1,
+"3": 0.1
+},
+"Lengua Vasca y Literatura II": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1,
+"3": 0.1
+},
+"Historia de la Filosofía": {
+"3": 0.2
+},
+"Historia de España": {
+"3": 0.2
+},
+"Lengua Extranjera II": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1,
+"3": 0.1,
+"4": 0.1
+},
+"Dibujo Artístico II": {
+"3": 0.1
+},
+"Análisis Musical II": {
+"3": 0.1
+},
+"Artes Escénicas II": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1,
+"3": 0.1
+},
+"Matemáticas II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2
+},
+"Matemáticas Aplicadas a las Ciencias Sociales II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2
+},
+"Latín II": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1,
+"3": 0.1,
+"4": 0.1
+},
+"Dibujo Técnico Aplicado Artes Plásticas y Diseño II": {
+"3": 0.1
+},
+"Diseño": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1,
+"3": 0.1,
+"4": 0.1
+},
+"Fundamentos Artísticos": {
+"3": 0.1
+},
+"Técnicas de Expresión Gráfico-plástica": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1,
+"3": 0.1
+},
+"Coro y Técnica Vocal II": {
+"3": 0.1
+},
+"Historia de la Música y de la Danza": {
+"3": 0.1
+},
+"Literatura Dramática": {
+"3": 0.1
+},
+"Biología": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2
+},
+"Dibujo Técnico II": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1,
+"3": 0.1,
+"4": 0.1
+},
+"Física": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2
+},
+"Geología y Ciencias Ambientales": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1,
+"3": 0.1,
+"4": 0.1
+},
+"Química": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.1
+},
+"Tecnología e Ingeniería II": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1,
+"3": 0.1,
+"4": 0.1
+},
+"Empresa y Diseño de Modelos de Negocio": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2
+},
+"Geografía": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.1
+},
+"Griego II": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1,
+"3": 0.1,
+"4": 0.1
+},
+"Historia del Arte": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1,
+"3": 0.1,
+"4": 0.1
+}
+}
+},
+{
+"page": 4,
+"cols": [
+"Historia Patrimonio",
+"Sociología Aplicada",
+"Trabajo Social",
+"Maestro Educación Infantil",
+"Maestro Educación Primaria",
+"Doble Grado Maestro Educación Infantil Maestro Educación Primaria"
+],
+"rows": {
+"Lengua Castellana y Literatura II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Lengua Vasca y Literatura II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Historia de la Filosofía": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Historia de España": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Lengua Extranjera II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Dibujo Artístico II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Análisis Musical II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Artes Escénicas II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Matemáticas II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Matemáticas Aplicadas a las Ciencias Sociales II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Latín II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Ciencias Generales": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Dibujo Técnico Aplicado Artes Plásticas y Diseño II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Diseño": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Fundamentos Artísticos": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Técnicas de Expresión Gráfico-plástica": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Coro y Técnica Vocal II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Historia de la Música y de la Danza": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Literatura Dramática": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Biología": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Dibujo Técnico II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Física": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Geología y Ciencias Ambientales": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Química": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Tecnología e Ingeniería II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Empresa y Diseño de Modelos de Negocio": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Geografía": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Griego II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Historia del Arte": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Movimientos Culturales y Artísticos": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+}
+}
+},
+{
+"page": 5,
+"cols": [
+"",
+"Laborales Recursos",
+"Grado Administración Empresas Derecho"
+],
+"rows": {
+"Lengua Castellana y Literatura II": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1
+},
+"Lengua Vasca y Literatura II": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1
+},
+"Historia de la Filosofía": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2
+},
+"Historia de España": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2
+},
+"Lengua Extranjera II": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1
+},
+"Dibujo Artístico II": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1
+},
+"Análisis Musical II": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1
+},
+"Artes Escénicas II": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1
+},
+"Matemáticas II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2
+},
+"Matemáticas Aplicadas a las Ciencias Sociales II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2
+},
+"Latín II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.1
+},
+"Dibujo Técnico Aplicado Artes Plásticas y Diseño II": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1
+},
+"Diseño": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1
+},
+"Fundamentos Artísticos": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1
+},
+"Técnicas de Expresión Gráfico-plástica": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1
+},
+"Coro y Técnica Vocal II": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1
+},
+"Historia de la Música y de la Danza": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.1
+},
+"Literatura Dramática": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1
+},
+"Biología": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.2
+},
+"Dibujo Técnico II": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1
+},
+"Física": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2
+},
+"Geología y Ciencias Ambientales": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.1
+},
+"Química": {
+"0": 0.1,
+"1": 0.1,
+"2": 0.2
+},
+"Tecnología e Ingeniería II": {
+"2": 0.1
+},
+"Empresa y Diseño de Modelos de Negocio": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2
+},
+"Geografía": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2
+},
+"Griego II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.1
+},
+"Historia del Arte": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.1
+}
+}
+},
+{
+"page": 6,
+"cols": [
+"Enfermería",
+"Fisioterapia",
+"Medicina",
+"Psicología",
+"Ciencias Actividad Física Deporte",
+"Doble Grado Fisioterapia Ciencias Actividad Física Deporte"
+],
+"rows": {
+"Historia de la Filosofía": {
+"3": 0.2
+},
+"Lengua Extranjera II": {
+"3": 0.2
+},
+"Matemáticas II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Matemáticas Aplicadas a las Ciencias Sociales II": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Biología": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.2,
+"4": 0.2,
+"5": 0.2
+},
+"Física": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.1,
+"4": 0.2,
+"5": 0.2
+},
+"Química": {
+"0": 0.2,
+"1": 0.2,
+"2": 0.2,
+"3": 0.1,
+"4": 0.2,
+"5": 0.2
+},
+"Empresa y Diseño de Modelos de Negocio": {
+"3": 0.1
+}
+}
+}
+]

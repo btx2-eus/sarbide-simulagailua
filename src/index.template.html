@@ -532,7 +532,7 @@ footer a { color: var(--accent); }
         : `Ebaki-nota berdintzen edo gainditzen duzu datuak dituzten ${n} ikasturteetatik ${({ 1: 'batean', 2: 'bitan', 3: 'hirutan', 4: 'lautan', 5: 'bostetan' })[k] || k + 'etan'}.`,
       thinMsg: n => `Ikasturte ${n === 1 ? 'bakarreko' : n + 'ko'} datuak baino ez daude: ez da nahikoa orientatzeko.`,
       thYear: 'Ikasturtea', thPlaces: 'Plazak', thCut: 'Ebaki-nota', thIn: 'Sartu?', thDiff: 'Aldea',
-      cap: 'Kupo orokorra (Batxilergoa + LH), EHUk argitaratutako gutxieneko notak.',
+      cap: u => u ? `Kupo orokorra (Batxilergoa + LH), ${u}k argitaratutako gutxieneko notak.` : 'Zuk sartutako ebaki-notak.',
       flagStar: 'Plazak ez ziren bete: 5 nahikoa zen.',
       flagDiff: (eu, es) => `EHUren bi zerrendek ez datoz bat: ${eu} euskarazkoan eta ${es} gaztelaniazkoan. Altuena hartu dugu.`,
       flagE: v => `Ohiko deialdian plazak ez ziren bete (5 nahikoa). ${v} ezohiko deialdiko nota da.`,
@@ -685,7 +685,7 @@ footer a { color: var(--accent); }
       yearsK: (k, n) => `Igualas o superas el corte en ${k} de ${n} ${n === 1 ? 'curso' : 'cursos'} con datos.`,
       thinMsg: n => `Solo hay datos de ${n === 1 ? 'un curso' : n + ' cursos'}: no basta para orientarse.`,
       thYear: 'Curso', thPlaces: 'Plazas', thCut: 'Nota de corte', thIn: '¿Entras?', thDiff: 'Diferencia',
-      cap: 'Cupo general (Bachillerato + FP), notas mínimas publicadas por la EHU.',
+      cap: u => u ? `Cupo general (Bachillerato + FP), notas mínimas publicadas por la ${u}.` : 'Notas de corte introducidas por ti.',
       flagStar: 'Quedaron plazas libres: bastaba un 5.',
       flagDiff: (eu, es) => `Las dos listas de la EHU no coinciden: ${eu} en la de euskera y ${es} en la de castellano. Usamos la más alta.`,
       flagE: v => `En la convocatoria ordinaria quedaron plazas libres (bastaba un 5). ${v} es la nota de la extraordinaria.`,
@@ -1423,7 +1423,7 @@ footer a { color: var(--accent); }
       ${verdict}
       <div>${rulerHTML(d, nag)}
         <div class="legend"><span><i class="lg-you"></i>${L.legYou}</span><span><i class="lg-last"></i>${L.legLast}</span><span><i class="lg-old"></i>${L.legOld}</span><span><i class="lg-band"></i>${L.legBand}</span></div></div>
-      <div class="tbl-wrap"><table class="yrs"><caption>${L.cap}</caption>
+      <div class="tbl-wrap"><table class="yrs"><caption>${L.cap(d.custom ? '' : UNIS[uniOf(d)].short)}</caption>
         <thead><tr><th scope="col">${L.thYear}</th><th scope="col">${L.thPlaces}</th><th scope="col">${L.thCut}</th><th scope="col">${L.thIn}</th><th scope="col">${L.thDiff}</th></tr></thead>
         <tbody>${rows}</tbody></table></div>
       ${flagNotes(d, ys)}

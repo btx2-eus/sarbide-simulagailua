@@ -1,0 +1,2324 @@
+{
+ "uni": {
+  "code": "upna",
+  "short": "UPNA",
+  "name": {
+   "eus": "Nafarroako Unibertsitate Publikoa (UPNA)",
+   "cas": "Universidad Pública de Navarra (UPNA)"
+  },
+  "comm": {
+   "eus": "Nafarroa",
+   "cas": "Navarra"
+  },
+  "max": 6,
+  "src": {
+   "cuts": "https://www.unavarra.es/sites/estudios/acceso-y-admision/admision-en-estudios-de-grado/notas-de-corte-y-simulador.html",
+   "weights": "https://www2.unavarra.es/gesadj/Estudios/acceso_matricula/Anexoponderacion_2027_2028_cas.pdf",
+   "prein": "https://www.unavarra.es/sites/estudios/acceso-y-admision/admision-en-estudios-de-grado/haz-tu-preinscripcion.html"
+  },
+  "checked": "2026-12-01"
+ },
+ "weights": {
+  "DG_CDATOS_ADE": {
+   "atzerri1": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.1,
+   "diseinua": 0.1,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "teknologia": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1
+  },
+  "BIOTEC": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.1,
+   "enpresa": 0.2
+  },
+  "CIENCIAS": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2
+  },
+  "CDATOS": {
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "diseinua": 0.1,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.1,
+   "teknologia": 0.1,
+   "enpresa": 0.2
+  },
+  "AGRO": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "diseinua": 0.2,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.1
+  },
+  "INNOV": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "diseinua": 0.2,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.1,
+   "enpresa": 0.2
+  },
+  "DG_AGRO_INNOV": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "diseinua": 0.2,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.1
+  },
+  "DG_CDATOS_BIOTEC": {
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "diseinua": 0.1,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.1,
+   "enpresa": 0.2
+  },
+  "BIOMED": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1
+  },
+  "ELEC": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.2
+  },
+  "DISMEC": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.2
+  },
+  "INFORM": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.1,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1
+  },
+  "TELECO": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.1,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1
+  },
+  "INDUST": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.2
+  },
+  "TERMICA": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.2
+  },
+  "MECANICA": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.2
+  },
+  "DG_TELECO_BIOMED": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1
+  },
+  "ADE": {
+   "gaztelania": 0.1,
+   "euskara": 0.1,
+   "atzerri1": 0.1,
+   "arte_eszenikoak": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.1,
+   "diseinua": 0.1,
+   "teknika_grafikoak": 0.1,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1
+  },
+  "ECON": {
+   "gaztelania": 0.1,
+   "euskara": 0.1,
+   "atzerri1": 0.1,
+   "arte_eszenikoak": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.1,
+   "diseinua": 0.1,
+   "teknika_grafikoak": 0.1,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1
+  },
+  "DG_ADE_ECON": {
+   "gaztelania": 0.1,
+   "euskara": 0.1,
+   "atzerri1": 0.1,
+   "arte_eszenikoak": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.1,
+   "diseinua": 0.1,
+   "teknika_grafikoak": 0.1,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1
+  },
+  "DG_ADE_DER": {
+   "gaztelania": 0.1,
+   "euskara": 0.1,
+   "filosofiaren_historia": 0.2,
+   "espainiako_historia": 0.2,
+   "atzerri1": 0.1,
+   "marrazketa_artistikoa": 0.1,
+   "musika_analisia": 0.1,
+   "arte_eszenikoak": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.1,
+   "marrazketa_teknikoa_ap": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "teknika_grafikoak": 0.1,
+   "korua": 0.1,
+   "musika_historia": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1
+  },
+  "HISTORIA": {
+   "gaztelania": 0.2,
+   "euskara": 0.2,
+   "filosofiaren_historia": 0.2,
+   "espainiako_historia": 0.2,
+   "atzerri1": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "musika_analisia": 0.2,
+   "arte_eszenikoak": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "diseinua": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "teknika_grafikoak": 0.2,
+   "korua": 0.2,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.2
+  },
+  "SOCIO": {
+   "gaztelania": 0.2,
+   "euskara": 0.2,
+   "filosofiaren_historia": 0.2,
+   "espainiako_historia": 0.2,
+   "atzerri1": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "musika_analisia": 0.2,
+   "arte_eszenikoak": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "diseinua": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "teknika_grafikoak": 0.2,
+   "korua": 0.2,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.2
+  },
+  "TS": {
+   "gaztelania": 0.2,
+   "euskara": 0.2,
+   "filosofiaren_historia": 0.2,
+   "espainiako_historia": 0.2,
+   "atzerri1": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "musika_analisia": 0.2,
+   "arte_eszenikoak": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "diseinua": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "teknika_grafikoak": 0.2,
+   "korua": 0.2,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.2
+  },
+  "INF": {
+   "gaztelania": 0.2,
+   "euskara": 0.2,
+   "filosofiaren_historia": 0.2,
+   "espainiako_historia": 0.2,
+   "atzerri1": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "musika_analisia": 0.2,
+   "arte_eszenikoak": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "diseinua": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "teknika_grafikoak": 0.2,
+   "korua": 0.2,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.2
+  },
+  "PRIM": {
+   "gaztelania": 0.2,
+   "euskara": 0.2,
+   "filosofiaren_historia": 0.2,
+   "espainiako_historia": 0.2,
+   "atzerri1": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "musika_analisia": 0.2,
+   "arte_eszenikoak": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "diseinua": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "teknika_grafikoak": 0.2,
+   "korua": 0.2,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.2
+  },
+  "DG_INF_PRIM": {
+   "gaztelania": 0.2,
+   "euskara": 0.2,
+   "filosofiaren_historia": 0.2,
+   "espainiako_historia": 0.2,
+   "atzerri1": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "musika_analisia": 0.2,
+   "arte_eszenikoak": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "diseinua": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "teknika_grafikoak": 0.2,
+   "korua": 0.2,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.2
+  },
+  "DERECHO": {
+   "gaztelania": 0.1,
+   "euskara": 0.1,
+   "filosofiaren_historia": 0.2,
+   "espainiako_historia": 0.2,
+   "atzerri1": 0.1,
+   "marrazketa_artistikoa": 0.1,
+   "musika_analisia": 0.1,
+   "arte_eszenikoak": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "teknika_grafikoak": 0.1,
+   "korua": 0.1,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2
+  },
+  "RRLL": {
+   "gaztelania": 0.1,
+   "euskara": 0.1,
+   "filosofiaren_historia": 0.2,
+   "espainiako_historia": 0.2,
+   "atzerri1": 0.1,
+   "marrazketa_artistikoa": 0.1,
+   "musika_analisia": 0.1,
+   "arte_eszenikoak": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "teknika_grafikoak": 0.1,
+   "korua": 0.1,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2
+  },
+  "PSICO": {
+   "filosofiaren_historia": 0.2,
+   "atzerri1": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "kimika": 0.1,
+   "enpresa": 0.1
+  },
+  "ENF": {
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2
+  },
+  "FISIO": {
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2
+  },
+  "MED": {
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2
+  },
+  "CAFYD": {
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2
+  },
+  "DG_FISIO_CAFYD": {
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2
+  }
+ },
+ "degrees": [
+  {
+   "key": "econ",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Ekonomia",
+   "cas": "Economía",
+   "w": [
+    "ECON"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.178,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 6.19,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.936,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.42,
+     "f": ""
+    },
+    "2026": {
+     "p": 65,
+     "c": 8.346,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "ade",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Enpresen Administrazioa eta Zuzendaritza",
+   "cas": "Administración y Dirección de Empresas",
+   "w": [
+    "ADE"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.3,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.374,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.011,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.7,
+     "f": ""
+    },
+    "2026": {
+     "p": 170,
+     "c": 8.846,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "ade_int",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Enpresen Administrazioa eta Zuzendaritza (Nazioarteko Programa)",
+   "cas": "Administración y Dirección de Empresas (Programa Internacional)",
+   "w": [
+    "ADE"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.622,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.931,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.386,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.1,
+     "f": ""
+    },
+    "2026": {
+     "p": 25,
+     "c": 10.614,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "dg_ade_econ_int",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Enpresen Administrazioa eta Zuzendaritza eta Ekonomia (gradu bikoitza) (Nazioarteko Programa)",
+   "cas": "Doble Grado en ADE y Economía (Programa Internacional)",
+   "w": [
+    "DG_ADE_ECON"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.997,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.376,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.722,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.547,
+     "f": ""
+    },
+    "2026": {
+     "p": 25,
+     "c": 11.744,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "dg_ade_der",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Enpresen Administrazioa eta Zuzendaritza eta Zuzenbidea (gradu bikoitza)",
+   "cas": "Doble Grado en ADE y Derecho",
+   "w": [
+    "DG_ADE_DER"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.108,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.215,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.307,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.94,
+     "f": ""
+    },
+    "2026": {
+     "p": 30,
+     "c": 10.949,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "dg_ade_der_int",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Enpresen Administrazioa eta Zuzendaritza eta Zuzenbidea (gradu bikoitza) (Nazioarteko Programa)",
+   "cas": "Doble Grado en ADE y Derecho (Programa Internacional)",
+   "w": [
+    "DG_ADE_DER"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.892,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.809,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.329,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.972,
+     "f": ""
+    },
+    "2026": {
+     "p": 15,
+     "c": 11.008,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "dg_cdatos_ade",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Datuen Zientzia eta Enpresen Administrazioa eta Zuzendaritza (gradu bikoitza)",
+   "cas": "Doble Grado en Ciencia de Datos y ADE",
+   "w": [
+    "DG_CDATOS_ADE"
+   ],
+   "rama": [
+    2,
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.494,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.817,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.643,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.0,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 11.997,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "derecho",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Zuzenbidea",
+   "cas": "Derecho",
+   "w": [
+    "DERECHO"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.277,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.199,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.25,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.999,
+     "f": ""
+    },
+    "2026": {
+     "p": 100,
+     "c": 9.311,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "rrll",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Lan Harremanak eta Giza Baliabideak",
+   "cas": "Relaciones Laborales y Recursos Humanos",
+   "w": [
+    "RRLL"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.578,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.652,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.7,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.64,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 8.512,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "inf",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Haur Hezkuntzako Irakasletza",
+   "cas": "Maestro en Educación Infantil",
+   "w": [
+    "INF"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.97,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.863,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.58,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.59,
+     "f": ""
+    },
+    "2026": {
+     "p": 100,
+     "c": 9.196,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "inf_int",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Haur Hezkuntzako Irakasletza (Nazioarteko Programa)",
+   "cas": "Maestro en Educación Infantil (Programa Internacional)",
+   "w": [
+    "INF"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.093,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.03,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.994,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.233,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 9.478,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "prim",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Lehen Hezkuntzako Irakasletza",
+   "cas": "Maestro en Educación Primaria",
+   "w": [
+    "PRIM"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.074,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.308,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.063,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.859,
+     "f": ""
+    },
+    "2026": {
+     "p": 150,
+     "c": 9.547,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "prim_int",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Lehen Hezkuntzako Irakasletza (Nazioarteko Programa)",
+   "cas": "Maestro en Educación Primaria (Programa Internacional)",
+   "w": [
+    "PRIM"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.093,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.51,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.34,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.944,
+     "f": ""
+    },
+    "2026": {
+     "p": 35,
+     "c": 9.628,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "dg_inf_prim",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Haur Hezkuntzako eta Lehen Hezkuntzako Irakasletza (gradu bikoitza)",
+   "cas": "Doble Grado en Maestro en Ed. Infantil y en Ed. Primaria",
+   "w": [
+    "DG_INF_PRIM"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.1,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.278,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.234,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.832,
+     "f": ""
+    },
+    "2026": {
+     "p": 35,
+     "c": 10.936,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "dg_inf_prim_int",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Haur Hezkuntzako eta Lehen Hezkuntzako Irakasletza (gradu bikoitza) (Nazioarteko Programa)",
+   "cas": "Doble Grado en Maestro en Ed. Infantil y en Ed. Primaria (Programa Internacional)",
+   "w": [
+    "DG_INF_PRIM"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.31,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.418,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.28,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.248,
+     "f": ""
+    },
+    "2026": {
+     "p": 15,
+     "c": 11.084,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "socio",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Soziologia Aplikatua",
+   "cas": "Sociología Aplicada",
+   "w": [
+    "SOCIO"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.065,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.14,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.343,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.288,
+     "f": "E"
+    },
+    "2026": {
+     "p": 50,
+     "c": 8.639,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "ts",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Gizarte Lana",
+   "cas": "Trabajo Social",
+   "w": [
+    "TS"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.946,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.339,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.91,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.71,
+     "f": ""
+    },
+    "2026": {
+     "p": 125,
+     "c": 7.706,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "historia",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Historia eta Ondarea",
+   "cas": "Historia y Patrimonio",
+   "w": [
+    "HISTORIA"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.1,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.56,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.454,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.133,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 7.81,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "biotec",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Bioteknologia",
+   "cas": "Biotecnología",
+   "w": [
+    "BIOTEC"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.026,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.019,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.704,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.964,
+     "f": ""
+    },
+    "2026": {
+     "p": 45,
+     "c": 11.392,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "ciencias",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Zientziak",
+   "cas": "Ciencias",
+   "w": [
+    "CIENCIAS"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.742,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 6.929,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.741,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.54,
+     "f": "E"
+    },
+    "2026": {
+     "p": 30,
+     "c": 8.702,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "cdatos",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Datuen Zientzia",
+   "cas": "Ciencia de Datos",
+   "w": [
+    "CDATOS"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.781,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.63,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.589,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.06,
+     "f": ""
+    },
+    "2026": {
+     "p": 35,
+     "c": 9.836,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "agro",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Nekazaritzako Elikagaien eta Landa Ingurunearen Ingeniaritza",
+   "cas": "Ingeniería Agroalimentaria y del Medio Rural",
+   "w": [
+    "AGRO"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.005,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.079,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.891,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.511,
+     "f": ""
+    },
+    "2026": {
+     "p": 75,
+     "c": 6.81,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "innov",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Elikagaien Prozesu eta Produktuen Berrikuntza",
+   "cas": "Innovación de Procesos y Productos Alimentarios",
+   "w": [
+    "INNOV"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.52,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.992,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.0,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 5.264,
+     "f": "E"
+    },
+    "2026": {
+     "p": 40,
+     "c": 6.436,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "dg_agro_innov",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Nekazaritzako Elikagaien eta Landa Ingurunearen Ingeniaritza eta Elikagaien Prozesu eta Produktuen Berrikuntza (gradu bikoitza)",
+   "cas": "Doble Grado en Ing. Agroalimentaria y del Medio Rural e Innovación de Procesos y Productos Alimentarios",
+   "w": [
+    "DG_AGRO_INNOV"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.869,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.488,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.059,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.59,
+     "f": ""
+    },
+    "2026": {
+     "p": 15,
+     "c": 7.06,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "dg_cdatos_biotec",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Datuen Zientzia eta Bioteknologia (gradu bikoitza)",
+   "cas": "Doble Grado en Ciencia de Datos y Biotecnología",
+   "w": [
+    "DG_CDATOS_BIOTEC"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.907,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.886,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.862,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.79,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 11.512,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "biomed",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Ingeniaritza Biomedikoa",
+   "cas": "Ingeniería Biomédica",
+   "w": [
+    "BIOMED"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.765,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.753,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.067,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.967,
+     "f": ""
+    },
+    "2026": {
+     "p": 35,
+     "c": 10.36,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "indust",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Industria Teknologien Ingeniaritza",
+   "cas": "Ingeniería en Tecnologías Industriales",
+   "w": [
+    "INDUST"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.19,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.76,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.078,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.65,
+     "f": ""
+    },
+    "2026": {
+     "p": 120,
+     "c": 9.069,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "indust_int",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Industria Teknologien Ingeniaritza (Nazioarteko Programa)",
+   "cas": "Ingeniería en Tecnologías Industriales (Programa Internacional)",
+   "w": [
+    "INDUST"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.746,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.194,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.518,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.974,
+     "f": ""
+    },
+    "2026": {
+     "p": 45,
+     "c": 9.276,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "mecanica",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Ingeniaritza Mekanikoa",
+   "cas": "Ingeniería Mecánica",
+   "w": [
+    "MECANICA"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.146,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.321,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.76,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.154,
+     "f": ""
+    },
+    "2026": {
+     "p": 90,
+     "c": 8.54,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "elec",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Ingeniaritza Elektriko eta Elektronikoa",
+   "cas": "Ingeniería Eléctrica y Electrónica",
+   "w": [
+    "ELEC"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.37,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 5.826,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.71,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.541,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 7.735,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "inform",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Ingeniaritza Informatikoa",
+   "cas": "Ingeniería Informática",
+   "w": [
+    "INFORM"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.005,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.167,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.271,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.825,
+     "f": ""
+    },
+    "2026": {
+     "p": 110,
+     "c": 7.54,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "teleco",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Telekomunikazioaren Teknologien Ingeniaritza",
+   "cas": "Ingeniería en Tecnologías de Telecomunicación",
+   "w": [
+    "TELECO"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.375,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 6.199,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.88,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.79,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 7.0,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "termica",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Ingeniaritza Termikoa (duala)",
+   "cas": "Ingeniería Térmica (dual)",
+   "w": [
+    "TERMICA"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 9.74,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.875,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.92,
+     "f": ""
+    },
+    "2026": {
+     "p": 20,
+     "c": 7.6,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "dismec",
+   "campus": {
+    "eus": "Tutera",
+    "cas": "Tudela"
+   },
+   "eus": "Diseinu Mekanikoaren Ingeniaritza",
+   "cas": "Ingeniería en Diseño Mecánico",
+   "w": [
+    "DISMEC"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.472,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.63,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.381,
+     "f": "E"
+    },
+    "2026": {
+     "p": 50,
+     "c": 5.026,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "dg_teleco_biomed",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Telekomunikazioaren Teknologien Ingeniaritza eta Ingeniaritza Biomedikoa (gradu bikoitza)",
+   "cas": "Doble Grado en Ing. en Tecnologías de Telecomunicación e Ing. Biomédica",
+   "w": [
+    "DG_TELECO_BIOMED"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.043,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.111,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.151,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.091,
+     "f": ""
+    },
+    "2026": {
+     "p": 15,
+     "c": 11.123,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "enf",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Erizaintza",
+   "cas": "Enfermería",
+   "w": [
+    "ENF"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.876,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.72,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.683,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.353,
+     "f": ""
+    },
+    "2026": {
+     "p": 110,
+     "c": 11.615,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "fisio",
+   "campus": {
+    "eus": "Tutera",
+    "cas": "Tudela"
+   },
+   "eus": "Fisioterapia",
+   "cas": "Fisioterapia",
+   "w": [
+    "FISIO"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.9,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.31,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.6,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.462,
+     "f": ""
+    },
+    "2026": {
+     "p": 55,
+     "c": 10.53,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "cafyd",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Jarduera Fisikoaren eta Kirolaren Zientziak",
+   "cas": "Ciencias de la Actividad Física y del Deporte",
+   "w": [
+    "CAFYD"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 10.693,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.77,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.291,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 9.97,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "dg_fisio_cafyd",
+   "campus": {
+    "eus": "Tutera / Iruñea",
+    "cas": "Tudela / Pamplona"
+   },
+   "eus": "Fisioterapia eta Jarduera Fisikoaren eta Kirolaren Zientziak (gradu bikoitza)",
+   "cas": "Doble Grado en Fisioterapia y CC. de la Actividad Física y del Deporte",
+   "w": [
+    "DG_FISIO_CAFYD"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 10.943,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.616,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.61,
+     "f": ""
+    },
+    "2026": {
+     "p": 20,
+     "c": 10.97,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Lehen ikasturteak Tuteran.",
+    "cas": "Los primeros cursos, en Tudela."
+   }
+  },
+  {
+   "key": "med",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Medikuntza",
+   "cas": "Medicina",
+   "w": [
+    "MED"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.977,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.947,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.842,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.715,
+     "f": ""
+    },
+    "2026": {
+     "p": 75,
+     "c": 12.683,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "psico",
+   "campus": {
+    "eus": "Iruñea",
+    "cas": "Pamplona"
+   },
+   "eus": "Psikologia",
+   "cas": "Psicología",
+   "w": [
+    "PSICO"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.326,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.536,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.595,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.016,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 11.296,
+     "f": ""
+    }
+   }
+  }
+ ]
+}

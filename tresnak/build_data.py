@@ -37,6 +37,9 @@ SUBJ = [
     ('teknika_grafikoak', 'Adierazpen Grafiko-Plastikoko Teknikak', 'Técnicas de Expresión Gráfico-Plásticas'),
     ('teknologia', 'Teknologia eta Ingeniaritza II', 'Tecnología e Ingeniería II'),
     ('atzerri1', 'Lehen Atzerriko Hizkuntza II (edozein)', 'Primera Lengua Extranjera II (cualquiera)'),
+    # EHUk haztatzen ez dituenak (beste unibertsitate batzuen paketeetarako)
+    ('marrazketa_teknikoa_ap', 'Arte Plastikoei eta Diseinuari Aplikatutako Marrazketa Teknikoa II', 'Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño II'),
+    ('korua', 'Korua eta Ahots Teknika II', 'Coro y Técnica Vocal II'),
 ]
 
 def norm(s):

@@ -21,6 +21,9 @@ BTX2ko ikasleentzako (eta tutore, orientatzaile eta familientzako) tresna: batxi
 
 ## Urtero eguneratzeko (uztaila/iraila)
 
+Paketeak (UPNA…): urteko laburpena argitaratzean, eguneratu `iturriak/unis/<kodea>/sortu.py`-ko taula (urte berria gehitu, zaharrena kendu) eta haztapen-PDF berria; gero build.
+
+
 1. Deskargatu EHUren PDF berria `iturriak/`-era eta errendatu: `pdftoppm -r 300 -png URTEA.pdf iturriak/img_URTEA`.
 2. Sortu `iturriak/tURTEA.csv` (`campus|gakoa|plazak|nota`), aurreko urtekoa eredu gisa hartuta.
 3. `tresnak/build_data.py`: gehitu urtea `years`-en eta kendu zaharrena (5 urte), gradu berriak `DEG`-en.
@@ -46,5 +49,5 @@ BTX2ko ikasleentzako (eta tutore, orientatzaile eta familientzako) tresna: batxi
 - Batxilergoko ikasgaiak (ikasgaiz ikasgai): goitibeherako zerrenda, 76/2023 Dekretuko izen ofizialekin (11.–15. art.: komunak eta modalitatekoak; II. eranskina: aukerakoak), EUS/CAS. "Beste bat" aukerarekin ikastetxearen ikasgaia idatz daiteke. Errenkadek `s` (ikasgaiaren id-a, `BS` txantiloian) gordetzen dute; testu librean gordetako datu zaharrak `migrateRows()`-ek bihurtzen ditu.
 - Beste unibertsitateak (2026-12-01, 0. eta 1. faseak):
   - **Eskuzko modua**: "Beste unibertsitate batzuk (eskuz)" atala. Ikasleak gradua, unibertsitatea, ebaki-notak (azken ikasturtekoa derrigorrezkoa, 5–14) eta haztapenak sartzen ditu; `S.custom`-en gordetzen da (id-ak `x1`, `x2`…, haztapenak `D.weights['x:<id>']`). Gehienez 8.
-  - **Datu-paketeak**: unibertsitate bakoitza `iturriak/unis/<kodea>/pack.json` (formatua: `iturriak/unis/README.md`), `tresnak/check_pack.py`-rekin egiaztatua; `build_data.py`-k automatikoki gehitzen ditu (`D.unis`, graduen `uni` eremua). Paketeak daudenean bakarrik agertzen dira unibertsitate-iragazkia eta zerrenda bereiziak (unibertsitate bakoitzak bere aurre-matrikulako ordena eta muga, `max`). Oraindik ez dago paketerik; hurrengo urratsa: Nafarroa (UPNA).
+  - **Datu-paketeak**: unibertsitate bakoitza `iturriak/unis/<kodea>/pack.json` (formatua: `iturriak/unis/README.md`), `tresnak/check_pack.py`-rekin egiaztatua; `build_data.py`-k automatikoki gehitzen ditu (`D.unis`, graduen `uni` eremua). Paketeak daudenean bakarrik agertzen dira unibertsitate-iragazkia eta zerrenda bereiziak (unibertsitate bakoitzak bere aurre-matrikulako ordena eta muga, `max`). Lehen paketea: UPNA (Nafarroa, 41 gradu, `iturriak/unis/upna/`, ikus bere README-a). Hurrengoak: erkidego bat urrats bakoitzeko.
   - Logika: ikaslearen sarbide-nota (BN, SF / LHko nota) bera da leku guztietan; helmugako haztapenak eta ebaki-notak bakarrik aldatzen dira.
