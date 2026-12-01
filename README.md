@@ -14,7 +14,7 @@ BTX2ko ikasleentzako (eta tutore, orientatzaile eta familientzako) tresna: batxi
 ## Datuak
 
 - Ebaki-notak: EHU, "Plaza kopuruak eta onarpenerako gutxieneko notak", kupo orokorra (Batxilergoa + LH), 2022-23 … 2026-27.
-  `*` = plazak bete gabe (5 nahikoa). `E` = ezohiko deialdiko nota (ohikoan plazak bete gabe, beraz 5 nahikoa).
+  `*` = plazak bete gabe (5 nahikoa). `E` = ezohiko deialdiko (bigarren deialdiko) nota; ohikoan plazak bete gabe, beraz 5 nahikoa (esanahia egiaztatuta, 2026-12).
 - Haztapenak: EHU, "Parámetros de ponderación curso 2026-2027 y siguientes".
 - PDFak irudi gisa daude: notak begiz transkribatu ziren eta OCRarekin kontrastatu (`tresnak/check.py`).
   Haztapenak gelaxken kolorearen bidez irakurri ziren (gris argia = 0,1; iluna = 0,2) eta orri bakoitza begiz egiaztatu zen.
@@ -40,3 +40,4 @@ BTX2ko ikasleentzako (eta tutore, orientatzaile eta familientzako) tresna: batxi
 - Inprimatzeko orria: `@media print` (inprimakia eta botoiak ezkutatuta, sartutako notak goian). Artifact-ean ez dago inprimatzerik; web-orrira estekatzen du.
 - LHtik (goi-mailako zikloa): `S.via = 'fp'`. NAU = zikloaren nota; ez dago sarbide-faserik; NAG = NAU + a·M1 + b·M2. Onarpen-fasean gehienez 3 ikasgai (komunak barne) + atzerriko hizkuntza bat. Ebaki-notak berberak (kupo orokorra: Batxilergoa + LH). Lehentasuna: lanbide-familiari lotutako jakintza-adarra; graduen adarra (`rama`) haztapen-PDFaren orritik dator (1 Arte eta Humanitateak … 5 Ingeniaritza eta Arkitektura).
 - LH lehentasuna: `iturriak/fp/familiak_adarrak_2018.pdf` (EHU, "Ciclos Formativos de Grado Superior y Ramas de Conocimiento", 2018-11-28) → `python3 tresnak/fp_familiak.py` → `iturriak/fp/zikloak.json` (236 ziklo: LH, Arte Plastikoak eta Diseinua, Kirol Teknikaria) → `datuak.js` (`cycles`). Ikasleak zikloa aukeratuz gero, gradu bakoitzean lehentasuna duen ala ez esaten da. EHUk zerrenda berria argitaratzen badu, ordeztu PDFa eta berriz exekutatu.
+- Lehen esleipena (uztaila): EHUk ez du gradu guztien zerrenda argitaratzen (prentsak 5 altuenak bakarrik). 2026: Medikuntza 12,651 / Odontologia 12,550 / Biomedical Eng. 12,523 / Biokimika 12,36 lehen zerrendan, behin betikoak baino 0,03–0,41 altuago. Azalpenean (`how2`) adibide gisa.
