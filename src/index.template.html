@@ -63,6 +63,9 @@ button, input, select { font: inherit; color: inherit; }
 .banner .bbtns { margin-left: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .banner .bbtns button { margin-left: 0; }
 .banner.intro { background: var(--accent-soft); }
+.banner.undo { background: var(--surface); }
+.sheet-tools { display: flex; justify-content: flex-end; padding-top: 14px; margin-bottom: -6px; }
+.sheet-tools .btn { font-size: .82rem; padding: 5px 11px; }
 
 /* ---------- main grid ---------- */
 .grid { display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: 32px; margin-top: 24px; align-items: start; }
@@ -402,6 +405,7 @@ footer a { color: var(--accent); }
       prioYes: (c, r) => `Lehentasuna duzu: zure zikloa (${c}) gradu honen adarrari (${r}) lotuta dago.`,
       prioNo: (c, r) => `Ez duzu lehentasunik: zure zikloa (${c}) ez dago gradu honen adarrari (${r}) lotuta. Lehentasuna dutenak zure aurretik doaz, eta ebaki-notek ez dute hori islatzen.`,
       prioPick: 'Aukeratu zure zikloa (01) lehentasuna duzun jakiteko.', tagNoPrio: 'Lehentasunik ez',
+      wipe: 'Inprimakia hustu', wiped: 'Inprimakia hustu da.', wiped2: 'Zure notak eta graduak kendu dira.', undo: 'Desegin', undoDrop: 'Ados',
       sampleBanner: 'Adibideko notak dira.', sampleBanner2: 'Aldatu zureak jartzeko, edo hasi hutsetik.',
       clear: 'Hutsetik hasi', example: 'Adibidea kargatu',
       goGrades: 'Sartu notak', goDegs: 'Bilatu graduak', exampleBtn: 'Adibide bat ikusi',
@@ -545,6 +549,7 @@ footer a { color: var(--accent); }
       prioYes: (c, r) => `Tienes prioridad: tu ciclo (${c}) está vinculado a la rama de este grado (${r}).`,
       prioNo: (c, r) => `Sin prioridad: tu ciclo (${c}) no está vinculado a la rama de este grado (${r}). Quienes tienen prioridad van por delante, y las notas de corte no lo reflejan.`,
       prioPick: 'Elige tu ciclo (01) para saber si tienes prioridad.', tagNoPrio: 'Sin prioridad',
+      wipe: 'Vaciar formulario', wiped: 'Formulario vaciado.', wiped2: 'Se han quitado tus notas y grados.', undo: 'Deshacer', undoDrop: 'Vale',
       sampleBanner: 'Son notas de ejemplo.', sampleBanner2: 'Cámbialas por las tuyas o empieza de cero.',
       clear: 'Empezar de cero', example: 'Cargar ejemplo',
       goGrades: 'Introducir notas', goDegs: 'Buscar grados', exampleBtn: 'Ver un ejemplo',
@@ -672,6 +677,9 @@ footer a { color: var(--accent); }
   function fixMod() { const ok = MODS[S.mota] || MODS.zt; if (!ok.includes(S.sf.mod)) { S.sf.mod = ok[0]; S.sf.modG = ''; } }
   const MINE = STORE + '-mine';
   function getMine() { try { return JSON.parse(localStorage.getItem(MINE) || 'null'); } catch (e) { return null; } }
+  const UNDO = STORE + '-undo';
+  function getUndo() { try { return JSON.parse(localStorage.getItem(UNDO) || 'null'); } catch (e) { return null; } }
+  function setUndo(v) { try { if (v) localStorage.setItem(UNDO, JSON.stringify(v)); else localStorage.removeItem(UNDO); } catch (e) { /* storage unavailable */ } }
   function setMine(v) { try { if (v) localStorage.setItem(MINE, JSON.stringify(v)); else localStorage.removeItem(MINE); } catch (e) { /* storage unavailable */ } }
   // ---------------------------------------------------------------- state
   function sample(lang) {
@@ -921,7 +929,8 @@ footer a { color: var(--accent); }
       <div class="row two"><label class="lbl" for="fp-nmc">${L.fpNmc}</label>${gradeInput('fp-nmc', S.fp.nmc, 'data-bind="fp.nmc"')}</div>
       ${cycleField()}
     </section>` : '';
-    return via + s1 + (fp ? '' : `
+    const tools = S.sample ? '' : `<div class="sheet-tools"><button type="button" class="btn quiet" data-act="wipe">${L.wipe}</button></div>`;
+    return tools + via + s1 + (fp ? '' : `
     <section class="sec" aria-labelledby="h-s1">
       <h2 id="h-s1"><span class="step">01</span>${L.s1}</h2>
       <p class="hint">${L.s1hint}</p>
@@ -1456,6 +1465,7 @@ footer a { color: var(--accent); }
           <button type="button" data-act="lang" data-v="eu" aria-pressed="${S.lang === 'eu'}">EUS</button>
           <button type="button" data-act="lang" data-v="es" aria-pressed="${S.lang === 'es'}">CAS</button></div></header>
       ${getMine() ? `<div class="banner"><span><b>${L.exMine}</b> ${L.exMine2}</span><span class="bbtns"><button type="button" class="btn solid" data-act="restore">${L.exBack}</button><button type="button" class="btn quiet" data-act="dropmine">${L.exDrop}</button></span></div>`
+        : getUndo() ? `<div class="banner undo"><span><b>${L.wiped}</b> ${L.wiped2}</span><span class="bbtns"><button type="button" class="btn solid" data-act="undo">${L.undo}</button><button type="button" class="btn quiet" data-act="dropundo">${L.undoDrop}</button></span></div>`
         : S.sample ? `<div class="banner"><span><b>${L.sampleBanner}</b> ${L.sampleBanner2}</span><button type="button" class="btn solid" data-act="clear">${L.clear}</button></div>`
         : isEmpty() ? `<div class="banner intro"><span><b>${L.intro}</b> ${L.intro2}</span><span class="bbtns"><button type="button" class="btn solid" data-act="gogrades">${L.goGrades}</button><button type="button" class="btn solid" data-act="godegs">${L.goDegs}</button><button type="button" class="btn quiet" data-act="example">${L.exampleBtn}</button></span></div>` : ''}
       <nav class="jump" aria-label="${L.navL}"><a href="#sheet">${L.navGrades}</a><a href="#sec-degs">${L.navDegs} <span class="num">${S.degrees.length}/8</span></a><a href="#rcol">${L.navRes}</a></nav>
@@ -1487,6 +1497,7 @@ footer a { color: var(--accent); }
     o[ks[ks.length - 1]] = value;
   }
   function dropSample() {
+    if (getUndo()) { setUndo(null); const u = app.querySelector('.banner.undo'); if (u) u.remove(); }
     if (S.sample) {
       S.sample = false;
       const b = app.querySelector('.banner:not(.intro)');
@@ -1554,6 +1565,9 @@ footer a { color: var(--accent); }
       case 'adddeg': addDeg(b.dataset.v); return;
       case 'moresubj': showAllSubj = !showAllSubj; break;
       case 'clear': S = blank(S.lang); WI = null; break;
+      case 'wipe': if (!isEmpty()) setUndo(S); S = blank(S.lang); WI = null; break;
+      case 'undo': { const u = getUndo(); setUndo(null); if (u && u.b1 && u.sf) { S = u; normalize(); } WI = null; break; }
+      case 'dropundo': setUndo(null); break;
       case 'example': if (!S.sample && !isEmpty() && !getMine()) setMine(S); S = sample(S.lang); WI = null; break;
       case 'restore': restoreMine(); WI = null; break;
       case 'dropmine': setMine(null); break;
