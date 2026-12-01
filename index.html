@@ -195,7 +195,7 @@ table.ovt th { font-size: .7rem; color: var(--muted); text-transform: uppercase;
 table.ovt td.num { font-family: var(--f-num); white-space: nowrap; }
 table.ovt td.rk { font-family: var(--f-num); font-weight: 600; color: var(--accent); text-align: center; }
 table.ovt th:nth-child(2), table.ovt td.dn { text-align: left; }
-table.ovt td.dn a { color: var(--ink); font-weight: 700; text-decoration: none; overflow-wrap: anywhere; }
+table.ovt td.dn a { color: var(--ink); font-weight: 700; text-decoration: none; overflow-wrap: break-word; hyphens: auto; }
 table.ovt td.dn a:hover { text-decoration: underline; }
 table.ovt td.dn small { display: block; color: var(--muted); font-size: .76rem; }
 table.ovt td.res { white-space: nowrap; }
@@ -215,6 +215,9 @@ table.mx td.c1 { background: #c9d6d0; color: var(--ink); }
   table.ovt { font-size: .8rem; } table.ovt th, table.ovt td { padding: 5px 3px; }
   table.ovt td.res .vp { font-size: .7rem; padding: 1px 6px; }
   table.ovt td.res .mini { display: none; }
+  table.ovt td.res, table.ovt td.res .vp, table.ovt th { white-space: normal; }
+  table.yrs th { white-space: normal; vertical-align: bottom; }
+  table.ovt td.res .vp { text-align: center; line-height: 1.25; padding: 2px 6px; }
   table.ovt td.dn { hyphens: auto; }
   table.mx th.sn { min-width: 120px; }
   table.mx td.c { width: 28px; min-width: 28px; }
@@ -264,6 +267,45 @@ details summary { cursor: pointer; color: var(--accent); font-weight: 700; }
 footer { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--line); font-size: .82rem; color: var(--muted); display: grid; gap: 6px; }
 footer a { color: var(--accent); }
 @media (max-width: 920px) { .summary { position: static; } }
+.rcol { min-width: 0; }
+.wi-off { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 10px; }
+.wi { margin-top: 10px; padding: 12px 14px; background: var(--sheet); border: 1.5px solid var(--accent); border-radius: var(--r); display: grid; gap: 8px; }
+.wi-h { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.wi-h b { font-family: var(--f-display); font-size: 1.05rem; }
+.wi-h .btn { margin-left: auto; }
+.wi-g { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 6px 18px; }
+.wi-r { display: grid; grid-template-columns: minmax(0, 1fr) 52px; gap: 0 8px; align-items: center; }
+.wi-r label { grid-column: 1 / -1; font-size: .84rem; color: var(--muted); }
+.wi-r input[type="range"] { width: 100%; accent-color: var(--accent); margin: 0; }
+.wi-r output { text-align: right; font-weight: 600; }
+.wi p.small { margin: 0; }
+.simtag { margin-bottom: 6px; padding: 4px 10px; border-radius: 6px; background: var(--accent-soft); color: var(--accent); font-size: .84rem; }
+.tiles.sim .tile { border-color: var(--accent); background: #f4faf8; }
+.trend { margin: -4px 0 0; font-size: .84rem; color: var(--muted); }
+.trend.up { color: var(--warn); } .trend.down { color: var(--good); }
+.tr { font-size: .62rem; margin-left: 3px; vertical-align: 1px; }
+.tr.up { color: var(--warn); } .tr.down { color: var(--good); }
+.printonly { display: none; }
+@page { size: A4; margin: 13mm 12mm; }
+@media print {
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { background: #fff; font-size: 10pt; }
+  .wrap { padding: 0; max-width: none; }
+  .top .lang, .top h1 small, .banner, .sheet, #whatif, .btn, .x, details, .how, footer button, .ticks { display: none !important; }
+  .top { padding-bottom: 8px; }
+  .top h1 { font-size: 18pt; }
+  .grid { display: block; margin-top: 8px; }
+  .summary { position: static; padding: 0; }
+  .printonly { display: block !important; margin: 10px 0; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; }
+  .printonly h2 { font-size: 11pt; margin: 4px 0; }
+  .printonly ul { margin: 0; padding-left: 16px; }
+  .printonly p { margin: 0; }
+  .cards { gap: 10px; }
+  .deg, .panel { break-inside: avoid; page-break-inside: avoid; }
+  .tbl-wrap { overflow: visible; }
+  .deg-h h3 a, table.ovt td.dn a { color: inherit; text-decoration: none; }
+  footer { break-inside: avoid; }
+}
 @media (max-width: 520px) {
   .tile { padding: 8px 9px; } .tile .s { display: none; }
   table.yrs { font-size: .8rem; } table.yrs th, table.yrs td { padding: 4px 4px; } table.yrs th { font-size: .66rem; letter-spacing: .02em; }
@@ -324,6 +366,19 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       reqT: 'Baldintza gehigarria', reqTag: 'Baldintza', reqSrc: 'EHU, aurre-matrikulako galderak',
       req: { eusB2: 'euskarako B2 maila egiaztatu behar da.', engB2: 'ingeleseko B2 maila egiaztatu behar da.', test: 'proba espezifikoa gainditu behar da (izen-ematea 2027ko martxoaren 15etik 22ra, behin-behineko datak).' },
       needPass: 'sarbide-nota 5 izateko', needW5: 'haztapenak kontatzeko',
+      wiBtn: 'Zer gertatuko litzateke…? Mugitu notak', wiT: 'Zer gertatuko litzateke…?',
+      wiHint: 'Mugitu notak eta ikusi emaitza guztiak berehala. Zure notak ez dira aldatzen.', wiOff: 'Itzuli nire notetara',
+      wiBN: 'Batxilergoko nota (BN)', wiSF: 'Sarbide-fasea (batez bestekoa)',
+      wiSFnote: 'Sarbide-faseko azterketa guztiak kopuru berean igotzen edo jaisten dira.',
+      wiRec: 'gomendatua', wiRecNote: '“Gomendatua”: oraindik aukeratu ez duzun ikasgaia, zure graduetarako konbinazio onenekoa.',
+      wiNoAdm: 'Onarpen-faseko ikasgaiak probatzeko, aukeratu graduak (04) edo ikasgaiak (03).',
+      simTag: 'Simulazioa', simTag2: 'ez dira zure benetako notak.',
+      placesCh: (a, b, pct, y1, y2) => `Plazak: ${a} → ${b} (${pct > 0 ? '+' : '−'}${Math.abs(pct)} %), ${y1}tik ${y2}ra. ${b < a ? 'Plaza gutxiago izanda, ebaki-nota igo daiteke.' : 'Plaza gehiago izanda, ebaki-nota jaitsi daiteke.'}`,
+      trend: (up, v, y1, y2) => `Joera: ebaki-nota ${up ? 'igotzen' : 'jaisten'} ari da, urtean ${up ? '+' : '−'}${v} batez beste (${y1} – ${y2}).`,
+      trUp: 'Ebaki-nota igotzen ari da', trDown: 'Ebaki-nota jaisten ari da',
+      print: 'Inprimatu / PDF', printFrame: 'Inprimatzeko, ireki web-orria:',
+      pGrades: 'Sartutako notak', pDate: 'Data', pAdm: 'Onarpen-fasea', pNone: 'ez',
+      pCourse: (k, n) => `${k} ikasgai, batez bestekoa ${n}`,
       addAdm: '+ Ikasgaia gehitu', pick: 'Aukeratu ikasgaia…',
       s4: 'Graduak', s4hint: 'Aurre-matrikulan bezala, 8 gradu arte, lehentasun-ordenan.',
       search: 'Bilatu gradua (adib. Erizaintza, Psikologia…)',
@@ -426,6 +481,19 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       reqT: 'Requisito adicional', reqTag: 'Requisito', reqSrc: 'EHU, preguntas frecuentes de preinscripción',
       req: { eusB2: 'hay que acreditar el nivel B2 de euskera.', engB2: 'hay que acreditar el nivel B2 de inglés.', test: 'hay que superar la prueba específica (inscripción del 15 al 22 de marzo de 2027, fechas provisionales).' },
       needPass: 'para tener 5 de acceso', needW5: 'para que pondere',
+      wiBtn: '¿Y si…? Mueve las notas', wiT: '¿Y si…?',
+      wiHint: 'Mueve las notas y mira todos los resultados al momento. Tus notas no cambian.', wiOff: 'Volver a mis notas',
+      wiBN: 'Nota de bachillerato (NB)', wiSF: 'Fase de acceso (media)',
+      wiSFnote: 'Todos los exámenes de la fase de acceso suben o bajan lo mismo.',
+      wiRec: 'recomendada', wiRecNote: '«Recomendada»: materia que aún no has elegido, de la mejor combinación para tus grados.',
+      wiNoAdm: 'Para probar materias de la fase de admisión, elige grados (04) o materias (03).',
+      simTag: 'Simulación', simTag2: 'no son tus notas reales.',
+      placesCh: (a, b, pct, y1, y2) => `Plazas: ${a} → ${b} (${pct > 0 ? '+' : '−'}${Math.abs(pct)} %) de ${y1} a ${y2}. ${b < a ? 'Con menos plazas, el corte puede subir.' : 'Con más plazas, el corte puede bajar.'}`,
+      trend: (up, v, y1, y2) => `Tendencia: el corte ${up ? 'sube' : 'baja'}, de media ${up ? '+' : '−'}${v} por año (${y1} – ${y2}).`,
+      trUp: 'El corte está subiendo', trDown: 'El corte está bajando',
+      print: 'Imprimir / PDF', printFrame: 'Para imprimir, abre la web:',
+      pGrades: 'Notas introducidas', pDate: 'Fecha', pAdm: 'Fase de admisión', pNone: 'no',
+      pCourse: (k, n) => `${k} materias, media ${n}`,
       addAdm: '+ Añadir materia', pick: 'Elige materia…',
       s4: 'Grados', s4hint: 'Como en la preinscripción: hasta 8 grados, por orden de preferencia.',
       search: 'Busca un grado (p. ej. Enfermería, Psicología…)',
@@ -788,6 +856,71 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     }
     return best;
   }
+  // ---- "what if?" mode: a simulated copy of the grades; the real ones stay untouched
+  let WI = null;
+  const PAGE_URL = 'https://btx2-eus.github.io/sarbide-simulagailua/';
+  function bestFor() {
+    const degs = S.degrees.map(id => DEG[id]);
+    if (!degs.length) return null;
+    const subs = [...new Set(degs.flatMap(d => d.w.flatMap(r => Object.keys(D.weights[r]))))];
+    return bestCombo(degs, accessExams(), subs);
+  }
+  function startWI() {
+    const b = calcBN(), sf = calcSF(), st = admStatus();
+    let adm = S.adm.filter((r, i) => r.s && st[i] === 'ok').map(r => {
+      const g = parseG(r.g);
+      return { s: r.s, g: g != null && !isNaN(g) ? g : 7, rec: false };
+    });
+    if (!adm.length) { const best = bestFor(); if (best) adm = best.combo.map(s => ({ s, g: 7, rec: true })); }
+    WI = { bn: b ? Math.max(5, b.bn) : 7, sf: sf != null ? Math.max(4, sf) : 6, sf0: sf, adm };
+  }
+  function whatIfState() {
+    const v = JSON.parse(JSON.stringify(S));
+    const str = x => (Math.round(x * 1000) / 1000).toFixed(3);
+    v.b1 = { mode: 'avg', avg: str(WI.bn), n: '1', rows: [] };
+    v.b2 = { mode: 'avg', avg: str(WI.bn), n: '1', rows: [] };
+    for (const k of ['gazt', 'eusk', 'langG', 'histG', 'modG']) {
+      if (k === 'eusk' && v.sf.euskEx) continue;
+      const g = parseG(S.sf[k]);
+      const ok = WI.sf0 != null && g != null && !isNaN(g);
+      v.sf[k] = str(ok ? Math.min(10, Math.max(0, g + WI.sf - WI.sf0)) : WI.sf);
+    }
+    v.adm = WI.adm.map(a => ({ s: a.s, g: str(a.g) }));
+    return v;
+  }
+  function withView(fn) {
+    if (!WI) return fn();
+    const real = S;
+    S = whatIfState();
+    try { return fn(); } finally { S = real; }
+  }
+  function whatifHTML() {
+    const L = t();
+    if (!WI) return `<div class="wi-off"><button type="button" class="btn" data-act="wion">${L.wiBtn}</button>${printBtn()}</div>`;
+    const row = (key, label, min, max, step, v, extra = '') => `<div class="wi-r"><label for="wi-${key.replace('.', '-')}">${label}${extra}</label>
+      <input type="range" id="wi-${key.replace('.', '-')}" data-wi="${key}" min="${min}" max="${max}" step="${step}" value="${v}">
+      <output id="wi-${key.replace('.', '-')}-o" class="num">${fmt(v, 2)}</output></div>`;
+    const adm = WI.adm.map((a, i) => row(`adm.${i}`, esc(sname(a.s)), 0, 10, 0.1, a.g, a.rec ? ` <span class="tag best">${L.wiRec}</span>` : '')).join('');
+    return `<div class="wi" role="group" aria-labelledby="wi-h"><div class="wi-h"><b id="wi-h">${L.wiT}</b><span class="small">${L.wiHint}</span>
+      <button type="button" class="btn solid" data-act="wioff">${L.wiOff}</button></div>
+      <div class="wi-g">${row('bn', L.wiBN, 5, 10, 0.05, WI.bn)}${row('sf', L.wiSF, 4, 10, 0.05, WI.sf)}${adm}</div>
+      <p class="small">${L.wiSFnote} ${WI.adm.some(a => a.rec) ? L.wiRecNote : ''} ${WI.adm.length ? '' : L.wiNoAdm}</p></div>`;
+  }
+  function printBtn() {
+    const L = t();
+    let framed = true;
+    try { framed = window.self !== window.top; } catch (e) { framed = true; }
+    return framed ? `<span class="small">${L.printFrame} <a href="${PAGE_URL}" target="_blank" rel="noopener">btx2-eus.github.io/sarbide-simulagailua</a></span>`
+      : `<button type="button" class="btn quiet" data-act="print">${L.print}</button>`;
+  }
+  // Cut-off trend: least-squares slope over the years with a real (unflagged) cut, at least 3 of them.
+  function trendOf(d) {
+    const pts = YEARS.filter(y => d.h[y] && !d.h[y].f && d.h[y].c != null).map(y => [y, d.h[y].c]);
+    if (pts.length < 3) return null;
+    const mx = pts.reduce((a, p) => a + p[0], 0) / pts.length, my = pts.reduce((a, p) => a + p[1], 0) / pts.length;
+    const sl = pts.reduce((a, p) => a + (p[0] - mx) * (p[1] - my), 0) / pts.reduce((a, p) => a + (p[0] - mx) ** 2, 0);
+    return Math.abs(sl) >= 0.2 ? { sl, y1: pts[0][0], y2: pts[pts.length - 1][0] } : null;
+  }
   function degStats(d, ctx) {
     const bon = bonusFor(d, ctx.cands);
     const nag = ctx.nau != null && ctx.nau >= 5 && ctx.sf >= 4 ? Math.min(14, r3(ctx.nau + bon.b)) : null;
@@ -844,6 +977,11 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     if (d.w.length > 1) notes.push(`<div class="note">${L.double}</div>`);
     if (d.prio && S.mota !== 'zt') notes.push(`<div class="note prio">${L.prio}</div>`);
     if (ys.length < YEARS.length) notes.push(`<div class="note">${L.newDeg}</div>`);
+    const prev = d.h[LAST - 1];
+    if (prev && prev.p && last.p) {
+      const ch = (last.p - prev.p) / prev.p;
+      if (Math.abs(ch) >= 0.15) notes.unshift(`<div class="note${ch < 0 ? ' prio' : ''}">${L.placesCh(prev.p, last.p, Math.round(ch * 100), yrLabel(LAST - 1), yrLabel(LAST))}</div>`);
+    }
     if (d.note) notes.push(`<div class="note">${esc(S.lang === 'eu' ? d.note.eus : d.note.cas)}</div>`);
     return `<article class="deg" id="gradua-${i + 1}" aria-labelledby="dh-${i}">
       <div class="deg-h"><span class="rank">${i + 1}</span>
@@ -857,6 +995,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
         <thead><tr><th scope="col">${L.thYear}</th><th scope="col">${L.thPlaces}</th><th scope="col">${L.thCut}</th><th scope="col">${L.thIn}</th><th scope="col">${L.thDiff}</th></tr></thead>
         <tbody>${rows}</tbody></table></div>
       ${flagNotes(d, ys)}
+      ${(tr => tr ? `<p class="trend ${tr.sl > 0 ? 'up' : 'down'}">${tr.sl > 0 ? '▲' : '▼'} ${L.trend(tr.sl > 0, fmt(Math.abs(tr.sl), 2), yrLabel(tr.y1), yrLabel(tr.y2))}</p>` : '')(trendOf(d))}
       ${need}
       ${wline}
       ${weightTags(d, cands)}
@@ -893,7 +1032,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       return `<tr><td class="rk">${i + 1}</td>
         <td class="dn"><a href="#gradua-${i + 1}">${esc(nm(x.d))}</a><small>${L.campus[x.d.campus]}${reqsOf(x.d.id).length ? ` <span class="tag req">${L.reqTag}</span>` : ''}</small></td>
         <td class="num">${x.nag == null ? L.missing : fmt(x.nag)}${x.nag != null && ctx.prov ? `<small>${L.prov}</small>` : ''}</td>
-        <td class="num cut">${fmt(c)}${h.f ? '<sup class="flag">*</sup>' : ''}</td>
+        <td class="num cut">${fmt(c)}${h.f ? '<sup class="flag">*</sup>' : ''}${(tr => tr ? `<span class="tr ${tr.sl > 0 ? 'up' : 'down'}" title="${tr.sl > 0 ? L.trUp : L.trDown}" aria-label="${tr.sl > 0 ? L.trUp : L.trDown}">${tr.sl > 0 ? '▲' : '▼'}</span>` : '')(trendOf(x.d))}</td>
         <td class="num">${col}</td>
         ${haveNag ? `<td class="res">${x.nag == null ? '' : `<span class="vp v-${x.cls}">${L.v[x.cls]}</span> <span class="mini">${x.k}/${x.ys.length}</span>`}</td>` : ''}</tr>`;
     }).join('');
@@ -959,7 +1098,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     const acc = accessExams();
     const accIds = new Set(acc.flatMap(e => e.ids));
     const ast = admStatus();
-    const admIds = new Set(S.adm.filter((r, i) => r.s && ast[i] === 'ok').map(r => r.s));
+    const admIds = WI ? new Set() : new Set(S.adm.filter((r, i) => r.s && ast[i] === 'ok').map(r => r.s));
     const coef = (d, id) => Math.max(...d.w.map(r => D.weights[r][id] || 0));
     const subs = [...new Set(degs.flatMap(d => d.w.flatMap(r => Object.keys(D.weights[r]))))];
     const best = bestCombo(degs, acc, subs);
@@ -982,7 +1121,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     };
     const names = best.combo.map(id => esc(sname(id))).join(' + ');
     const head = best.combo.length ? L.subjBest(names, best.full, degs.length) : L.subjNone(best.full, degs.length);
-    const now = admIds.size ? `<p class="small">${L.subjNow(coverage(degs, acc.concat([...admIds].map(id => ({ ids: [id] })))).full, degs.length)}</p>` : '';
+    const now = admIds.size && !WI ? `<p class="small">${L.subjNow(coverage(degs, acc.concat([...admIds].map(id => ({ ids: [id] })))).full, degs.length)}</p>` : '';
     return `<section class="panel subj" aria-labelledby="sj-h"><h2 id="sj-h">${L.subjTitle}</h2>
       <p>${head}</p>${now}
       <div class="tbl-wrap"><table class="mx"><thead><tr><th scope="col" class="sn">${L.subjCol}</th>${degs.map((d, i) => `<th scope="col" title="${esc(nm(d))}">${i + 1}</th>`).join('')}</tr></thead>
@@ -1034,15 +1173,33 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     if (sf != null && sf < 4) warn = `<div class="warnbox">${L.sfLow}</div>`;
     else if (nau != null && nau < 5) warn = `<div class="warnbox">${L.nauLow}</div>`;
     if (miss.length) warn += `<div class="missbox">${nau != null ? `<b>${L.provT}</b> ` : ''}${L.missT} ${miss.map(esc).join(' · ')}</div>`;
-    const tiles = `<div class="summary"><div class="tiles">
+    const sim = WI ? `<div class="simtag"><b>${L.simTag}:</b> ${L.simTag2}</div>` : '';
+    const tiles = `${sim}<div class="tiles${WI ? ' sim' : ''}">
       <div class="tile"><div class="k">${L.tBN}</div><div class="v">${fmt(bn, 2)}</div><div class="s">${L.tBNs}</div></div>
       <div class="tile"><div class="k">${L.tSF}</div><div class="v">${fmt(sf)}</div><div class="s">${L.tSFs}</div></div>
       <div class="tile main"><div class="k">${L.tNAU}</div><div>${nau == null ? `<span class="v blank">${L.missing}</span>` : `<span class="v">${fmt(nau)}</span>`}</div><div class="s">${L.tNAUs}</div></div>
-    </div>${warn}</div>`;
+    </div>${warn}`;
     const cards = S.degrees.length
       ? S.degrees.map((id, i) => cardHTML(DEG[id], i, ctx)).join('')
       : `<div class="empty-res">${L.noDeg}</div>`;
-    return tiles + `<div class="cards">${overviewHTML(ctx)}${subjectsHTML()}${cards}</div>`;
+    return { head: tiles, body: printHead(ctx) + `<div class="cards">${overviewHTML(ctx)}${subjectsHTML()}${cards}</div>` };
+  }
+  // Only shown on paper: what grades the results are based on.
+  function printHead(ctx) {
+    const L = t(), f = S.sf;
+    const course = key => {
+      const c = courseSum(S[key]);
+      return c ? (S[key].mode === 'avg' ? fmt(c.sum / c.n, 2) : L.pCourse(c.n, fmt(c.sum / c.n, 2))) : L.missing;
+    };
+    const acc = accessGrades().map(a => `${esc(a.label || ({ gazt: L.gazt, eusk: L.eusk, hist: L.histOpts[f.hist], mod: L.modOpts[f.mod] })[a.k])}: <b class="num">${a.g == null || isNaN(a.g) ? L.missing : fmt(a.g, 2)}</b>`);
+    const st = admStatus();
+    const adm = S.adm.filter((r, i) => r.s && st[i] === 'ok').map(r => { const g = parseG(r.g); return `${esc(sname(r.s))}: <b class="num">${g == null || isNaN(g) ? L.missing : fmt(g, 2)}</b>`; });
+    const d = new Date();
+    return `<section class="printonly"><p><b>${L.pDate}:</b> ${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}${WI ? ` · <b>${L.simTag}</b> (${L.simTag2})` : ''}</p>
+      <h2>${L.pGrades}</h2>
+      <ul><li>${L.b1}: <b>${WI ? fmt(WI.bn, 2) : course('b1')}</b> · ${L.b2}: <b>${WI ? fmt(WI.bn, 2) : course('b2')}</b> → ${L.bn}: <b class="num">${fmt(ctx.bn, 2)}</b></li>
+      <li>${acc.join(' · ')} → ${L.sf}: <b class="num">${fmt(ctx.sf)}</b></li>
+      <li>${L.pAdm}: ${adm.length ? adm.join(' · ') : L.pNone}</li></ul></section>`;
   }
 
   // ---------------------------------------------------------------- page
@@ -1070,7 +1227,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
         : isEmpty() ? `<div class="banner intro"><span><b>${L.intro}</b> ${L.intro2}</span><button type="button" class="btn quiet" data-act="example">${L.example}</button></div>` : ''}
       <div class="grid">
         <form class="sheet" id="sheet" autocomplete="off">${sheetHTML()}</form>
-        <div id="results">${resultsHTML()}</div>
+        <div class="rcol">${withView(() => { const r = resultsHTML(); return `<div class="summary" id="summary"><div id="tiles">${r.head}</div><div id="whatif">${whatifHTML()}</div></div><div id="results">${r.body}</div>`; })}</div>
       </div>
       ${howHTML()}`;
     if (!S.sample) {
@@ -1079,7 +1236,9 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     }
   }
   function renderResults() {
-    document.getElementById('results').innerHTML = resultsHTML();
+    const r = withView(resultsHTML);
+    document.getElementById('tiles').innerHTML = r.head;
+    document.getElementById('results').innerHTML = r.body;
     const b = calcBN(), sf = calcSF();
     const ob = document.getElementById('out-bn'), os = document.getElementById('out-sf');
     if (ob) ob.textContent = fmt(b && b.bn, 2);
@@ -1105,6 +1264,14 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
   app.addEventListener('input', e => {
     const el = e.target;
     if (el.id === 'deg-search') { showList(); return; }
+    if (el.dataset.wi && WI) {
+      const v = parseFloat(el.value), k = el.dataset.wi;
+      if (k.startsWith('adm.')) WI.adm[+k.split('.')[1]].g = v; else WI[k] = v;
+      const o = document.getElementById(el.id + '-o');
+      if (o) o.textContent = fmt(v, 2);
+      renderResults();
+      return;
+    }
     const p = el.dataset.bind;
     if (!p || el.tagName === 'SELECT' || el.type === 'checkbox') return;
     setPath(p, el.type === 'checkbox' ? el.checked : el.value);
@@ -1149,8 +1316,11 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       case 'deldeg': S.degrees.splice(i, 1); break;
       case 'adddeg': addDeg(b.dataset.v); return;
       case 'moresubj': showAllSubj = !showAllSubj; break;
-      case 'clear': S = blank(S.lang); break;
-      case 'example': S = sample(S.lang); break;
+      case 'clear': S = blank(S.lang); WI = null; break;
+      case 'example': S = sample(S.lang); WI = null; break;
+      case 'wion': startWI(); renderAll(); { const n = document.getElementById('wi-sf'); if (n) n.focus(); } return;
+      case 'wioff': WI = null; renderAll(); { const n = app.querySelector('[data-act="wion"]'); if (n) n.focus(); } return;
+      case 'print': window.print(); return;
       default: return;
     }
     save();

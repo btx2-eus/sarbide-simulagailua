@@ -35,3 +35,6 @@ BTX2ko ikasleentzako (eta tutore, orientatzaile eta familientzako) tresna: batxi
 - "Zenbat behar duzu?": helburuak arau guztiak batera betetzen ditu: SF ≥ 4, 0,6·BN + 0,4·SF ≥ 5, haztatzen duen ikasgaia ≥ 5, eta NAG ≥ ebaki-nota.
 - Emaitzak iragana deskribatzen du, ez iragarpena: "k/n ikasturtetan berdintzen edo gainditzen duzu". 3 ikasturte baino datu gutxiagorekin ez da emaitzarik ematen.
 - Baldintza gehigarriak (EHUren aurre-matrikulako galderak, 2027): `reqsOf()` txantiloian (Medikuntza euskaraz, Haur/Lehen Hezkuntza: euskara B2; Biomedical Engineering: ingelesa B2; Logopedia: ingelesa + euskara B2; JFKZ: proba espezifikoa). Urtero berrikusi.
+- "Zer gertatuko litzateke…?": graduatzaileak (BN, SF eta onarpen-faseko ikasgaiak) notetaren kopia simulatu baten gainean; benetako notak ez dira aldatzen (`WI`, `withView`). Ikasgairik aukeratu ez bada, gomendioaren konbinazioa erabiltzen da.
+- Plazak: azken bi ikasturteen artean ±15 % edo gehiago aldatzen badira, oharra txartelean. Joera: ebaki-nota errealen (*/E gabe, gutxienez 3) erregresio-malda, |malda| ≥ 0,2/urte.
+- Inprimatzeko orria: `@media print` (inprimakia eta botoiak ezkutatuta, sartutako notak goian). Artifact-ean ez dago inprimatzerik; web-orrira estekatzen du.
