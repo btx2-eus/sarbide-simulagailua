@@ -1,0 +1,887 @@
+<!doctype html>
+<html lang="eu">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}[hidden]{display:none!important}</style>
+<title>EHU sarbide-simulagailua</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Kalkulatu zure onarpen-nota eta alderatu EHUko azken 5 urteetako ebaki-notekin. / Calcula tu nota de admisión y compárala con las notas de corte de la EHU de los últimos 5 años.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+/* Layout: two columns on desktop — input sheet on the left (the "exam paper"),
+   results on the right with a 5–14 scale ruler per degree; one column on phones.
+   Single light theme by design (the school's tools are light-only). */
+:root {
+  --paper: #f6f7f4;      /* page ground: cool off-white, slightly green */
+  --sheet: #ffffff;      /* input sheet + cards */
+  --ink: #17231f;        /* text */
+  --muted: #5a6762;      /* secondary text */
+  --line: #d9dfdb;       /* hairlines */
+  --accent: #0d6b57;     /* deep pine: actions, focus, links */
+  --accent-soft: #e3f0ec;
+  --marker: #ffd83d;     /* highlighter: the student's own grade */
+  --good: #1f7a3d;  --good-bg: #e4f3e7;
+  --ok: #4f7d12;    --ok-bg: #eef5df;
+  --warn: #a35a00;  --warn-bg: #fdf0dc;
+  --bad: #b3261e;   --bad-bg: #fbe7e5;
+  --f-display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --f-body: "Atkinson Hyperlegible", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --f-num: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --r: 10px;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: var(--f-body); font-size: 16px; line-height: 1.5;
+}
+.wrap {
+  max-width: 1200px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 20px 48px;
+}
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0; letter-spacing: -0.01em; }
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.num { font-family: var(--f-num); font-variant-numeric: tabular-nums; }
+
+/* ---------- header ---------- */
+.top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; padding-bottom: 18px; border-bottom: 2px solid var(--ink); }
+.top h1 { font-size: clamp(1.7rem, 4vw, 2.6rem); font-weight: 800; line-height: 1.05; }
+.top h1 small { display: block; font-family: var(--f-body); font-weight: 400; font-size: 1rem; color: var(--muted); letter-spacing: 0; margin-top: 6px; max-width: 62ch; }
+.lang { display: inline-flex; border: 1.5px solid var(--ink); border-radius: 999px; overflow: hidden; }
+.lang button { border: 0; background: transparent; padding: 6px 14px; cursor: pointer; font-weight: 700; font-size: .9rem; }
+.lang button[aria-pressed="true"] { background: var(--ink); color: var(--sheet); }
+
+.banner { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 16px; padding: 10px 14px; background: var(--marker); border-radius: var(--r); font-size: .95rem; }
+.banner b { font-weight: 700; }
+.banner button { margin-left: auto; }
+
+/* ---------- main grid ---------- */
+.grid { display: grid; grid-template-columns: minmax(0, 430px) minmax(0, 1fr); gap: 28px; margin-top: 22px; align-items: start; }
+@media (max-width: 920px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+
+.sheet { background: var(--sheet); border: 1px solid var(--line); border-radius: var(--r); padding: 4px 18px 18px; }
+.sec { padding-top: 16px; }
+.sec + .sec { border-top: 1px dashed var(--line); margin-top: 16px; }
+.sec h2 { font-size: 1.15rem; font-weight: 700; display: flex; align-items: baseline; gap: 10px; }
+.sec h2 .step { font-family: var(--f-num); font-size: .8rem; color: var(--accent); font-weight: 600; }
+.hint { color: var(--muted); font-size: .86rem; margin: 4px 0 10px; }
+.sub { font-weight: 700; font-size: .95rem; margin: 14px 0 6px; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; font-size: .82rem; }
+.seg button { border: 0; background: var(--sheet); padding: 4px 10px; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+
+.row { display: grid; grid-template-columns: minmax(0, 1fr) 82px 30px; gap: 6px; align-items: center; margin-bottom: 6px; }
+.row.two { grid-template-columns: minmax(0, 1fr) 82px; }
+.row.three { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 82px; }
+.field { display: grid; gap: 4px; }
+label.lbl { font-size: .86rem; color: var(--muted); }
+input[type="text"], input[type="search"], select {
+  width: 100%; min-width: 0; padding: 7px 9px; border: 1px solid var(--line); border-radius: 7px; background: var(--sheet);
+}
+input.g { text-align: right; font-family: var(--f-num); font-variant-numeric: tabular-nums; }
+input.g.bad { border-color: var(--bad); background: var(--bad-bg); }
+input.g.low { border-color: var(--warn); }
+.x { border: 0; background: transparent; cursor: pointer; color: var(--muted); font-size: 1.2rem; line-height: 1; padding: 4px; border-radius: 6px; }
+.x:hover { background: var(--paper); color: var(--bad); }
+.btn { border: 1px solid var(--accent); background: var(--sheet); color: var(--accent); border-radius: 8px; padding: 6px 12px; cursor: pointer; font-weight: 700; font-size: .88rem; }
+.btn:hover { background: var(--accent-soft); }
+.btn.solid { background: var(--accent); color: var(--sheet); }
+.btn.quiet { border-color: var(--line); color: var(--ink); font-weight: 400; }
+.check { display: flex; align-items: center; gap: 8px; font-size: .9rem; margin: 6px 0; }
+.out { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-top: 10px; padding: 8px 10px; background: var(--paper); border-radius: 8px; font-size: .92rem; }
+.out .num { font-size: 1.1rem; font-weight: 600; }
+
+/* degree picker */
+.picker { position: relative; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.chip { border: 1px solid var(--line); background: var(--sheet); border-radius: 999px; padding: 3px 11px; font-size: .82rem; cursor: pointer; }
+.chip[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+.list { position: absolute; z-index: 5; left: 0; right: 0; top: calc(100% + 4px); background: var(--sheet); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 10px 30px rgba(23, 35, 31, .14); max-height: 320px; overflow: auto; margin: 0; padding: 4px; list-style: none; }
+.list li button { width: 100%; text-align: left; border: 0; background: transparent; padding: 7px 9px; border-radius: 6px; cursor: pointer; display: flex; justify-content: space-between; gap: 10px; font-size: .9rem; }
+.list li button:hover, .list li button.on { background: var(--accent-soft); }
+.list .meta { color: var(--muted); font-size: .8rem; white-space: nowrap; }
+.list .empty { padding: 8px 10px; color: var(--muted); font-size: .9rem; }
+.picked { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 6px; }
+.picked li { display: grid; grid-template-columns: 26px minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; font-size: .9rem; }
+.picked .n { font-family: var(--f-num); font-weight: 600; color: var(--accent); text-align: center; }
+.picked .nm { min-width: 0; }
+.picked .nm small { display: block; color: var(--muted); font-size: .78rem; }
+.picked .ops { display: flex; gap: 2px; }
+
+/* ---------- results ---------- */
+.summary { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 3; background: var(--paper); padding-block: 6px 12px; }
+.tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.tile { background: var(--sheet); border: 1px solid var(--line); border-radius: var(--r); padding: 10px 12px; min-width: 0; }
+.tile .k { font-size: .78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.tile .v { font-family: var(--f-num); font-size: 1.55rem; font-weight: 600; line-height: 1.2; }
+.tile .s { font-size: .78rem; color: var(--muted); }
+.tile.main { border-color: var(--ink); }
+.tile.main .v { background: linear-gradient(transparent 58%, var(--marker) 58%); display: inline; padding: 0 2px; }
+@media (max-width: 520px) { .tile .v { font-size: 1.2rem; } .tile .k { font-size: .7rem; } }
+
+.warnbox { margin-top: 10px; padding: 8px 12px; border-radius: 8px; background: var(--warn-bg); color: var(--warn); font-size: .9rem; }
+.cards { display: grid; gap: 16px; margin-top: 6px; }
+.empty-res { padding: 26px; text-align: center; color: var(--muted); border: 1.5px dashed var(--line); border-radius: var(--r); background: var(--sheet); }
+
+.deg { background: var(--sheet); border: 1px solid var(--line); border-radius: var(--r); padding: 16px 18px; display: grid; gap: 12px; min-width: 0; }
+.deg-h { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 4px 12px; align-items: start; }
+.deg-h .rank { font-family: var(--f-num); font-weight: 600; font-size: .9rem; color: var(--sheet); background: var(--ink); width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; }
+.deg-h h3 { font-size: 1.12rem; font-weight: 700; line-height: 1.25; }
+.deg-h .meta { font-size: .84rem; color: var(--muted); margin-top: 2px; }
+.nag { text-align: right; }
+.nag .k { font-size: .72rem; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.nag .v { font-family: var(--f-num); font-weight: 600; font-size: 1.45rem; background: linear-gradient(transparent 58%, var(--marker) 58%); padding: 0 2px; }
+@media (max-width: 520px) { .deg-h { grid-template-columns: auto minmax(0, 1fr); } .nag { grid-column: 1 / -1; text-align: left; } }
+
+.verdict { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; padding: 9px 12px; border-radius: 8px; font-size: .95rem; }
+.verdict .pill { font-weight: 700; padding: 2px 10px; border-radius: 999px; background: var(--sheet); }
+.v-good { background: var(--good-bg); color: var(--good); }
+.v-ok { background: var(--ok-bg); color: var(--ok); }
+.v-warn { background: var(--warn-bg); color: var(--warn); }
+.v-bad { background: var(--bad-bg); color: var(--bad); }
+.v-none { background: var(--paper); color: var(--muted); }
+.verdict .ticks { display: inline-flex; gap: 3px; margin-left: auto; }
+.verdict .ticks span { width: 14px; height: 14px; border-radius: 3px; border: 1.5px solid currentColor; }
+.verdict .ticks span.y { background: currentColor; }
+
+/* the 5–14 ruler */
+.ruler { position: relative; height: 58px; margin: 4px 6px 0; }
+.ruler .track { position: absolute; left: 0; right: 0; top: 26px; height: 2px; background: var(--ink); }
+.ruler .tk { position: absolute; top: 22px; width: 1px; height: 10px; background: var(--ink); }
+.ruler .tk.minor { top: 24px; height: 6px; background: var(--muted); }
+.ruler .tl { position: absolute; top: 36px; transform: translateX(-50%); font-family: var(--f-num); font-size: .72rem; color: var(--muted); }
+.ruler .band { position: absolute; top: 20px; height: 14px; background: rgba(13, 107, 87, .16); border-radius: 3px; }
+.ruler .dot { position: absolute; top: 21px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: var(--accent); border: 2px solid var(--sheet); box-shadow: 0 0 0 1px var(--accent); }
+.ruler .dot.old { background: var(--sheet); }
+.ruler .dot.free { background: var(--sheet); box-shadow: 0 0 0 1px var(--muted); border-style: dashed; }
+.ruler .me { position: absolute; top: 0; bottom: 18px; width: 4px; margin-left: -2px; background: var(--ink); border-radius: 2px; }
+.ruler .me span { position: absolute; top: -2px; left: 7px; white-space: nowrap; font-family: var(--f-num); font-size: .74rem; font-weight: 600; background: var(--marker); padding: 0 4px; border-radius: 3px; }
+.ruler .me.flip span { left: auto; right: 7px; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .76rem; color: var(--muted); }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; vertical-align: -1px; }
+
+.tbl-wrap { overflow-x: auto; }
+table.yrs { width: 100%; border-collapse: collapse; font-size: .88rem; }
+table.yrs caption { text-align: left; font-size: .8rem; color: var(--muted); padding-bottom: 4px; }
+table.yrs th, table.yrs td { padding: 5px 8px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+table.yrs th { font-size: .74rem; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; font-weight: 700; }
+table.yrs th:first-child, table.yrs td:first-child { text-align: left; }
+table.yrs td.num { font-family: var(--f-num); }
+table.yrs tr.last td { font-weight: 700; }
+.mk { display: inline-block; min-width: 22px; text-align: center; border-radius: 4px; font-weight: 700; }
+.mk.y { color: var(--good); }
+.mk.n { color: var(--bad); }
+.flag { font-size: .72rem; color: var(--muted); margin-left: 4px; }
+.diff.pos { color: var(--good); }
+.diff.neg { color: var(--bad); }
+
+.need { padding: 10px 12px; border-left: 4px solid var(--accent); background: var(--accent-soft); border-radius: 0 8px 8px 0; font-size: .92rem; }
+.need { display: grid; gap: 6px; }
+table.needt { width: 100%; border-collapse: collapse; font-size: .88rem; }
+table.needt th small { display: block; font-weight: 400; text-transform: none; }
+table.needt th { text-align: right; font-size: .74rem; color: var(--muted); font-weight: 700; padding: 3px 6px; vertical-align: bottom; }
+table.needt th:first-child, table.needt td:first-child { text-align: left; }
+table.needt td { padding: 4px 6px; border-top: 1px solid rgba(13, 107, 87, .18); text-align: right; }
+table.needt td.num { font-family: var(--f-num); font-weight: 600; font-size: .98rem; white-space: nowrap; }
+.tile.main .v.blank, .nag .v.blank { background: none; }
+.small { font-size: .84rem; color: var(--muted); }
+.wlist { font-size: .86rem; }
+details { font-size: .86rem; }
+details summary { cursor: pointer; color: var(--accent); font-weight: 700; }
+.wgrid { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+.wtag { border-radius: 6px; padding: 2px 8px; font-size: .8rem; border: 1px solid var(--line); }
+.wtag.w2 { background: var(--ink); color: var(--sheet); border-color: var(--ink); }
+.wtag.w1 { background: var(--paper); }
+.wtag.have { box-shadow: 0 0 0 2px var(--marker); }
+.note { font-size: .86rem; padding: 7px 10px; border-radius: 8px; background: var(--paper); }
+.note.prio { background: var(--warn-bg); color: var(--warn); }
+
+/* ---------- explainer + footer ---------- */
+.how { margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; }
+.how > div { background: var(--sheet); border: 1px solid var(--line); border-radius: var(--r); padding: 16px 18px; min-width: 0; }
+.how h3 { font-size: 1.02rem; margin-bottom: 6px; }
+.how p, .how li { font-size: .9rem; max-width: 65ch; }
+.how ul { padding-left: 18px; margin: 6px 0; }
+.formula { font-family: var(--f-num); font-size: .86rem; background: var(--paper); padding: 8px 10px; border-radius: 6px; overflow-x: auto; white-space: nowrap; }
+footer { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--line); font-size: .82rem; color: var(--muted); display: grid; gap: 6px; }
+footer a { color: var(--accent); }
+@media (max-width: 920px) { .summary { position: static; } }
+@media (max-width: 520px) {
+  .tile { padding: 8px 9px; } .tile .s { display: none; }
+  table.yrs { font-size: .8rem; } table.yrs th, table.yrs td { padding: 4px 4px; } table.yrs th { font-size: .66rem; letter-spacing: .02em; }
+  .deg { padding: 14px 12px; }
+}
+@media (prefers-reduced-motion: no-preference) { .deg { animation: rise .25s ease-out both; } @keyframes rise { from { transform: translateY(4px); } to { transform: none; } } }
+</style>
+
+<div class="wrap" id="app"></div>
+
+<script>
+// Sortua tresnak/build_data.py-rekin. Ez editatu eskuz.
+window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_analisia","eus":"Musika Analisia II","cas":"Análisis Musical II"},{"id":"arte_eszenikoak","eus":"Arte Eszenikoak II","cas":"Artes Escénicas II"},{"id":"biologia","eus":"Biologia","cas":"Biología"},{"id":"zientzia_orokorrak","eus":"Zientzia Orokorrak","cas":"Ciencias Generales"},{"id":"marrazketa_artistikoa","eus":"Marrazketa Artistikoa II","cas":"Dibujo Artístico II"},{"id":"marrazketa_teknikoa","eus":"Marrazketa Teknikoa II","cas":"Dibujo Técnico II"},{"id":"diseinua","eus":"Diseinua","cas":"Diseño"},{"id":"enpresa","eus":"Enpresa eta Negozio Ereduen Diseinua","cas":"Empresa y Diseño de Modelos de Negocio"},{"id":"fisika","eus":"Fisika","cas":"Física"},{"id":"oinarri_artistikoak","eus":"Oinarri Artistikoak","cas":"Fundamentos Artísticos"},{"id":"geografia","eus":"Geografia","cas":"Geografía"},{"id":"geologia","eus":"Geologia eta Ingurumen Zientziak","cas":"Geología y Ciencias Ambientales"},{"id":"greziera","eus":"Greziera II","cas":"Griego II"},{"id":"espainiako_historia","eus":"Espainiako Historia","cas":"Historia de España"},{"id":"filosofiaren_historia","eus":"Filosofiaren Historia","cas":"Historia de la Filosofía"},{"id":"musika_historia","eus":"Musikaren eta Dantzaren Historia","cas":"Historia de la Música y de la Danza"},{"id":"artearen_historia","eus":"Artearen Historia","cas":"Historia del Arte"},{"id":"ingelesa","eus":"Ingelesa II","cas":"Inglés II"},{"id":"latina","eus":"Latina II","cas":"Latín II"},{"id":"gaztelania","eus":"Gaztelania eta Literatura II","cas":"Lengua Castellana y Literatura II"},{"id":"euskara","eus":"Euskara eta Literatura II","cas":"Lengua Vasca y Literatura II"},{"id":"literatura_dramatikoa","eus":"Literatura Dramatikoa","cas":"Literatura Dramática"},{"id":"matematika","eus":"Matematika II","cas":"Matemáticas II"},{"id":"mate_gz","eus":"Gizarte Zientziei Aplikatutako Matematika II","cas":"Matemáticas Aplicadas a las CC. Sociales II"},{"id":"mugimenduak","eus":"Mugimendu Kultural eta Artistikoak","cas":"Movimientos Culturales y Artísticos"},{"id":"kimika","eus":"Kimika","cas":"Química"},{"id":"atzerri2","eus":"Bigarren Atzerriko Hizkuntza II","cas":"Segunda Lengua Extranjera II"},{"id":"teknika_grafikoak","eus":"Adierazpen Grafiko-Plastikoko Teknikak","cas":"Técnicas de Expresión Gráfico-Plásticas"},{"id":"teknologia","eus":"Teknologia eta Ingeniaritza II","cas":"Tecnología e Ingeniería II"},{"id":"atzerri1","eus":"Lehen Atzerriko Hizkuntza II (edozein)","cas":"Primera Lengua Extranjera II (cualquiera)"}],"weights":{"ARTE":{"diseinua":0.2,"marrazketa_artistikoa":0.2,"oinarri_artistikoak":0.2,"artearen_historia":0.2,"teknika_grafikoak":0.2},"CONSERVACION":{"diseinua":0.2,"marrazketa_artistikoa":0.2,"oinarri_artistikoak":0.2,"artearen_historia":0.2,"teknika_grafikoak":0.2},"CREACION":{"diseinua":0.2,"marrazketa_artistikoa":0.2,"oinarri_artistikoak":0.2,"artearen_historia":0.2,"teknika_grafikoak":0.2},"INGLESES":{"oinarri_artistikoak":0.1,"geografia":0.1,"greziera":0.1,"espainiako_historia":0.1,"artearen_historia":0.1,"ingelesa":0.2,"latina":0.2,"gaztelania":0.1,"euskara":0.1,"atzerri2":0.2},"VASCOS":{"oinarri_artistikoak":0.1,"geografia":0.1,"greziera":0.1,"espainiako_historia":0.1,"artearen_historia":0.1,"ingelesa":0.2,"latina":0.2,"gaztelania":0.1,"euskara":0.2,"atzerri2":0.2},"FILOLOGIA":{"oinarri_artistikoak":0.1,"geografia":0.1,"greziera":0.2,"espainiako_historia":0.1,"artearen_historia":0.1,"ingelesa":0.1,"latina":0.2,"gaztelania":0.2,"euskara":0.1,"atzerri2":0.2},"FILOSOFIA":{"musika_analisia":0.2,"arte_eszenikoak":0.2,"biologia":0.2,"diseinua":0.2,"marrazketa_artistikoa":0.2,"enpresa":0.2,"fisika":0.2,"oinarri_artistikoak":0.2,"greziera":0.2,"espainiako_historia":0.2,"filosofiaren_historia":0.2,"artearen_historia":0.2,"musika_historia":0.2,"ingelesa":0.2,"latina":0.2,"euskara":0.2,"literatura_dramatikoa":0.2,"mate_gz":0.2,"mugimenduak":0.2,"kimika":0.2},"HISTORIA":{"oinarri_artistikoak":0.1,"geografia":0.2,"greziera":0.1,"espainiako_historia":0.2,"artearen_historia":0.2,"ingelesa":0.1,"latina":0.2,"gaztelania":0.1,"euskara":0.1,"atzerri2":0.1},"HARTE":{"arte_eszenikoak":0.2,"oinarri_artistikoak":0.2,"geografia":0.2,"greziera":0.1,"espainiako_historia":0.2,"artearen_historia":0.2,"ingelesa":0.1,"latina":0.1,"gaztelania":0.1,"euskara":0.1,"atzerri2":0.1},"TRADUCCION":{"oinarri_artistikoak":0.1,"geografia":0.1,"espainiako_historia":0.1,"artearen_historia":0.1,"ingelesa":0.2,"latina":0.2,"gaztelania":0.2,"euskara":0.2,"atzerri2":0.2},"BIOLOGIA":{"biologia":0.2,"fisika":0.1,"geologia":0.1,"matematika":0.2,"mate_gz":0.1,"kimika":0.2},"BIOQUIMICA":{"biologia":0.2,"fisika":0.1,"geologia":0.1,"matematika":0.1,"mate_gz":0.1,"kimika":0.2},"BIOTECNOLOGIA":{"biologia":0.2,"fisika":0.2,"matematika":0.2,"kimika":0.2},"ALIMENTOS":{"biologia":0.2,"zientzia_orokorrak":0.1,"fisika":0.1,"matematika":0.2,"mate_gz":0.1,"kimika":0.2,"teknologia":0.2},"AMBIENTALES":{"biologia":0.2,"zientzia_orokorrak":0.1,"fisika":0.2,"geografia":0.1,"geologia":0.2,"matematika":0.2,"mate_gz":0.1,"kimika":0.2,"teknologia":0.1},"FISICA":{"biologia":0.1,"marrazketa_teknikoa":0.1,"fisika":0.2,"geologia":0.1,"matematika":0.2,"kimika":0.2},"GEOLOGIA":{"biologia":0.1,"marrazketa_teknikoa":0.1,"fisika":0.2,"geologia":0.2,"matematika":0.1,"kimika":0.2},"MATEMATICAS":{"biologia":0.1,"marrazketa_teknikoa":0.1,"fisika":0.2,"geologia":0.1,"matematika":0.2,"mate_gz":0.2,"kimika":0.1,"teknologia":0.1},"QUIMICA":{"biologia":0.1,"fisika":0.2,"geologia":0.1,"matematika":0.2,"mate_gz":0.1,"kimika":0.2},"ENFERMERIA":{"biologia":0.2,"fisika":0.1,"kimika":0.2},"FARMACIA":{"biologia":0.2,"zientzia_orokorrak":0.1,"fisika":0.1,"matematika":0.1,"mate_gz":0.1,"kimika":0.2},"FISIOTERAPIA":{"biologia":0.2,"fisika":0.1,"kimika":0.2},"LOGOPEDIA":{"biologia":0.2,"euskara":0.2,"matematika":0.2,"mate_gz":0.2,"atzerri1":0.2},"MEDICINA":{"biologia":0.2,"fisika":0.1,"kimika":0.2},"NUTRICION":{"biologia":0.2,"zientzia_orokorrak":0.1,"matematika":0.1,"mate_gz":0.1,"kimika":0.2},"ODONTOLOGIA":{"biologia":0.2,"fisika":0.1,"kimika":0.2},"PSICOLOGIA":{"biologia":0.2,"filosofiaren_historia":0.2,"matematika":0.2,"mate_gz":0.2},"ADE":{"enpresa":0.2,"fisika":0.2,"ingelesa":0.1,"euskara":0.1,"matematika":0.2,"mate_gz":0.2,"atzerri2":0.1},"ANTROPOLOGIA":{"musika_analisia":0.2,"arte_eszenikoak":0.2,"biologia":0.2,"zientzia_orokorrak":0.2,"marrazketa_artistikoa":0.2,"diseinua":0.2,"enpresa":0.2,"fisika":0.2,"oinarri_artistikoak":0.2,"geologia":0.2,"greziera":0.2,"espainiako_historia":0.2,"filosofiaren_historia":0.2,"musika_historia":0.2,"ingelesa":0.2,"latina":0.2,"gaztelania":0.2,"euskara":0.2,"literatura_dramatikoa":0.2,"matematika":0.2,"mate_gz":0.2,"mugimenduak":0.2,"kimika":0.2},"POLITICA":{"enpresa":0.2,"oinarri_artistikoak":0.2,"geografia":0.2,"espainiako_historia":0.2,"filosofiaren_historia":0.2,"ingelesa":0.2,"latina":0.2,"gaztelania":0.2,"euskara":0.2,"matematika":0.2,"mate_gz":0.2,"mugimenduak":0.2,"atzerri2":0.2},"CAFD":{"biologia":0.2,"enpresa":0.2,"fisika":0.2,"musika_historia":0.2,"ingelesa":0.2,"matematika":0.2,"mate_gz":0.2,"kimika":0.2,"atzerri2":0.2},"CRIMINOLOGIA":{"enpresa":0.2,"geografia":0.2,"espainiako_historia":0.2,"filosofiaren_historia":0.2,"ingelesa":0.2,"gaztelania":0.2,"euskara":0.2,"matematika":0.2,"mate_gz":0.2,"atzerri2":0.2},"AUDIOVISUAL":{"arte_eszenikoak":0.2,"diseinua":0.2,"enpresa":0.2,"oinarri_artistikoak":0.2,"espainiako_historia":0.2,"filosofiaren_historia":0.2,"artearen_historia":0.2,"ingelesa":0.2,"latina":0.2,"gaztelania":0.2,"euskara":0.2,"matematika":0.2,"mate_gz":0.2,"mugimenduak":0.2,"atzerri2":0.2},"DERECHO":{"enpresa":0.2,"geografia":0.2,"greziera":0.2,"espainiako_historia":0.2,"filosofiaren_historia":0.2,"ingelesa":0.2,"latina":0.2,"gaztelania":0.2,"euskara":0.2,"mate_gz":0.2,"atzerri2":0.2},"ECONOMIA":{"enpresa":0.2,"fisika":0.2,"ingelesa":0.1,"euskara":0.1,"matematika":0.2,"mate_gz":0.2,"atzerri2":0.1},"INFANTIL":{"musika_analisia":0.2,"arte_eszenikoak":0.2,"biologia":0.2,"zientzia_orokorrak":0.2,"marrazketa_artistikoa":0.2,"diseinua":0.2,"fisika":0.2,"oinarri_artistikoak":0.2,"geografia":0.2,"geologia":0.2,"espainiako_historia":0.2,"filosofiaren_historia":0.2,"musika_historia":0.2,"artearen_historia":0.2,"ingelesa":0.2,"latina":0.2,"gaztelania":0.2,"euskara":0.2,"literatura_dramatikoa":0.2,"matematika":0.2,"mate_gz":0.2,"kimika":0.2,"atzerri2":0.2,"teknika_grafikoak":0.2},"PRIMARIA":{"musika_analisia":0.2,"arte_eszenikoak":0.2,"biologia":0.2,"zientzia_orokorrak":0.2,"marrazketa_artistikoa":0.2,"diseinua":0.2,"fisika":0.2,"oinarri_artistikoak":0.2,"geografia":0.2,"geologia":0.2,"espainiako_historia":0.2,"filosofiaren_historia":0.2,"musika_historia":0.2,"artearen_historia":0.2,"ingelesa":0.2,"latina":0.2,"gaztelania":0.2,"euskara":0.2,"literatura_dramatikoa":0.2,"matematika":0.2,"mate_gz":0.2,"kimika":0.2,"atzerri2":0.2,"teknika_grafikoak":0.2},"EDSOCIAL":{"musika_analisia":0.2,"arte_eszenikoak":0.2,"biologia":0.2,"zientzia_orokorrak":0.2,"marrazketa_artistikoa":0.2,"enpresa":0.2,"fisika":0.2,"oinarri_artistikoak":0.2,"geografia":0.2,"geologia":0.2,"espainiako_historia":0.2,"filosofiaren_historia":0.2,"artearen_historia":0.2,"ingelesa":0.2,"latina":0.2,"gaztelania":0.2,"euskara":0.2,"matematika":0.2,"mate_gz":0.2,"kimika":0.2},"GEOGRAFIA":{"biologia":0.2,"enpresa":0.1,"oinarri_artistikoak":0.1,"geografia":0.2,"geologia":0.2,"espainiako_historia":0.1,"artearen_historia":0.2,"ingelesa":0.1,"gaztelania":0.1,"euskara":0.1,"atzerri2":0.1},"NEGOCIOS":{"enpresa":0.2,"fisika":0.2,"ingelesa":0.1,"euskara":0.1,"matematika":0.2,"mate_gz":0.2,"atzerri2":0.1},"MARKETING":{"enpresa":0.2,"fisika":0.2,"ingelesa":0.1,"euskara":0.1,"matematika":0.2,"mate_gz":0.2,"atzerri2":0.1},"PEDAGOGIA":{"musika_analisia":0.2,"arte_eszenikoak":0.2,"zientzia_orokorrak":0.2,"marrazketa_artistikoa":0.2,"espainiako_historia":0.2,"filosofiaren_historia":0.2,"ingelesa":0.2,"latina":0.2,"gaztelania":0.2,"euskara":0.2,"matematika":0.2,"mate_gz":0.2},"PERIODISMO":{"arte_eszenikoak":0.2,"diseinua":0.2,"enpresa":0.2,"oinarri_artistikoak":0.2,"geografia":0.2,"espainiako_historia":0.2,"filosofiaren_historia":0.2,"ingelesa":0.2,"latina":0.2,"gaztelania":0.2,"euskara":0.2,"matematika":0.2,"mate_gz":0.2,"mugimenduak":0.2,"atzerri2":0.2},"PUBLICIDAD":{"arte_eszenikoak":0.2,"diseinua":0.2,"enpresa":0.2,"oinarri_artistikoak":0.2,"espainiako_historia":0.2,"filosofiaren_historia":0.2,"artearen_historia":0.2,"ingelesa":0.2,"latina":0.2,"gaztelania":0.2,"euskara":0.2,"matematika":0.2,"mate_gz":0.2,"mugimenduak":0.2,"atzerri2":0.2},"RRLL":{"filosofiaren_historia":0.2,"mate_gz":0.2},"SOCIOLOGIA":{"enpresa":0.2,"oinarri_artistikoak":0.2,"geografia":0.2,"espainiako_historia":0.2,"filosofiaren_historia":0.2,"ingelesa":0.2,"latina":0.2,"gaztelania":0.2,"euskara":0.2,"matematika":0.2,"mate_gz":0.2,"mugimenduak":0.2,"atzerri2":0.2},"TRABAJOSOCIAL":{"espainiako_historia":0.2,"filosofiaren_historia":0.2,"gaztelania":0.1,"euskara":0.1,"mate_gz":0.2},"ARQTEC":{"marrazketa_teknikoa":0.2,"fisika":0.2,"matematika":0.2,"kimika":0.2},"ARQFUND":{"marrazketa_teknikoa":0.2,"diseinua":0.2,"fisika":0.2,"oinarri_artistikoak":0.1,"artearen_historia":0.2,"matematika":0.1},"INGAMBIENTAL":{"marrazketa_teknikoa":0.2,"fisika":0.2,"matematika":0.2,"kimika":0.2},"INGBIOMED":{"biologia":0.2,"fisika":0.2,"matematika":0.2,"kimika":0.2},"INGCIVIL":{"marrazketa_teknikoa":0.2,"fisika":0.2,"matematika":0.2,"kimika":0.2},"INGRENOV":{"marrazketa_teknikoa":0.2,"fisika":0.2,"matematika":0.2,"kimika":0.2},"INGELECTRICA":{"marrazketa_teknikoa":0.2,"fisika":0.2,"matematika":0.2,"kimika":0.2},"INGELECTRONICA":{"biologia":0.1,"marrazketa_teknikoa":0.1,"fisika":0.2,"geologia":0.1,"matematika":0.2,"kimika":0.2,"teknologia":0.2},"INGELECIND":{"marrazketa_teknikoa":0.2,"fisika":0.2,"matematika":0.2,"kimika":0.2},"INGAUTO":{"marrazketa_teknikoa":0.2,"fisika":0.2,"matematika":0.2},"INGCIBER":{"fisika":0.2,"matematika":0.2},"INGORG":{"marrazketa_teknikoa":0.2,"fisika":0.2,"matematika":0.2,"kimika":0.2},"INGTELECO":{"fisika":0.2,"matematika":0.2},"INGTECIND":{"marrazketa_teknikoa":0.2,"fisika":0.2,"matematika":0.2,"kimika":0.2},"INGINFORMATICA":{"fisika":0.2,"ingelesa":0.1,"euskara":0.1,"matematika":0.2,"mate_gz":0.1,"teknologia":0.1},"INGINFGEST":{"fisika":0.2,"matematika":0.2},"INGMECANICA":{"marrazketa_teknikoa":0.2,"fisika":0.2,"matematika":0.2,"kimika":0.2},"INGQUIMICA":{"biologia":0.1,"marrazketa_teknikoa":0.1,"fisika":0.2,"geologia":0.1,"matematika":0.2,"mate_gz":0.1,"kimika":0.2,"teknologia":0.1},"INGQUIMIND":{"marrazketa_teknikoa":0.2,"fisika":0.2,"matematika":0.2,"kimika":0.2},"IA":{"fisika":0.2,"ingelesa":0.1,"euskara":0.1,"matematika":0.2,"mate_gz":0.1,"teknologia":0.1},"NAVAL":{"marrazketa_teknikoa":0.2,"fisika":0.2,"matematika":0.2,"kimika":0.2},"NAUTICA":{"marrazketa_teknikoa":0.2,"fisika":0.2,"matematika":0.2,"kimika":0.2}},"degrees":[{"id":"araba_artehist","campus":"araba","eus":"Artearen Historia","cas":"Historia del Arte","w":["HARTE"],"prio":false,"h":{"2022":{"p":60,"c":6.924,"f":"E"},"2023":{"p":60,"c":7.79,"f":"E"},"2024":{"p":60,"c":null,"f":"*"},"2025":{"p":60,"c":null,"f":"*"},"2026":{"p":60,"c":6.27,"f":"E"}}},{"id":"araba_automobil","campus":"araba","eus":"Automobilgintzaren Ingeniaritza","cas":"Ingeniería en Automoción","w":["INGAUTO"],"prio":true,"h":{"2022":{"p":40,"c":10.44,"f":""},"2023":{"p":40,"c":10.685,"f":""},"2024":{"p":40,"c":11.527,"f":""},"2025":{"p":40,"c":10.932,"f":""},"2026":{"p":40,"c":10.322,"f":""}}},{"id":"araba_elikagai","campus":"araba","eus":"Elikagaien Zientzia eta Teknologia","cas":"Ciencia y Tecnología de los Alimentos","w":["ALIMENTOS"],"prio":false,"h":{"2022":{"p":40,"c":7.06,"f":""},"2023":{"p":40,"c":9.59,"f":""},"2024":{"p":40,"c":8.456,"f":""},"2025":{"p":40,"c":7.89,"f":""},"2026":{"p":40,"c":7.764,"f":""}}},{"id":"araba_ade","campus":"araba","eus":"Enpresen Administrazio eta Zuzendaritza","cas":"Administración y Dirección de Empresas","w":["ADE"],"prio":false,"h":{"2022":{"p":110,"c":7.382,"f":""},"2023":{"p":110,"c":7.622,"f":""},"2024":{"p":110,"c":7.797,"f":""},"2025":{"p":110,"c":7.75,"f":""},"2026":{"p":110,"c":8.0,"f":""}}},{"id":"araba_erizaintza","campus":"araba","eus":"Erizaintza","cas":"Enfermería","w":["ENFERMERIA"],"prio":false,"h":{"2022":{"p":80,"c":11.829,"f":""},"2023":{"p":80,"c":11.94,"f":""},"2024":{"p":80,"c":11.59,"f":""},"2025":{"p":80,"c":11.552,"f":""},"2026":{"p":84,"c":11.516,"f":""}}},{"id":"araba_euskal","campus":"araba","eus":"Euskal Ikasketak","cas":"Estudios Vascos","w":["VASCOS"],"prio":false,"h":{"2022":{"p":80,"c":9.232,"f":""},"2023":{"p":80,"c":9.138,"f":""},"2024":{"p":80,"c":9.192,"f":""},"2025":{"p":80,"c":9.442,"f":""},"2026":{"p":80,"c":9.936,"f":""}}},{"id":"araba_farmazia","campus":"araba","eus":"Farmazia","cas":"Farmacia","w":["FARMACIA"],"prio":false,"h":{"2022":{"p":125,"c":10.69,"f":""},"2023":{"p":125,"c":11.032,"f":""},"2024":{"p":125,"c":10.765,"f":""},"2025":{"p":125,"c":10.91,"f":""},"2026":{"p":125,"c":10.643,"f":""}}},{"id":"araba_filologia","campus":"araba","eus":"Filologia","cas":"Filología","w":["FILOLOGIA"],"prio":false,"h":{"2022":{"p":80,"c":8.888,"f":""},"2023":{"p":80,"c":8.62,"f":""},"2024":{"p":80,"c":9.774,"f":""},"2025":{"p":80,"c":8.46,"f":""},"2026":{"p":80,"c":9.064,"f":""}}},{"id":"araba_geografia","campus":"araba","eus":"Geografia eta Lurralde Antolakuntza","cas":"Geografía y Ordenación del Territorio","w":["GEOGRAFIA"],"prio":false,"h":{"2022":{"p":60,"c":null,"f":"*"},"2023":{"p":60,"c":null,"f":"*"},"2024":{"p":60,"c":null,"f":"*"},"2025":{"p":60,"c":null,"f":"*"},"2026":{"p":60,"c":null,"f":"*"}}},{"id":"araba_gnd","campus":"araba","eus":"Giza Nutrizioa eta Dietetika","cas":"Nutrición Humana y Dietética","w":["NUTRICION"],"prio":false,"h":{"2022":{"p":50,"c":8.935,"f":""},"2023":{"p":50,"c":10.365,"f":""},"2024":{"p":50,"c":10.072,"f":""},"2025":{"p":50,"c":10.05,"f":""},"2026":{"p":50,"c":10.037,"f":""}}},{"id":"araba_gizlang","campus":"araba","eus":"Gizarte Langintza","cas":"Trabajo Social","w":["TRABAJOSOCIAL"],"prio":false,"h":{"2022":{"p":125,"c":7.738,"f":""},"2023":{"p":125,"c":7.812,"f":""},"2024":{"p":125,"c":8.356,"f":""},"2025":{"p":125,"c":8.119,"f":""},"2026":{"p":125,"c":8.072,"f":""}}},{"id":"araba_ade_kudinf","campus":"araba","eus":"Gradu bikoitza: ADE + Kudeaketaren eta Informazio Sistemen Informatikaren Ingeniaritza","cas":"Doble grado: ADE + Ingeniería Informática de Gestión y Sistemas de Información","w":["ADE","INGINFGEST"],"prio":true,"h":{"2022":{"p":15,"c":8.726,"f":""},"2023":{"p":15,"c":8.651,"f":""},"2024":{"p":15,"c":8.498,"f":""},"2025":{"p":15,"c":8.441,"f":""},"2026":{"p":15,"c":7.864,"f":""}}},{"id":"araba_farm_gnd","campus":"araba","eus":"Gradu bikoitza: Farmazia + Giza Nutrizioa eta Dietetika","cas":"Doble grado: Farmacia + Nutrición Humana y Dietética","w":["FARMACIA","NUTRICION"],"prio":false,"h":{"2022":{"p":15,"c":11.347,"f":""},"2023":{"p":15,"c":12.132,"f":""},"2024":{"p":15,"c":10.503,"f":""},"2025":{"p":15,"c":11.093,"f":""},"2026":{"p":15,"c":11.236,"f":""}}},{"id":"araba_ingmek_ade","campus":"araba","eus":"Gradu bikoitza: Ingeniaritza Mekanikoa + ADE","cas":"Doble grado: Ingeniería Mecánica + ADE","w":["INGMECANICA","ADE"],"prio":true,"h":{"2022":{"p":15,"c":9.235,"f":""},"2023":{"p":15,"c":8.4,"f":"E"},"2024":{"p":15,"c":8.206,"f":""},"2025":{"p":15,"c":7.15,"f":""},"2026":{"p":15,"c":7.499,"f":""}}},{"id":"araba_ingmek_indelek","campus":"araba","eus":"Gradu bikoitza: Ingeniaritza Mekanikoa + Industria Elektronikaren eta Automatikaren Ingeniaritza","cas":"Doble grado: Ingeniería Mecánica + Ingeniería Electrónica Industrial y Automática","w":["INGMECANICA","INGELECIND"],"prio":true,"h":{"2022":{"p":15,"c":9.276,"f":""},"2023":{"p":15,"c":10.721,"f":""},"2024":{"p":15,"c":10.742,"f":""},"2025":{"p":15,"c":10.5,"f":""},"2026":{"p":15,"c":10.316,"f":""}}},{"id":"araba_hh_eus","campus":"araba","eus":"Haur Hezkuntza (euskara)","cas":"Educación Infantil (euskera)","w":["INFANTIL"],"prio":false,"h":{"2022":{"p":110,"c":8.778,"f":""},"2023":{"p":110,"c":8.692,"f":""},"2024":{"p":110,"c":9.504,"f":""},"2025":{"p":110,"c":9.108,"f":""},"2026":{"p":110,"c":9.13,"f":""}}},{"id":"araba_historia","campus":"araba","eus":"Historia","cas":"Historia","w":["HISTORIA"],"prio":false,"h":{"2022":{"p":110,"c":8.785,"f":""},"2023":{"p":110,"c":9.088,"f":""},"2024":{"p":110,"c":8.246,"f":""},"2025":{"p":110,"c":8.494,"f":""},"2026":{"p":110,"c":8.797,"f":""}}},{"id":"araba_indelek","campus":"araba","eus":"Industria Elektronikaren eta Automatikaren Ingeniaritza","cas":"Ingeniería Electrónica Industrial y Automática","w":["INGELECIND"],"prio":true,"h":{"2022":{"p":45,"c":6.98,"f":"E"},"2023":{"p":45,"c":8.33,"f":"E"},"2024":{"p":45,"c":5.484,"f":""},"2025":{"p":45,"c":7.03,"f":""},"2026":{"p":45,"c":7.258,"f":""}}},{"id":"araba_indkim","campus":"araba","eus":"Industria Kimikaren Ingeniaritza","cas":"Ingeniería Química Industrial","w":["INGQUIMIND"],"prio":true,"h":{"2022":{"p":40,"c":null,"f":"*"},"2023":{"p":40,"c":5.0,"f":"E"},"2024":{"p":40,"c":6.11,"f":"E"},"2025":{"p":40,"c":5.64,"f":""},"2026":{"p":40,"c":7.006,"f":""}}},{"id":"araba_ingeles","campus":"araba","eus":"Ingeles Ikasketak","cas":"Estudios Ingleses","w":["INGLESES"],"prio":false,"h":{"2022":{"p":100,"c":9.568,"f":""},"2023":{"p":100,"c":8.88,"f":""},"2024":{"p":100,"c":8.976,"f":""},"2025":{"p":100,"c":8.958,"f":""},"2026":{"p":100,"c":7.08,"f":""}}},{"id":"araba_ingmek","campus":"araba","eus":"Ingeniaritza Mekanikoa","cas":"Ingeniería Mecánica","w":["INGMECANICA"],"prio":true,"h":{"2022":{"p":70,"c":null,"f":"*"},"2023":{"p":70,"c":6.274,"f":""},"2024":{"p":70,"c":7.868,"f":""},"2025":{"p":70,"c":7.946,"f":""},"2026":{"p":70,"c":8.238,"f":""}}},{"id":"araba_ingurumen_z","campus":"araba","eus":"Ingurumen Zientziak","cas":"Ciencias Ambientales","w":["AMBIENTALES"],"prio":false,"h":{"2022":{"p":50,"c":8.038,"f":""},"2023":{"p":50,"c":7.715,"f":""},"2024":{"p":50,"c":8.14,"f":""},"2025":{"p":50,"c":8.345,"f":""},"2026":{"p":50,"c":8.227,"f":""}}},{"id":"araba_itzulp","campus":"araba","eus":"Itzulpengintza eta Interpretazioa","cas":"Traducción e Interpretación","w":["TRADUCCION"],"prio":false,"h":{"2022":{"p":60,"c":10.158,"f":""},"2023":{"p":60,"c":9.617,"f":""},"2024":{"p":60,"c":8.266,"f":""},"2025":{"p":60,"c":7.795,"f":""},"2026":{"p":60,"c":9.345,"f":"E"}}},{"id":"araba_jfkz","campus":"araba","eus":"Jarduera Fisikoaren eta Kirolaren Zientziak","cas":"Ciencias de la Actividad Física y del Deporte","w":["CAFD"],"prio":false,"h":{"2022":{"p":100,"c":11.23,"f":""},"2023":{"p":100,"c":10.5,"f":""},"2024":{"p":100,"c":11.13,"f":""},"2025":{"p":100,"c":10.668,"f":""},"2026":{"p":100,"c":10.656,"f":""}}},{"id":"araba_kudinf","campus":"araba","eus":"Kudeaketaren eta Informazio Sistemen Informatikaren Ingeniaritza","cas":"Ingeniería Informática de Gestión y Sistemas de Información","w":["INGINFGEST"],"prio":true,"h":{"2022":{"p":45,"c":null,"f":"*"},"2023":{"p":45,"c":8.698,"f":""},"2024":{"p":45,"c":8.14,"f":""},"2025":{"p":45,"c":7.954,"f":""},"2026":{"p":45,"c":6.94,"f":""}}},{"id":"araba_lh_eus","campus":"araba","eus":"Lehen Hezkuntza (euskara)","cas":"Educación Primaria (euskera)","w":["PRIMARIA"],"prio":false,"h":{"2022":{"p":110,"c":9.694,"f":""},"2023":{"p":110,"c":9.21,"f":""},"2024":{"p":110,"c":10.102,"f":""},"2025":{"p":110,"c":9.488,"f":""},"2026":{"p":110,"c":9.976,"f":""}}},{"id":"araba_lh_hiru","campus":"araba","eus":"Lehen Hezkuntza (hirueleduna)","cas":"Educación Primaria (trilingüe)","w":["PRIMARIA"],"prio":false,"h":{"2022":{"p":30,"c":9.842,"f":""},"2023":{"p":30,"c":9.12,"f":""},"2024":{"p":30,"c":10.0,"f":""},"2025":{"p":30,"c":9.426,"f":""},"2026":{"p":30,"c":9.84,"f":""}}},{"id":"bizkaia_arte","campus":"bizkaia","eus":"Artea","cas":"Arte","w":["ARTE"],"prio":false,"h":{"2022":{"p":148,"c":7.521,"f":""},"2023":{"p":148,"c":8.398,"f":"E"},"2024":{"p":148,"c":5.0,"f":"E"},"2025":{"p":148,"c":null,"f":"*"},"2026":{"p":148,"c":8.511,"f":"E"}}},{"id":"bizkaia_biokimika","campus":"bizkaia","eus":"Biokimika eta Biologia Molekularra","cas":"Bioquímica y Biología Molecular","w":["BIOQUIMICA"],"prio":false,"h":{"2022":{"p":40,"c":12.956,"f":""},"2023":{"p":40,"c":12.985,"f":""},"2024":{"p":40,"c":12.639,"f":""},"2025":{"p":40,"c":12.312,"f":""},"2026":{"p":40,"c":12.33,"f":""}}},{"id":"bizkaia_biologia","campus":"bizkaia","eus":"Biologia","cas":"Biología","w":["BIOLOGIA"],"prio":false,"h":{"2022":{"p":90,"c":11.324,"f":""},"2023":{"p":90,"c":11.3,"f":""},"2024":{"p":90,"c":11.318,"f":""},"2025":{"p":90,"c":11.31,"f":""},"2026":{"p":90,"c":10.858,"f":""}}},{"id":"bizkaia_biomed_eng","campus":"bizkaia","eus":"Biomedical Engineering (ingelesez)","cas":"Biomedical Engineering (en inglés)","w":["INGBIOMED"],"prio":true,"h":{"2023":{"p":24,"c":12.533,"f":""},"2024":{"p":24,"c":12.804,"f":""},"2025":{"p":24,"c":12.778,"f":""},"2026":{"p":24,"c":12.112,"f":""}}},{"id":"bizkaia_bioteknologia","campus":"bizkaia","eus":"Bioteknologia","cas":"Biotecnología","w":["BIOTECNOLOGIA"],"prio":false,"h":{"2022":{"p":40,"c":12.554,"f":""},"2023":{"p":40,"c":12.338,"f":""},"2024":{"p":40,"c":12.41,"f":""},"2025":{"p":40,"c":12.292,"f":""},"2026":{"p":40,"c":12.015,"f":""}}},{"id":"bizkaia_bus_econ","campus":"bizkaia","eus":"Double Bachelor’s Degree in Business and Economics (ingelesez)","cas":"Double Bachelor’s Degree in Business and Economics (en inglés)","w":["ADE","ECONOMIA"],"prio":false,"h":{"2022":{"p":20,"c":12.845,"f":""},"2023":{"p":20,"c":12.345,"f":""},"2024":{"p":20,"c":12.375,"f":""},"2025":{"p":22,"c":11.966,"f":""},"2026":{"p":22,"c":11.99,"f":""}}},{"id":"bizkaia_ekonomia","campus":"bizkaia","eus":"Ekonomia","cas":"Economía","w":["ECONOMIA"],"prio":false,"h":{"2022":{"p":95,"c":7.512,"f":""},"2023":{"p":95,"c":8.163,"f":""},"2024":{"p":95,"c":8.625,"f":""},"2025":{"p":105,"c":8.336,"f":""},"2026":{"p":105,"c":8.127,"f":""}}},{"id":"bizkaia_ade","campus":"bizkaia","eus":"Enpresen Administrazio eta Zuzendaritza","cas":"Administración y Dirección de Empresas","w":["ADE"],"prio":false,"h":{"2022":{"p":265,"c":8.932,"f":""},"2023":{"p":265,"c":8.938,"f":""},"2024":{"p":265,"c":8.9,"f":""},"2025":{"p":292,"c":8.541,"f":""},"2026":{"p":291,"c":8.218,"f":""}}},{"id":"bizkaia_erizaintza","campus":"bizkaia","eus":"Erizaintza","cas":"Enfermería","w":["ENFERMERIA"],"prio":false,"h":{"2022":{"p":170,"c":12.102,"f":""},"2023":{"p":170,"c":12.153,"f":""},"2024":{"p":170,"c":11.884,"f":""},"2025":{"p":170,"c":11.73,"f":""},"2026":{"p":170,"c":11.712,"f":""}}},{"id":"bizkaia_fisika","campus":"bizkaia","eus":"Fisika","cas":"Física","w":["FISICA"],"prio":false,"h":{"2022":{"p":70,"c":12.361,"f":""},"2023":{"p":70,"c":12.167,"f":""},"2024":{"p":70,"c":12.234,"f":""},"2025":{"p":70,"c":12.1,"f":""},"2026":{"p":70,"c":11.216,"f":""}}},{"id":"bizkaia_fisioterapia","campus":"bizkaia","eus":"Fisioterapia","cas":"Fisioterapia","w":["FISIOTERAPIA"],"prio":false,"h":{"2022":{"p":60,"c":11.635,"f":""},"2023":{"p":60,"c":11.62,"f":""},"2024":{"p":60,"c":11.628,"f":""},"2025":{"p":60,"c":11.55,"f":""},"2026":{"p":60,"c":11.763,"f":""}}},{"id":"bizkaia_geologia","campus":"bizkaia","eus":"Geologia","cas":"Geología","w":["GEOLOGIA"],"prio":false,"h":{"2022":{"p":50,"c":null,"f":"*"},"2023":{"p":50,"c":10.36,"f":"E"},"2024":{"p":50,"c":5.0,"f":"E"},"2025":{"p":50,"c":6.25,"f":""},"2026":{"p":50,"c":5.55,"f":""}}},{"id":"bizkaia_gizhez","campus":"bizkaia","eus":"Gizarte Hezkuntza","cas":"Educación Social","w":["EDSOCIAL"],"prio":false,"h":{"2022":{"p":100,"c":9.53,"f":""},"2023":{"p":100,"c":9.104,"f":""},"2024":{"p":100,"c":10.164,"f":""},"2025":{"p":100,"c":9.554,"f":""},"2026":{"p":100,"c":9.808,"f":""}}},{"id":"bizkaia_ade_zuzen","campus":"bizkaia","eus":"Gradu bikoitza: ADE + Zuzenbidea","cas":"Doble grado: ADE + Derecho","w":["ADE","DERECHO"],"prio":false,"h":{"2022":{"p":60,"c":11.742,"f":""},"2023":{"p":60,"c":11.616,"f":""},"2024":{"p":60,"c":11.624,"f":""},"2025":{"p":66,"c":11.435,"f":""},"2026":{"p":66,"c":10.948,"f":""}}},{"id":"bizkaia_fisika_ingelektron","campus":"bizkaia","eus":"Gradu bikoitza: Fisika + Ingeniaritza Elektronikoa","cas":"Doble grado: Física + Ingeniería Electrónica","w":["FISICA","INGELECTRONICA"],"prio":false,"h":{"2022":{"p":20,"c":13.2,"f":""},"2023":{"p":20,"c":12.648,"f":""},"2024":{"p":20,"c":12.874,"f":""},"2025":{"p":20,"c":12.608,"f":""},"2026":{"p":20,"c":12.25,"f":""}}},{"id":"bizkaia_ikusentz_kazet","campus":"bizkaia","eus":"Gradu bikoitza: Ikus-entzunezko Komunikazioa + Kazetaritza","cas":"Doble grado: Comunicación Audiovisual + Periodismo","w":["AUDIOVISUAL","PERIODISMO"],"prio":false,"h":{"2022":{"p":15,"c":12.496,"f":""},"2023":{"p":15,"c":12.016,"f":""},"2024":{"p":15,"c":11.918,"f":""},"2025":{"p":15,"c":11.928,"f":""},"2026":{"p":15,"c":12.028,"f":""}}},{"id":"bizkaia_kazet_publi","campus":"bizkaia","eus":"Gradu bikoitza: Kazetaritza + Publizitatea eta Harreman Publikoak","cas":"Doble grado: Periodismo + Publicidad y Relaciones Públicas","w":["PERIODISMO","PUBLICIDAD"],"prio":false,"h":{"2022":{"p":15,"c":11.99,"f":""},"2023":{"p":15,"c":11.558,"f":""},"2024":{"p":15,"c":11.318,"f":""},"2025":{"p":15,"c":11.452,"f":""},"2026":{"p":15,"c":11.428,"f":""}}},{"id":"bizkaia_negkud_lanharr","campus":"bizkaia","eus":"Gradu bikoitza: Negozioen Kudeaketa + Lan Harremanak eta Giza Baliabideak","cas":"Doble grado: Gestión de Negocios + Relaciones Laborales y RR. HH.","w":["NEGOCIOS","RRLL"],"prio":false,"h":{"2022":{"p":30,"c":7.232,"f":""},"2023":{"p":30,"c":8.781,"f":""},"2024":{"p":30,"c":8.972,"f":""},"2025":{"p":30,"c":9.126,"f":""},"2026":{"p":30,"c":7.709,"f":""}}},{"id":"bizkaia_poli_sozio","campus":"bizkaia","eus":"Gradu bikoitza: Politika Zientzia eta Kudeaketa Publikoa + Soziologia","cas":"Doble grado: Ciencia Política y Gestión Pública + Sociología","w":["POLITICA","SOCIOLOGIA"],"prio":false,"h":{"2022":{"p":10,"c":12.454,"f":""},"2023":{"p":10,"c":11.734,"f":""},"2024":{"p":20,"c":9.188,"f":""},"2025":{"p":20,"c":10.39,"f":""},"2026":{"p":20,"c":11.334,"f":""}}},{"id":"bizkaia_hh_eus","campus":"bizkaia","eus":"Haur Hezkuntza (euskara)","cas":"Educación Infantil (euskera)","w":["INFANTIL"],"prio":false,"h":{"2022":{"p":120,"c":9.396,"f":""},"2023":{"p":120,"c":9.506,"f":""},"2024":{"p":120,"c":9.912,"f":""},"2025":{"p":120,"c":9.826,"f":""},"2026":{"p":120,"c":9.53,"f":""}}},{"id":"bizkaia_hh_hiru","campus":"bizkaia","eus":"Haur Hezkuntza (hirueleduna)","cas":"Educación Infantil (trilingüe)","w":["INFANTIL"],"prio":false,"h":{"2022":{"p":40,"c":8.93,"f":""},"2023":{"p":40,"c":9.256,"f":""},"2024":{"p":40,"c":9.61,"f":""},"2025":{"p":40,"c":9.536,"f":""},"2026":{"p":40,"c":9.304,"f":""}}},{"id":"bizkaia_ikusentz","campus":"bizkaia","eus":"Ikus-entzunezko Komunikazioa","cas":"Comunicación Audiovisual","w":["AUDIOVISUAL"],"prio":false,"h":{"2022":{"p":70,"c":10.064,"f":""},"2023":{"p":70,"c":9.576,"f":""},"2024":{"p":70,"c":10.015,"f":""},"2025":{"p":70,"c":10.32,"f":""},"2026":{"p":70,"c":9.584,"f":""}}},{"id":"bizkaia_indantol","campus":"bizkaia","eus":"Industria Antolakuntzaren Ingeniaritza","cas":"Ingeniería en Organización Industrial","w":["INGORG"],"prio":true,"h":{"2022":{"p":50,"c":10.44,"f":""},"2023":{"p":50,"c":11.004,"f":""},"2024":{"p":50,"c":11.15,"f":""},"2025":{"p":50,"c":11.164,"f":""},"2026":{"p":50,"c":10.93,"f":""}}},{"id":"bizkaia_indelek","campus":"bizkaia","eus":"Industria Elektronikaren eta Automatikaren Ingeniaritza","cas":"Ingeniería Electrónica Industrial y Automática","w":["INGELECIND"],"prio":true,"h":{"2022":{"p":130,"c":null,"f":"*"},"2023":{"p":130,"c":5.0,"f":"E"},"2024":{"p":130,"c":5.618,"f":"E"},"2025":{"p":130,"c":8.876,"f":""},"2026":{"p":130,"c":6.686,"f":""}}},{"id":"bizkaia_indteknol","campus":"bizkaia","eus":"Industria Teknologiaren Ingeniaritza","cas":"Ingeniería en Tecnología Industrial","w":["INGTECIND"],"prio":true,"h":{"2022":{"p":260,"c":8.044,"f":"E"},"2023":{"p":260,"c":5.0,"f":"E"},"2024":{"p":260,"c":6.498,"f":""},"2025":{"p":260,"c":6.983,"f":""},"2026":{"p":260,"c":7.914,"f":""}}},{"id":"bizkaia_zibersegurtasuna","campus":"bizkaia","eus":"Industriari Aplikatutako Zibersegurtasunaren Ingeniaritza","cas":"Ingeniería en Ciberseguridad aplicada a la Industria","w":["INGCIBER"],"prio":true,"h":{"2026":{"p":40,"c":7.66,"f":""}}},{"id":"bizkaia_ingelektriko","campus":"bizkaia","eus":"Ingeniaritza Elektrikoa","cas":"Ingeniería Eléctrica","w":["INGELECTRICA"],"prio":true,"h":{"2022":{"p":70,"c":null,"f":"*"},"2023":{"p":70,"c":5.0,"f":"E"},"2024":{"p":70,"c":6.77,"f":""},"2025":{"p":70,"c":6.07,"f":""},"2026":{"p":70,"c":7.403,"f":""}}},{"id":"bizkaia_ingelektron","campus":"bizkaia","eus":"Ingeniaritza Elektronikoa","cas":"Ingeniería Electrónica","w":["INGELECTRONICA"],"prio":false,"h":{"2022":{"p":40,"c":11.809,"f":""},"2023":{"p":40,"c":10.932,"f":""},"2024":{"p":40,"c":11.134,"f":""},"2025":{"p":40,"c":11.128,"f":""},"2026":{"p":40,"c":9.8,"f":""}}},{"id":"bizkaia_ingkimiko","campus":"bizkaia","eus":"Ingeniaritza Kimikoa","cas":"Ingeniería Química","w":["INGQUIMICA"],"prio":false,"h":{"2022":{"p":80,"c":8.396,"f":""},"2023":{"p":80,"c":9.469,"f":""},"2024":{"p":80,"c":9.324,"f":""},"2025":{"p":80,"c":9.972,"f":""},"2026":{"p":80,"c":9.181,"f":""}}},{"id":"bizkaia_ingmek","campus":"bizkaia","eus":"Ingeniaritza Mekanikoa","cas":"Ingeniería Mecánica","w":["INGMECANICA"],"prio":true,"h":{"2022":{"p":130,"c":7.048,"f":""},"2023":{"p":130,"c":8.781,"f":""},"2024":{"p":130,"c":9.824,"f":""},"2025":{"p":130,"c":9.788,"f":""},"2026":{"p":130,"c":9.756,"f":""}}},{"id":"bizkaia_ingzibil","campus":"bizkaia","eus":"Ingeniaritza Zibila","cas":"Ingeniería Civil","w":["INGCIVIL"],"prio":true,"h":{"2022":{"p":75,"c":null,"f":"*"},"2023":{"p":75,"c":6.138,"f":""},"2024":{"p":75,"c":7.29,"f":""},"2025":{"p":75,"c":9.297,"f":""},"2026":{"p":75,"c":8.354,"f":""}}},{"id":"bizkaia_ingurumen_ing","campus":"bizkaia","eus":"Ingurumen Ingeniaritza","cas":"Ingeniería Ambiental","w":["INGAMBIENTAL"],"prio":true,"h":{"2022":{"p":40,"c":6.67,"f":"E"},"2023":{"p":40,"c":6.194,"f":"E"},"2024":{"p":40,"c":7.07,"f":""},"2025":{"p":40,"c":7.474,"f":""},"2026":{"p":40,"c":7.25,"f":""}}},{"id":"bizkaia_itsas_makineria","campus":"bizkaia","eus":"Itsasontzien Makineria eta Mantentze Lanak (lehen: Itsasketa)","cas":"Máquinas y Mantenimiento Naval (antes: Marina)","w":["NAVAL"],"prio":true,"h":{"2022":{"p":60,"c":null,"f":"*"},"2023":{"p":60,"c":null,"f":"*"},"2024":{"p":60,"c":null,"f":"*"},"2025":{"p":60,"c":null,"f":"*"},"2026":{"p":35,"c":5.66,"f":""}},"note":{"eus":"2022–2025: Itsasketako Gradua (60 plaza). 2026tik aurrera izen eta plaza berriekin.","cas":"2022–2025: Grado en Marina (60 plazas). Desde 2026, con nuevo nombre y plazas."}},{"id":"bizkaia_kazetaritza","campus":"bizkaia","eus":"Kazetaritza","cas":"Periodismo","w":["PERIODISMO"],"prio":false,"h":{"2022":{"p":180,"c":6.514,"f":""},"2023":{"p":180,"c":5.0,"f":""},"2024":{"p":180,"c":5.0,"f":"E"},"2025":{"p":180,"c":8.15,"f":""},"2026":{"p":162,"c":7.448,"f":"E"}}},{"id":"bizkaia_kimika","campus":"bizkaia","eus":"Kimika","cas":"Química","w":["QUIMICA"],"prio":false,"h":{"2022":{"p":80,"c":11.045,"f":""},"2023":{"p":80,"c":10.199,"f":""},"2024":{"p":80,"c":10.61,"f":""},"2025":{"p":80,"c":10.6,"f":""},"2026":{"p":80,"c":9.778,"f":""}}},{"id":"bizkaia_kudinf","campus":"bizkaia","eus":"Kudeaketaren eta Informazio Sistemen Informatikaren Ingeniaritza","cas":"Ingeniería Informática de Gestión y Sistemas de Información","w":["INGINFGEST"],"prio":true,"h":{"2022":{"p":70,"c":10.181,"f":""},"2023":{"p":70,"c":10.888,"f":""},"2024":{"p":70,"c":9.332,"f":""},"2025":{"p":70,"c":9.586,"f":""},"2026":{"p":70,"c":8.298,"f":""}}},{"id":"bizkaia_kultura_ondare","campus":"bizkaia","eus":"Kultura Ondarearen Kontserbazioa eta Zaharberritzea","cas":"Conservación y Restauración de Bienes Culturales","w":["CONSERVACION"],"prio":false,"h":{"2022":{"p":50,"c":6.7,"f":""},"2023":{"p":50,"c":5.0,"f":"E"},"2024":{"p":50,"c":null,"f":"*"},"2025":{"p":50,"c":null,"f":"*"},"2026":{"p":50,"c":null,"f":"*"}}},{"id":"bizkaia_lanharr","campus":"bizkaia","eus":"Lan Harremanak eta Giza Baliabideak","cas":"Relaciones Laborales y Recursos Humanos","w":["RRLL"],"prio":false,"h":{"2022":{"p":90,"c":6.45,"f":""},"2023":{"p":90,"c":7.315,"f":""},"2024":{"p":90,"c":5.162,"f":"E"},"2025":{"p":90,"c":5.92,"f":""},"2026":{"p":90,"c":5.507,"f":""}}},{"id":"bizkaia_lh_eus","campus":"bizkaia","eus":"Lehen Hezkuntza (euskara)","cas":"Educación Primaria (euskera)","w":["PRIMARIA"],"prio":false,"h":{"2022":{"p":130,"c":10.0,"f":""},"2023":{"p":130,"c":10.038,"f":""},"2024":{"p":130,"c":10.458,"f":""},"2025":{"p":130,"c":10.5,"f":""},"2026":{"p":130,"c":10.284,"f":""}}},{"id":"bizkaia_lh_hiru","campus":"bizkaia","eus":"Lehen Hezkuntza (hirueleduna)","cas":"Educación Primaria (trilingüe)","w":["PRIMARIA"],"prio":false,"h":{"2022":{"p":70,"c":10.118,"f":""},"2023":{"p":70,"c":10.038,"f":""},"2024":{"p":70,"c":10.446,"f":""},"2025":{"p":70,"c":9.926,"f":""},"2026":{"p":70,"c":9.708,"f":""}}},{"id":"bizkaia_marketing","campus":"bizkaia","eus":"Marketina","cas":"Marketing","w":["MARKETING"],"prio":false,"h":{"2022":{"p":60,"c":8.399,"f":""},"2023":{"p":60,"c":8.211,"f":""},"2024":{"p":60,"c":8.718,"f":""},"2025":{"p":66,"c":8.034,"f":""},"2026":{"p":80,"c":7.948,"f":""}}},{"id":"bizkaia_matematika","campus":"bizkaia","eus":"Matematika","cas":"Matemáticas","w":["MATEMATICAS"],"prio":false,"h":{"2022":{"p":80,"c":12.01,"f":""},"2023":{"p":88,"c":11.877,"f":""},"2024":{"p":88,"c":11.956,"f":""},"2025":{"p":88,"c":11.796,"f":""},"2026":{"p":88,"c":10.94,"f":""}}},{"id":"bizkaia_medikuntza_eus","campus":"bizkaia","eus":"Medikuntza (euskara)","cas":"Medicina (euskera)","w":["MEDICINA"],"prio":false,"h":{"2022":{"p":130,"c":12.677,"f":""},"2023":{"p":168,"c":12.489,"f":""},"2024":{"p":168,"c":12.328,"f":""},"2025":{"p":200,"c":12.228,"f":""},"2026":{"p":200,"c":12.048,"f":""}}},{"id":"bizkaia_medikuntza","campus":"bizkaia","eus":"Medikuntza (gaztelania)","cas":"Medicina (castellano)","w":["MEDICINA"],"prio":false,"h":{"2022":{"p":200,"c":12.853,"f":""},"2023":{"p":200,"c":12.751,"f":""},"2024":{"p":200,"c":12.674,"f":""},"2025":{"p":200,"c":12.554,"f":""},"2026":{"p":200,"c":12.415,"f":""}}},{"id":"bizkaia_nautika","campus":"bizkaia","eus":"Nautika eta Itsas Garraioa","cas":"Náutica y Transporte Marítimo","w":["NAUTICA"],"prio":true,"h":{"2022":{"p":60,"c":null,"f":"*"},"2023":{"p":60,"c":null,"f":"*"},"2024":{"p":60,"c":null,"f":"*"},"2025":{"p":60,"c":null,"f":"*"},"2026":{"p":35,"c":6.759,"f":""}}},{"id":"bizkaia_negkud","campus":"bizkaia","eus":"Negozioen Kudeaketa","cas":"Gestión de Negocios","w":["NEGOCIOS"],"prio":false,"h":{"2022":{"p":200,"c":null,"f":"*"},"2023":{"p":200,"c":8.721,"f":"E"},"2024":{"p":200,"c":null,"f":"*"},"2025":{"p":200,"c":5.931,"f":""},"2026":{"p":200,"c":7.364,"f":"E"}}},{"id":"bizkaia_odontologia","campus":"bizkaia","eus":"Odontologia","cas":"Odontología","w":["ODONTOLOGIA"],"prio":false,"h":{"2022":{"p":40,"c":12.433,"f":""},"2023":{"p":40,"c":12.411,"f":""},"2024":{"p":40,"c":12.62,"f":""},"2025":{"p":40,"c":12.45,"f":""},"2026":{"p":40,"c":12.48,"f":""}}},{"id":"bizkaia_politika","campus":"bizkaia","eus":"Politika Zientzia eta Kudeaketa Publikoa","cas":"Ciencia Política y Gestión Pública","w":["POLITICA"],"prio":false,"h":{"2022":{"p":75,"c":null,"f":"*"},"2023":{"p":75,"c":5.0,"f":"E"},"2024":{"p":70,"c":5.0,"f":"E"},"2025":{"p":70,"c":7.0,"f":""},"2026":{"p":70,"c":9.208,"f":""}}},{"id":"bizkaia_publizitatea","campus":"bizkaia","eus":"Publizitatea eta Harreman Publikoak","cas":"Publicidad y Relaciones Públicas","w":["PUBLICIDAD"],"prio":false,"h":{"2022":{"p":120,"c":9.282,"f":""},"2023":{"p":120,"c":9.323,"f":""},"2024":{"p":120,"c":8.564,"f":""},"2025":{"p":120,"c":9.449,"f":""},"2026":{"p":120,"c":8.976,"f":""}}},{"id":"bizkaia_sorkuntza","campus":"bizkaia","eus":"Sorkuntza eta Diseinua","cas":"Creación y Diseño","w":["CREACION"],"prio":false,"h":{"2022":{"p":100,"c":7.826,"f":""},"2023":{"p":100,"c":8.562,"f":""},"2024":{"p":100,"c":8.314,"f":""},"2025":{"p":100,"c":8.128,"f":""},"2026":{"p":100,"c":8.511,"f":"E"}}},{"id":"bizkaia_soziologia","campus":"bizkaia","eus":"Soziologia","cas":"Sociología","w":["SOCIOLOGIA"],"prio":false,"h":{"2022":{"p":75,"c":10.147,"f":"E"},"2023":{"p":75,"c":null,"f":"*"},"2024":{"p":70,"c":null,"f":"*"},"2025":{"p":70,"c":7.856,"f":"E"},"2026":{"p":70,"c":6.898,"f":""}}},{"id":"bizkaia_teleko","campus":"bizkaia","eus":"Telekomunikazio Teknologiaren Ingeniaritza","cas":"Ingeniería en Tecnología de Telecomunicación","w":["INGTELECO"],"prio":true,"h":{"2022":{"p":120,"c":null,"f":"*"},"2023":{"p":120,"c":5.0,"f":"E"},"2024":{"p":120,"c":null,"f":"*"},"2025":{"p":120,"c":null,"f":"*"},"2026":{"p":60,"c":6.928,"f":""}}},{"id":"bizkaia_zuzenbide","campus":"bizkaia","eus":"Zuzenbidea","cas":"Derecho","w":["DERECHO"],"prio":false,"h":{"2022":{"p":99,"c":10.592,"f":""},"2023":{"p":108,"c":10.656,"f":""},"2024":{"p":108,"c":11.034,"f":""},"2025":{"p":108,"c":10.848,"f":""},"2026":{"p":119,"c":10.208,"f":""}}},{"id":"gipuzkoa_adimen","campus":"gipuzkoa","eus":"Adimen Artifiziala","cas":"Inteligencia Artificial","w":["IA"],"prio":false,"h":{"2022":{"p":40,"c":11.626,"f":""},"2023":{"p":40,"c":11.548,"f":""},"2024":{"p":40,"c":10.256,"f":""},"2025":{"p":40,"c":10.343,"f":""},"2026":{"p":40,"c":8.36,"f":""}}},{"id":"gipuzkoa_arktek","campus":"gipuzkoa","eus":"Arkitektura Teknikoa","cas":"Arquitectura Técnica","w":["ARQTEC"],"prio":true,"h":{"2022":{"p":65,"c":6.228,"f":""},"2023":{"p":65,"c":7.376,"f":""},"2024":{"p":65,"c":6.534,"f":""},"2025":{"p":65,"c":8.598,"f":""},"2026":{"p":65,"c":8.344,"f":""}}},{"id":"gipuzkoa_arkoin","campus":"gipuzkoa","eus":"Arkitekturaren Oinarriak","cas":"Fundamentos de Arquitectura","w":["ARQFUND"],"prio":false,"h":{"2022":{"p":150,"c":9.122,"f":""},"2023":{"p":150,"c":9.636,"f":""},"2024":{"p":150,"c":8.854,"f":""},"2025":{"p":150,"c":8.864,"f":""},"2026":{"p":150,"c":9.0,"f":""}}},{"id":"gipuzkoa_energia","campus":"gipuzkoa","eus":"Energia Berriztagarrietako Ingeniaritza","cas":"Ingeniería de Energías Renovables","w":["INGRENOV"],"prio":true,"h":{"2022":{"p":70,"c":7.239,"f":""},"2023":{"p":70,"c":7.15,"f":""},"2024":{"p":70,"c":6.62,"f":""},"2025":{"p":70,"c":6.365,"f":""},"2026":{"p":70,"c":6.46,"f":""}}},{"id":"gipuzkoa_ade","campus":"gipuzkoa","eus":"Enpresen Administrazio eta Zuzendaritza","cas":"Administración y Dirección de Empresas","w":["ADE"],"prio":false,"h":{"2022":{"p":200,"c":7.684,"f":""},"2023":{"p":200,"c":7.706,"f":""},"2024":{"p":200,"c":8.283,"f":""},"2025":{"p":200,"c":8.322,"f":""},"2026":{"p":200,"c":7.711,"f":""}}},{"id":"gipuzkoa_erizaintza","campus":"gipuzkoa","eus":"Erizaintza","cas":"Enfermería","w":["ENFERMERIA"],"prio":false,"h":{"2022":{"p":125,"c":11.661,"f":""},"2023":{"p":125,"c":11.777,"f":""},"2024":{"p":125,"c":11.546,"f":""},"2025":{"p":125,"c":11.374,"f":""},"2026":{"p":125,"c":11.33,"f":""}}},{"id":"gipuzkoa_filosofia","campus":"gipuzkoa","eus":"Filosofia","cas":"Filosofía","w":["FILOSOFIA"],"prio":false,"h":{"2022":{"p":55,"c":7.252,"f":""},"2023":{"p":55,"c":6.809,"f":""},"2024":{"p":55,"c":9.012,"f":""},"2025":{"p":55,"c":6.833,"f":""},"2026":{"p":55,"c":6.026,"f":""}}},{"id":"gipuzkoa_antropologia","campus":"gipuzkoa","eus":"Gizarte Antropologia","cas":"Antropología Social","w":["ANTROPOLOGIA"],"prio":false,"h":{"2022":{"p":55,"c":null,"f":"*"},"2023":{"p":55,"c":5.0,"f":"E"},"2024":{"p":55,"c":null,"f":"*"},"2025":{"p":55,"c":null,"f":"*"},"2026":{"p":55,"c":6.75,"f":"E"}}},{"id":"gipuzkoa_gizhez","campus":"gipuzkoa","eus":"Gizarte Hezkuntza","cas":"Educación Social","w":["EDSOCIAL"],"prio":false,"h":{"2022":{"p":80,"c":8.96,"f":""},"2023":{"p":80,"c":8.883,"f":""},"2024":{"p":80,"c":9.548,"f":""},"2025":{"p":80,"c":9.642,"f":""},"2026":{"p":80,"c":9.658,"f":""}}},{"id":"gipuzkoa_ade_zuzen","campus":"gipuzkoa","eus":"Gradu bikoitza: ADE + Zuzenbidea","cas":"Doble grado: ADE + Derecho","w":["ADE","DERECHO"],"prio":false,"h":{"2022":{"p":30,"c":11.35,"f":""},"2023":{"p":30,"c":11.345,"f":""},"2024":{"p":30,"c":11.318,"f":""},"2025":{"p":30,"c":10.4,"f":""},"2026":{"p":30,"c":10.834,"f":""}}},{"id":"gipuzkoa_ingmek_indelek","campus":"gipuzkoa","eus":"Gradu bikoitza: Ingeniaritza Mekanikoa + Industria Elektronikaren eta Automatikaren Ingeniaritza","cas":"Doble grado: Ingeniería Mecánica + Ingeniería Electrónica Industrial y Automática","w":["INGMECANICA","INGELECIND"],"prio":true,"h":{"2022":{"p":15,"c":12.132,"f":""},"2023":{"p":15,"c":11.969,"f":""},"2024":{"p":15,"c":12.162,"f":""},"2025":{"p":15,"c":11.958,"f":""},"2026":{"p":15,"c":11.488,"f":""}},"note":{"eus":"2026ko PDFan “Ingeniaritza Mekanikoa + ADE” izenarekin agertzen da (ziurrenik akatsa).","cas":"En el PDF de 2026 aparece como «Ingeniería Mecánica + ADE» (probable errata)."}},{"id":"gipuzkoa_ingzibil_arktek","campus":"gipuzkoa","eus":"Gradu bikoitza: Ingeniaritza Zibila + Arkitektura Teknikoa","cas":"Doble grado: Ingeniería Civil + Arquitectura Técnica","w":["INGCIVIL","ARQTEC"],"prio":true,"h":{"2022":{"p":10,"c":10.464,"f":""},"2023":{"p":10,"c":8.41,"f":"E"},"2024":{"p":10,"c":9.6,"f":""},"2025":{"p":10,"c":10.214,"f":""},"2026":{"p":10,"c":10.35,"f":""}}},{"id":"gipuzkoa_lh_hh","campus":"gipuzkoa","eus":"Gradu bikoitza: Lehen Hezkuntza + Haur Hezkuntza","cas":"Doble grado: Educación Primaria + Educación Infantil","w":["PRIMARIA","INFANTIL"],"prio":false,"h":{"2023":{"p":40,"c":11.196,"f":""},"2024":{"p":40,"c":11.354,"f":""},"2025":{"p":40,"c":11.59,"f":""},"2026":{"p":40,"c":11.084,"f":""}}},{"id":"gipuzkoa_hh_eus","campus":"gipuzkoa","eus":"Haur Hezkuntza (euskara)","cas":"Educación Infantil (euskera)","w":["INFANTIL"],"prio":false,"h":{"2022":{"p":90,"c":9.29,"f":""},"2023":{"p":70,"c":9.23,"f":""},"2024":{"p":70,"c":9.844,"f":""},"2025":{"p":70,"c":10.244,"f":""},"2026":{"p":70,"c":9.524,"f":""}}},{"id":"gipuzkoa_indelek","campus":"gipuzkoa","eus":"Industria Elektronikaren eta Automatikaren Ingeniaritza","cas":"Ingeniería Electrónica Industrial y Automática","w":["INGELECIND"],"prio":true,"h":{"2022":{"p":105,"c":null,"f":"*"},"2023":{"p":105,"c":5.0,"f":"E"},"2024":{"p":105,"c":6.024,"f":"E"},"2025":{"p":105,"c":6.449,"f":""},"2026":{"p":100,"c":6.758,"f":""}}},{"id":"gipuzkoa_informatika","campus":"gipuzkoa","eus":"Informatikaren Ingeniaritza","cas":"Ingeniería Informática","w":["INGINFORMATICA"],"prio":false,"h":{"2022":{"p":135,"c":7.618,"f":""},"2023":{"p":135,"c":9.346,"f":""},"2024":{"p":135,"c":8.311,"f":""},"2025":{"p":135,"c":8.601,"f":""},"2026":{"p":135,"c":7.529,"f":""}}},{"id":"gipuzkoa_ingelektriko","campus":"gipuzkoa","eus":"Ingeniaritza Elektrikoa","cas":"Ingeniería Eléctrica","w":["INGELECTRICA"],"prio":true,"h":{"2022":{"p":50,"c":null,"f":"*"},"2023":{"p":50,"c":7.596,"f":"E"},"2024":{"p":50,"c":7.646,"f":"E"},"2025":{"p":50,"c":7.358,"f":""},"2026":{"p":50,"c":6.59,"f":""}}},{"id":"gipuzkoa_ingmek","campus":"gipuzkoa","eus":"Ingeniaritza Mekanikoa","cas":"Ingeniería Mecánica","w":["INGMECANICA"],"prio":true,"h":{"2022":{"p":105,"c":null,"f":"*"},"2023":{"p":105,"c":8.875,"f":""},"2024":{"p":105,"c":8.894,"f":""},"2025":{"p":105,"c":9.23,"f":""},"2026":{"p":100,"c":8.624,"f":""}}},{"id":"gipuzkoa_ingzibil","campus":"gipuzkoa","eus":"Ingeniaritza Zibila","cas":"Ingeniería Civil","w":["INGCIVIL"],"prio":true,"h":{"2022":{"p":40,"c":8.75,"f":"E"},"2023":{"p":40,"c":7.442,"f":""},"2024":{"p":40,"c":7.962,"f":""},"2025":{"p":40,"c":8.744,"f":""},"2026":{"p":40,"c":8.482,"f":""}}},{"id":"gipuzkoa_kimika","campus":"gipuzkoa","eus":"Kimika","cas":"Química","w":["QUIMICA"],"prio":false,"h":{"2022":{"p":88,"c":7.19,"f":""},"2023":{"p":88,"c":8.856,"f":""},"2024":{"p":88,"c":9.68,"f":""},"2025":{"p":88,"c":8.942,"f":""},"2026":{"p":88,"c":8.692,"f":""}}},{"id":"gipuzkoa_krimino","campus":"gipuzkoa","eus":"Kriminologia","cas":"Criminología","w":["CRIMINOLOGIA"],"prio":false,"h":{"2022":{"p":60,"c":10.656,"f":""},"2023":{"p":60,"c":9.984,"f":""},"2024":{"p":60,"c":10.534,"f":""},"2025":{"p":60,"c":10.169,"f":""},"2026":{"p":60,"c":10.021,"f":""}}},{"id":"gipuzkoa_lh_eus","campus":"gipuzkoa","eus":"Lehen Hezkuntza (euskara)","cas":"Educación Primaria (euskera)","w":["PRIMARIA"],"prio":false,"h":{"2022":{"p":180,"c":9.3,"f":""},"2023":{"p":120,"c":9.424,"f":""},"2024":{"p":120,"c":9.994,"f":""},"2025":{"p":120,"c":10.152,"f":""},"2026":{"p":120,"c":9.654,"f":""}}},{"id":"gipuzkoa_logopedia","campus":"gipuzkoa","eus":"Logopedia","cas":"Logopedia","w":["LOGOPEDIA"],"prio":false,"h":{"2024":{"p":40,"c":10.386,"f":""},"2025":{"p":40,"c":10.484,"f":""},"2026":{"p":40,"c":10.656,"f":""}}},{"id":"gipuzkoa_pedagogia","campus":"gipuzkoa","eus":"Pedagogia","cas":"Pedagogía","w":["PEDAGOGIA"],"prio":false,"h":{"2022":{"p":55,"c":9.366,"f":""},"2023":{"p":55,"c":9.726,"f":""},"2024":{"p":55,"c":9.834,"f":""},"2025":{"p":55,"c":10.168,"f":""},"2026":{"p":55,"c":10.152,"f":""}}},{"id":"gipuzkoa_psikologia","campus":"gipuzkoa","eus":"Psikologia","cas":"Psicología","w":["PSICOLOGIA"],"prio":false,"h":{"2022":{"p":250,"c":10.735,"f":""},"2023":{"p":250,"c":10.78,"f":""},"2024":{"p":225,"c":10.402,"f":""},"2025":{"p":225,"c":10.607,"f":""},"2026":{"p":225,"c":10.534,"f":""}}},{"id":"gipuzkoa_zuzenbide","campus":"gipuzkoa","eus":"Zuzenbidea","cas":"Derecho","w":["DERECHO"],"prio":false,"h":{"2022":{"p":120,"c":9.459,"f":""},"2023":{"p":120,"c":9.766,"f":""},"2024":{"p":120,"c":9.782,"f":""},"2025":{"p":120,"c":10.11,"f":""},"2026":{"p":120,"c":9.82,"f":""}}}],"sources":{"cuts":"https://www.ehu.eus/eu/web/unibertsitaterako-sarbidea/sarbideak/gutxieneko-notak","weights":"https://www.ehu.eus/documents/d/unibertsitaterako-sarbidea/parametros2026_cast","guide":"https://www.ehu.eus/documents/d/unibertsitaterako-sarbidea/guia-acceso-upv-ehu-26-27-eusk-pr3-dig"}};
+
+</script>
+<script>
+(function () {
+  'use strict';
+  const D = window.EHU_DATA;
+  const STORE = 'ehu-sarbide-sim-v1';
+  const YEARS = D.years;
+  const LAST = YEARS[YEARS.length - 1];
+  const DEG = Object.fromEntries(D.degrees.map(d => [d.id, d]));
+  const SUBJ = Object.fromEntries(D.subjects.map(s => [s.id, s]));
+
+  // ---------------------------------------------------------------- texts
+  const T = {
+    eu: {
+      title: 'EHU sarbide-simulagailua',
+      lead: 'Sartu zure batxilergoko eta USaPeko notak, aukeratu 8 gradu arte, eta ikusi azken bost urteetako ebaki-notekin sartuko zinatekeen.',
+      sampleBanner: 'Adibideko notak dira.', sampleBanner2: 'Aldatu zureak jartzeko, edo hasi hutsetik.',
+      clear: 'Hutsetik hasi', example: 'Adibidea kargatu',
+      s1: 'Batxilergoa', s1hint: 'Ikasgai guztien batez besteko aritmetikoa, bi kurtsoetakoa. Erlijioa ez da kontatzen.',
+      mota: 'Batxilergo mota',
+      motak: { zt: 'Zientzia eta Teknologia', ggz: 'Giza eta Gizarte Zientziak', arteak: 'Arteak', orokorra: 'Orokorra' },
+      b1: '1. maila (BTX1)', b2: '2. maila (BTX2)',
+      modeAvg: 'Batez bestekoa', modeRows: 'Ikasgaiz ikasgai',
+      avg: 'Batez bestekoa', nsub: 'Ikasgai kopurua', subject: 'Ikasgaia', grade: 'Nota',
+      addRow: '+ Ikasgaia gehitu', remove: 'Kendu',
+      bn: 'Batxilergoko nota (BN)',
+      b1rows: ['Gaztelania eta Literatura I', 'Euskara eta Literatura I', 'Atzerriko Hizkuntza I', 'Filosofia', 'Gorputz Hezkuntza', 'Modalitatekoa 1', 'Modalitatekoa 2', 'Modalitatekoa 3', 'Hautazkoa'],
+      b2rows: ['Gaztelania eta Literatura II', 'Euskara eta Literatura II', 'Atzerriko Hizkuntza II', 'Espainiako Historia', 'Filosofiaren Historia', 'Modalitatekoa 1', 'Modalitatekoa 2', 'Modalitatekoa 3', 'Hautazkoa'],
+      newRow: 'Ikasgai berria',
+      s2: 'USaP · sarbide-fasea', s2hint: 'Derrigorrezkoa. Bost azterketen batez bestekoa; gutxienez 4 behar da. Oraindik ez badakizu, utzi hutsik: emaitzetan zenbat behar duzun ikusiko duzu.',
+      gazt: 'Gaztelania eta Literatura II', eusk: 'Euskara eta Literatura II', euskEx: 'Euskaratik salbuetsita nago',
+      lang: 'Atzerriko hizkuntza II', langs: { ingelesa: 'Ingelesa', frantsesa: 'Frantsesa', alemana: 'Alemana', italiera: 'Italiera', portugesa: 'Portugesa' },
+      hist: 'Aukerakoa', histOpts: { espainiako_historia: 'Espainiako Historia', filosofiaren_historia: 'Filosofiaren Historia' },
+      mod: 'Modalitateko ikasgaia',
+      sf: 'Sarbide-fasea (SF)',
+      s3: 'USaP · onarpen-fasea', s3hint: 'Borondatezkoa. Gehienez 3 ikasgai + bigarren atzerriko hizkuntza. 5 edo gehiago ateratzen badituzu, gradu bakoitzaren haztapenaren arabera puntu gehiago ematen dituzte. Sarbide-faseko azterketek ere balio dute.',
+      addAdm: '+ Ikasgaia gehitu', pick: 'Aukeratu ikasgaia…',
+      s4: 'Graduak', s4hint: 'Aurre-matrikulan bezala, 8 gradu arte, lehentasun-ordenan.',
+      search: 'Bilatu gradua (adib. Erizaintza, Psikologia…)',
+      all: 'Denak', campus: { araba: 'Araba', bizkaia: 'Bizkaia', gipuzkoa: 'Gipuzkoa' },
+      noMatch: 'Ez dago bat datorren gradurik.', full: '8 gradu aukeratu dituzu. Kendu bat beste bat gehitzeko.',
+      up: 'Gora', down: 'Behera',
+      tBN: 'Batxilergoa', tSF: 'Sarbide-fasea', tNAU: 'Sarbide-nota',
+      tNAUs: '0,6·BN + 0,4·SF', tBNs: 'batez bestekoa', tSFs: 'batez bestekoa',
+      missing: '—',
+      sfLow: 'Sarbide-fasean gutxienez 4 behar da. Orain ez zenuke USaPa gaindituko.',
+      nauLow: 'Sarbide-nota 5 baino txikiagoa da: USaPa ez zenuke gaindituko.',
+      noDeg: 'Aukeratu gradu bat ezkerreko zerrendan (edo goian, mugikorrean) emaitzak ikusteko.',
+      places: 'plaza', yourNag: 'Zure onarpen-nota',
+      v: { good: 'Ziurrenik bai', ok: 'Litekeena', warn: 'Mugan', bad: 'Zaila', none: 'USaPeko notak falta dira' },
+      yearsIn: (k, n) => `Azken ${n} urteetatik ${({ 1: 'batean', 2: 'bitan', 3: 'hirutan', 4: 'lautan' })[k] || k + 'tan'} sartuko zinatekeen.`,
+      yearsIn0: n => `Azken ${n} urteetatik bakar batean ere ez zinateke sartuko.`,
+      yearsInAll: n => `Azken ${n} urteetan sartuko zinatekeen.`,
+      thYear: 'Ikasturtea', thPlaces: 'Plazak', thCut: 'Ebaki-nota', thIn: 'Sartu?', thDiff: 'Aldea',
+      cap: 'Kupo orokorra (Batxilergoa + LH), EHUk argitaratutako gutxieneko notak.',
+      flagStar: 'Plazak ez ziren bete: 5 nahikoa zen.',
+      flagE: v => `Ohiko deialdian plazak ez ziren bete (5 nahikoa). ${v} ezohiko deialdiko nota da.`,
+      legYou: 'Zure nota', legLast: `${LAST}-${(LAST + 1) % 100}`, legOld: 'Aurreko urteak', legBand: 'Bost urteetako tartea',
+      needTitle: 'Zenbat behar duzu?',
+      needGoal: 'Helburua', needLastRow: yr => `${yr}ko ebaki-nota`, needMaxRow: 'Bost urteetako altuena',
+      needColA: b => `Sarbide-fasean<small>${b > 0 ? 'orain dituzun haztapenekin' : 'haztapenik gabe'}</small>`,
+      needColB: c => `Azterketa guztietan<small>haztapenak: ${c}</small>`,
+      needMin: '4 (gutxienekoa)',
+      needOver: '> 10',
+      needBN: 'Lehenik, sartu batxilergoko notak.',
+      needNote: '“Azterketa guztietan”: sarbide-faseko 5 azterketetan eta gradu honetan gehien haztatzen duten bi ikasgaietan nota bera aterako bazenu.',
+      wsum: 'Haztapena', wnone: 'Ez duzu gradu honetan haztatzen duen ikasgairik (≥ 5) oraindik.',
+      wHow: 'Zein ikasgaik haztatzen dute gradu honetan?', w2: '0,2', w1: '0,1', wHave: 'Horiz inguratuta: zuk badituzu.',
+      double: 'Gradu bikoitza: bi graduen haztapenak kalkulatzen dira eta altuena hartzen da.',
+      prio: 'Lehentasunezko batxilergoa: Zientzia eta Teknologia. Beste batxilergo batetik bazatoz, ZT ikasleak lehenago esleitzen dira; ebaki-notak ez dizu bermatzen plaza.',
+      newDeg: 'Gradu berria: urte gutxiagoko datuak daude.',
+      howT1: 'Nola kalkulatzen da?', howT2: 'Nola irakurri emaitza', howT3: 'Kontuan izan',
+      how1: [
+        'Batxilergoko nota (BN): BTX1 eta BTX2ko ikasgai guztien batez bestekoa (Erlijioa kanpo), bi hamartarrekin.',
+        'Sarbide-fasea (SF): 5 azterketen batez bestekoa (4, euskaratik salbuetsita bazaude), hiru hamartarrekin. Gutxienez 4.',
+        'Onarpen-fasean (eta sarbide-fasean) 5 edo gehiago ateratako ikasgaiak gradu bakoitzaren taularen arabera haztatzen dira (0,1 edo 0,2). Bi onenak hartzen dira.',
+      ],
+      how2: [
+        'Gradu bakoitzean zure onarpen-nota azken bost urteetako ebaki-notekin alderatzen da.',
+        'Erregela: zure nota markatzailez; puntuak urte bakoitzeko ebaki-notak; itzalak bost urteetako tartea.',
+        '“Ziurrenik bai”: urte guztietan sartuko zinatekeen. “Litekeena”: erdietan baino gehiagotan. “Mugan”: batzuetan. “Zaila”: inoiz ez.',
+      ],
+      how3: [
+        'Ebaki-notak urtero aldatzen dira: iragana ez da etorkizunaren bermea.',
+        'Emandako notak EHUk argitaratutako behin betiko gutxieneko notak dira (zerrenda guztien ondoren). Lehen esleipenean altuagoak izan ohi dira.',
+        '* = plazak bete gabe; E = ohiko deialdian plazak bete gabe, eta ezohikoan emandako nota.',
+        'Haztapenak: EHUren 2026-2027 eta hurrengo ikasturteetarako taula.',
+      ],
+      disclaimer: 'Tresna ez-ofiziala, orientatzeko. Datuak EHUren PDF ofizialetatik eskuz jasoak (2026-11-30). Egiaztatu beti iturrian.',
+      src: 'Iturriak', srcCuts: 'Gutxieneko notak (EHU)', srcW: 'Haztapen-taula 2026-27 (EHU)', srcGuide: 'Sarbide-gida 2026-27 (EHU)',
+      saved: 'Zure notak gailu honetan bakarrik gordetzen dira.',
+    },
+    es: {
+      title: 'Simulador de acceso a la EHU',
+      lead: 'Introduce tus notas de bachillerato y de la PAU, elige hasta 8 grados y mira si habrías entrado con las notas de corte de los últimos cinco años.',
+      sampleBanner: 'Son notas de ejemplo.', sampleBanner2: 'Cámbialas por las tuyas o empieza de cero.',
+      clear: 'Empezar de cero', example: 'Cargar ejemplo',
+      s1: 'Bachillerato', s1hint: 'Media aritmética de todas las materias de los dos cursos. Religión no cuenta.',
+      mota: 'Modalidad de bachillerato',
+      motak: { zt: 'Ciencias y Tecnología', ggz: 'Humanidades y CC. Sociales', arteak: 'Artes', orokorra: 'General' },
+      b1: '1.º (BTX1)', b2: '2.º (BTX2)',
+      modeAvg: 'Media', modeRows: 'Materia a materia',
+      avg: 'Media', nsub: 'N.º de materias', subject: 'Materia', grade: 'Nota',
+      addRow: '+ Añadir materia', remove: 'Quitar',
+      bn: 'Nota de bachillerato (NB)',
+      b1rows: ['Lengua Castellana y Literatura I', 'Euskara y Literatura I', 'Lengua Extranjera I', 'Filosofía', 'Educación Física', 'Modalidad 1', 'Modalidad 2', 'Modalidad 3', 'Optativa'],
+      b2rows: ['Lengua Castellana y Literatura II', 'Euskara y Literatura II', 'Lengua Extranjera II', 'Historia de España', 'Historia de la Filosofía', 'Modalidad 1', 'Modalidad 2', 'Modalidad 3', 'Optativa'],
+      newRow: 'Materia nueva',
+      s2: 'PAU · fase de acceso', s2hint: 'Obligatoria. Media de los cinco exámenes; hace falta al menos un 4. Si aún no lo sabes, déjalo en blanco: en los resultados verás cuánto necesitas.',
+      gazt: 'Lengua Castellana y Literatura II', eusk: 'Euskara y Literatura II', euskEx: 'Estoy exento/a de euskera',
+      lang: 'Lengua extranjera II', langs: { ingelesa: 'Inglés', frantsesa: 'Francés', alemana: 'Alemán', italiera: 'Italiano', portugesa: 'Portugués' },
+      hist: 'A elegir', histOpts: { espainiako_historia: 'Historia de España', filosofiaren_historia: 'Historia de la Filosofía' },
+      mod: 'Materia de modalidad',
+      sf: 'Fase de acceso (FA)',
+      s3: 'PAU · fase de admisión', s3hint: 'Voluntaria. Hasta 3 materias + segunda lengua extranjera. Si sacas 5 o más, suman según la ponderación de cada grado. Los exámenes de la fase de acceso también valen.',
+      addAdm: '+ Añadir materia', pick: 'Elige materia…',
+      s4: 'Grados', s4hint: 'Como en la preinscripción: hasta 8 grados, por orden de preferencia.',
+      search: 'Busca un grado (p. ej. Enfermería, Psicología…)',
+      all: 'Todos', campus: { araba: 'Álava', bizkaia: 'Bizkaia', gipuzkoa: 'Gipuzkoa' },
+      noMatch: 'No hay grados que coincidan.', full: 'Ya tienes 8 grados. Quita uno para añadir otro.',
+      up: 'Subir', down: 'Bajar',
+      tBN: 'Bachillerato', tSF: 'Fase de acceso', tNAU: 'Nota de acceso',
+      tNAUs: '0,6·NB + 0,4·FA', tBNs: 'media', tSFs: 'media',
+      missing: '—',
+      sfLow: 'En la fase de acceso hace falta al menos un 4. Ahora no aprobarías la PAU.',
+      nauLow: 'La nota de acceso es menor que 5: no aprobarías la PAU.',
+      noDeg: 'Elige un grado en la lista de la izquierda (o arriba, en el móvil) para ver los resultados.',
+      places: 'plazas', yourNag: 'Tu nota de admisión',
+      v: { good: 'Casi seguro', ok: 'Probable', warn: 'En el límite', bad: 'Difícil', none: 'Faltan las notas de la PAU' },
+      yearsIn: (k, n) => `Habrías entrado en ${k} de los últimos ${n} años.`,
+      yearsIn0: n => `No habrías entrado en ninguno de los últimos ${n} años.`,
+      yearsInAll: n => `Habrías entrado en los últimos ${n} años.`,
+      thYear: 'Curso', thPlaces: 'Plazas', thCut: 'Nota de corte', thIn: '¿Entras?', thDiff: 'Diferencia',
+      cap: 'Cupo general (Bachillerato + FP), notas mínimas publicadas por la EHU.',
+      flagStar: 'Quedaron plazas libres: bastaba un 5.',
+      flagE: v => `En la convocatoria ordinaria quedaron plazas libres (bastaba un 5). ${v} es la nota de la extraordinaria.`,
+      legYou: 'Tu nota', legLast: `${LAST}-${(LAST + 1) % 100}`, legOld: 'Años anteriores', legBand: 'Rango de los cinco años',
+      needTitle: '¿Cuánto necesitas?',
+      needGoal: 'Objetivo', needLastRow: yr => `Corte ${yr}`, needMaxRow: 'El más alto de los cinco años',
+      needColA: b => `En la fase de acceso<small>${b > 0 ? 'con tus ponderaciones actuales' : 'sin ponderaciones'}</small>`,
+      needColB: c => `En todos los exámenes<small>ponderaciones: ${c}</small>`,
+      needMin: '4 (mínimo)',
+      needOver: '> 10',
+      needBN: 'Primero, introduce tus notas de bachillerato.',
+      needNote: '«En todos los exámenes»: si sacaras la misma nota en los 5 exámenes de acceso y en las dos materias que más ponderan en este grado.',
+      wsum: 'Ponderación', wnone: 'Aún no tienes ninguna materia (≥ 5) que pondere en este grado.',
+      wHow: '¿Qué materias ponderan en este grado?', w2: '0,2', w1: '0,1', wHave: 'Recuadro amarillo: las que tienes.',
+      double: 'Doble grado: se calculan las ponderaciones de ambos grados y se toma la más alta.',
+      prio: 'Bachillerato prioritario: Ciencias y Tecnología. Si vienes de otra modalidad, primero se adjudica al alumnado de CyT; la nota de corte no te garantiza plaza.',
+      newDeg: 'Grado nuevo: hay datos de menos años.',
+      howT1: '¿Cómo se calcula?', howT2: 'Cómo leer el resultado', howT3: 'Ten en cuenta',
+      how1: [
+        'Nota de bachillerato (NB): media de todas las materias de 1.º y 2.º (sin Religión), con dos decimales.',
+        'Fase de acceso (FA): media de los 5 exámenes (4 si estás exento/a de euskera), con tres decimales. Mínimo 4.',
+        'Las materias de la fase de admisión (y de acceso) con 5 o más se ponderan según la tabla de cada grado (0,1 o 0,2). Se cogen las dos mejores.',
+      ],
+      how2: [
+        'En cada grado se compara tu nota de admisión con las notas de corte de los últimos cinco años.',
+        'La regla: tu nota en amarillo; los puntos, el corte de cada año; la sombra, el rango de los cinco años.',
+        '«Casi seguro»: habrías entrado todos los años. «Probable»: más de la mitad. «En el límite»: algunos. «Difícil»: ninguno.',
+      ],
+      how3: [
+        'Las notas de corte cambian cada año: el pasado no garantiza el futuro.',
+        'Son las notas mínimas definitivas publicadas por la EHU (tras todas las listas). En la primera adjudicación suelen ser más altas.',
+        '* = quedaron plazas libres; E = en la ordinaria quedaron plazas libres, y la nota es la de la extraordinaria.',
+        'Ponderaciones: tabla de la EHU para el curso 2026-2027 y siguientes.',
+      ],
+      disclaimer: 'Herramienta no oficial, orientativa. Datos transcritos a mano de los PDF oficiales de la EHU (30-11-2026). Compruébalos siempre en la fuente.',
+      src: 'Fuentes', srcCuts: 'Notas mínimas (EHU)', srcW: 'Tabla de ponderaciones 2026-27 (EHU)', srcGuide: 'Guía de acceso 2026-27 (EHU)',
+      saved: 'Tus notas solo se guardan en este dispositivo.',
+    },
+  };
+  T.eu.modOpts = { matematika: 'Matematika II', mate_gz: 'Gizarte Zientziei Aplikatutako Matematika II', latina: 'Latina II', zientzia_orokorrak: 'Zientzia Orokorrak', marrazketa_artistikoa: 'Marrazketa Artistikoa II', musika_analisia: 'Musika Analisia II', arte_eszenikoak: 'Arte Eszenikoak II' };
+  T.es.modOpts = { matematika: 'Matemáticas II', mate_gz: 'Matemáticas Aplicadas a las CC. Sociales II', latina: 'Latín II', zientzia_orokorrak: 'Ciencias Generales', marrazketa_artistikoa: 'Dibujo Artístico II', musika_analisia: 'Análisis Musical II', arte_eszenikoak: 'Artes Escénicas II' };
+
+  // ---------------------------------------------------------------- state
+  function sample(lang) {
+    const t = T[lang];
+    return {
+      lang, sample: true, mota: 'zt',
+      b1: { mode: 'avg', avg: '8,30', n: '9', rows: t.b1rows.map(n => ({ n, g: '' })) },
+      b2: { mode: 'rows', avg: '', n: '9', rows: t.b2rows.map((n, i) => ({ n: i === 5 ? (lang === 'eu' ? 'Biologia' : 'Biología') : i === 6 ? (lang === 'eu' ? 'Kimika' : 'Química') : i === 7 ? (lang === 'eu' ? 'Matematika II' : 'Matemáticas II') : n, g: ['8', '8', '9', '8', '7', '9', '8', '8', '9'][i] })) },
+      sf: { gazt: '7,5', eusk: '7,75', euskEx: false, lang: 'ingelesa', langG: '8,5', hist: 'espainiako_historia', histG: '7', mod: 'matematika', modG: '7,25' },
+      adm: [{ s: 'biologia', g: '8' }, { s: 'kimika', g: '7,5' }],
+      degrees: ['gipuzkoa_erizaintza', 'bizkaia_biologia', 'gipuzkoa_psikologia', 'araba_historia'],
+    };
+  }
+  function blank(lang) {
+    const t = T[lang];
+    return {
+      lang, sample: false, mota: 'zt',
+      b1: { mode: 'avg', avg: '', n: '9', rows: t.b1rows.map(n => ({ n, g: '' })) },
+      b2: { mode: 'rows', avg: '', n: '9', rows: t.b2rows.map(n => ({ n, g: '' })) },
+      sf: { gazt: '', eusk: '', euskEx: false, lang: 'ingelesa', langG: '', hist: 'espainiako_historia', histG: '', mod: 'matematika', modG: '' },
+      adm: [], degrees: [],
+    };
+  }
+  let S;
+  try { S = JSON.parse(localStorage.getItem(STORE) || 'null'); } catch (e) { S = null; }
+  if (!S || !S.b1 || !S.sf) {
+    S = sample('eu');
+  }
+  S.degrees = (S.degrees || []).filter(id => DEG[id]);
+  function save() { try { localStorage.setItem(STORE, JSON.stringify(S)); } catch (e) { /* storage unavailable */ } }
+
+  let campusFilter = 'all';
+  const t = () => T[S.lang];
+
+  // ---------------------------------------------------------------- helpers
+  function parseG(v) {
+    if (v == null) return null;
+    const s = String(v).trim().replace(',', '.');
+    if (s === '') return null;
+    if (!/^\d{1,2}(\.\d{0,3})?$/.test(s)) return NaN;
+    const n = parseFloat(s);
+    return n >= 0 && n <= 10 ? n : NaN;
+  }
+  const r2 = n => Math.round(n * 100 + 1e-9) / 100;
+  const r3 = n => Math.round(n * 1000 + 1e-9) / 1000;
+  const fmt = (n, d = 3) => n == null || isNaN(n) ? t().missing : n.toFixed(d).replace('.', ',');
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const nm = d => S.lang === 'eu' ? d.eus : d.cas;
+  const sname = id => SUBJ[id] ? (S.lang === 'eu' ? SUBJ[id].eus : SUBJ[id].cas) : id;
+  const fold = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+
+  // ---------------------------------------------------------------- core calculation
+  function courseSum(c) {
+    if (c.mode === 'avg') {
+      const a = parseG(c.avg), n = parseInt(c.n, 10);
+      if (a == null || isNaN(a) || !(n > 0)) return null;
+      return { sum: a * n, n };
+    }
+    const gs = c.rows.map(r => parseG(r.g)).filter(g => g != null && !isNaN(g));
+    return gs.length ? { sum: gs.reduce((x, y) => x + y, 0), n: gs.length } : null;
+  }
+  function calcBN() {
+    const a = courseSum(S.b1), b = courseSum(S.b2);
+    if (!a && !b) return null;
+    const parts = [a, b].filter(Boolean);
+    const sum = parts.reduce((x, p) => x + p.sum, 0), n = parts.reduce((x, p) => x + p.n, 0);
+    return { bn: r2(sum / n), partial: !(a && b) };
+  }
+  function accessGrades() {
+    const f = S.sf;
+    const list = [
+      { k: 'gazt', g: parseG(f.gazt), ids: ['gaztelania'] },
+      { k: 'eusk', g: f.euskEx ? undefined : parseG(f.eusk), ids: ['euskara'] },
+      { k: 'lang', g: parseG(f.langG), ids: f.lang === 'ingelesa' ? ['ingelesa', 'atzerri1'] : ['atzerri1'], label: t().langs[f.lang] },
+      { k: 'hist', g: parseG(f.histG), ids: [f.hist] },
+      { k: 'mod', g: parseG(f.modG), ids: [f.mod] },
+    ];
+    return list.filter(x => x.g !== undefined);
+  }
+  function calcSF() {
+    const g = accessGrades();
+    if (g.some(x => x.g == null || isNaN(x.g))) return null;
+    return r3(g.reduce((s, x) => s + x.g, 0) / g.length);
+  }
+  // Every passed (>= 5) exam that can weigh: access-phase exams + admission-phase exams.
+  function weighable() {
+    const out = [];
+    for (const a of accessGrades()) if (a.g != null && !isNaN(a.g) && a.g >= 5) out.push({ ids: a.ids, g: a.g, label: a.label || sname(a.ids[0]) });
+    for (const r of S.adm) {
+      const g = parseG(r.g);
+      if (r.s && g != null && !isNaN(g) && g >= 5) out.push({ ids: [r.s], g, label: sname(r.s) });
+    }
+    return out;
+  }
+  function bonusFor(deg, cands) {
+    let best = { b: 0, used: [] };
+    for (const row of deg.w) {
+      const w = D.weights[row];
+      const scored = cands.map(c => {
+        const coef = Math.max(0, ...c.ids.map(id => w[id] || 0));
+        return { ...c, coef, pts: coef * c.g };
+      }).filter(c => c.coef > 0).sort((a, b) => b.pts - a.pts).slice(0, 2);
+      const b = scored.reduce((s, c) => s + c.pts, 0);
+      if (b > best.b) best = { b, used: scored };
+    }
+    best.b = r3(best.b);
+    return best;
+  }
+  function effCut(y) { return y.f ? 5 : y.c; }
+
+  // ---------------------------------------------------------------- render: input sheet
+  function gradeInput(id, val, extra = '') {
+    const g = parseG(val);
+    const cls = g != null && isNaN(g) ? ' bad' : '';
+    return `<input type="text" inputmode="decimal" class="g${cls}" id="${id}" value="${esc(val ?? '')}" placeholder="0–10" autocomplete="off" ${extra}>`;
+  }
+  function courseHTML(key) {
+    const c = S[key], L = t();
+    const head = `<div class="sub"><span>${L[key]}</span><span class="seg" role="group">
+      <button type="button" data-act="mode" data-k="${key}" data-v="avg" aria-pressed="${c.mode === 'avg'}">${L.modeAvg}</button>
+      <button type="button" data-act="mode" data-k="${key}" data-v="rows" aria-pressed="${c.mode === 'rows'}">${L.modeRows}</button></span></div>`;
+    if (c.mode === 'avg') {
+      return head + `<div class="row three" style="grid-template-columns:minmax(0,1fr) 120px;align-items:end">
+        <div class="field"><label class="lbl" for="${key}-avg">${L.avg}</label>${gradeInput(key + '-avg', c.avg, `data-bind="${key}.avg"`)}</div>
+        <div class="field"><label class="lbl" for="${key}-n">${L.nsub}</label><input type="text" inputmode="numeric" id="${key}-n" class="g" value="${esc(c.n)}" data-bind="${key}.n"></div></div>`;
+    }
+    const rows = c.rows.map((r, i) => `<div class="row">
+      <input type="text" id="${key}-r${i}-n" value="${esc(r.n)}" aria-label="${L.subject} ${i + 1}" data-bind="${key}.rows.${i}.n">
+      ${gradeInput(`${key}-r${i}-g`, r.g, `aria-label="${L.grade}: ${esc(r.n)}" data-bind="${key}.rows.${i}.g"`)}
+      <button type="button" class="x" data-act="delrow" data-k="${key}" data-i="${i}" aria-label="${L.remove}: ${esc(r.n)}">×</button></div>`).join('');
+    return head + rows + `<button type="button" class="btn quiet" data-act="addrow" data-k="${key}">${L.addRow}</button>`;
+  }
+  function sheetHTML() {
+    const L = t(), f = S.sf;
+    const opt = (obj, sel) => Object.entries(obj).map(([k, v]) => `<option value="${k}"${k === sel ? ' selected' : ''}>${esc(v)}</option>`).join('');
+    const admOpts = D.subjects.filter(s => !['gaztelania', 'euskara', 'ingelesa', 'atzerri1'].includes(s.id))
+      .map(s => ({ id: s.id, n: S.lang === 'eu' ? s.eus : s.cas })).sort((a, b) => a.n.localeCompare(b.n, S.lang));
+    const adm = S.adm.map((r, i) => `<div class="row">
+      <select id="adm-${i}-s" data-bind="adm.${i}.s" aria-label="${L.subject} ${i + 1}"><option value="">${L.pick}</option>${admOpts.map(o => `<option value="${o.id}"${o.id === r.s ? ' selected' : ''}>${esc(o.n)}</option>`).join('')}</select>
+      ${gradeInput(`adm-${i}-g`, r.g, `aria-label="${L.grade}" data-bind="adm.${i}.g"`)}
+      <button type="button" class="x" data-act="deladm" data-i="${i}" aria-label="${L.remove}">×</button></div>`).join('');
+    const bn = calcBN(), sf = calcSF();
+    return `
+    <section class="sec" aria-labelledby="h-s1">
+      <h2 id="h-s1"><span class="step">01</span>${L.s1}</h2>
+      <p class="hint">${L.s1hint}</p>
+      <div class="field"><label class="lbl" for="mota">${L.mota}</label><select id="mota" data-bind="mota">${opt(L.motak, S.mota)}</select></div>
+      ${courseHTML('b1')}
+      ${courseHTML('b2')}
+      <div class="out"><span>${L.bn}</span><span class="num" id="out-bn">${fmt(bn && bn.bn, 2)}</span></div>
+    </section>
+    <section class="sec" aria-labelledby="h-s2">
+      <h2 id="h-s2"><span class="step">02</span>${L.s2}</h2>
+      <p class="hint">${L.s2hint}</p>
+      <div class="row two"><label class="lbl" for="sf-gazt">${L.gazt}</label>${gradeInput('sf-gazt', f.gazt, 'data-bind="sf.gazt"')}</div>
+      <div class="row two"><label class="lbl" for="sf-eusk">${L.eusk}</label>${f.euskEx ? '<span class="small" style="text-align:right">—</span>' : gradeInput('sf-eusk', f.eusk, 'data-bind="sf.eusk"')}</div>
+      <label class="check"><input type="checkbox" id="sf-euskex" data-bind="sf.euskEx"${f.euskEx ? ' checked' : ''}> ${L.euskEx}</label>
+      <div class="row two"><select id="sf-lang" data-bind="sf.lang" aria-label="${L.lang}">${opt(L.langs, f.lang)}</select>${gradeInput('sf-langg', f.langG, `aria-label="${L.lang}" data-bind="sf.langG"`)}</div>
+      <div class="row two"><select id="sf-hist" data-bind="sf.hist" aria-label="${L.hist}">${opt(L.histOpts, f.hist)}</select>${gradeInput('sf-histg', f.histG, `aria-label="${L.hist}" data-bind="sf.histG"`)}</div>
+      <div class="row two"><select id="sf-mod" data-bind="sf.mod" aria-label="${L.mod}">${opt(L.modOpts, f.mod)}</select>${gradeInput('sf-modg', f.modG, `aria-label="${L.mod}" data-bind="sf.modG"`)}</div>
+      <div class="out"><span>${L.sf}</span><span class="num" id="out-sf">${fmt(sf)}</span></div>
+    </section>
+    <section class="sec" aria-labelledby="h-s3">
+      <h2 id="h-s3"><span class="step">03</span>${L.s3}</h2>
+      <p class="hint">${L.s3hint}</p>
+      ${adm}
+      ${S.adm.length < 4 ? `<button type="button" class="btn quiet" data-act="addadm">${L.addAdm}</button>` : ''}
+    </section>
+    <section class="sec" aria-labelledby="h-s4">
+      <h2 id="h-s4"><span class="step">04</span>${L.s4} <span class="small num">${S.degrees.length}/8</span></h2>
+      <p class="hint">${L.s4hint}</p>
+      <div class="chips" role="group">
+        ${['all', 'araba', 'bizkaia', 'gipuzkoa'].map(c => `<button type="button" class="chip" data-act="campus" data-v="${c}" aria-pressed="${campusFilter === c}">${c === 'all' ? L.all : L.campus[c]}</button>`).join('')}
+      </div>
+      <div class="picker">
+        <input type="search" id="deg-search" placeholder="${esc(L.search)}" autocomplete="off" aria-label="${esc(L.search)}" aria-controls="deg-list" ${S.degrees.length >= 8 ? 'disabled' : ''}>
+        <ul class="list" id="deg-list" role="listbox" hidden></ul>
+      </div>
+      ${S.degrees.length >= 8 ? `<p class="hint">${L.full}</p>` : ''}
+      <ol class="picked">
+        ${S.degrees.map((id, i) => { const d = DEG[id]; return `<li><span class="n">${i + 1}</span><span class="nm">${esc(nm(d))}<small>${L.campus[d.campus]}</small></span>
+          <span class="ops"><button type="button" class="x" data-act="up" data-i="${i}" aria-label="${L.up}" ${i === 0 ? 'disabled' : ''}>↑</button><button type="button" class="x" data-act="down" data-i="${i}" aria-label="${L.down}" ${i === S.degrees.length - 1 ? 'disabled' : ''}>↓</button><button type="button" class="x" data-act="deldeg" data-i="${i}" aria-label="${L.remove}">×</button></span></li>`; }).join('')}
+      </ol>
+    </section>`;
+  }
+
+  // ---------------------------------------------------------------- render: results
+  const LO = 5, HI = 14;
+  const pos = v => `${((Math.min(HI, Math.max(LO, v)) - LO) / (HI - LO) * 100).toFixed(2)}%`;
+  function rulerHTML(d, nag) {
+    const ys = YEARS.filter(y => d.h[y]);
+    const cuts = ys.map(y => effCut(d.h[y]));
+    const mn = Math.min(...cuts), mx = Math.max(...cuts);
+    let s = `<div class="ruler" aria-hidden="true"><div class="track"></div>`;
+    for (let v = LO; v <= HI; v += 0.5) {
+      const major = Number.isInteger(v);
+      s += `<div class="tk${major ? '' : ' minor'}" style="left:${pos(v)}"></div>`;
+      if (major) s += `<div class="tl" style="left:${pos(v)}">${v}</div>`;
+    }
+    s += `<div class="band" style="left:${pos(mn)};width:calc(${pos(mx)} - ${pos(mn)})"></div>`;
+    ys.forEach(y => {
+      const h = d.h[y];
+      s += `<div class="dot${y === LAST ? '' : ' old'}${h.f ? ' free' : ''}" style="left:${pos(effCut(h))}" title="${y}: ${fmt(effCut(h))}"></div>`;
+    });
+    if (nag != null) s += `<div class="me${nag > 11.5 ? ' flip' : ''}" style="left:${pos(nag)}"><span>${fmt(nag)}</span></div>`;
+    return s + '</div>';
+  }
+  function weightTags(d, cands) {
+    const L = t();
+    const have = new Set(cands.flatMap(c => c.ids));
+    const merged = {};
+    for (const row of d.w) for (const [id, v] of Object.entries(D.weights[row])) merged[id] = Math.max(merged[id] || 0, v);
+    const list = Object.entries(merged).sort((a, b) => b[1] - a[1] || sname(a[0]).localeCompare(sname(b[0]), S.lang));
+    if (!list.length) return '';
+    return `<details><summary>${L.wHow}</summary><div class="wgrid">${list.map(([id, v]) =>
+      `<span class="wtag ${v === 0.2 ? 'w2' : 'w1'}${have.has(id) ? ' have' : ''}">${esc(sname(id))} · ${v === 0.2 ? L.w2 : L.w1}</span>`).join('')}</div>
+      <p class="small">${L.wHave}</p></details>`;
+  }
+  function needSF(cut, bn, bonus) {
+    return (cut - 0.6 * bn - bonus) / 0.4;
+  }
+  function needText(v) {
+    const L = t();
+    if (v <= 4) return L.needMin;
+    if (v > 10) return L.needOver;
+    return fmt(Math.ceil(v * 100) / 100, 2);
+  }
+  // Same grade x in the 5 access exams and in the two best-weighted subjects: 0,6·BN + 0,4·x + (c1+c2)·x = cut
+  function needAll(cut, bn, csum) { return (cut - 0.6 * bn) / (0.4 + csum); }
+  function topCoefs(d) {
+    let best = { sum: 0, label: '' };
+    for (const row of d.w) {
+      const cs = Object.values(D.weights[row]).sort((a, b) => b - a).slice(0, 2);
+      const sum = cs.reduce((a, b) => a + b, 0);
+      if (sum > best.sum) best = { sum, label: cs.map(c => fmt(c, 1)).join(' + ') };
+    }
+    return best;
+  }
+  function cardHTML(d, i, ctx) {
+    const L = t();
+    const { bn, nau, cands } = ctx;
+    const bon = bonusFor(d, cands);
+    const nag = nau != null && nau >= 5 && ctx.sf >= 4 ? Math.min(14, r3(nau + bon.b)) : null;
+    const ys = YEARS.filter(y => d.h[y]);
+    const last = d.h[LAST];
+    const rows = ys.slice().reverse().map(y => {
+      const h = d.h[y], c = effCut(h);
+      const inn = nag != null ? nag >= c : null;
+      const flag = h.f === '*' ? `<span class="flag" title="${esc(L.flagStar)}">*</span>` : h.f === 'E' ? `<span class="flag" title="${esc(L.flagE(fmt(h.c)))}">E ${fmt(h.c)}</span>` : '';
+      const diff = nag != null ? nag - c : null;
+      return `<tr class="${y === LAST ? 'last' : ''}"><td>${y}-${String((y + 1) % 100).padStart(2, '0')}</td><td class="num">${h.p}</td>
+        <td class="num">${fmt(c)}${flag}</td>
+        <td>${inn == null ? '' : `<span class="mk ${inn ? 'y' : 'n'}">${inn ? '✓' : '✗'}</span>`}</td>
+        <td class="num">${diff == null ? '' : `<span class="diff ${diff >= 0 ? 'pos' : 'neg'}">${diff >= 0 ? '+' : '−'}${fmt(Math.abs(diff))}</span>`}</td></tr>`;
+    }).join('');
+    let verdict;
+    if (nag == null) {
+      verdict = `<div class="verdict v-none"><span class="pill">${L.v.none}</span></div>`;
+    } else {
+      const k = ys.filter(y => nag >= effCut(d.h[y])).length, n = ys.length;
+      const cls = k === n ? 'good' : k * 2 > n ? 'ok' : k > 0 ? 'warn' : 'bad';
+      const msg = k === n ? L.yearsInAll(n) : k === 0 ? L.yearsIn0(n) : L.yearsIn(k, n);
+      verdict = `<div class="verdict v-${cls}"><span class="pill">${L.v[cls]}</span><span>${msg}</span>
+        <span class="ticks" aria-hidden="true">${ys.map(y => `<span class="${nag >= effCut(d.h[y]) ? 'y' : ''}" title="${y}"></span>`).join('')}</span></div>`;
+    }
+    // what do you need
+    let need;
+    if (bn == null) need = `<div class="need"><b>${L.needTitle}</b> ${L.needBN}</div>`;
+    else {
+      const cl = effCut(last), cm = Math.max(...ys.map(y => effCut(d.h[y])));
+      const top = topCoefs(d);
+      const goals = [[L.needLastRow(`${LAST}-${(LAST + 1) % 100}`), cl]];
+      if (cm > cl) goals.push([L.needMaxRow, cm]);
+      need = `<div class="need"><b>${L.needTitle}</b>
+        <div class="tbl-wrap"><table class="needt"><thead><tr><th scope="col">${L.needGoal}</th><th scope="col">${L.needColA(bon.b)}</th>${top.sum ? `<th scope="col">${L.needColB(top.label)}</th>` : ''}</tr></thead><tbody>
+        ${goals.map(([lbl, c]) => `<tr><td>${lbl} <span class="num">${fmt(c)}</span></td><td class="num">${needText(needSF(c, bn, bon.b))}</td>${top.sum ? `<td class="num">${needText(needAll(c, bn, top.sum))}</td>` : ''}</tr>`).join('')}
+        </tbody></table></div>${top.sum ? `<div class="small">${L.needNote}</div>` : ''}</div>`;
+    }
+    const wline = bon.used.length
+      ? `<div class="wlist"><b>${L.wsum}:</b> ${bon.used.map(c => `${esc(c.label)} <span class="num">${fmt(c.coef, 1)} × ${fmt(c.g, 2)} = ${fmt(c.pts)}</span>`).join(' · ')} → <b class="num">+${fmt(bon.b)}</b></div>`
+      : `<div class="wlist small">${L.wnone}</div>`;
+    const notes = [];
+    if (d.w.length > 1) notes.push(`<div class="note">${L.double}</div>`);
+    if (d.prio && S.mota !== 'zt') notes.push(`<div class="note prio">${L.prio}</div>`);
+    if (ys.length < YEARS.length) notes.push(`<div class="note">${L.newDeg}</div>`);
+    if (d.note) notes.push(`<div class="note">${esc(S.lang === 'eu' ? d.note.eus : d.note.cas)}</div>`);
+    return `<article class="deg" aria-labelledby="dh-${i}">
+      <div class="deg-h"><span class="rank">${i + 1}</span>
+        <div><h3 id="dh-${i}">${esc(nm(d))}</h3><div class="meta">${L.campus[d.campus]} · <span class="num">${last.p}</span> ${L.places} (${LAST}-${(LAST + 1) % 100})</div></div>
+        <div class="nag"><div class="k">${L.yourNag}</div><span class="v${nag == null ? ' blank' : ''}">${nag == null ? L.missing : fmt(nag)}</span></div></div>
+      ${verdict}
+      <div>${rulerHTML(d, nag)}
+        <div class="legend"><span><i style="background:var(--marker)"></i>${L.legYou}</span><span><i style="background:var(--accent)"></i>${L.legLast}</span><span><i style="background:var(--sheet);box-shadow:0 0 0 1px var(--accent)"></i>${L.legOld}</span><span><i style="background:rgba(13,107,87,.25);border-radius:2px"></i>${L.legBand}</span></div></div>
+      <div class="tbl-wrap"><table class="yrs"><caption>${L.cap}</caption>
+        <thead><tr><th scope="col">${L.thYear}</th><th scope="col">${L.thPlaces}</th><th scope="col">${L.thCut}</th><th scope="col">${L.thIn}</th><th scope="col">${L.thDiff}</th></tr></thead>
+        <tbody>${rows}</tbody></table></div>
+      ${need}
+      ${wline}
+      ${weightTags(d, cands)}
+      ${notes.join('')}
+    </article>`;
+  }
+  function resultsHTML() {
+    const L = t();
+    const b = calcBN(), sf = calcSF();
+    const bn = b ? b.bn : null;
+    const nau = bn != null && sf != null ? r3(0.6 * bn + 0.4 * sf) : null;
+    const ctx = { bn, sf, nau, cands: weighable() };
+    let warn = '';
+    if (sf != null && sf < 4) warn = `<div class="warnbox">${L.sfLow}</div>`;
+    else if (nau != null && nau < 5) warn = `<div class="warnbox">${L.nauLow}</div>`;
+    const tiles = `<div class="summary"><div class="tiles">
+      <div class="tile"><div class="k">${L.tBN}</div><div class="v">${fmt(bn, 2)}</div><div class="s">${L.tBNs}</div></div>
+      <div class="tile"><div class="k">${L.tSF}</div><div class="v">${fmt(sf)}</div><div class="s">${L.tSFs}</div></div>
+      <div class="tile main"><div class="k">${L.tNAU}</div><div>${nau == null ? `<span class="v blank">${L.missing}</span>` : `<span class="v">${fmt(nau)}</span>`}</div><div class="s">${L.tNAUs}</div></div>
+    </div>${warn}</div>`;
+    const cards = S.degrees.length
+      ? S.degrees.map((id, i) => cardHTML(DEG[id], i, ctx)).join('')
+      : `<div class="empty-res">${L.noDeg}</div>`;
+    return tiles + `<div class="cards">${cards}</div>`;
+  }
+
+  // ---------------------------------------------------------------- page
+  function howHTML() {
+    const L = t();
+    const li = a => `<ul>${a.map(x => `<li>${x}</li>`).join('')}</ul>`;
+    return `<section class="how" aria-label="${L.howT1}">
+      <div><h3>${L.howT1}</h3>${li(L.how1)}<div class="formula">NAG = 0,6·BN + 0,4·SF + a·M1 + b·M2 ≤ 14</div></div>
+      <div><h3>${L.howT2}</h3>${li(L.how2)}</div>
+      <div><h3>${L.howT3}</h3>${li(L.how3)}</div></section>
+      <footer><span>${L.disclaimer} ${L.saved}</span>
+      <span>${L.src}: <a href="${D.sources.cuts}" target="_blank" rel="noopener">${L.srcCuts}</a> · <a href="${D.sources.weights}" target="_blank" rel="noopener">${L.srcW}</a> · <a href="${D.sources.guide}" target="_blank" rel="noopener">${L.srcGuide}</a></span></footer>`;
+  }
+  const app = document.getElementById('app');
+  function renderAll() {
+    const L = t();
+    document.documentElement.lang = S.lang === 'eu' ? 'eu' : 'es';
+    document.title = L.title;
+    app.innerHTML = `
+      <header class="top"><h1>${L.title}<small>${L.lead}</small></h1>
+        <div class="lang" role="group" aria-label="Hizkuntza / Idioma">
+          <button type="button" data-act="lang" data-v="eu" aria-pressed="${S.lang === 'eu'}">EUS</button>
+          <button type="button" data-act="lang" data-v="es" aria-pressed="${S.lang === 'es'}">CAS</button></div></header>
+      ${S.sample ? `<div class="banner"><span><b>${L.sampleBanner}</b> ${L.sampleBanner2}</span><button type="button" class="btn solid" data-act="clear">${L.clear}</button></div>` : ''}
+      <div class="grid">
+        <form class="sheet" id="sheet" autocomplete="off">${sheetHTML()}</form>
+        <div id="results">${resultsHTML()}</div>
+      </div>
+      ${howHTML()}`;
+    if (!S.sample) {
+      const f = app.querySelector('footer');
+      f.insertAdjacentHTML('beforeend', `<span><button type="button" class="btn quiet" data-act="example">${L.example}</button></span>`);
+    }
+  }
+  function renderResults() {
+    document.getElementById('results').innerHTML = resultsHTML();
+    const b = calcBN(), sf = calcSF();
+    const ob = document.getElementById('out-bn'), os = document.getElementById('out-sf');
+    if (ob) ob.textContent = fmt(b && b.bn, 2);
+    if (os) os.textContent = fmt(sf);
+  }
+
+  // ---------------------------------------------------------------- events
+  function setPath(path, value) {
+    const ks = path.split('.');
+    let o = S;
+    for (let i = 0; i < ks.length - 1; i++) o = o[ks[i]];
+    o[ks[ks.length - 1]] = value;
+  }
+  function dropSample() {
+    if (S.sample) {
+      S.sample = false;
+      const b = app.querySelector('.banner');
+      if (b) b.remove();
+    }
+  }
+  app.addEventListener('input', e => {
+    const el = e.target;
+    if (el.id === 'deg-search') { showList(); return; }
+    const p = el.dataset.bind;
+    if (!p || el.tagName === 'SELECT' || el.type === 'checkbox') return;
+    setPath(p, el.type === 'checkbox' ? el.checked : el.value);
+    if (el.classList.contains('g')) {
+      const g = parseG(el.value);
+      el.classList.toggle('bad', g != null && isNaN(g));
+    }
+    dropSample();
+    save();
+    renderResults();
+  });
+  // selects and checkboxes change the form's structure, so they re-render everything
+  app.addEventListener('change', e => {
+    const el = e.target;
+    if (!el.dataset.bind || !(el.tagName === 'SELECT' || el.type === 'checkbox')) return;
+    setPath(el.dataset.bind, el.type === 'checkbox' ? el.checked : el.value);
+    dropSample();
+    save();
+    const id = el.id;
+    renderAll();
+    const n = document.getElementById(id);
+    if (n) n.focus();
+  });
+  app.addEventListener('submit', e => e.preventDefault());
+  app.addEventListener('click', e => {
+    const b = e.target.closest('[data-act]');
+    if (!b) {
+      if (!e.target.closest('.picker')) hideList();
+      return;
+    }
+    const a = b.dataset.act, i = +b.dataset.i;
+    switch (a) {
+      case 'lang': S.lang = b.dataset.v; break;
+      case 'mode': S[b.dataset.k].mode = b.dataset.v; dropSample(); break;
+      case 'addrow': S[b.dataset.k].rows.push({ n: t().newRow, g: '' }); break;
+      case 'delrow': S[b.dataset.k].rows.splice(i, 1); dropSample(); break;
+      case 'addadm': S.adm.push({ s: '', g: '' }); break;
+      case 'deladm': S.adm.splice(i, 1); dropSample(); break;
+      case 'campus': campusFilter = b.dataset.v; renderAll(); const s = document.getElementById('deg-search'); if (s) { s.focus(); showList(); } return;
+      case 'up': if (i > 0) [S.degrees[i - 1], S.degrees[i]] = [S.degrees[i], S.degrees[i - 1]]; break;
+      case 'down': if (i < S.degrees.length - 1) [S.degrees[i + 1], S.degrees[i]] = [S.degrees[i], S.degrees[i + 1]]; break;
+      case 'deldeg': S.degrees.splice(i, 1); break;
+      case 'adddeg': addDeg(b.dataset.v); return;
+      case 'clear': S = blank(S.lang); break;
+      case 'example': S = sample(S.lang); break;
+      default: return;
+    }
+    save();
+    const focusId = b.id;
+    renderAll();
+    if (focusId) { const n = document.getElementById(focusId); if (n) n.focus(); }
+  });
+
+  // degree search list
+  let listIdx = 0, listItems = [];
+  function matches(q) {
+    const f = fold(q.trim());
+    return D.degrees.filter(d => !S.degrees.includes(d.id) && (campusFilter === 'all' || d.campus === campusFilter)
+      && (!f || fold(d.eus).includes(f) || fold(d.cas).includes(f)))
+      .sort((a, b) => nm(a).localeCompare(nm(b), S.lang));
+  }
+  function showList() {
+    const inp = document.getElementById('deg-search'), ul = document.getElementById('deg-list');
+    if (!inp || !ul) return;
+    listItems = matches(inp.value).slice(0, 60);
+    listIdx = 0;
+    const L = t();
+    ul.innerHTML = listItems.length
+      ? listItems.map((d, i) => `<li role="option" aria-selected="${i === 0}"><button type="button" data-act="adddeg" data-v="${d.id}" class="${i === 0 ? 'on' : ''}"><span>${esc(nm(d))}</span><span class="meta">${L.campus[d.campus]} · ${fmt(effCut(d.h[LAST]))}</span></button></li>`).join('')
+      : `<li class="empty">${L.noMatch}</li>`;
+    ul.hidden = false;
+    inp.setAttribute('aria-expanded', 'true');
+  }
+  function hideList() {
+    const ul = document.getElementById('deg-list'), inp = document.getElementById('deg-search');
+    if (ul) ul.hidden = true;
+    if (inp) inp.setAttribute('aria-expanded', 'false');
+  }
+  function addDeg(id) {
+    if (!DEG[id] || S.degrees.includes(id) || S.degrees.length >= 8) return;
+    S.degrees.push(id);
+    dropSample();
+    save();
+    renderAll();
+  }
+  app.addEventListener('focusin', e => { if (e.target.id === 'deg-search') showList(); });
+  app.addEventListener('keydown', e => {
+    if (e.target.id !== 'deg-search') return;
+    const ul = document.getElementById('deg-list');
+    if (e.key === 'Escape') { hideList(); return; }
+    if (!listItems.length) return;
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault();
+      listIdx = (listIdx + (e.key === 'ArrowDown' ? 1 : -1) + listItems.length) % listItems.length;
+      ul.querySelectorAll('button').forEach((b, i) => { b.classList.toggle('on', i === listIdx); b.parentElement.setAttribute('aria-selected', i === listIdx); if (i === listIdx) b.scrollIntoView({ block: 'nearest' }); });
+    } else if (e.key === 'Enter') {
+      e.preventDefault();
+      addDeg(listItems[listIdx].id);
+    }
+  });
+
+  renderAll();
+  // expose the pure functions for quick checks
+  window.__sim = { calcBN, calcSF, bonusFor, weighable, state: () => S, DEG };
+})();
+</script>

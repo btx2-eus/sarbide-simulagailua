@@ -1,0 +1,7 @@
+# rendered page images and crops (regenerable with pdftoppm)
+iturriak/*.png
+iturriak/crop/
+# compiled helper binaries (build from tresnak/*.swift)
+tresnak/ocr
+tresnak/sample
+.DS_Store

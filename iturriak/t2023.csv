@@ -1,0 +1,105 @@
+A|ade_kudinf|15|8,651
+A|farm_gnd|15|12,132
+A|ingmek_ade|15|8,400 E
+A|ingmek_indelek|15|10,721
+A|artehist|60|7,790 E
+A|automobil|40|10,685
+A|elikagai|40|9,590
+A|ade|110|7,622
+A|erizaintza|80|11,940
+A|euskal|80|9,138
+A|farmazia|125|11,032
+A|filologia|80|8,620
+A|geografia|60|*
+A|gnd|50|10,365
+A|gizlang|125|7,812
+A|hh_eus|110|8,692
+A|historia|110|9,088
+A|indelek|45|8,330 E
+A|indkim|40|5,000 E
+A|ingeles|100|8,880
+A|ingmek|70|6,274
+A|ingurumen_z|50|7,715
+A|itzulp|60|9,617
+A|jfkz|100|10,500
+A|kudinf|45|8,698
+A|lh_hiru|30|9,120
+A|lh_eus|110|9,210
+G|ade_zuzen|30|11,345
+G|ingmek_indelek|15|11,969
+G|ingzibil_arktek|10|8,410 E
+G|lh_hh|40|11,196
+G|adimen|40|11,548
+G|arktek|65|7,376
+G|arkoin|150|9,636
+G|energia|70|7,150
+G|ade|200|7,706
+G|erizaintza|125|11,777
+G|filosofia|55|6,809
+G|antropologia|55|5,000 E
+G|gizhez|80|8,883
+G|hh_eus|70|9,230
+G|indelek|105|5,000 E
+G|informatika|135|9,346
+G|ingelektriko|50|7,596 E
+G|ingmek|105|8,875
+G|ingzibil|40|7,442
+G|kimika|88|8,856
+G|krimino|60|9,984
+G|lh_eus|120|9,424
+G|pedagogia|55|9,726
+G|psikologia|250|10,780
+G|zuzenbide|120|9,766
+B|bus_econ|20|12,345
+B|ade_zuzen|60|11,616
+B|fisika_ingelektron|20|12,648
+B|ikusentz_kazet|15|12,016
+B|kazet_publi|15|11,558
+B|negkud_lanharr|30|8,781
+B|poli_sozio|10|11,734
+B|arte|148|8,398 E
+B|biokimika|40|12,985
+B|biologia|90|11,300
+B|biomed_eng|24|12,533
+B|bioteknologia|40|12,338
+B|ekonomia|95|8,163
+B|ade|265|8,938
+B|erizaintza|170|12,153
+B|fisika|70|12,167
+B|fisioterapia|60|11,620
+B|geologia|50|10,360 E
+B|gizhez|100|9,104
+B|hh_eus|120|9,506
+B|hh_hiru|40|9,256
+B|ikusentz|70|9,576
+B|indantol|50|11,004
+B|indelek|130|5,000 E
+B|indteknol|260|5,000 E
+B|ingelektriko|70|5,000 E
+B|ingelektron|40|10,932
+B|ingkimiko|80|9,469
+B|ingmek|130|8,781
+B|ingzibil|75|6,138
+B|ingurumen_ing|40|6,194 E
+B|itsasketa|60|*
+B|kazetaritza|180|5,000
+B|kimika|80|10,199
+B|kudinf|70|10,888
+B|kultura_ondare|50|5,000 E
+B|lanharr|90|7,315
+B|lh_eus|130|10,038
+B|lh_hiru|70|10,038
+B|marketing|60|8,211
+B|matematika|88|11,877
+B|medikuntza|200|12,751
+B|medikuntza_eus|168|12,489
+B|nautika|60|*
+B|negkud|200|8,721 E
+B|odontologia|40|12,411
+B|politika|75|5,000 E
+B|publizitatea|120|9,323
+B|sorkuntza|100|8,562
+B|soziologia|75|*
+B|teleko|120|5,000 E
+B|zerga|60|7,075
+B|zuzenbide|108|10,656

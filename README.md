@@ -1,0 +1,33 @@
+# EHU sarbide-simulagailua
+
+BTX2ko ikasleentzako (eta tutore, orientatzaile eta familientzako) tresna: batxilergoko eta USaPeko notak sartuta, onarpen-nota kalkulatzen du eta 8 gradu arte alderatzen ditu EHUren azken 5 urteetako ebaki-notekin. EUS/CAS.
+
+## Fitxategiak
+
+- `index.html`: orrialde osoa, GitHub Pagesen jartzeko (datuak barruan).
+- `artifact.html`: orrialde bera, Claude Artifact gisa argitaratzeko (doctype gabe).
+- `src/index.template.html`: iturburua (HTML + CSS + JS). Hau editatu.
+- `datuak.js`: sortua; ez editatu eskuz.
+- `iturriak/`: EHUren PDFak, eskuz egindako transkripzioak (`tYYYY.csv`) eta haztapen-taularen erauzketa (`param_raw.json`).
+- `tresnak/`: OCR (macOS Vision), pixel-laginketa haztapenetarako, eta build scriptak.
+
+## Datuak
+
+- Ebaki-notak: EHU, "Plaza kopuruak eta onarpenerako gutxieneko notak", kupo orokorra (Batxilergoa + LH), 2022-23 … 2026-27.
+  `*` = plazak bete gabe (5 nahikoa). `E` = ezohiko deialdiko nota (ohikoan plazak bete gabe, beraz 5 nahikoa).
+- Haztapenak: EHU, "Parámetros de ponderación curso 2026-2027 y siguientes".
+- PDFak irudi gisa daude: notak begiz transkribatu ziren eta OCRarekin kontrastatu (`tresnak/check.py`).
+  Haztapenak gelaxken kolorearen bidez irakurri ziren (gris argia = 0,1; iluna = 0,2) eta orri bakoitza begiz egiaztatu zen.
+
+## Urtero eguneratzeko (uztaila/iraila)
+
+1. Deskargatu EHUren PDF berria `iturriak/`-era eta errendatu: `pdftoppm -r 300 -png URTEA.pdf iturriak/img_URTEA`.
+2. Sortu `iturriak/tURTEA.csv` (`campus|gakoa|plazak|nota`), aurreko urtekoa eredu gisa hartuta.
+3. `tresnak/build_data.py`: gehitu urtea `years`-en eta kendu zaharrena (5 urte), gradu berriak `DEG`-en.
+4. `python3 tresnak/build_data.py && python3 tresnak/build_html.py`.
+
+## Kalkulua
+
+- BN = BTX1 + BTX2ko ikasgai guztien batez bestekoa (Erlijioa kanpo), 2 hamartar.
+- SF = sarbide-faseko 5 azterketen batez bestekoa (4, euskaratik salbuetsita), 3 hamartar; gutxienez 4.
+- NAG = 0,6·BN + 0,4·SF + a·M1 + b·M2 (bi haztapen onenak, ≥ 5 diren azterketetatik; sarbide-fasekoak barne). Gradu bikoitzetan, bi graduen haztapenetatik altuena.
