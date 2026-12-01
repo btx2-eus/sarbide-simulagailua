@@ -54,6 +54,8 @@ button, input, select { font: inherit; color: inherit; }
 .banner { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 16px; padding: 10px 14px; background: var(--marker); border-radius: var(--r); font-size: .95rem; }
 .banner b { font-weight: 700; }
 .banner button { margin-left: auto; }
+.banner .bbtns { margin-left: auto; display: flex; flex-wrap: wrap; gap: 6px; }
+.banner .bbtns button { margin-left: 0; }
 
 /* ---------- main grid ---------- */
 .grid { display: grid; grid-template-columns: minmax(0, 430px) minmax(0, 1fr); gap: 28px; margin-top: 22px; align-items: start; }
@@ -376,7 +378,8 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       intro: 'Oraindik ez dago notarik.', intro2: 'Sartu zureak, edo ikusi nola dabilen adibide batekin.',
       prov: 'behin-behinekoa', provT: 'Emaitza behin-behinekoa.', missT: 'Falta da:',
       missCourse: (c, k, n) => `${c}: ${k}/${n} ikasgairen nota`, missAvg: c => `${c}: batez bestekoa`,
-      missBad: 'nota okerren bat (0–10, gehienez 3 hamartar)',
+      missBad: 'nota okerren bat (0–10, gehienez 3 hamartar)', missN: c => `${c}: ikasgai kopurua (zenbaki osoa)`,
+      exMine: 'Adibidea ikusten ari zara.', exMine2: 'Zure notak eta graduak gordeta daude.', exBack: 'Berreskuratu nire notak', exDrop: 'Ahaztu nire aurreko notak',
       reqT: 'Baldintza gehigarria', reqTag: 'Baldintza', reqSrc: 'EHU, aurre-matrikulako galderak',
       req: { eusB2: 'euskarako B2 maila egiaztatu behar da.', engB2: 'ingeleseko B2 maila egiaztatu behar da.', test: 'proba espezifikoa gainditu behar da (izen-ematea 2027ko martxoaren 15etik 22ra, behin-behineko datak).' },
       needPass: 'sarbide-nota 5 izateko', needW5: 'haztapenak kontatzeko',
@@ -507,7 +510,8 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       intro: 'Todavía no hay notas.', intro2: 'Introduce las tuyas o mira cómo funciona con un ejemplo.',
       prov: 'provisional', provT: 'Resultado provisional.', missT: 'Falta:',
       missCourse: (c, k, n) => `${c}: nota de ${k} de ${n} materias`, missAvg: c => `${c}: la media`,
-      missBad: 'alguna nota no válida (0–10, hasta 3 decimales)',
+      missBad: 'alguna nota no válida (0–10, hasta 3 decimales)', missN: c => `${c}: el número de materias (entero)`,
+      exMine: 'Estás viendo el ejemplo.', exMine2: 'Tus notas y grados están guardados.', exBack: 'Recuperar mis notas', exDrop: 'Olvidar mis notas anteriores',
       reqT: 'Requisito adicional', reqTag: 'Requisito', reqSrc: 'EHU, preguntas frecuentes de preinscripción',
       req: { eusB2: 'hay que acreditar el nivel B2 de euskera.', engB2: 'hay que acreditar el nivel B2 de inglés.', test: 'hay que superar la prueba específica (inscripción del 15 al 22 de marzo de 2027, fechas provisionales).' },
       needPass: 'para tener 5 de acceso', needW5: 'para que pondere',
@@ -595,6 +599,13 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
   T.eu.modOpts = { matematika: 'Matematika II', mate_gz: 'Gizarte Zientziei Aplikatutako Matematika II', latina: 'Latina II', zientzia_orokorrak: 'Zientzia Orokorrak', marrazketa_artistikoa: 'Marrazketa Artistikoa II', musika_analisia: 'Musika Analisia II', arte_eszenikoak: 'Arte Eszenikoak II' };
   T.es.modOpts = { matematika: 'Matemáticas II', mate_gz: 'Matemáticas Aplicadas a las CC. Sociales II', latina: 'Latín II', zientzia_orokorrak: 'Ciencias Generales', marrazketa_artistikoa: 'Dibujo Artístico II', musika_analisia: 'Análisis Musical II', arte_eszenikoak: 'Artes Escénicas II' };
 
+  const nOK = v => /^\s*\d+\s*$/.test(String(v ?? '')) && parseInt(v, 10) > 0;
+  // Modality exam of the access phase allowed for each Bachillerato type (EHU access guide 2026-27)
+  const MODS = { zt: ['matematika', 'mate_gz'], ggz: ['latina', 'mate_gz'], arteak: ['marrazketa_artistikoa', 'musika_analisia', 'arte_eszenikoak'], orokorra: ['zientzia_orokorrak'] };
+  function fixMod() { const ok = MODS[S.mota] || MODS.zt; if (!ok.includes(S.sf.mod)) S.sf.mod = ok[0]; }
+  const MINE = STORE + '-mine';
+  function getMine() { try { return JSON.parse(localStorage.getItem(MINE) || 'null'); } catch (e) { return null; } }
+  function setMine(v) { try { if (v) localStorage.setItem(MINE, JSON.stringify(v)); else localStorage.removeItem(MINE); } catch (e) { /* storage unavailable */ } }
   // ---------------------------------------------------------------- state
   function sample(lang) {
     const t = T[lang];
@@ -619,9 +630,11 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
   }
   let S;
   try { S = JSON.parse(localStorage.getItem(STORE) || 'null'); } catch (e) { S = null; }
+  if (S && S.sample && getMine()) { S = getMine(); setMine(null); }
   if (!S || !S.b1 || !S.sf || S.sample) S = blank(S && S.lang === 'es' ? 'es' : 'eu');
   S.via = S.via === 'fp' ? 'fp' : 'btx';
   S.fp = S.fp && typeof S.fp === 'object' ? S.fp : { nmc: '' };
+  fixMod();
   S.degrees = (S.degrees || []).filter(id => DEG[id]);
   function save() { try { localStorage.setItem(STORE, JSON.stringify(S)); } catch (e) { /* storage unavailable */ } }
 
@@ -664,14 +677,17 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
   // ---------------------------------------------------------------- core calculation
   function courseSum(c) {
     if (c.mode === 'avg') {
-      const a = parseG(c.avg), n = parseInt(c.n, 10);
-      if (a == null || isNaN(a) || !(n > 0)) return null;
+      const a = parseG(c.avg);
+      if (a == null || isNaN(a) || !nOK(c.n)) return null;
+      const n = parseInt(c.n, 10);
       return { sum: a * n, n };
     }
     const gs = c.rows.map(r => parseG(r.g)).filter(g => g != null && !isNaN(g));
     return gs.length ? { sum: gs.reduce((x, y) => x + y, 0), n: gs.length } : null;
   }
   function calcBN() {
+    // A course average typed in but impossible to weigh (bad grade or subject count) blocks the result.
+    for (const c of [S.b1, S.b2]) if (c.mode === 'avg' && String(c.avg ?? '').trim() && (isNaN(parseG(c.avg)) || !nOK(c.n))) return null;
     const a = courseSum(S.b1), b = courseSum(S.b2);
     if (!a && !b) return null;
     const parts = [a, b].filter(Boolean);
@@ -763,7 +779,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     if (c.mode === 'avg') {
       return head + `<div class="row three" style="grid-template-columns:minmax(0,1fr) 120px;align-items:end">
         <div class="field"><label class="lbl" for="${key}-avg">${L.avg}</label>${gradeInput(key + '-avg', c.avg, `data-bind="${key}.avg"`)}</div>
-        <div class="field"><label class="lbl" for="${key}-n">${L.nsub}</label><input type="text" inputmode="numeric" id="${key}-n" class="g" value="${esc(c.n)}" data-bind="${key}.n"></div></div>`;
+        <div class="field"><label class="lbl" for="${key}-n">${L.nsub}</label><input type="text" inputmode="numeric" id="${key}-n" class="g${String(c.n ?? '').trim() && !nOK(c.n) ? ' bad' : ''}" value="${esc(c.n)}" data-bind="${key}.n" data-int="1"></div></div>`;
     }
     const rows = c.rows.map((r, i) => `<div class="row">
       <input type="text" id="${key}-r${i}-n" value="${esc(r.n)}" aria-label="${L.subject} ${i + 1}" data-bind="${key}.rows.${i}.n">
@@ -816,7 +832,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       <label class="check"><input type="checkbox" id="sf-euskex" data-bind="sf.euskEx"${f.euskEx ? ' checked' : ''}> ${L.euskEx}</label>
       <div class="row two"><select id="sf-lang" data-bind="sf.lang" aria-label="${L.lang}">${opt(L.langs, f.lang)}</select>${gradeInput('sf-langg', f.langG, `aria-label="${L.lang}" data-bind="sf.langG"`)}</div>
       <div class="row two"><select id="sf-hist" data-bind="sf.hist" aria-label="${L.hist}">${opt(L.histOpts, f.hist)}</select>${gradeInput('sf-histg', f.histG, `aria-label="${L.hist}" data-bind="sf.histG"`)}</div>
-      <div class="row two"><select id="sf-mod" data-bind="sf.mod" aria-label="${L.mod}">${opt(L.modOpts, f.mod)}</select>${gradeInput('sf-modg', f.modG, `aria-label="${L.mod}" data-bind="sf.modG"`)}</div>
+      <div class="row two"><select id="sf-mod" data-bind="sf.mod" aria-label="${L.mod}">${opt(Object.fromEntries((MODS[S.mota] || MODS.zt).map(k => [k, L.modOpts[k]])), f.mod)}</select>${gradeInput('sf-modg', f.modG, `aria-label="${L.mod}" data-bind="sf.modG"`)}</div>
       <div class="out"><span>${L.sf}</span><span class="num" id="out-sf">${fmt(sf)}</span></div>
     </section>`) + `
     <section class="sec" aria-labelledby="h-s3">
@@ -1237,6 +1253,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
         const a = parseG(c.avg);
         if (a == null) out.push(L.missAvg(L[key]));
         else if (isNaN(a)) bad = true;
+        if (!nOK(c.n)) out.push(L.missN(L[key]));
       } else {
         const gs = c.rows.map(r => parseG(r.g));
         if (gs.some(g => g != null && isNaN(g))) bad = true;
@@ -1326,7 +1343,8 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
         <div class="lang" role="group" aria-label="Hizkuntza / Idioma">
           <button type="button" data-act="lang" data-v="eu" aria-pressed="${S.lang === 'eu'}">EUS</button>
           <button type="button" data-act="lang" data-v="es" aria-pressed="${S.lang === 'es'}">CAS</button></div></header>
-      ${S.sample ? `<div class="banner"><span><b>${L.sampleBanner}</b> ${L.sampleBanner2}</span><button type="button" class="btn solid" data-act="clear">${L.clear}</button></div>`
+      ${getMine() ? `<div class="banner"><span><b>${L.exMine}</b> ${L.exMine2}</span><span class="bbtns"><button type="button" class="btn solid" data-act="restore">${L.exBack}</button><button type="button" class="btn quiet" data-act="dropmine">${L.exDrop}</button></span></div>`
+        : S.sample ? `<div class="banner"><span><b>${L.sampleBanner}</b> ${L.sampleBanner2}</span><button type="button" class="btn solid" data-act="clear">${L.clear}</button></div>`
         : isEmpty() ? `<div class="banner intro"><span><b>${L.intro}</b> ${L.intro2}</span><button type="button" class="btn quiet" data-act="example">${L.example}</button></div>` : ''}
       <div class="grid">
         <form class="sheet" id="sheet" autocomplete="off">${sheetHTML()}</form>
@@ -1358,8 +1376,8 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
   function dropSample() {
     if (S.sample) {
       S.sample = false;
-      const b = app.querySelector('.banner');
-      if (b) b.remove();
+      const b = app.querySelector('.banner:not(.intro)');
+      if (b && !getMine()) b.remove();
     }
     const it = app.querySelector('.banner.intro');
     if (it && !isEmpty()) it.remove();
@@ -1380,7 +1398,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     setPath(p, el.type === 'checkbox' ? el.checked : el.value);
     if (el.classList.contains('g')) {
       const g = parseG(el.value);
-      el.classList.toggle('bad', g != null && isNaN(g));
+      el.classList.toggle('bad', el.dataset.int ? el.value.trim() !== '' && !nOK(el.value) : g != null && isNaN(g));
     }
     dropSample();
     save();
@@ -1391,6 +1409,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     const el = e.target;
     if (!el.dataset.bind || !(el.tagName === 'SELECT' || el.type === 'checkbox')) return;
     setPath(el.dataset.bind, el.type === 'checkbox' ? el.checked : el.value);
+    if (el.dataset.bind === 'mota') fixMod();
     dropSample();
     save();
     const id = el.id;
@@ -1420,7 +1439,9 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       case 'adddeg': addDeg(b.dataset.v); return;
       case 'moresubj': showAllSubj = !showAllSubj; break;
       case 'clear': S = blank(S.lang); WI = null; break;
-      case 'example': S = sample(S.lang); WI = null; break;
+      case 'example': if (!S.sample && !isEmpty() && !getMine()) setMine(S); S = sample(S.lang); WI = null; break;
+      case 'restore': { const m = getMine(); if (m) { S = m; setMine(null); S.via = S.via === 'fp' ? 'fp' : 'btx'; S.fp = S.fp || { nmc: '' }; S.degrees = (S.degrees || []).filter(id => DEG[id]); fixMod(); } WI = null; break; }
+      case 'dropmine': setMine(null); break;
       case 'wion': startWI(); renderAll(); { const n = document.getElementById(FP() ? 'wi-nau' : 'wi-sf'); if (n) n.focus(); } return;
       case 'via': S.via = b.dataset.v; WI = null; break;
       case 'wioff': WI = null; renderAll(); { const n = app.querySelector('[data-act="wion"]'); if (n) n.focus(); } return;
