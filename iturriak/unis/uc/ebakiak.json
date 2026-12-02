@@ -1,0 +1,1677 @@
+{
+"2022": [
+{
+"name": "Grado en Medicina",
+"p": 120,
+"jun": 12.778,
+"jul": null,
+"sep": null,
+"c": 12.778,
+"f": ""
+},
+{
+"name": "Doble Grado en Administración y Dirección de Empresas y Economía",
+"p": 10,
+"jun": 12.629,
+"jul": null,
+"sep": null,
+"c": 12.629,
+"f": ""
+},
+{
+"name": "Doble Grado en Física y Matemáticas",
+"p": 12,
+"jun": 12.582,
+"jul": null,
+"sep": null,
+"c": 12.582,
+"f": ""
+},
+{
+"name": "Grado en Ciencias Biomédicas",
+"p": 40,
+"jun": 12.485,
+"jul": null,
+"sep": null,
+"c": 12.485,
+"f": ""
+},
+{
+"name": "Doble Grado en Derecho y Administración y Dirección de Empresas",
+"p": 25,
+"jun": 11.893,
+"jul": null,
+"sep": null,
+"c": 11.893,
+"f": ""
+},
+{
+"name": "Doble Grado en Magisterio en Educación Infantil y en Educación Primaria",
+"p": 20,
+"jun": 11.809,
+"jul": null,
+"sep": null,
+"c": 11.809,
+"f": ""
+},
+{
+"name": "Grado en Enfermería",
+"p": 83,
+"jun": 11.76,
+"jul": null,
+"sep": null,
+"c": 11.76,
+"f": ""
+},
+{
+"name": "Grado en Matemáticas",
+"p": 48,
+"jun": 10.626,
+"jul": null,
+"sep": null,
+"c": 10.626,
+"f": ""
+},
+{
+"name": "Grado en Física",
+"p": 48,
+"jun": 10.6,
+"jul": null,
+"sep": null,
+"c": 10.6,
+"f": ""
+},
+{
+"name": "Doble Grado en Administración y Dirección de Empresas y Relaciones Laborales",
+"p": 25,
+"jun": 9.941,
+"jul": null,
+"sep": null,
+"c": 9.941,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería Informática",
+"p": 60,
+"jun": 9.756,
+"jul": null,
+"sep": null,
+"c": 9.756,
+"f": ""
+},
+{
+"name": "Grado en Magisterio en Educación Primaria",
+"p": 175,
+"jun": 9.524,
+"jul": null,
+"sep": null,
+"c": 9.524,
+"f": ""
+},
+{
+"name": "Grado en Magisterio en Educación Infantil",
+"p": 110,
+"jun": 8.66,
+"jul": null,
+"sep": null,
+"c": 8.66,
+"f": ""
+},
+{
+"name": "Grado en Derecho",
+"p": 125,
+"jun": 8.184,
+"jul": null,
+"sep": null,
+"c": 8.184,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería en Tecnologías Industriales",
+"p": 60,
+"jun": 7.858,
+"jul": null,
+"sep": null,
+"c": 7.858,
+"f": ""
+},
+{
+"name": "Grado en Administración y Dirección de Empresas",
+"p": 180,
+"jun": 6.433,
+"jul": null,
+"sep": null,
+"c": 6.433,
+"f": ""
+},
+{
+"name": "Grado en Fisioterapia",
+"p": 160,
+"jun": 5.0,
+"jul": null,
+"sep": null,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería de Tecnologías de Telecomunicación",
+"p": 70,
+"jun": 5.0,
+"jul": 9.052,
+"sep": null,
+"c": 9.052,
+"f": "E"
+},
+{
+"name": "Grado en Ingeniería Electrónica Industrial y Automática",
+"p": 45,
+"jun": 5.0,
+"jul": 5.662,
+"sep": null,
+"c": 5.662,
+"f": "E"
+},
+{
+"name": "Grado en Ingeniería Mecánica",
+"p": 60,
+"jun": 5.0,
+"jul": 5.0,
+"sep": null,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Economía",
+"p": 110,
+"jun": 5.0,
+"jul": 5.0,
+"sep": null,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería Química",
+"p": 60,
+"jun": 5.0,
+"jul": 5.0,
+"sep": null,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Geografía y Ordenación del Territorio",
+"p": 40,
+"jun": 5.0,
+"jul": 5.0,
+"sep": null,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería de los Recursos Mineros",
+"p": 40,
+"jun": 5.0,
+"jul": 5.0,
+"sep": null,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería Eléctrica",
+"p": 45,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Logopedia",
+"p": 40,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Estudios Hispánicos",
+"p": 50,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Gestión Hotelera y Turística",
+"p": 75,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Historia",
+"p": 80,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería Civil",
+"p": 60,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería de los Recursos Energéticos",
+"p": 50,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería Marina",
+"p": 60,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería Marítima",
+"p": 40,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería Náutica y Transporte Marítimo",
+"p": 60,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Relaciones Laborales",
+"p": 75,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+}
+],
+"2023": [
+{
+"name": "Doble Grado en Física y Matemáticas",
+"p": 12,
+"jun": 13.387,
+"jul": null,
+"sep": null,
+"c": 13.387,
+"f": ""
+},
+{
+"name": "Grado en Ciencias Biomédicas",
+"p": 40,
+"jun": 12.787,
+"jul": null,
+"sep": null,
+"c": 12.787,
+"f": ""
+},
+{
+"name": "Grado en Medicina",
+"p": 124,
+"jun": 12.691,
+"jul": null,
+"sep": null,
+"c": 12.691,
+"f": ""
+},
+{
+"name": "Doble Grado en Magisterio en Educación Infantil y en Educación Primaria",
+"p": 20,
+"jun": 12.208,
+"jul": null,
+"sep": null,
+"c": 12.208,
+"f": ""
+},
+{
+"name": "Doble Grado en Administración y Dirección de Empresas y Economía",
+"p": 10,
+"jun": 11.92,
+"jul": null,
+"sep": null,
+"c": 11.92,
+"f": ""
+},
+{
+"name": "Grado en Matemáticas",
+"p": 48,
+"jun": 11.828,
+"jul": null,
+"sep": null,
+"c": 11.828,
+"f": ""
+},
+{
+"name": "Grado en Física",
+"p": 48,
+"jun": 11.694,
+"jul": null,
+"sep": null,
+"c": 11.694,
+"f": ""
+},
+{
+"name": "Doble Grado en Derecho y Administración y Dirección de Empresas",
+"p": 25,
+"jun": 11.651,
+"jul": null,
+"sep": null,
+"c": 11.651,
+"f": ""
+},
+{
+"name": "Grado en Enfermería",
+"p": 83,
+"jun": 11.59,
+"jul": null,
+"sep": null,
+"c": 11.59,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería Civil (Itinerario Bilingüe)",
+"p": 10,
+"jun": 11.018,
+"jul": null,
+"sep": null,
+"c": 11.018,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería Informática",
+"p": 60,
+"jun": 10.535,
+"jul": null,
+"sep": null,
+"c": 10.535,
+"f": ""
+},
+{
+"name": "Grado en Magisterio en Educación Primaria",
+"p": 175,
+"jun": 9.584,
+"jul": null,
+"sep": null,
+"c": 9.584,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería en Tecnologías Industriales",
+"p": 60,
+"jun": 9.121,
+"jul": null,
+"sep": null,
+"c": 9.121,
+"f": ""
+},
+{
+"name": "Grado en Magisterio en Educación Infantil",
+"p": 110,
+"jun": 8.735,
+"jul": null,
+"sep": null,
+"c": 8.735,
+"f": ""
+},
+{
+"name": "Grado en Derecho",
+"p": 125,
+"jun": 7.59,
+"jul": null,
+"sep": null,
+"c": 7.59,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería Mecánica",
+"p": 60,
+"jun": 7.17,
+"jul": null,
+"sep": null,
+"c": 7.17,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería Química",
+"p": 60,
+"jun": 6.935,
+"jul": null,
+"sep": null,
+"c": 6.935,
+"f": ""
+},
+{
+"name": "Doble Grado en Administración y Dirección de Empresas y Relaciones Laborales",
+"p": 25,
+"jun": 5.889,
+"jul": null,
+"sep": null,
+"c": 5.889,
+"f": ""
+},
+{
+"name": "Grado en Administración y Dirección de Empresas",
+"p": 180,
+"jun": 5.734,
+"jul": null,
+"sep": null,
+"c": 5.734,
+"f": ""
+},
+{
+"name": "Grado en Fisioterapia (Centro Privado Adscrito)",
+"p": 160,
+"jun": 5.042,
+"jul": null,
+"sep": null,
+"c": 5.042,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería de Tecnologías de Telecomunicación",
+"p": 70,
+"jun": 5.0,
+"jul": 6.992,
+"sep": null,
+"c": 6.992,
+"f": "E"
+},
+{
+"name": "Grado en Ingeniería Electrónica Industrial y Automática",
+"p": 45,
+"jun": 5.0,
+"jul": 5.318,
+"sep": null,
+"c": 5.318,
+"f": "E"
+},
+{
+"name": "Grado en Economía",
+"p": 110,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 6.657,
+"c": 6.657,
+"f": "E"
+},
+{
+"name": "Grado en Geografía y Ordenación del Territorio",
+"p": 40,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Historia",
+"p": 80,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería de los Recursos Mineros",
+"p": 40,
+"jun": 5.0,
+"jul": 5.0,
+"sep": null,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería de los Recursos Energéticos",
+"p": 50,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería Eléctrica",
+"p": 45,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Logopedia (Centro Privado Adscrito)",
+"p": 40,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Estudios Hispánicos(Centro Privado Adscrito)",
+"p": 50,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Gestión Hotelera y Turística (Centro Privado Adscrito)",
+"p": 75,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería Civil",
+"p": 60,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería Marina",
+"p": 60,
+"jun": 5.0,
+"jul": 5.0,
+"sep": null,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería Marítima",
+"p": 40,
+"jun": 5.0,
+"jul": 5.0,
+"sep": null,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería Náutica y Transporte Marítimo",
+"p": 60,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Relaciones Laborales",
+"p": 75,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+}
+],
+"2024": [
+{
+"name": "Doble Grado en Física y Matemáticas",
+"p": 12,
+"jun": 13.458,
+"jul": null,
+"sep": null,
+"c": 13.458,
+"f": ""
+},
+{
+"name": "Grado en Medicina",
+"p": 124,
+"jun": 13.066,
+"jul": null,
+"sep": null,
+"c": 13.066,
+"f": ""
+},
+{
+"name": "Grado en Ciencias Biomédicas",
+"p": 40,
+"jun": 12.809,
+"jul": null,
+"sep": null,
+"c": 12.809,
+"f": ""
+},
+{
+"name": "Doble Grado en Administración y Dirección de Empresas y Economía",
+"p": 10,
+"jun": 12.345,
+"jul": null,
+"sep": null,
+"c": 12.345,
+"f": ""
+},
+{
+"name": "Grado en Enfermería",
+"p": 83,
+"jun": 12.214,
+"jul": null,
+"sep": null,
+"c": 12.214,
+"f": ""
+},
+{
+"name": "Grado en Matemáticas",
+"p": 48,
+"jun": 11.623,
+"jul": null,
+"sep": null,
+"c": 11.623,
+"f": ""
+},
+{
+"name": "Doble Grado en Magisterio en Educación Infantil y en Educación Primaria",
+"p": 20,
+"jun": 11.534,
+"jul": null,
+"sep": null,
+"c": 11.534,
+"f": ""
+},
+{
+"name": "Grado en Física",
+"p": 48,
+"jun": 11.47,
+"jul": null,
+"sep": null,
+"c": 11.47,
+"f": ""
+},
+{
+"name": "Doble Grado en Derecho y Administración y Dirección de Empresas",
+"p": 25,
+"jun": 11.108,
+"jul": null,
+"sep": null,
+"c": 11.108,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería Informática",
+"p": 60,
+"jun": 10.399,
+"jul": null,
+"sep": null,
+"c": 10.399,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería Civil (Itinerario Bilingüe)",
+"p": 10,
+"jun": 10.393,
+"jul": null,
+"sep": null,
+"c": 10.393,
+"f": ""
+},
+{
+"name": "Grado en Magisterio en Educación Primaria",
+"p": 175,
+"jun": 9.796,
+"jul": null,
+"sep": null,
+"c": 9.796,
+"f": ""
+},
+{
+"name": "Grado en Derecho",
+"p": 125,
+"jun": 9.399,
+"jul": null,
+"sep": null,
+"c": 9.399,
+"f": ""
+},
+{
+"name": "Grado en Magisterio en Educación Infantil",
+"p": 110,
+"jun": 9.059,
+"jul": null,
+"sep": null,
+"c": 9.059,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería en Tecnologías Industriales",
+"p": 60,
+"jun": 8.31,
+"jul": null,
+"sep": null,
+"c": 8.31,
+"f": ""
+},
+{
+"name": "Doble Grado en Administración y Dirección de Empresas y Relaciones Laborales",
+"p": 25,
+"jun": 8.227,
+"jul": null,
+"sep": null,
+"c": 8.227,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería Química",
+"p": 60,
+"jun": 8.062,
+"jul": null,
+"sep": null,
+"c": 8.062,
+"f": ""
+},
+{
+"name": "Grado en Economía (Itinerario Bilingüe)",
+"p": 15,
+"jun": 6.92,
+"jul": null,
+"sep": null,
+"c": 6.92,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería Mecánica",
+"p": 60,
+"jun": 6.584,
+"jul": null,
+"sep": null,
+"c": 6.584,
+"f": ""
+},
+{
+"name": "Grado en Administración y Dirección de Empresas",
+"p": 180,
+"jun": 6.54,
+"jul": null,
+"sep": null,
+"c": 6.54,
+"f": ""
+},
+{
+"name": "Grado en Fisioterapia (Centro Privado Adscrito)",
+"p": 160,
+"jun": 6.0,
+"jul": null,
+"sep": null,
+"c": 6.0,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería de Tecnologías de Telecomunicación",
+"p": 70,
+"jun": 5.0,
+"jul": 8.014,
+"sep": null,
+"c": 8.014,
+"f": "E"
+},
+{
+"name": "Grado en Ingerniería Civil",
+"p": 60,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería Electrónica Industrial y Automática",
+"p": 45,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Economía",
+"p": 110,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Geografía y Ordenación del Territorio",
+"p": 40,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Historia",
+"p": 65,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería de los Recursos Mineros",
+"p": 40,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería de los Recursos Energéticos",
+"p": 50,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería Eléctrica",
+"p": 45,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Logopedia (Centro Privado Adscrito)",
+"p": 40,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Estudios Hispánicos (Centro Privado Adscrito)",
+"p": 50,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Gestión Hotelera y Turística (Centro Privado Adscrito)",
+"p": 75,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería Marina",
+"p": 60,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería Marítima y Arquitectura Naval",
+"p": 40,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería Náutica y Transporte Marítimo",
+"p": 60,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Relaciones Laborales",
+"p": 75,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+}
+],
+"2025": [
+{
+"name": "Doble Grado en Física y Matemáticas",
+"p": 12,
+"jun": 13.002,
+"jul": null,
+"sep": null,
+"c": 13.002,
+"f": ""
+},
+{
+"name": "Grado en Medicina",
+"p": 124,
+"jun": 12.727,
+"jul": null,
+"sep": null,
+"c": 12.727,
+"f": ""
+},
+{
+"name": "Grado en Ciencias Biomédicas",
+"p": 40,
+"jun": 12.383,
+"jul": null,
+"sep": null,
+"c": 12.383,
+"f": ""
+},
+{
+"name": "Grado en Enfermería",
+"p": 83,
+"jun": 11.882,
+"jul": null,
+"sep": null,
+"c": 11.882,
+"f": ""
+},
+{
+"name": "Doble Grado en Administración y Dirección de Empresas y Economía",
+"p": 10,
+"jun": 11.787,
+"jul": null,
+"sep": null,
+"c": 11.787,
+"f": ""
+},
+{
+"name": "Doble Grado en Magisterio en Educación Infantil y en Educación Primaria",
+"p": 20,
+"jun": 11.751,
+"jul": null,
+"sep": null,
+"c": 11.751,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería Civil (Itinerario Bilingüe)",
+"p": 10,
+"jun": 11.648,
+"jul": null,
+"sep": null,
+"c": 11.648,
+"f": ""
+},
+{
+"name": "Doble Grado en Derecho y Administración y Dirección de Empresas",
+"p": 25,
+"jun": 11.15,
+"jul": null,
+"sep": null,
+"c": 11.15,
+"f": ""
+},
+{
+"name": "Grado en Física",
+"p": 48,
+"jun": 10.801,
+"jul": null,
+"sep": null,
+"c": 10.801,
+"f": ""
+},
+{
+"name": "Doble Grado en Administración y Dirección de Empresas y Relaciones Laborales",
+"p": 25,
+"jun": 9.725,
+"jul": null,
+"sep": null,
+"c": 9.725,
+"f": ""
+},
+{
+"name": "Grado en Magisterio en Educación Primaria",
+"p": 175,
+"jun": 9.149,
+"jul": null,
+"sep": null,
+"c": 9.149,
+"f": ""
+},
+{
+"name": "Grado en Matemáticas",
+"p": 48,
+"jun": 9.023,
+"jul": null,
+"sep": null,
+"c": 9.023,
+"f": ""
+},
+{
+"name": "Grado en Magisterio en Educación Infantil",
+"p": 110,
+"jun": 8.519,
+"jul": null,
+"sep": null,
+"c": 8.519,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería Informática",
+"p": 60,
+"jun": 8.28,
+"jul": null,
+"sep": null,
+"c": 8.28,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería en Tecnologías Industriales",
+"p": 60,
+"jun": 7.856,
+"jul": null,
+"sep": null,
+"c": 7.856,
+"f": ""
+},
+{
+"name": "Grado en Economía (Itinerario Bilingüe)",
+"p": 15,
+"jun": 7.822,
+"jul": null,
+"sep": null,
+"c": 7.822,
+"f": ""
+},
+{
+"name": "Grado en Derecho",
+"p": 125,
+"jun": 7.593,
+"jul": null,
+"sep": null,
+"c": 7.593,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería de Tecnologías de Telecomunicación",
+"p": 70,
+"jun": 6.83,
+"jul": null,
+"sep": null,
+"c": 6.83,
+"f": ""
+},
+{
+"name": "Grado en Ingerniería Civil",
+"p": 60,
+"jun": 6.611,
+"jul": null,
+"sep": null,
+"c": 6.611,
+"f": ""
+},
+{
+"name": "Grado en Fisioterapia (Centro Privado Adscrito)",
+"p": 160,
+"jun": 6.034,
+"jul": null,
+"sep": null,
+"c": 6.034,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería Química",
+"p": 60,
+"jun": 5.825,
+"jul": null,
+"sep": null,
+"c": 5.825,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería Electrónica Industrial y Automática",
+"p": 45,
+"jun": 5.0,
+"jul": 9.117,
+"sep": null,
+"c": 9.117,
+"f": "E"
+},
+{
+"name": "Grado en Ingeniería Mecánica",
+"p": 60,
+"jun": 5.0,
+"jul": 9.035,
+"sep": null,
+"c": 9.035,
+"f": "E"
+},
+{
+"name": "Grado en Administración y Dirección de Empresas",
+"p": 180,
+"jun": 5.0,
+"jul": 7.74,
+"sep": null,
+"c": 7.74,
+"f": "E"
+},
+{
+"name": "Grado en Economía",
+"p": 110,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 6.152,
+"c": 6.152,
+"f": "E"
+},
+{
+"name": "Grado en Geografía y Ordenación del Territorio",
+"p": 40,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Historia",
+"p": 65,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería de los Recursos Mineros",
+"p": 40,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería de los Recursos Energéticos",
+"p": 50,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería Eléctrica",
+"p": 45,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Logopedia (Centro Privado Adscrito)",
+"p": 40,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Estudios Hispánicos (Centro Privado Adscrito)",
+"p": 50,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Gestión Hotelera y Turística (Centro Privado Adscrito)",
+"p": 75,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería Marina",
+"p": 60,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería Marítima y Arquitectura Naval",
+"p": 40,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería Náutica y Transporte Marítimo",
+"p": 60,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Relaciones Laborales",
+"p": 75,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+}
+],
+"2026": [
+{
+"name": "Doble Grado en Física y Matemáticas",
+"p": 12,
+"jun": 12.408,
+"jul": null,
+"sep": null,
+"c": 12.408,
+"f": ""
+},
+{
+"name": "Doble Grado en Ingeniería Civil y en Gestión de Proyectos Internacionales de Ingeniería Civil",
+"p": 20,
+"jun": 7.525,
+"jul": null,
+"sep": null,
+"c": 7.525,
+"f": ""
+},
+{
+"name": "Grado en Medicina",
+"p": 124,
+"jun": 12.328,
+"jul": null,
+"sep": null,
+"c": 12.328,
+"f": ""
+},
+{
+"name": "Grado en Ciencias Biomédicas",
+"p": 40,
+"jun": 12.004,
+"jul": null,
+"sep": null,
+"c": 12.004,
+"f": ""
+},
+{
+"name": "Grado en Enfermería",
+"p": 83,
+"jun": 11.38,
+"jul": null,
+"sep": null,
+"c": 11.38,
+"f": ""
+},
+{
+"name": "Doble Grado en Administración y Dirección de Empresas y Economía",
+"p": 15,
+"jun": 9.653,
+"jul": null,
+"sep": null,
+"c": 9.653,
+"f": ""
+},
+{
+"name": "Doble Grado en Magisterio en Educación Infantil y en Educación Primaria",
+"p": 20,
+"jun": 11.17,
+"jul": null,
+"sep": null,
+"c": 11.17,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería Civil (Itinerario Bilingüe)",
+"p": 10,
+"jun": 9.392,
+"jul": null,
+"sep": null,
+"c": 9.392,
+"f": ""
+},
+{
+"name": "Doble Grado en Derecho y Administración y Dirección de Empresas",
+"p": 40,
+"jun": 8.03,
+"jul": null,
+"sep": null,
+"c": 8.03,
+"f": ""
+},
+{
+"name": "Grado en Física",
+"p": 48,
+"jun": 10.97,
+"jul": null,
+"sep": null,
+"c": 10.97,
+"f": ""
+},
+{
+"name": "Doble Grado en Administración y Dirección de Empresas y Relaciones Laborales",
+"p": 25,
+"jun": 7.31,
+"jul": null,
+"sep": null,
+"c": 7.31,
+"f": ""
+},
+{
+"name": "Grado en Magisterio en Educación Primaria",
+"p": 175,
+"jun": 8.55,
+"jul": null,
+"sep": null,
+"c": 8.55,
+"f": ""
+},
+{
+"name": "Grado en Matemáticas",
+"p": 48,
+"jun": 10.36,
+"jul": null,
+"sep": null,
+"c": 10.36,
+"f": ""
+},
+{
+"name": "Grado en Magisterio en Educación Infantil",
+"p": 110,
+"jun": 8.395,
+"jul": null,
+"sep": null,
+"c": 8.395,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería Informática",
+"p": 60,
+"jun": 9.095,
+"jul": null,
+"sep": null,
+"c": 9.095,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería en Tecnologías Industriales",
+"p": 60,
+"jun": 8.759,
+"jul": null,
+"sep": null,
+"c": 8.759,
+"f": ""
+},
+{
+"name": "Grado en Economía (Itinerario Bilingüe)",
+"p": 15,
+"jun": 5.664,
+"jul": null,
+"sep": null,
+"c": 5.664,
+"f": ""
+},
+{
+"name": "Grado en Derecho",
+"p": 125,
+"jun": 8.078,
+"jul": null,
+"sep": null,
+"c": 8.078,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería de Tecnologías de Telecomunicación",
+"p": 70,
+"jun": 5.483,
+"jul": null,
+"sep": null,
+"c": 5.483,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería Civil",
+"p": 60,
+"jun": 9.583,
+"jul": null,
+"sep": null,
+"c": 9.583,
+"f": ""
+},
+{
+"name": "Grado en Fisioterapia (Centro Privado Adscrito)",
+"p": 160,
+"jun": 6.89,
+"jul": null,
+"sep": null,
+"c": 6.89,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería Química",
+"p": 60,
+"jun": 7.975,
+"jul": null,
+"sep": null,
+"c": 7.975,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería Electrónica Industrial y Automática",
+"p": 45,
+"jun": 5.437,
+"jul": null,
+"sep": null,
+"c": 5.437,
+"f": ""
+},
+{
+"name": "Grado en Inteligencia de Negocios y Analítica de Datos",
+"p": 50,
+"jun": 9.504,
+"jul": null,
+"sep": null,
+"c": 9.504,
+"f": ""
+},
+{
+"name": "Grado en Ingeniería Mecánica",
+"p": 60,
+"jun": 6.426,
+"jul": null,
+"sep": null,
+"c": 6.426,
+"f": ""
+},
+{
+"name": "Grado en Administración y Dirección de Empresas",
+"p": 175,
+"jun": 5.026,
+"jul": null,
+"sep": null,
+"c": 5.026,
+"f": ""
+},
+{
+"name": "Grado en Economía",
+"p": 105,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 6.035,
+"c": 6.035,
+"f": "E"
+},
+{
+"name": "Grado en Geografía y Ordenación del Territorio",
+"p": 40,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Gestión de Proyectos Inernacionales de Ingeniería Civil",
+"p": 20,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Historia",
+"p": 65,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería de los Recursos Mineros",
+"p": 40,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 6.41,
+"c": 6.41,
+"f": "E"
+},
+{
+"name": "Grado en Ingeniería de los Recursos Energéticos",
+"p": 50,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.94,
+"c": 5.94,
+"f": "E"
+},
+{
+"name": "Grado en Ingeniería Eléctrica",
+"p": 45,
+"jun": 5.0,
+"jul": 8.604,
+"sep": null,
+"c": 8.604,
+"f": "E"
+},
+{
+"name": "Grado en Logopedia (Centro Privado Adscrito)",
+"p": 40,
+"jun": 5.329,
+"jul": null,
+"sep": null,
+"c": 5.329,
+"f": ""
+},
+{
+"name": "Grado en Estudios Hispánicos (Centro Privado Adscrito)",
+"p": 50,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Gestión Hotelera y Turística (Centro Privado Adscrito)",
+"p": 75,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.0,
+"c": null,
+"f": "*"
+},
+{
+"name": "Grado en Ingeniería Marina",
+"p": 60,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.03,
+"c": 5.03,
+"f": "E"
+},
+{
+"name": "Grado en Ingeniería Marítima y Arquitectura Naval",
+"p": 40,
+"jun": 6.15,
+"jul": 5.282,
+"sep": null,
+"c": 5.282,
+"f": "E"
+},
+{
+"name": "Grado en Ingeniería Náutica y Transporte Marítimo",
+"p": 60,
+"jun": 5.0,
+"jul": 5.339,
+"sep": null,
+"c": 5.339,
+"f": "E"
+},
+{
+"name": "Grado en Relaciones Laborales",
+"p": 75,
+"jun": 5.0,
+"jul": 5.0,
+"sep": 5.592,
+"c": 5.592,
+"f": "E"
+}
+]
+}

@@ -1,0 +1,1656 @@
+{
+ "uni": {
+  "code": "uc",
+  "short": {
+   "eus": "Kantabria",
+   "cas": "Cantabria"
+  },
+  "pub": {
+   "eus": "Kantabriako Unibertsitateak",
+   "cas": "la Universidad de Cantabria"
+  },
+  "name": {
+   "eus": "Kantabriako Unibertsitatea",
+   "cas": "Universidad de Cantabria"
+  },
+  "comm": {
+   "eus": "Kantabria",
+   "cas": "Cantabria"
+  },
+  "max": 30,
+  "src": {
+   "cuts": "https://web.unican.es/admision/procedimiento-de-ingreso-en-estudios-de-grado/admision",
+   "weights": "https://web.unican.es/admision/Documents/Acceso/Estudios%20de%20Grado%20y%20Ponderaciones%202026-27.pdf",
+   "prein": "https://web.unican.es/admision/procedimiento-de-ingreso-en-estudios-de-grado/preinscripci%C3%B3n"
+  },
+  "fpPrio": false,
+  "fpSrc": "https://web.unican.es/estudiantesuc/Documents/Normativa%20y%20Legislaci%C3%B3n/Normativa%20Grado/Normativa%20por%20T%C3%ADtulos/NORMATIVA%20GRADO%20T%C3%8DTULO%2001.pdf",
+  "checked": "2026-12-02"
+ },
+ "weights": {
+  "R1": {
+   "fisika": 0.2,
+   "kimika": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "matematika": 0.2
+  },
+  "R2": {
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "ingelesa": 0.1,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "R3": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.1
+  },
+  "R4": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "kimika": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.1
+  },
+  "R5": {
+   "artearen_historia": 0.1,
+   "atzerri2": 0.1,
+   "biologia": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.2,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.2,
+   "fisika": 0.1,
+   "gaztelania": 0.1,
+   "geografia": 0.1,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "ingelesa": 0.2,
+   "kimika": 0.1,
+   "latina": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2
+  },
+  "R6": {
+   "arte_eszenikoak": 0.2,
+   "artearen_historia": 0.2,
+   "atzerri2": 0.2,
+   "biologia": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "fisika": 0.2,
+   "gaztelania": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.2,
+   "greziera": 0.2,
+   "ingelesa": 0.2,
+   "kimika": 0.2,
+   "korua": 0.2,
+   "latina": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "marrazketa_teknikoa_ap": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.2,
+   "musika_analisia": 0.2,
+   "musika_historia": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "teknika_grafikoak": 0.2,
+   "teknologia": 0.2,
+   "zientzia_orokorrak": 0.2
+  },
+  "R7": {
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "matematika": 0.2
+  },
+  "R8": {
+   "fisika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2
+  },
+  "R9": {
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "R10": {
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "R11": {
+   "artearen_historia": 0.1,
+   "atzerri2": 0.1,
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "filosofiaren_historia": 0.2,
+   "fisika": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "kimika": 0.2,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2
+  },
+  "R12": {
+   "artearen_historia": 0.2,
+   "atzerri2": 0.1,
+   "biologia": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "fisika": 0.1,
+   "gaztelania": 0.2,
+   "geografia": 0.1,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "ingelesa": 0.1,
+   "kimika": 0.1,
+   "latina": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "mate_gz": 0.2
+  },
+  "R13": {
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "R14": {
+   "biologia": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "R15": {
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "R16": {
+   "diseinua": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "geografia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "R17": {
+   "artearen_historia": 0.1,
+   "atzerri2": 0.1,
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.2,
+   "fisika": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "kimika": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2
+  },
+  "R18": {
+   "artearen_historia": 0.1,
+   "atzerri2": 0.2,
+   "biologia": 0.2,
+   "diseinua": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.2,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.1
+  },
+  "R19": {
+   "arte_eszenikoak": 0.1,
+   "artearen_historia": 0.2,
+   "atzerri2": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "mate_gz": 0.1,
+   "oinarri_artistikoak": 0.2
+  },
+  "R20": {
+   "biologia": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "geografia": 0.1,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.1
+  },
+  "R21": {
+   "artearen_historia": 0.1,
+   "atzerri2": 0.1,
+   "biologia": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "fisika": 0.1,
+   "gaztelania": 0.2,
+   "geografia": 0.1,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "ingelesa": 0.1,
+   "kimika": 0.1,
+   "latina": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.1
+  }
+ },
+ "degrees": [
+  {
+   "key": "uc_fisica_matematicas",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Física + Matemáticas",
+   "cas": "Física + Matemáticas",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.582,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 13.387,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 13.458,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 13.002,
+     "f": ""
+    },
+    "2026": {
+     "p": 12,
+     "c": 12.408,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "uc_ingenieria_civil_gestion_de_proyectos_internacionales_de_ingenieria_civil",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Ingeniería Civil + Gestión de Proyectos Internacionales de Ingeniería Civil",
+   "cas": "Ingeniería Civil + Gestión de Proyectos Internacionales de Ingeniería Civil",
+   "w": [
+    "R2"
+   ],
+   "h": {
+    "2026": {
+     "p": 20,
+     "c": 7.525,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Gradu berria 2026/27an.",
+    "cas": "Grado nuevo en 2026/27."
+   }
+  },
+  {
+   "key": "uc_medicina",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Medicina",
+   "cas": "Medicina",
+   "w": [
+    "R3"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.778,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.691,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 13.066,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.727,
+     "f": ""
+    },
+    "2026": {
+     "p": 124,
+     "c": 12.328,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "uc_ciencias_biomedicas",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Ciencias Biomédicas",
+   "cas": "Ciencias Biomédicas",
+   "w": [
+    "R3"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.485,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.787,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.809,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.383,
+     "f": ""
+    },
+    "2026": {
+     "p": 40,
+     "c": 12.004,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "uc_enfermeria",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Enfermería",
+   "cas": "Enfermería",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.76,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.59,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.214,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.882,
+     "f": ""
+    },
+    "2026": {
+     "p": 83,
+     "c": 11.38,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "uc_administracion_y_direccion_de_empresas_economia",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Administración y Dirección de Empresas + Economía",
+   "cas": "Administración y Dirección de Empresas + Economía",
+   "w": [
+    "R5"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.629,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.92,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.345,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.787,
+     "f": ""
+    },
+    "2026": {
+     "p": 15,
+     "c": 9.653,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "uc_educacion_infantil_educacion_primaria",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Educación Infantil + Educación Primaria",
+   "cas": "Educación Infantil + Educación Primaria",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.809,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.208,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.534,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.751,
+     "f": ""
+    },
+    "2026": {
+     "p": 20,
+     "c": 11.17,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "uc_ingenieria_civil_itinerario_bilingue",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Ingeniería Civil (itinerario bilingüe)",
+   "cas": "Ingeniería Civil (itinerario bilingüe)",
+   "w": [
+    "R2"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 11.018,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.393,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.648,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 9.392,
+     "f": ""
+    }
+   },
+   "req": {
+    "eus": "Ibilbide elebiduna: ingelesa B2 egiaztatu behar da (fakultatearen esku-orria).",
+    "cas": "Itinerario bilingüe: hay que acreditar inglés B2 (folleto del centro)."
+   },
+   "note": {
+    "eus": "Plazak oinarrizko graduaren kupoaren barruan; haztapenak oinarrizko graduarenak.",
+    "cas": "Plazas incluidas en el cupo del grado base; ponderaciones del grado base."
+   }
+  },
+  {
+   "key": "uc_derecho_administracion_y_direccion_de_empresas",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Derecho + Administración y Dirección de Empresas",
+   "cas": "Derecho + Administración y Dirección de Empresas",
+   "w": [
+    "R5"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.893,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.651,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.108,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.15,
+     "f": ""
+    },
+    "2026": {
+     "p": 40,
+     "c": 8.03,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "uc_fisica",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Física",
+   "cas": "Física",
+   "w": [
+    "R7"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.6,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.694,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.47,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.801,
+     "f": ""
+    },
+    "2026": {
+     "p": 48,
+     "c": 10.97,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "uc_administracion_y_direccion_de_empresas_relaciones_laborales",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Administración y Dirección de Empresas + Relaciones Laborales",
+   "cas": "Administración y Dirección de Empresas + Relaciones Laborales",
+   "w": [
+    "R5"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.941,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 5.889,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.227,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.725,
+     "f": ""
+    },
+    "2026": {
+     "p": 25,
+     "c": 7.31,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "uc_magisterio_en_educacion_primaria",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Magisterio en Educación Primaria",
+   "cas": "Magisterio en Educación Primaria",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.524,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.584,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.796,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.149,
+     "f": ""
+    },
+    "2026": {
+     "p": 175,
+     "c": 8.55,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "uc_matematicas",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Matemáticas",
+   "cas": "Matemáticas",
+   "w": [
+    "R8"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.626,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.828,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.623,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.023,
+     "f": ""
+    },
+    "2026": {
+     "p": 48,
+     "c": 10.36,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "uc_magisterio_en_educacion_infantil",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Magisterio en Educación Infantil",
+   "cas": "Magisterio en Educación Infantil",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.66,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.735,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.059,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.519,
+     "f": ""
+    },
+    "2026": {
+     "p": 110,
+     "c": 8.395,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "uc_ingenieria_informatica",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Ingeniería Informática",
+   "cas": "Ingeniería Informática",
+   "w": [
+    "R9"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.756,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.535,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.399,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.28,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 9.095,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "uc_ingenieria_en_tecnologias_industriales",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Ingeniería en Tecnologías Industriales",
+   "cas": "Ingeniería en Tecnologías Industriales",
+   "w": [
+    "R10"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.858,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.121,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.31,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.856,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 8.759,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "uc_economia_itinerario_bilingue",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Economía (itinerario bilingüe)",
+   "cas": "Economía (itinerario bilingüe)",
+   "w": [
+    "R11"
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 6.92,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.822,
+     "f": ""
+    },
+    "2026": {
+     "p": 15,
+     "c": 5.664,
+     "f": ""
+    }
+   },
+   "req": {
+    "eus": "Ibilbide elebiduna: ingelesa B2 egiaztatu behar da (fakultatearen esku-orria).",
+    "cas": "Itinerario bilingüe: hay que acreditar inglés B2 (folleto del centro)."
+   },
+   "note": {
+    "eus": "Plazak oinarrizko graduaren kupoaren barruan; haztapenak oinarrizko graduarenak.",
+    "cas": "Plazas incluidas en el cupo del grado base; ponderaciones del grado base."
+   }
+  },
+  {
+   "key": "uc_derecho",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Derecho",
+   "cas": "Derecho",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.184,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.59,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.399,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.593,
+     "f": ""
+    },
+    "2026": {
+     "p": 125,
+     "c": 8.078,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "uc_ingenieria_de_tecnologias_de_telecomunicacion",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Ingeniería de Tecnologías de Telecomunicación",
+   "cas": "Ingeniería de Tecnologías de Telecomunicación",
+   "w": [
+    "R13"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.052,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.992,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 8.014,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.83,
+     "f": ""
+    },
+    "2026": {
+     "p": 70,
+     "c": 5.483,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "uc_ingenieria_civil",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Ingeniería Civil",
+   "cas": "Ingeniería Civil",
+   "w": [
+    "R2"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.611,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 9.583,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "uc_ingenieria_quimica",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Ingeniería Química",
+   "cas": "Ingeniería Química",
+   "w": [
+    "R14"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.935,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.062,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 5.825,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 7.975,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "uc_ingenieria_electronica_industrial_y_automatica",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Ingeniería Electrónica Industrial y Automática",
+   "cas": "Ingeniería Electrónica Industrial y Automática",
+   "w": [
+    "R15"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.662,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.318,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 9.117,
+     "f": "E"
+    },
+    "2026": {
+     "p": 45,
+     "c": 5.437,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "uc_inteligencia_de_negocio_y_analitica_de_datos",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Inteligencia de Negocio y Analítica de Datos",
+   "cas": "Inteligencia de Negocio y Analítica de Datos",
+   "w": [
+    "R16"
+   ],
+   "h": {
+    "2026": {
+     "p": 50,
+     "c": 9.504,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Gradu berria 2026/27an.",
+    "cas": "Grado nuevo en 2026/27."
+   }
+  },
+  {
+   "key": "uc_ingenieria_mecanica",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Ingeniería Mecánica",
+   "cas": "Ingeniería Mecánica",
+   "w": [
+    "R15"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 7.17,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.584,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.035,
+     "f": "E"
+    },
+    "2026": {
+     "p": 60,
+     "c": 6.426,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "uc_administracion_y_direccion_de_empresas",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Administración y Dirección de Empresas",
+   "cas": "Administración y Dirección de Empresas",
+   "w": [
+    "R17"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.433,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 5.734,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.54,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.74,
+     "f": "E"
+    },
+    "2026": {
+     "p": 175,
+     "c": 5.026,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "uc_economia",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Economía",
+   "cas": "Economía",
+   "w": [
+    "R11"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.657,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.152,
+     "f": "E"
+    },
+    "2026": {
+     "p": 105,
+     "c": 6.035,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "uc_geografia_y_ordenacion_del_territorio",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Geografía y Ordenación del Territorio",
+   "cas": "Geografía y Ordenación del Territorio",
+   "w": [
+    "R18"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 40,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "uc_gestion_de_proyectos_internacionales_de_ingenieria_civil",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Gestión de Proyectos Internacionales de Ingeniería Civil",
+   "cas": "Gestión de Proyectos Internacionales de Ingeniería Civil",
+   "w": [
+    "R2"
+   ],
+   "h": {
+    "2026": {
+     "p": 20,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Gradu berria 2026/27an.",
+    "cas": "Grado nuevo en 2026/27."
+   }
+  },
+  {
+   "key": "uc_historia",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Historia",
+   "cas": "Historia",
+   "w": [
+    "R19"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 65,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "uc_ingenieria_de_los_recursos_mineros",
+   "campus": {
+    "eus": "UC · Torrelavega",
+    "cas": "UC · Torrelavega"
+   },
+   "eus": "Ingeniería de los Recursos Mineros",
+   "cas": "Ingeniería de los Recursos Mineros",
+   "w": [
+    "R20"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 40,
+     "c": 6.41,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "uc_ingenieria_de_los_recursos_energeticos",
+   "campus": {
+    "eus": "UC · Torrelavega",
+    "cas": "UC · Torrelavega"
+   },
+   "eus": "Ingeniería de los Recursos Energéticos",
+   "cas": "Ingeniería de los Recursos Energéticos",
+   "w": [
+    "R20"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": 5.94,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "uc_ingenieria_electrica",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Ingeniería Eléctrica",
+   "cas": "Ingeniería Eléctrica",
+   "w": [
+    "R15"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 45,
+     "c": 8.604,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "uc_ingenieria_marina",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Ingeniería Marina",
+   "cas": "Ingeniería Marina",
+   "w": [
+    "R14"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 60,
+     "c": 5.03,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "uc_ingenieria_maritima_y_arquitectura_naval",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Ingeniería Marítima y Arquitectura Naval",
+   "cas": "Ingeniería Marítima y Arquitectura Naval",
+   "w": [
+    "R14"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 40,
+     "c": 5.282,
+     "f": "E"
+    }
+   },
+   "note": {
+    "eus": "2022-2023: \"Grado en Ingeniería Marítima\" (izen zaharra).",
+    "cas": "2022-2023: \"Grado en Ingeniería Marítima\" (nombre anterior)."
+   }
+  },
+  {
+   "key": "uc_ingenieria_nautica_y_transporte_maritimo",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Ingeniería Náutica y Transporte Marítimo",
+   "cas": "Ingeniería Náutica y Transporte Marítimo",
+   "w": [
+    "R14"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 60,
+     "c": 5.339,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "uc_relaciones_laborales",
+   "campus": {
+    "eus": "UC · Santander",
+    "cas": "UC · Santander"
+   },
+   "eus": "Relaciones Laborales",
+   "cas": "Relaciones Laborales",
+   "w": [
+    "R21"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 75,
+     "c": 5.592,
+     "f": "E"
+    }
+   }
+  }
+ ]
+}
