@@ -481,6 +481,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       prioYes: (c, r) => `Lehentasuna duzu: zure zikloa (${c}) gradu honen adarrari (${r}) lotuta dago.`,
       prioNo: (c, r) => `Ez duzu lehentasunik: zure zikloa (${c}) ez dago gradu honen adarrari (${r}) lotuta. Lehentasuna dutenak zure aurretik doaz, eta ebaki-notek ez dute hori islatzen.`,
       prioPick: 'Aukeratu zure zikloa (01) lehentasuna duzun jakiteko.', tagNoPrio: 'Lehentasunik ez',
+      prioOther: 'Lanbide-familiaren araberako lehentasuna EHUrena da, eta hemen ez da erakusten. Egiaztatu unibertsitate honen onarpen-arauak.',
       wipe: 'Inprimakia hustu', wiped: 'Inprimakia hustu da.', wiped2: 'Zure notak eta graduak kendu dira.', undo: 'Desegin', undoDrop: 'Ados',
       sampleBanner: 'Adibideko notak dira.', sampleBanner2: 'Aldatu zureak jartzeko, edo hasi hutsetik.',
       clear: 'Hutsetik hasi', example: 'Adibidea kargatu',
@@ -596,7 +597,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
         'Batxilergoko nota (BN): BTX1 eta BTX2ko ikasgai guztien batez bestekoa (Erlijioa kanpo), bi hamartarrekin.',
         'Sarbide-fasea (SF): 5 azterketen batez bestekoa (4, euskaratik salbuetsita bazaude), hiru hamartarrekin. Gutxienez 4.',
         'Onarpen-fasean (eta sarbide-fasean) 5 edo gehiago ateratako ikasgaiak gradu bakoitzaren taularen arabera haztatzen dira (0,1 edo 0,2). Bi onenak hartzen dira.',
-        'LHtik (goi-mailako zikloa): NAG = zikloaren nota + a·M1 + b·M2. Ez dago sarbide-faserik; onarpen-fasean gehienez 3 ikasgai + atzerriko hizkuntza bat. Lanbide-familiari lotutako adarreko graduetan lehentasuna dago.',
+        'LHtik (goi-mailako zikloa): NAG = zikloaren nota + a·M1 + b·M2. Ez dago sarbide-faserik; onarpen-fasean gehienez 3 ikasgai + atzerriko hizkuntza bat. EHUn, lanbide-familiari lotutako adarreko graduetan lehentasuna dago.',
       ],
       how2: [
         'Gradu bakoitzean zure onarpen-nota azken bost urteetako ebaki-notekin alderatzen da.',
@@ -638,6 +639,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       prioYes: (c, r) => `Tienes prioridad: tu ciclo (${c}) está vinculado a la rama de este grado (${r}).`,
       prioNo: (c, r) => `Sin prioridad: tu ciclo (${c}) no está vinculado a la rama de este grado (${r}). Quienes tienen prioridad van por delante, y las notas de corte no lo reflejan.`,
       prioPick: 'Elige tu ciclo (01) para saber si tienes prioridad.', tagNoPrio: 'Sin prioridad',
+      prioOther: 'La prioridad por familia profesional es de la EHU y aquí no se muestra. Consulta las normas de admisión de esta universidad.',
       wipe: 'Vaciar formulario', wiped: 'Formulario vaciado.', wiped2: 'Se han quitado tus notas y grados.', undo: 'Deshacer', undoDrop: 'Vale',
       sampleBanner: 'Son notas de ejemplo.', sampleBanner2: 'Cámbialas por las tuyas o empieza de cero.',
       clear: 'Empezar de cero', example: 'Cargar ejemplo',
@@ -750,7 +752,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
         'Nota de bachillerato (NB): media de todas las materias de 1.º y 2.º (sin Religión), con dos decimales.',
         'Fase de acceso (FA): media de los 5 exámenes (4 si estás exento/a de euskera), con tres decimales. Mínimo 4.',
         'Las materias de la fase de admisión (y de acceso) con 5 o más se ponderan según la tabla de cada grado (0,1 o 0,2). Se cogen las dos mejores.',
-        'Desde FP (ciclo superior): NAG = nota del ciclo + a·M1 + b·M2. No hay fase de acceso; en admisión, hasta 3 materias + una lengua extranjera. Hay prioridad en los grados de la rama vinculada a la familia profesional.',
+        'Desde FP (ciclo superior): NAG = nota del ciclo + a·M1 + b·M2. No hay fase de acceso; en admisión, hasta 3 materias + una lengua extranjera. En la EHU hay prioridad en los grados de la rama vinculada a la familia profesional.',
       ],
       how2: [
         'En cada grado se compara tu nota de admisión con las notas de corte de los últimos cinco años.',
@@ -933,6 +935,9 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
   const myCycle = () => FP() && S.fp && CYC[S.fp.cyc] || null;
   const cyN = c => S.lang === 'eu' && c.ne || c.n, cyF = c => S.lang === 'eu' && c.fe || c.f;
   const hasPrio = (d, cy) => d.rama.some(r => cy.r.includes(r));
+  // FP priority by professional family → branch: checked only for the EHU. Other universities (e.g. Madrid's
+  // distrito único, 2026-27 agreement §11) order by admission grade within each call; no priority is shown there.
+  const prioApplies = d => !!d && d.uni === 'ehu' && !!(d.rama && d.rama.length);
   // Admission-phase exams also match '<id>@adm' weights (subjects some universities weight only when taken
   // in the admission phase, e.g. Madrid: Historia de la Filosofía / de España).
   const examOf = id => { const ids = id === 'ingelesa' ? ['ingelesa', 'atzerri1'] : [id]; return { ids: ids.concat(ids.map(i => i + '@adm')) }; };
@@ -1317,14 +1322,17 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     const str = x => (Math.round(x * 1000) / 1000).toFixed(3);
     v.b1 = { mode: 'avg', avg: str(WI.bn), n: '1', rows: [] };
     v.b2 = { mode: 'avg', avg: str(WI.bn), n: '1', rows: [] };
-    for (const k of ['gazt', 'eusk', 'langG', 'histG', 'modG']) {
-      if (k === 'eusk' && v.sf.euskEx) continue;
-      const g = parseG(S.sf[k]);
-      const ok = WI.sf0 != null && g != null && !isNaN(g);
-      v.sf[k] = str(ok ? Math.min(10, Math.max(0, g + WI.sf - WI.sf0)) : WI.sf);
-    }
+    // access-phase exams: shift them all by the same amount, clamped to 0–10, so that their mean is exactly the
+    // simulated one (a plain shift + clamp would leave the mean below the target when some exams hit 10)
+    const keys = ['gazt', 'eusk', 'langG', 'histG', 'modG'].filter(k => !(k === 'eusk' && v.sf.euskEx));
+    const base = keys.map(k => { const g = parseG(S.sf[k]); return WI.sf0 != null && g != null && !isNaN(g) ? g : WI.sf; });
+    const at = d => base.map(g => Math.min(10, Math.max(0, g + d)));
+    const mean = d => at(d).reduce((a, b) => a + b, 0) / base.length;
+    let lo = -10, hi = 10;
+    for (let i = 0; i < 60; i++) { const mid = (lo + hi) / 2; if (mean(mid) < WI.sf) lo = mid; else hi = mid; }
+    at(hi).forEach((g, i) => { v.sf[keys[i]] = str(g); });
     v.adm = WI.adm.map(a => ({ s: a.s, g: str(a.g) }));
-    v.fp = { nmc: str(WI.nau) };
+    v.fp = { ...S.fp, nmc: str(WI.nau) };  // keep the chosen cycle (FP priority)
     return v;
   }
   function withView(fn) {
@@ -1424,12 +1432,12 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     const notes = [];
     if (d.w.length > 1) notes.push(`<div class="note">${L.double}</div>`);
     if (!ctx.fp && d.prio && S.mota !== 'zt') notes.push(`<div class="note prio">${L.prio}</div>`);
-    if (ctx.fp && d.rama && d.rama.length) {
+    if (ctx.fp && prioApplies(d)) {
       const cy = myCycle(), rn = d.rama.map(r => L.ramak[r]).join(' / ');
       const link = ` <a href="${FP_URL}" target="_blank" rel="noopener">${L.fpPrioLink}</a>`;
       if (cy) notes.unshift(`<div class="note ${hasPrio(d, cy) ? 'good' : 'prio'}">${hasPrio(d, cy) ? L.prioYes(esc(cyN(cy)), rn) : L.prioNo(esc(cyN(cy)), rn)}${link}</div>`);
       else notes.push(`<div class="note">${L.fpPrio(rn)} ${L.prioPick}${link}</div>`);
-    }
+    } else if (ctx.fp && !d.custom && uniOf(d) !== 'ehu') notes.push(`<div class="note">${L.prioOther}</div>`);
     if (ys.length < YEARS.length && !d.custom) notes.push(`<div class="note">${L.newDeg}</div>`);
     if (d.custom) notes.unshift(`<div class="note prio">${L.cNote}</div>`);
     else if (uniOf(d) !== 'ehu') notes.unshift(`<div class="note">${L.oUni(esc(uniName(d.uni)), UNIS[d.uni].src.prein)}</div>`);
@@ -1488,7 +1496,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       if (x.nag != null) { const df = x.nag - c; col = `<span class="diff ${df >= 0 ? 'pos' : 'neg'}">${df >= 0 ? '+' : '−'}${fmt(Math.abs(df))}</span>`; }
       else col = ctx.fp ? needText(needNAU(c, x.bon.b)) : ctx.bn != null ? needText(needSF(c, ctx.bn, x.bon.b)) : L.missing;
       return `<tr><td class="rk">${rankOf(x.d)}</td>
-        <td class="dn"><a href="#gradua-${i + 1}">${esc(nm(x.d))}</a><small>${placeOf(x.d)}${x.d.custom ? ` <span class="tag">${L.tagManual}</span>` : ''}${reqsOf(x.d.id).length || x.d.req ? ` <span class="tag req">${L.reqTag}</span>` : ''}${myCycle() && x.d.rama.length && !hasPrio(x.d, myCycle()) ? ` <span class="tag req">${L.tagNoPrio}</span>` : ''}</small></td>
+        <td class="dn"><a href="#gradua-${i + 1}">${esc(nm(x.d))}</a><small>${placeOf(x.d)}${x.d.custom ? ` <span class="tag">${L.tagManual}</span>` : ''}${reqsOf(x.d.id).length || x.d.req ? ` <span class="tag req">${L.reqTag}</span>` : ''}${myCycle() && prioApplies(x.d) && !hasPrio(x.d, myCycle()) ? ` <span class="tag req">${L.tagNoPrio}</span>` : ''}</small></td>
         <td class="num you">${x.nag == null ? L.missing : fmt(x.nag)}<span class="mob"> / ${fmt(c)}${h.f ? '<sup class="flag">*</sup>' : ''}</span>${x.nag != null ? `<small class="mob">${col.replace(/<[^>]+>/g, '')} · ${L.histShort(x.k, x.ys.length)}</small>` : ''}${x.nag != null && ctx.prov ? `<small>${L.prov}</small>` : ''}</td>
         <td class="num cut">${fmt(c)}${h.f ? '<sup class="flag">*</sup>' : ''}${(tr => tr ? `<span class="tr ${tr.sl > 0 ? 'up' : 'down'}" title="${tr.sl > 0 ? L.trUp : L.trDown}" aria-label="${tr.sl > 0 ? L.trUp : L.trDown}">${tr.sl > 0 ? '▲' : '▼'}</span>` : '')(trendOf(x.d))}</td>
         <td class="num dcol">${col}</td>
