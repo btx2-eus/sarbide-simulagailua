@@ -1,0 +1,979 @@
+{
+ "uni": {
+  "code": "ur",
+  "short": {
+   "eus": "Errioxa",
+   "cas": "La Rioja"
+  },
+  "pub": {
+   "eus": "Errioxako Unibertsitateak",
+   "cas": "la Universidad de La Rioja"
+  },
+  "name": {
+   "eus": "Errioxako Unibertsitatea (UR)",
+   "cas": "Universidad de La Rioja (UR)"
+  },
+  "comm": {
+   "eus": "Errioxa",
+   "cas": "La Rioja"
+  },
+  "max": 7,
+  "src": {
+   "cuts": "https://www.unirioja.es/administracion-y-servicios/oficina-de-estudiantes/calculo-de-la-nota-de-admision/",
+   "weights": "https://www.unirioja.es/administracion-y-servicios/oficina-de-estudiantes/calculo-de-la-nota-de-admision/",
+   "prein": "https://www.unirioja.es/administracion-y-servicios/oficina-de-estudiantes/solicitud-de-admision-a-grados/"
+  },
+  "checked": "2026-12-02"
+ },
+ "weights": {
+  "Administración y Dirección de Empresas": {
+   "atzerri1": 0.2,
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "geografia": 0.2,
+   "kimika": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.1,
+   "zientzia_orokorrak": 0.1
+  },
+  "Derecho": {
+   "artearen_historia": 0.1,
+   "atzerri1": 0.2,
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "filosofiaren_historia": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "kimika": 0.1,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.1
+  },
+  "Educación Infantil": {
+   "arte_eszenikoak": 0.2,
+   "artearen_historia": 0.2,
+   "atzerri1": 0.2,
+   "biologia": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.1,
+   "fisika": 0.2,
+   "gaztelania": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.2,
+   "greziera": 0.1,
+   "kimika": 0.2,
+   "korua": 0.2,
+   "latina": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.1,
+   "musika_analisia": 0.2,
+   "musika_historia": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "teknika_grafikoak": 0.2,
+   "teknologia": 0.1,
+   "zientzia_orokorrak": 0.2
+  },
+  "Educación Primaria": {
+   "arte_eszenikoak": 0.2,
+   "artearen_historia": 0.2,
+   "atzerri1": 0.2,
+   "biologia": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.1,
+   "fisika": 0.2,
+   "gaztelania": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.2,
+   "greziera": 0.1,
+   "kimika": 0.2,
+   "korua": 0.2,
+   "latina": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.1,
+   "musika_analisia": 0.2,
+   "musika_historia": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "teknika_grafikoak": 0.2,
+   "teknologia": 0.1,
+   "zientzia_orokorrak": 0.2
+  },
+  "Enfermería": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "kimika": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2
+  },
+  "Enología": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "zientzia_orokorrak": 0.1
+  },
+  "Estudios Ingleses": {
+   "arte_eszenikoak": 0.2,
+   "artearen_historia": 0.2,
+   "atzerri1": 0.2,
+   "diseinua": 0.1,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.1,
+   "gaztelania": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "mate_gz": 0.1,
+   "mugimenduak": 0.1,
+   "oinarri_artistikoak": 0.2
+  },
+  "Geografía e Historia": {
+   "arte_eszenikoak": 0.2,
+   "artearen_historia": 0.2,
+   "atzerri1": 0.2,
+   "diseinua": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "mate_gz": 0.2,
+   "mugimenduak": 0.1,
+   "oinarri_artistikoak": 0.2
+  },
+  "Ingeniería Agrícola": {
+   "biologia": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "geografia": 0.1,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "teknologia": 0.2,
+   "zientzia_orokorrak": 0.1
+  },
+  "Ingeniería Electrónica Industrial y Automática": {
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "Ingeniería Eléctrica": {
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "Ingeniería Informática": {
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "teknologia": 0.1
+  },
+  "Ingeniería Mecánica": {
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "Lengua y Literatura Hispánica": {
+   "arte_eszenikoak": 0.2,
+   "artearen_historia": 0.2,
+   "atzerri1": 0.2,
+   "diseinua": 0.1,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.1,
+   "gaztelania": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "mate_gz": 0.1,
+   "mugimenduak": 0.1,
+   "oinarri_artistikoak": 0.2
+  },
+  "Matemáticas": {
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "zientzia_orokorrak": 0.1
+  },
+  "Medicina": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2
+  },
+  "Química": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2
+  },
+  "Relaciones Laborales y Recursos Humanos": {
+   "artearen_historia": 0.1,
+   "atzerri1": 0.2,
+   "enpresa": 0.2,
+   "filosofiaren_historia": 0.2,
+   "fisika": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2
+  },
+  "Tecnología del Lenguaje": {
+   "artearen_historia": 0.1,
+   "atzerri1": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "fisika": 0.2,
+   "gaztelania": 0.2,
+   "geografia": 0.1,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "oinarri_artistikoak": 0.1
+  },
+  "Trabajo Social": {
+   "artearen_historia": 0.1,
+   "atzerri1": 0.2,
+   "enpresa": 0.2,
+   "filosofiaren_historia": 0.2,
+   "fisika": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.1
+  },
+  "Turismo": {
+   "artearen_historia": 0.2,
+   "atzerri1": 0.2,
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "espainiako_historia": 0.2,
+   "fisika": 0.1,
+   "geografia": 0.2,
+   "kimika": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "teknologia": 0.1,
+   "zientzia_orokorrak": 0.1
+  }
+ },
+ "degrees": [
+  {
+   "key": "ade",
+   "campus": {
+    "eus": "Logroño",
+    "cas": "Logroño"
+   },
+   "eus": "Enpresen Administrazioa eta Zuzendaritza",
+   "cas": "Administración y Dirección de Empresas",
+   "w": [
+    "Administración y Dirección de Empresas"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": 150,
+     "c": 8.2,
+     "f": "E"
+    },
+    "2025": {
+     "p": 150,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 150,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "derecho",
+   "campus": {
+    "eus": "Logroño",
+    "cas": "Logroño"
+   },
+   "eus": "Zuzenbidea",
+   "cas": "Derecho",
+   "w": [
+    "Derecho"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": 50,
+     "c": 9.42,
+     "f": ""
+    },
+    "2025": {
+     "p": 50,
+     "c": 8.749,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 8.756,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "ts",
+   "campus": {
+    "eus": "Logroño",
+    "cas": "Logroño"
+   },
+   "eus": "Gizarte Lana",
+   "cas": "Trabajo Social",
+   "w": [
+    "Trabajo Social"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": 50,
+     "c": 9.21,
+     "f": "E"
+    },
+    "2025": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": 9.031,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "rrll",
+   "campus": {
+    "eus": "Logroño",
+    "cas": "Logroño"
+   },
+   "eus": "Lan Harremanak eta Giza Baliabideak",
+   "cas": "Relaciones Laborales y Recursos Humanos",
+   "w": [
+    "Relaciones Laborales y Recursos Humanos"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": 25,
+     "c": 5.987,
+     "f": ""
+    },
+    "2025": {
+     "p": 25,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 25,
+     "c": 7.255,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "inf",
+   "campus": {
+    "eus": "Logroño",
+    "cas": "Logroño"
+   },
+   "eus": "Haur Hezkuntza",
+   "cas": "Educación Infantil",
+   "w": [
+    "Educación Infantil"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": 75,
+     "c": 7.428,
+     "f": ""
+    },
+    "2025": {
+     "p": 75,
+     "c": 7.951,
+     "f": ""
+    },
+    "2026": {
+     "p": 75,
+     "c": 7.904,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "prim",
+   "campus": {
+    "eus": "Logroño",
+    "cas": "Logroño"
+   },
+   "eus": "Lehen Hezkuntza",
+   "cas": "Educación Primaria",
+   "w": [
+    "Educación Primaria"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": 150,
+     "c": 7.621,
+     "f": ""
+    },
+    "2025": {
+     "p": 150,
+     "c": 8.077,
+     "f": ""
+    },
+    "2026": {
+     "p": 150,
+     "c": 8.165,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "turismo",
+   "campus": {
+    "eus": "Logroño",
+    "cas": "Logroño"
+   },
+   "eus": "Turismoa",
+   "cas": "Turismo",
+   "w": [
+    "Turismo"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": 25,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": 25,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 25,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "enf",
+   "campus": {
+    "eus": "Logroño",
+    "cas": "Logroño"
+   },
+   "eus": "Erizaintza",
+   "cas": "Enfermería",
+   "w": [
+    "Enfermería"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2024": {
+     "p": 120,
+     "c": 10.98,
+     "f": ""
+    },
+    "2025": {
+     "p": 120,
+     "c": 10.969,
+     "f": ""
+    },
+    "2026": {
+     "p": 120,
+     "c": 11.109,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Ez da eskaintzen ezohiko onarpen-aldian (uztaila).",
+    "cas": "No se oferta en el periodo extraordinario de admisión (julio)."
+   }
+  },
+  {
+   "key": "med",
+   "campus": {
+    "eus": "Logroño",
+    "cas": "Logroño"
+   },
+   "eus": "Medikuntza",
+   "cas": "Medicina",
+   "w": [
+    "Medicina"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2026": {
+     "p": 30,
+     "c": 12.506,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Ez da eskaintzen ezohiko onarpen-aldian (uztaila).",
+    "cas": "No se oferta en el periodo extraordinario de admisión (julio)."
+   }
+  },
+  {
+   "key": "ingleses",
+   "campus": {
+    "eus": "Logroño",
+    "cas": "Logroño"
+   },
+   "eus": "Ingeles Ikasketak",
+   "cas": "Estudios Ingleses",
+   "w": [
+    "Estudios Ingleses"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2024": {
+     "p": 25,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": 25,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 25,
+     "c": 6.475,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "geohist",
+   "campus": {
+    "eus": "Logroño",
+    "cas": "Logroño"
+   },
+   "eus": "Geografia eta Historia",
+   "cas": "Geografía e Historia",
+   "w": [
+    "Geografía e Historia"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2024": {
+     "p": 25,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": 25,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 25,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "hispanica",
+   "campus": {
+    "eus": "Logroño",
+    "cas": "Logroño"
+   },
+   "eus": "Hizkuntza eta Literatura Hispanikoa",
+   "cas": "Lengua y Literatura Hispánica",
+   "w": [
+    "Lengua y Literatura Hispánica"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2024": {
+     "p": 25,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": 25,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 25,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "teclen",
+   "campus": {
+    "eus": "Logroño",
+    "cas": "Logroño"
+   },
+   "eus": "Hizkuntzaren Teknologia",
+   "cas": "Tecnología del Lenguaje",
+   "w": [
+    "Tecnología del Lenguaje"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2026": {
+     "p": 25,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "req": {
+    "eus": "Ingelesa B2 (MCER), graduaren orriaren arabera.",
+    "cas": "Inglés B2 (MCER), según la web del grado."
+   }
+  },
+  {
+   "key": "mate",
+   "campus": {
+    "eus": "Logroño",
+    "cas": "Logroño"
+   },
+   "eus": "Matematika",
+   "cas": "Matemáticas",
+   "w": [
+    "Matemáticas"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2024": {
+     "p": 25,
+     "c": 11.158,
+     "f": ""
+    },
+    "2025": {
+     "p": 25,
+     "c": 11.389,
+     "f": ""
+    },
+    "2026": {
+     "p": 25,
+     "c": 10.607,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "kimika",
+   "campus": {
+    "eus": "Logroño",
+    "cas": "Logroño"
+   },
+   "eus": "Kimika",
+   "cas": "Química",
+   "w": [
+    "Química"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2024": {
+     "p": 50,
+     "c": 8.622,
+     "f": ""
+    },
+    "2025": {
+     "p": 50,
+     "c": 7.884,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 8.106,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "enologia",
+   "campus": {
+    "eus": "Logroño",
+    "cas": "Logroño"
+   },
+   "eus": "Enologia",
+   "cas": "Enología",
+   "w": [
+    "Enología"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2024": {
+     "p": 25,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": 25,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 25,
+     "c": 6.132,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "inform",
+   "campus": {
+    "eus": "Logroño",
+    "cas": "Logroño"
+   },
+   "eus": "Ingeniaritza Informatikoa",
+   "cas": "Ingeniería Informática",
+   "w": [
+    "Ingeniería Informática"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2024": {
+     "p": 50,
+     "c": 6.329,
+     "f": ""
+    },
+    "2025": {
+     "p": 50,
+     "c": 7.83,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 5.64,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "agricola",
+   "campus": {
+    "eus": "Logroño",
+    "cas": "Logroño"
+   },
+   "eus": "Nekazaritza Ingeniaritza",
+   "cas": "Ingeniería Agrícola",
+   "w": [
+    "Ingeniería Agrícola"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2024": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": 50,
+     "c": 6.824,
+     "f": "E"
+    },
+    "2026": {
+     "p": 50,
+     "c": 6.475,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "mecanica",
+   "campus": {
+    "eus": "Logroño",
+    "cas": "Logroño"
+   },
+   "eus": "Ingeniaritza Mekanikoa",
+   "cas": "Ingeniería Mecánica",
+   "w": [
+    "Ingeniería Mecánica"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2024": {
+     "p": 75,
+     "c": 7.612,
+     "f": "E"
+    },
+    "2025": {
+     "p": 75,
+     "c": 5.914,
+     "f": ""
+    },
+    "2026": {
+     "p": 75,
+     "c": 6.434,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "electrica",
+   "campus": {
+    "eus": "Logroño",
+    "cas": "Logroño"
+   },
+   "eus": "Ingeniaritza Elektrikoa",
+   "cas": "Ingeniería Eléctrica",
+   "w": [
+    "Ingeniería Eléctrica"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2024": {
+     "p": 25,
+     "c": 5.638,
+     "f": "E"
+    },
+    "2025": {
+     "p": 25,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 25,
+     "c": 6.304,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "electronica",
+   "campus": {
+    "eus": "Logroño",
+    "cas": "Logroño"
+   },
+   "eus": "Industria Elektronikaren eta Automatikaren Ingeniaritza",
+   "cas": "Ingeniería Electrónica Industrial y Automática",
+   "w": [
+    "Ingeniería Electrónica Industrial y Automática"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2024": {
+     "p": 25,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": 25,
+     "c": 7.65,
+     "f": ""
+    },
+    "2026": {
+     "p": 25,
+     "c": 7.43,
+     "f": ""
+    }
+   }
+  }
+ ]
+}
