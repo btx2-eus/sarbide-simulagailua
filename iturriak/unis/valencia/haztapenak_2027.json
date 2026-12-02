@@ -1,0 +1,2352 @@
+{
+"Administración y Direccción Empresas (UA, UJI, UMH, UPV, UV)": {
+"unis": [
+"UA",
+"UJI",
+"UMH",
+"UPV",
+"UV"
+],
+"w": {
+"biologia": 0.1,
+"enpresa": 0.2,
+"fisika": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"kimika": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Arqueología (UV)": {
+"unis": [
+"UV"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.1,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Arquitectura Técnica (UA, UJI, UPV)": {
+"unis": [
+"UA",
+"UJI",
+"UPV"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Bellas Artes (UMH, UPV)": {
+"unis": [
+"UMH",
+"UPV"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.1,
+"geografia": 0.1,
+"greziera": 0.2,
+"latina": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"Biología (UA, UV)": {
+"unis": [
+"UA",
+"UV"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"zientzia_orokorrak": 0.1
+}
+},
+"Bioquímica y Biologia Molecular (UJI)": {
+"unis": [
+"UJI"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"matematika": 0.2
+}
+},
+"Bioquímica y Ciencias Biomédicas (UV)": {
+"unis": [
+"UV"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"matematika": 0.2
+}
+},
+"Biotecnología (UMH, UPV, UV)": {
+"unis": [
+"UMH",
+"UPV",
+"UV"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+"Business Intelligence and Analytics / Inteligencia y Analítica de Negocios (UV)": {
+"unis": [
+"UV"
+],
+"w": {
+"biologia": 0.1,
+"enpresa": 0.2,
+"fisika": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"kimika": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Ciencia de Datos (UPV, UV)": {
+"unis": [
+"UPV",
+"UV"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+"Ciencia de Datos e Inteligencia Artificial (UMH)": {
+"unis": [
+"UMH"
+],
+"w": {
+"biologia": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.1
+}
+},
+"Ciencia y Tecnologia de los Alimentos (UMH, UPV, UV)": {
+"unis": [
+"UMH",
+"UPV",
+"UV"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1,
+"zientzia_orokorrak": 0.2
+}
+},
+"Cièncias y Tecnologías del Mar (UPV) (solo en doble grado)": {
+"unis": [
+"UPV"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"kimika": 0.2,
+"matematika": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Ciencias Ambientales (UMH, UPV, UV)": {
+"unis": [
+"UMH",
+"UPV",
+"UV"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Ciencias de la Actividad Física y del Deporte (UA, UJI, UMH, UV)": {
+"unis": [
+"UA",
+"UJI",
+"UMH",
+"UV"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.1,
+"biologia": 0.2,
+"enpresa": 0.2,
+"fisika": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"kimika": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"musika_analisia": 0.1,
+"musika_historia": 0.1,
+"zientzia_orokorrak": 0.2
+}
+},
+"Ciencias del Mar (UA)": {
+"unis": [
+"UA"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"kimika": 0.2,
+"matematika": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Ciencias Gastronómicas (UV)": {
+"unis": [
+"UV"
+],
+"w": {
+"biologia": 0.2,
+"enpresa": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Ciencias Políticas y de la Administración Pública (UV)": {
+"unis": [
+"UV"
+],
+"w": {
+"artearen_historia": 0.1,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+"Ciencias Políticas y Gestión Pública (UMH)": {
+"unis": [
+"UMH"
+],
+"w": {
+"artearen_historia": 0.1,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+"Comunicación Audiovisual (UJI, UMH, UPV, UV)": {
+"unis": [
+"UJI",
+"UMH",
+"UPV",
+"UV"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.1,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"fisika": 0.1,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"greziera": 0.1,
+"kimika": 0.1,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"Comunicación y Relaciones Públicas (UMH)": {
+"unis": [
+"UMH"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"oinarri_artistikoak": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Communication Networks and Systems (UPV) Campus Beihang (Hangzhou) en China": {
+"unis": [
+"UPV"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"marrazketa_teknikoa": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Computer Science and Technology (UPV) Campus Beihang (Hangzhou) en China": {
+"unis": [
+"UPV"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Conservación y Restauración Bienes Culturales (UPV)": {
+"unis": [
+"UPV"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.1,
+"geografia": 0.1,
+"greziera": 0.2,
+"latina": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"Criminología (UA, UV)": {
+"unis": [
+"UA",
+"UV"
+],
+"w": {
+"artearen_historia": 0.1,
+"biologia": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"kimika": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Criminología y Seguridad (UJI)": {
+"unis": [
+"UJI"
+],
+"w": {
+"artearen_historia": 0.1,
+"biologia": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"kimika": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Derecho (UA, UJI, UMH, UV)": {
+"unis": [
+"UA",
+"UJI",
+"UMH",
+"UV"
+],
+"w": {
+"artearen_historia": 0.1,
+"biologia": 0.1,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"kimika": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.1
+}
+},
+"Digital Business (UMH)": {
+"unis": [
+"UMH"
+],
+"w": {
+"artearen_historia": 0.1,
+"biologia": 0.1,
+"enpresa": 0.2,
+"fisika": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"greziera": 0.1,
+"kimika": 0.1,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+"Diseño Arquitectónico de Interiores (UPV)": {
+"unis": [
+"UPV"
+],
+"w": {
+"artearen_historia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"fisika": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+"Diseño y Desarrollo de Videojuegos (UJI)": {
+"unis": [
+"UJI"
+],
+"w": {
+"diseinua": 0.2,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+"Diseño y Desarrollo de Videojuegos y Experiencias Interactivas (UPV)": {
+"unis": [
+"UPV"
+],
+"w": {
+"diseinua": 0.2,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+"Diseño y Tecnologías Creativas (UPV)": {
+"unis": [
+"UPV"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.1,
+"geografia": 0.1,
+"greziera": 0.2,
+"latina": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.1
+}
+},
+"Economía (UA, UJI, UV)": {
+"unis": [
+"UA",
+"UJI",
+"UV"
+],
+"w": {
+"biologia": 0.1,
+"enpresa": 0.2,
+"fisika": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"kimika": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Educación Social (UV)": {
+"unis": [
+"UV"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Empresa y Tecnologia Digital (UPV)": {
+"unis": [
+"UPV"
+],
+"w": {
+"biologia": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Enfermería (UA, UJI, UMH, UV)": {
+"unis": [
+"UA",
+"UJI",
+"UMH",
+"UV"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.1,
+"kimika": 0.2,
+"matematika": 0.1
+}
+},
+"Español: Lengua y Literaturas (UA)": {
+"unis": [
+"UA"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+"Estadística Empresarial (UMH)": {
+"unis": [
+"UMH"
+],
+"w": {
+"artearen_historia": 0.1,
+"biologia": 0.1,
+"enpresa": 0.2,
+"fisika": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"kimika": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+"Estudios Árabes e Islámicos (UA)": {
+"unis": [
+"UA"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"gaztelania": 0.2,
+"geografia": 0.1,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.1
+}
+},
+"Estudios Franceses (UA)": {
+"unis": [
+"UA"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"gaztelania": 0.2,
+"geografia": 0.1,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+"Estudios Hispánicos: Lengua Española y sus Literaturas (UV)": {
+"unis": [
+"UV"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+"Estudios Ingleses (UA,UV)": {
+"unis": [
+"UA",
+"UV"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+"Estudios Ingleses / Bachelor in English Studies (UJI)": {
+"unis": [
+"UJI"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+"Farmacia (UMH, UV)": {
+"unis": [
+"UMH",
+"UV"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.1,
+"kimika": 0.2,
+"matematika": 0.2
+}
+},
+"Filología Catalana (UA, UV)": {
+"unis": [
+"UA",
+"UV"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"gaztelania": 0.2,
+"geografia": 0.1,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+"Filología Clásica (UV)": {
+"unis": [
+"UV"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+"Filosofía (UV)": {
+"unis": [
+"UV"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"oinarri_artistikoak": 0.2
+}
+},
+"Finanzas y Contabilidad (UJI, UV)": {
+"unis": [
+"UJI",
+"UV"
+],
+"w": {
+"biologia": 0.1,
+"enpresa": 0.2,
+"fisika": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"kimika": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Física (UA, UV)": {
+"unis": [
+"UA",
+"UV"
+],
+"w": {
+"biologia": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.1,
+"matematika": 0.2
+}
+},
+"Fisioterapia (UMH, UV)": {
+"unis": [
+"UMH",
+"UV"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"matematika": 0.2
+}
+},
+"Fundamentos de la Arquitectura (UA, UPV)": {
+"unis": [
+"UA",
+"UPV"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+"Gastronomía y Artes Culinarias (UA)": {
+"unis": [
+"UA"
+],
+"w": {
+"biologia": 0.2,
+"enpresa": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Geografía y Medio Ambiente (UV)": {
+"unis": [
+"UV"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.1
+}
+},
+"Geografía y Ordenación del Territorio (UA)": {
+"unis": [
+"UA"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.1
+}
+},
+"Geología (UA)": {
+"unis": [
+"UA"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.1,
+"matematika": 0.2,
+"zientzia_orokorrak": 0.1
+}
+},
+"Gestión Comercial y Márqueting (UMH)": {
+"unis": [
+"UMH"
+],
+"w": {
+"biologia": 0.1,
+"enpresa": 0.2,
+"fisika": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"kimika": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Gestión, Tecnología y Moda (UMH)": {
+"unis": [
+"UMH"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.1,
+"biologia": 0.1,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"fisika": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"greziera": 0.1,
+"kimika": 0.1,
+"latina": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Gestión del Transporte y la Logística (UPV)": {
+"unis": [
+"UPV"
+],
+"w": {
+"artearen_historia": 0.1,
+"biologia": 0.1,
+"enpresa": 0.2,
+"fisika": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+"Gestión y Administración Pública (UA, UJI, UPV)": {
+"unis": [
+"UA",
+"UJI",
+"UPV"
+],
+"w": {
+"artearen_historia": 0.1,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+"Historia (UA, UV)": {
+"unis": [
+"UA",
+"UV"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+"Historia del Arte (UV)": {
+"unis": [
+"UV"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2
+}
+},
+"Historia y Patrimonio (UJI)": {
+"unis": [
+"UJI"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+"Humanidades (UA, UJI)": {
+"unis": [
+"UA",
+"UJI"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"musika_historia": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+"Información y Documentación (UV)": {
+"unis": [
+"UV"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.1,
+"zientzia_orokorrak": 0.1
+}
+},
+"Informática Industrial y Robótica (UPV)": {
+"unis": [
+"UPV"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería Aeroespacial (UPV, UA)": {
+"unis": [
+"UPV",
+"UA"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería Agroalimentaria y Agroambiental (UMH)": {
+"unis": [
+"UMH"
+],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+"Ingeniería Agroalimentaria y del Medio Rural (UPV)": {
+"unis": [
+"UPV"
+],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+"Ingeniería Ambiental (UPV)": {
+"unis": [
+"UPV"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería Biomédica (UA, UPV)": {
+"unis": [
+"UA",
+"UPV"
+],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+"Ingeniería Civil (UA, UPV)": {
+"unis": [
+"UA",
+"UPV"
+],
+"w": {
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería de la Energía (UPV)": {
+"unis": [
+"UPV"
+],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería de Organización Industrial (UPV)": {
+"unis": [
+"UPV"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería de Tecnología y Diseño Textil (UPV) (solo doble grado)": {
+"unis": [
+"UPV"
+],
+"w": {
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería de Tecnologías de Telecomunicación (UMH, UPV)": {
+"unis": [
+"UMH",
+"UPV"
+],
+"w": {
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería de Tecnologías de Telecomunicación, Sonido e Imagen (UPV)": {
+"unis": [
+"UPV"
+],
+"w": {
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería Eléctrica (UMH, UPV)": {
+"unis": [
+"UMH",
+"UPV"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería Eléctrica para la Transición Energética (UJI)": {
+"unis": [
+"UJI"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería Electrónica de Telecomunicación (UV)": {
+"unis": [
+"UV"
+],
+"w": {
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería Electrónica Industrial (UV)": {
+"unis": [
+"UV"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería Electrónica Industrial y Automática (UPV)": {
+"unis": [
+"UPV"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería Electrónica y Automática Industrial (UMH)": {
+"unis": [
+"UMH"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería en Diseño Industrial y Desarrollo de Productos (UJI, UPV)": {
+"unis": [
+"UJI",
+"UPV"
+],
+"w": {
+"diseinua": 0.2,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería en Inteligencia Artificial (UA)": {
+"unis": [
+"UA"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería en Sonido e Imagen en Telecomunicación (UA)": {
+"unis": [
+"UA"
+],
+"w": {
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería en Tecnologías Industriales (UJI, UMH, UPV)": {
+"unis": [
+"UJI",
+"UMH",
+"UPV"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería Física (UPV)": {
+"unis": [
+"UPV"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+"Ingeniería Forestal y del Medio Natural (UPV)": {
+"unis": [
+"UPV"
+],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+"Ingeniería Geomática y Topografía (UPV)": {
+"unis": [
+"UPV"
+],
+"w": {
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería Informática (UA, UJI, UPV, UV)": {
+"unis": [
+"UA",
+"UJI",
+"UPV",
+"UV"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería Informática en Tecnologías de la Información (UMH)": {
+"unis": [
+"UMH"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería Mecánica (UJI, UMH, UPV)": {
+"unis": [
+"UJI",
+"UMH",
+"UPV"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería Multimedia (UA, UV)": {
+"unis": [
+"UA",
+"UV"
+],
+"w": {
+"diseinua": 0.2,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería Química (UA, UJI, UPV, UV)": {
+"unis": [
+"UA",
+"UJI",
+"UPV",
+"UV"
+],
+"w": {
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+"Ingeniería Robótica (UA)": {
+"unis": [
+"UA"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería Telemática (UV)": {
+"unis": [
+"UV"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Ingeniería y Gestión Empresarial (UPV)": {
+"unis": [
+"UPV"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+"Inteligencia Robótica (UJI)": {
+"unis": [
+"UJI"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Inteligencia Artificial (UPV)": {
+"unis": [
+"UPV"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Intelligent Manufacturing (UPV)* Campus Beihang (Hangzhou) en China": {
+"unis": [
+"UPV"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"International Business / Negocios Internacionales (UMH, UV)": {
+"unis": [
+"UMH",
+"UV"
+],
+"w": {
+"biologia": 0.1,
+"enpresa": 0.2,
+"fisika": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"kimika": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"International Bussines Economics/Economía de la Empresa Internacional (UJI)": {
+"unis": [
+"UJI"
+],
+"w": {
+"biologia": 0.1,
+"enpresa": 0.2,
+"fisika": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"kimika": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Lenguas Modernas y sus Literaturas (UV)": {
+"unis": [
+"UV"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"gaztelania": 0.2,
+"geografia": 0.1,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+"Logopedia (UV, UA)": {
+"unis": [
+"UV",
+"UA"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2
+}
+},
+"Maestro/a en Educación Infantil (UA, UJI, UV)": {
+"unis": [
+"UA",
+"UJI",
+"UV"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Maestro/a en Educación Primaria (UA, UJI, UV)": {
+"unis": [
+"UA",
+"UJI",
+"UV"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Márketing (UA UJI)": {
+"unis": [
+"UA",
+"UJI"
+],
+"w": {
+"biologia": 0.1,
+"enpresa": 0.2,
+"fisika": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"kimika": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Matemática Computacional (UJI)": {
+"unis": [
+"UJI"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+"Matemáticas (UA,UPV, UV). (En UPV solo dobles grados)": {
+"unis": [
+"UA",
+"UPV",
+"UV"
+],
+"w": {
+"biologia": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"zientzia_orokorrak": 0.1
+}
+},
+"Medicina (UA, UJI, UMH, UV)": {
+"unis": [
+"UA",
+"UJI",
+"UMH",
+"UV"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"matematika": 0.2
+}
+},
+"Nutrición Humana y Dietética (UA, UV)": {
+"unis": [
+"UA",
+"UV"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"matematika": 0.2
+}
+},
+"Odontología (UV)": {
+"unis": [
+"UV"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"matematika": 0.2
+}
+},
+"Óptica y Optometría (UA, UV)": {
+"unis": [
+"UA",
+"UV"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2
+}
+},
+"Organización Eventos, Protocolo y Relaciones Institucionales (UMH)": {
+"unis": [
+"UMH"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"oinarri_artistikoak": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Pedagogía (UV)": {
+"unis": [
+"UV"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"fisika": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.1,
+"kimika": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_historia": 0.1,
+"oinarri_artistikoak": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Periodismo (UJI, UMH, UV)": {
+"unis": [
+"UJI",
+"UMH",
+"UV"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.1,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"fisika": 0.1,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"greziera": 0.2,
+"kimika": 0.1,
+"latina": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"oinarri_artistikoak": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Podología (UMH, UV)": {
+"unis": [
+"UMH",
+"UV"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.1,
+"kimika": 0.2,
+"matematika": 0.1
+}
+},
+"Psicología (UJI, UMH, UV)": {
+"unis": [
+"UJI",
+"UMH",
+"UV"
+],
+"w": {
+"biologia": 0.2,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"kimika": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Publicidad y Comunicación Corporativa (UJI)": {
+"unis": [
+"UJI"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"oinarri_artistikoak": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Publicidad y Relaciones Públicas (UA)": {
+"unis": [
+"UA"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"oinarri_artistikoak": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Química (UA, UJI, UPV, UV). (En la UPV solo en doble grado)": {
+"unis": [
+"UA",
+"UJI",
+"UPV",
+"UV"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2
+}
+},
+"Relaciones Internacionales (UA, UV). (En UV solo doble grado)": {
+"unis": [
+"UA",
+"UV"
+],
+"w": {
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.1,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.2,
+"kimika": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+"Relaciones Laborales y Recursos Humanos (UA, UJI, UMH, UV)": {
+"unis": [
+"UA",
+"UJI",
+"UMH",
+"UV"
+],
+"w": {
+"artearen_historia": 0.1,
+"enpresa": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+"Robotics Engineering (UPV) Campus Beihang (Hangzhou) en China": {
+"unis": [
+"UPV"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Seguridad Pública y Privada (UMH)": {
+"unis": [
+"UMH"
+],
+"w": {
+"artearen_historia": 0.1,
+"biologia": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"kimika": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Sociología (UA, UV)": {
+"unis": [
+"UA",
+"UV"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.1,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.1,
+"marrazketa_teknikoa": 0.1,
+"marrazketa_teknikoa_ap": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.1,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"Tecnología Digital y Multimedia (UPV)": {
+"unis": [
+"UPV"
+],
+"w": {
+"diseinua": 0.2,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Tecnologías Interactivas (UPV)": {
+"unis": [
+"UPV"
+],
+"w": {
+"diseinua": 0.2,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"Terapia Ocupacional (UMH)": {
+"unis": [
+"UMH"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2
+}
+},
+"Trabajo Social (UA, UV)": {
+"unis": [
+"UA",
+"UV"
+],
+"w": {
+"artearen_historia": 0.1,
+"enpresa": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+"Traducción e Interpretación (UA, UJI)": {
+"unis": [
+"UA",
+"UJI"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+"Traducción y Mediación Interlingüística (UV)": {
+"unis": [
+"UV"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+"Turismo (UA, UJI, UV)": {
+"unis": [
+"UA",
+"UJI",
+"UV"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"fisika": 0.1,
+"gaztelania": 0.1,
+"geografia": 0.2,
+"geologia": 0.1,
+"greziera": 0.1,
+"kimika": 0.1,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+}
+}
