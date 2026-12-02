@@ -53,6 +53,13 @@ button, input, select { font: inherit; color: inherit; }
 .top { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 14px 24px; }
 .top h1 { font-size: clamp(1.6rem, 3.4vw, 2.25rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.025em; }
 .top h1 small { display: block; font-weight: 400; font-size: 1rem; line-height: 1.45; color: var(--muted); letter-spacing: 0; margin-top: 8px; max-width: 60ch; }
+.top h1 { flex: 1 1 22rem; min-width: 0; }
+.brand { flex: none; display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
+.brand .logo { display: block; height: 52px; width: auto; }
+@media (max-width: 520px) {
+  .brand { order: -1; width: 100%; flex-direction: row; align-items: center; justify-content: space-between; }
+  .brand .logo { height: 40px; }
+}
 .lang { display: inline-flex; padding: 3px; background: var(--surface); border-radius: 10px; gap: 2px; }
 .lang button { border: 0; background: transparent; padding: 5px 12px; cursor: pointer; font-weight: 700; font-size: .85rem; border-radius: 7px; color: var(--muted); }
 .lang button[aria-pressed="true"] { background: var(--bg); color: var(--ink); box-shadow: 0 1px 2px rgba(22, 26, 35, .12); }
@@ -1681,9 +1688,10 @@ footer a { color: var(--accent); }
     document.title = L.title;
     app.innerHTML = `
       <header class="top"><h1>${L.title}<small>${L.lead}</small></h1>
+        <div class="brand"><img class="logo" src="__LOGO__" width="400" height="181" alt="La Salle Donostia">
         <div class="lang" role="group" aria-label="Hizkuntza / Idioma">
           <button type="button" data-act="lang" data-v="eu" aria-pressed="${S.lang === 'eu'}">EUS</button>
-          <button type="button" data-act="lang" data-v="es" aria-pressed="${S.lang === 'es'}">CAS</button></div></header>
+          <button type="button" data-act="lang" data-v="es" aria-pressed="${S.lang === 'es'}">CAS</button></div></div></header>
       ${getMine() ? `<div class="banner"><span><b>${L.exMine}</b> ${L.exMine2}</span><span class="bbtns"><button type="button" class="btn solid" data-act="restore">${L.exBack}</button><button type="button" class="btn quiet" data-act="dropmine">${L.exDrop}</button></span></div>`
         : getUndo() ? `<div class="banner undo"><span><b>${L.wiped}</b> ${L.wiped2}</span><span class="bbtns"><button type="button" class="btn solid" data-act="undo">${L.undo}</button><button type="button" class="btn quiet" data-act="dropundo">${L.undoDrop}</button></span></div>`
         : S.sample ? `<div class="banner"><span><b>${L.sampleBanner}</b> ${L.sampleBanner2}</span><button type="button" class="btn solid" data-act="clear">${L.clear}</button></div>`
