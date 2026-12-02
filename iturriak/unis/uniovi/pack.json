@@ -1,0 +1,2763 @@
+{
+ "uni": {
+  "code": "uniovi",
+  "short": {
+   "eus": "Asturias",
+   "cas": "Asturias"
+  },
+  "pub": {
+   "eus": "Oviedoko Unibertsitateak",
+   "cas": "la Universidad de Oviedo"
+  },
+  "name": {
+   "eus": "Oviedoko Unibertsitatea",
+   "cas": "Universidad de Oviedo"
+  },
+  "comm": {
+   "eus": "Asturias",
+   "cas": "Asturias"
+  },
+  "max": 6,
+  "src": {
+   "cuts": "https://www.uniovi.es/documents/39158/13774579/Notas+de+Corte.pdf/3e1a3cf9-26d3-9247-ac06-8ac786a5a93f",
+   "weights": "https://www.uniovi.es/documents/39158/11285156/D%C3%ADptico+Ponderaciones+PAU.pdf/b4c79df3-6fd2-215f-daad-0f776d5fa57b",
+   "prein": "https://www.uniovi.es/estudia/grados/sobrelosgrados/preinscripcionymatricula"
+  },
+  "fpPrio": false,
+  "fpSrc": "https://miprincipado.asturias.es/bopa/2017/05/29/2017-05475.pdf",
+  "checked": "2026-12-02"
+ },
+ "weights": {
+  "R1": {
+   "arte_eszenikoak": 0.1,
+   "geografia": 0.1,
+   "greziera": 0.2,
+   "artearen_historia": 0.1,
+   "mugimenduak": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "latina": 0.2,
+   "atzerri2": 0.1
+  },
+  "R2": {
+   "arte_eszenikoak": 0.1,
+   "geografia": 0.1,
+   "greziera": 0.2,
+   "artearen_historia": 0.1,
+   "enpresa": 0.1,
+   "mugimenduak": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "latina": 0.2,
+   "mate_gz": 0.1,
+   "atzerri2": 0.2
+  },
+  "R3": {
+   "filosofiaren_historia": 0.2,
+   "biologia": 0.1,
+   "fisika": 0.1,
+   "geografia": 0.1,
+   "greziera": 0.2,
+   "artearen_historia": 0.1,
+   "enpresa": 0.1,
+   "mugimenduak": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "atzerri2": 0.2
+  },
+  "R4": {
+   "mugimenduak": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.1,
+   "matematika": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "atzerri2": 0.2
+  },
+  "R5": {
+   "mugimenduak": 0.1,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.1,
+   "arte_eszenikoak": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "atzerri2": 0.2
+  },
+  "R6": {
+   "mugimenduak": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "arte_eszenikoak": 0.1,
+   "mate_gz": 0.1,
+   "latina": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "diseinua": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "musika_historia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "atzerri2": 0.2
+  },
+  "R7": {
+   "literatura_dramatikoa": 0.2,
+   "mugimenduak": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "musika_analisia": 0.2,
+   "arte_eszenikoak": 0.2,
+   "mate_gz": 0.1,
+   "latina": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "korua": 0.2,
+   "musika_historia": 0.2,
+   "atzerri2": 0.2
+  },
+  "R8": {
+   "literatura_dramatikoa": 0.2,
+   "mugimenduak": 0.1,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "arte_eszenikoak": 0.2,
+   "mate_gz": 0.1,
+   "latina": 0.2,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "atzerri2": 0.2
+  },
+  "R9": {
+   "literatura_dramatikoa": 0.1,
+   "mugimenduak": 0.1,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "greziera": 0.2,
+   "artearen_historia": 0.1,
+   "arte_eszenikoak": 0.1,
+   "mate_gz": 0.1,
+   "latina": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "atzerri2": 0.2
+  },
+  "R10": {
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "zientzia_orokorrak": 0.1,
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2
+  },
+  "R11": {
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2
+  },
+  "R12": {
+   "matematika": 0.2,
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.1
+  },
+  "R13": {
+   "matematika": 0.2,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "geografia": 0.1
+  },
+  "R14": {
+   "mate_gz": 0.1,
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2
+  },
+  "R15": {
+   "biologia": 0.2,
+   "kimika": 0.2
+  },
+  "R16": {
+   "biologia": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.1,
+   "fisika": 0.1,
+   "matematika": 0.2,
+   "filosofiaren_historia": 0.2,
+   "atzerri2": 0.2
+  },
+  "R17": {
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.1,
+   "ingelesa": 0.2
+  },
+  "R18": {
+   "filosofiaren_historia": 0.1,
+   "gaztelania": 0.1,
+   "arte_eszenikoak": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "biologia": 0.2,
+   "kimika": 0.2,
+   "geografia": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "teknika_grafikoak": 0.1,
+   "mugimenduak": 0.1,
+   "ingelesa": 0.1
+  },
+  "R19": {
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "ingelesa": 0.2,
+   "atzerri1": 0.1,
+   "atzerri2": 0.1
+  },
+  "R20": {
+   "filosofiaren_historia": 0.2,
+   "matematika": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "biologia": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "teknologia": 0.1,
+   "ingelesa": 0.2
+  },
+  "R21": {
+   "filosofiaren_historia": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "ingelesa": 0.2,
+   "atzerri1": 0.1,
+   "atzerri2": 0.1
+  },
+  "R22": {
+   "filosofiaren_historia": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.1,
+   "ingelesa": 0.2,
+   "atzerri1": 0.1,
+   "atzerri2": 0.1
+  },
+  "R23": {
+   "filosofiaren_historia": 0.2,
+   "matematika": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "teknologia": 0.1,
+   "biologia": 0.2,
+   "ingelesa": 0.2,
+   "atzerri1": 0.1,
+   "atzerri2": 0.1
+  },
+  "R24": {
+   "filosofiaren_historia": 0.2,
+   "arte_eszenikoak": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "mugimenduak": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.1,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.1,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2
+  },
+  "R25": {
+   "matematika": 0.1,
+   "mate_gz": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "ingelesa": 0.2
+  },
+  "R26": {
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.1,
+   "gaztelania": 0.2,
+   "arte_eszenikoak": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "mugimenduak": 0.1,
+   "geografia": 0.1,
+   "ingelesa": 0.2
+  },
+  "R27": {
+   "filosofiaren_historia": 0.2,
+   "arte_eszenikoak": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "mugimenduak": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.1,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.1,
+   "geologia": 0.1,
+   "kimika": 0.1
+  },
+  "R28": {
+   "mate_gz": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2
+  },
+  "R29": {
+   "matematika": 0.1,
+   "mate_gz": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "artearen_historia": 0.2,
+   "ingelesa": 0.2,
+   "atzerri1": 0.1,
+   "atzerri2": 0.1
+  },
+  "R30": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1
+  },
+  "R31": {
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2
+  },
+  "R32": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.1,
+   "teknologia": 0.2,
+   "enpresa": 0.1
+  },
+  "R33": {
+   "biologia": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "teknologia": 0.2
+  },
+  "R34": {
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "teknologia": 0.2
+  },
+  "R35": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1
+  },
+  "R36": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "zientzia_orokorrak": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "teknologia": 0.2,
+   "enpresa": 0.1
+  },
+  "R37": {
+   "matematika": 0.2,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.1,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.2
+  },
+  "R38": {
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2
+  },
+  "R39": {
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2
+  },
+  "R40": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.1
+  },
+  "R41": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "diseinua": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "ingelesa": 0.1
+  }
+ },
+ "degrees": [
+  {
+   "key": "estudios_clasicos_y_romanicos",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Estudios Clásicos y Románicos",
+   "cas": "Estudios Clásicos y Románicos",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 23,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "estudios_ingleses",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Estudios Ingleses",
+   "cas": "Estudios Ingleses",
+   "w": [
+    "R2"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 127,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "filosofia",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Filosofía",
+   "cas": "Filosofía",
+   "w": [
+    "R3"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.306,
+     "f": "E"
+    },
+    "2026": {
+     "p": 48,
+     "c": 5.3,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "geografia_y_ordenacion_del_territorio",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Geografía y Ordenación del Territorio",
+   "cas": "Geografía y Ordenación del Territorio",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 6.398,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 28,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "historia",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Historia",
+   "cas": "Historia",
+   "w": [
+    "R5"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 97,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "historia_del_arte",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Historia del Arte",
+   "cas": "Historia del Arte",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 57,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "historia_y_ciencias_de_la_musica",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Historia y Ciencias de la Música",
+   "cas": "Historia y Ciencias de la Música",
+   "w": [
+    "R7"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 38,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "lengua_espanola_y_sus_literaturas",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Lengua Española y sus Literaturas",
+   "cas": "Lengua Española y sus Literaturas",
+   "w": [
+    "R8"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 77,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "lenguas_modernas_y_sus_literaturas",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Lenguas Modernas y sus Literaturas",
+   "cas": "Lenguas Modernas y sus Literaturas",
+   "w": [
+    "R9"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 127,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "biologia",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Biología",
+   "cas": "Biología",
+   "w": [
+    "R10"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 9.95,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.734,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.336,
+     "f": ""
+    },
+    "2026": {
+     "p": 100,
+     "c": 10.5,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "biotecnologia",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Biotecnología",
+   "cas": "Biotecnología",
+   "w": [
+    "R11"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 11.93,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.57,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.123,
+     "f": ""
+    },
+    "2026": {
+     "p": 42,
+     "c": 12.466,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "matematicas_fisica_opcion_a_predomina_matematicas",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Matemáticas + Física (opción A, predomina Matemáticas)",
+   "cas": "Matemáticas + Física (opción A, predomina Matemáticas)",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 12.825,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 13.033,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 29,
+     "c": 10.61,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "matematicas_fisica_opcion_b_predomina_fisica",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Matemáticas + Física (opción B, predomina Física)",
+   "cas": "Matemáticas + Física (opción B, predomina Física)",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 12.804,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 13.384,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.559,
+     "f": ""
+    },
+    "2026": {
+     "p": 29,
+     "c": 11.128,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "fisica",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Física",
+   "cas": "Física",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 11.236,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.814,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.991,
+     "f": ""
+    },
+    "2026": {
+     "p": 55,
+     "c": 9.955,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "geologia",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Geología",
+   "cas": "Geología",
+   "w": [
+    "R13"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 47,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "matematicas",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Matemáticas",
+   "cas": "Matemáticas",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 12.024,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.364,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.536,
+     "f": ""
+    },
+    "2026": {
+     "p": 45,
+     "c": 10.114,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "quimica",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Química",
+   "cas": "Química",
+   "w": [
+    "R14"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 5.816,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 8.834,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 8.328,
+     "f": ""
+    },
+    "2026": {
+     "p": 87,
+     "c": 8.092,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Ibilbide elebiduna du (ingelesa).",
+    "cas": "Tiene itinerario bilingüe (inglés)."
+   }
+  },
+  {
+   "key": "enfermeria_oviedo",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Enfermería",
+   "cas": "Enfermería",
+   "w": [
+    "R15"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 12.37,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.24,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.116,
+     "f": ""
+    },
+    "2026": {
+     "p": 96,
+     "c": 12.241,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "enfermeria_gijon",
+   "campus": {
+    "eus": "Uniovi · Gijón",
+    "cas": "Uniovi · Gijón"
+   },
+   "eus": "Enfermería",
+   "cas": "Enfermería",
+   "w": [
+    "R15"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 12.044,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.024,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.9,
+     "f": ""
+    },
+    "2026": {
+     "p": 75,
+     "c": 12.03,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Zentro publiko atxikia (Gijóngo Erizaintza Fakultatea).",
+    "cas": "Centro adscrito público (Facultad de Enfermería de Gijón)."
+   }
+  },
+  {
+   "key": "fisioterapia",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Fisioterapia",
+   "cas": "Fisioterapia",
+   "w": [
+    "R15"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 11.84,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.57,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.564,
+     "f": ""
+    },
+    "2026": {
+     "p": 56,
+     "c": 11.64,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "logopedia",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Logopedia",
+   "cas": "Logopedia",
+   "w": [
+    "R16"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 9.88,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.94,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.902,
+     "f": ""
+    },
+    "2026": {
+     "p": 28,
+     "c": 10.614,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "medicina",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Medicina",
+   "cas": "Medicina",
+   "w": [
+    "R15"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 12.874,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.89,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.784,
+     "f": ""
+    },
+    "2026": {
+     "p": 162,
+     "c": 12.9,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "odontologia",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Odontología",
+   "cas": "Odontología",
+   "w": [
+    "R15"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 12.484,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.599,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.7,
+     "f": ""
+    },
+    "2026": {
+     "p": 22,
+     "c": 12.74,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "psicologia",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Psicología",
+   "cas": "Psicología",
+   "w": [
+    "R16"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 11.325,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.641,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.315,
+     "f": ""
+    },
+    "2026": {
+     "p": 115,
+     "c": 11.386,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "administracion_y_direccion_de_empresas",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Administración y Dirección de Empresas",
+   "cas": "Administración y Dirección de Empresas",
+   "w": [
+    "R17"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 8.002,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 8.204,
+     "f": "E"
+    },
+    "2026": {
+     "p": 250,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Ibilbide elebiduna du (ingelesa). Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
+    "cas": "Tiene itinerario bilingüe (inglés). Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés — · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés — · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+   }
+  },
+  {
+   "key": "ciencias_de_la_actividad_fisica_y_del_deporte",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Ciencias de la Actividad Física y del Deporte",
+   "cas": "Ciencias de la Actividad Física y del Deporte",
+   "w": [
+    "R18"
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 11.13,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.152,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 11.264,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,1 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa 0,1 · frantsesa — · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,1 · francés — · alemán —. 2.ª lengua extranjera: inglés 0,1 · francés — · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+   }
+  },
+  {
+   "key": "comercio_y_marketing",
+   "campus": {
+    "eus": "Uniovi · Gijón",
+    "cas": "Uniovi · Gijón"
+   },
+   "eus": "Comercio y Marketing",
+   "cas": "Comercio y Marketing",
+   "w": [
+    "R19"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.14,
+     "f": "E"
+    },
+    "2026": {
+     "p": 186,
+     "c": 6.864,
+     "f": "E"
+    }
+   },
+   "note": {
+    "eus": "Ibilbide elebiduna du (ingelesa). Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
+    "cas": "Tiene itinerario bilingüe (inglés). Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. 2.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+   }
+  },
+  {
+   "key": "contabilidad_y_finanzas",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Contabilidad y Finanzas",
+   "cas": "Contabilidad y Finanzas",
+   "w": [
+    "R17"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 95,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Ibilbide elebiduna du (ingelesa). Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
+    "cas": "Tiene itinerario bilingüe (inglés). Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés — · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés — · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+   }
+  },
+  {
+   "key": "criminologia",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Criminología",
+   "cas": "Criminología",
+   "w": [
+    "R20"
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 11.446,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.177,
+     "f": ""
+    },
+    "2026": {
+     "p": 25,
+     "c": 11.016,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés — · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés — · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+   }
+  },
+  {
+   "key": "derecho",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Derecho",
+   "cas": "Derecho",
+   "w": [
+    "R21"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.23,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.266,
+     "f": "E"
+    },
+    "2026": {
+     "p": 300,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. 2.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+   }
+  },
+  {
+   "key": "ade_derecho",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "ADE + Derecho",
+   "cas": "ADE + Derecho",
+   "w": [
+    "R22"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 10.702,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.934,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.984,
+     "f": ""
+    },
+    "2026": {
+     "p": 115,
+     "c": 8.518,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. 2.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+   }
+  },
+  {
+   "key": "criminologia_derecho",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Criminología + Derecho",
+   "cas": "Criminología + Derecho",
+   "w": [
+    "R23"
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 11.305,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.164,
+     "f": ""
+    },
+    "2026": {
+     "p": 35,
+     "c": 11.018,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. 2.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+   }
+  },
+  {
+   "key": "pedagogia_educacion_social",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Pedagogía + Educación Social",
+   "cas": "Pedagogía + Educación Social",
+   "w": [
+    "R24"
+   ],
+   "h": {
+    "2026": {
+     "p": 40,
+     "c": 10.111,
+     "f": "E"
+    }
+   },
+   "note": {
+    "eus": "Gradu bikoitz berria: haztapenak bi graduen taulen maximoa (gure estimazioa).",
+    "cas": "Doble grado nuevo: ponderaciones = máximo de las de los dos grados (estimación nuestra)."
+   }
+  },
+  {
+   "key": "economia",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Economía",
+   "cas": "Economía",
+   "w": [
+    "R17"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 115,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Ibilbide elebiduna du (ingelesa). Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
+    "cas": "Tiene itinerario bilingüe (inglés). Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés — · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés — · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+   }
+  },
+  {
+   "key": "gestion_y_administracion_publica_online",
+   "campus": {
+    "eus": "Uniovi · Gijón",
+    "cas": "Uniovi · Gijón"
+   },
+   "eus": "Gestión y Administración Pública (online)",
+   "cas": "Gestión y Administración Pública (online)",
+   "w": [
+    "R25"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.08,
+     "f": "E"
+    },
+    "2026": {
+     "p": 35,
+     "c": 5.55,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés — · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés — · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+   }
+  },
+  {
+   "key": "maestro_en_educacion_infantil",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Maestro en Educación Infantil",
+   "cas": "Maestro en Educación Infantil",
+   "w": [
+    "R26"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 8.796,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.23,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.402,
+     "f": ""
+    },
+    "2026": {
+     "p": 96,
+     "c": 9.316,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+   }
+  },
+  {
+   "key": "maestro_en_educacion_primaria",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Maestro en Educación Primaria",
+   "cas": "Maestro en Educación Primaria",
+   "w": [
+    "R26"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 9.516,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.112,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.002,
+     "f": ""
+    },
+    "2026": {
+     "p": 168,
+     "c": 9.4,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Ibilbide elebiduna du (ingelesa). Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
+    "cas": "Tiene itinerario bilingüe (inglés). Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+   }
+  },
+  {
+   "key": "maestro_en_educacion_infantil_primaria",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Maestro en Educación Infantil + Primaria",
+   "cas": "Maestro en Educación Infantil + Primaria",
+   "w": [
+    "R26"
+   ],
+   "h": {
+    "2025": {
+     "p": null,
+     "c": 11.258,
+     "f": ""
+    },
+    "2026": {
+     "p": 20,
+     "c": 11.202,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+   }
+  },
+  {
+   "key": "maestro_en_educacion_primaria_infantil",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Maestro en Educación Primaria + Infantil",
+   "cas": "Maestro en Educación Primaria + Infantil",
+   "w": [
+    "R26"
+   ],
+   "h": {
+    "2025": {
+     "p": null,
+     "c": 11.298,
+     "f": ""
+    },
+    "2026": {
+     "p": 20,
+     "c": 11.74,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+   }
+  },
+  {
+   "key": "pedagogia",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Pedagogía",
+   "cas": "Pedagogía",
+   "w": [
+    "R27"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 9.318,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.93,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.316,
+     "f": ""
+    },
+    "2026": {
+     "p": 56,
+     "c": 6.898,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "relaciones_laborales_y_recursos_humanos",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Relaciones Laborales y Recursos Humanos",
+   "cas": "Relaciones Laborales y Recursos Humanos",
+   "w": [
+    "R17"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 85,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés — · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés — · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+   }
+  },
+  {
+   "key": "trabajo_social",
+   "campus": {
+    "eus": "Uniovi · Gijón",
+    "cas": "Uniovi · Gijón"
+   },
+   "eus": "Trabajo Social",
+   "cas": "Trabajo Social",
+   "w": [
+    "R28"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 95,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "turismo",
+   "campus": {
+    "eus": "Uniovi · Gijón",
+    "cas": "Uniovi · Gijón"
+   },
+   "eus": "Turismo",
+   "cas": "Turismo",
+   "w": [
+    "R29"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. 2.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+   }
+  },
+  {
+   "key": "ciencia_e_ingenieria_de_datos",
+   "campus": {
+    "eus": "Uniovi · Gijón",
+    "cas": "Uniovi · Gijón"
+   },
+   "eus": "Ciencia e Ingeniería de Datos",
+   "cas": "Ciencia e Ingeniería de Datos",
+   "w": [
+    "R30"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 7.752,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.2,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.014,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 9.232,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "ingenieria_civil_ingenieria_de_los_recursos_mineros_y_energeticos",
+   "campus": {
+    "eus": "Uniovi · Mieres",
+    "cas": "Uniovi · Mieres"
+   },
+   "eus": "Ingeniería Civil + Ingeniería de los Recursos Mineros y Energéticos",
+   "cas": "Ingeniería Civil + Ingeniería de los Recursos Mineros y Energéticos",
+   "w": [
+    "R31"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.241,
+     "f": ""
+    },
+    "2026": {
+     "p": 18,
+     "c": 10.368,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "ingenieria_en_tecnologias_y_servicios_de_telecomunicacion_ciencia_e_ingenieria_de_datos",
+   "campus": {
+    "eus": "Uniovi · Gijón",
+    "cas": "Uniovi · Gijón"
+   },
+   "eus": "Ingeniería en Tecnologías y Servicios de Telecomunicación + Ciencia e Ingeniería de Datos",
+   "cas": "Ingeniería en Tecnologías y Servicios de Telecomunicación + Ciencia e Ingeniería de Datos",
+   "w": [
+    "R32"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 11.336,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.682,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.802,
+     "f": ""
+    },
+    "2026": {
+     "p": 5,
+     "c": 10.322,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "ingenieria_informatica_del_software_matematicas",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Ingeniería Informática del Software + Matemáticas",
+   "cas": "Ingeniería Informática del Software + Matemáticas",
+   "w": [
+    "R33"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 12.513,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 13.402,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.804,
+     "f": ""
+    },
+    "2026": {
+     "p": 9,
+     "c": 13.0,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "ingenieria_informatica_en_tecnologias_de_la_informacion_ciencia_e_ingenieria_de_datos",
+   "campus": {
+    "eus": "Uniovi · Gijón",
+    "cas": "Uniovi · Gijón"
+   },
+   "eus": "Ingeniería Informática en Tecnologías de la Información + Ciencia e Ingeniería de Datos",
+   "cas": "Ingeniería Informática en Tecnologías de la Información + Ciencia e Ingeniería de Datos",
+   "w": [
+    "R30"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 11.852,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 13.336,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 13.248,
+     "f": ""
+    },
+    "2026": {
+     "p": 5,
+     "c": 8.154,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "ingenieria_civil",
+   "campus": {
+    "eus": "Uniovi · Mieres",
+    "cas": "Uniovi · Mieres"
+   },
+   "eus": "Ingeniería Civil",
+   "cas": "Ingeniería Civil",
+   "w": [
+    "R34"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 55,
+     "c": 7.2,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "ingenieria_de_los_recursos_mineros_y_energeticos",
+   "campus": {
+    "eus": "Uniovi · Mieres",
+    "cas": "Uniovi · Mieres"
+   },
+   "eus": "Ingeniería de los Recursos Mineros y Energéticos",
+   "cas": "Ingeniería de los Recursos Mineros y Energéticos",
+   "w": [
+    "R31"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 35,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ingenieria_de_organizacion_industrial",
+   "campus": {
+    "eus": "Uniovi · Gijón",
+    "cas": "Uniovi · Gijón"
+   },
+   "eus": "Ingeniería de Organización Industrial",
+   "cas": "Ingeniería de Organización Industrial",
+   "w": [
+    "R35"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 8.642,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.196,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.218,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 10.794,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Ibilbide elebiduna du (ingelesa).",
+    "cas": "Tiene itinerario bilingüe (inglés)."
+   }
+  },
+  {
+   "key": "ingenieria_de_tecnologias_industriales",
+   "campus": {
+    "eus": "Uniovi · Gijón",
+    "cas": "Uniovi · Gijón"
+   },
+   "eus": "Ingeniería de Tecnologías Industriales",
+   "cas": "Ingeniería de Tecnologías Industriales",
+   "w": [
+    "R35"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 130,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Ibilbide elebiduna du (ingelesa).",
+    "cas": "Tiene itinerario bilingüe (inglés)."
+   }
+  },
+  {
+   "key": "ingenieria_de_tecnologias_mineras",
+   "campus": {
+    "eus": "Uniovi · Mieres",
+    "cas": "Uniovi · Mieres"
+   },
+   "eus": "Ingeniería de Tecnologías Mineras",
+   "cas": "Ingeniería de Tecnologías Mineras",
+   "w": [
+    "R36"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 40,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ingenieria_electrica",
+   "campus": {
+    "eus": "Uniovi · Gijón",
+    "cas": "Uniovi · Gijón"
+   },
+   "eus": "Ingeniería Eléctrica",
+   "cas": "Ingeniería Eléctrica",
+   "w": [
+    "R35"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 65,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Ibilbide elebiduna du (ingelesa).",
+    "cas": "Tiene itinerario bilingüe (inglés)."
+   }
+  },
+  {
+   "key": "ingenieria_electronica_industrial_y_automatica",
+   "campus": {
+    "eus": "Uniovi · Gijón",
+    "cas": "Uniovi · Gijón"
+   },
+   "eus": "Ingeniería Electrónica Industrial y Automática",
+   "cas": "Ingeniería Electrónica Industrial y Automática",
+   "w": [
+    "R35"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 95,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Ibilbide elebiduna du (ingelesa).",
+    "cas": "Tiene itinerario bilingüe (inglés)."
+   }
+  },
+  {
+   "key": "ingenieria_en_tecnologias_y_servicios_de_telecomunicacion",
+   "campus": {
+    "eus": "Uniovi · Gijón",
+    "cas": "Uniovi · Gijón"
+   },
+   "eus": "Ingeniería en Tecnologías y Servicios de Telecomunicación",
+   "cas": "Ingeniería en Tecnologías y Servicios de Telecomunicación",
+   "w": [
+    "R32"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 95,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Ibilbide elebiduna du (ingelesa).",
+    "cas": "Tiene itinerario bilingüe (inglés)."
+   }
+  },
+  {
+   "key": "ingenieria_forestal_y_del_medio_natural",
+   "campus": {
+    "eus": "Uniovi · Mieres",
+    "cas": "Uniovi · Mieres"
+   },
+   "eus": "Ingeniería Forestal y del Medio Natural",
+   "cas": "Ingeniería Forestal y del Medio Natural",
+   "w": [
+    "R37"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 55,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ingenieria_geomatica",
+   "campus": {
+    "eus": "Uniovi · Mieres",
+    "cas": "Uniovi · Mieres"
+   },
+   "eus": "Ingeniería Geomática",
+   "cas": "Ingeniería Geomática",
+   "w": [
+    "R38"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 35,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ingenieria_informatica_del_software",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Ingeniería Informática del Software",
+   "cas": "Ingeniería Informática del Software",
+   "w": [
+    "R39"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 9.652,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.534,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.182,
+     "f": ""
+    },
+    "2026": {
+     "p": 140,
+     "c": 9.348,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Ibilbide elebiduna du (ingelesa).",
+    "cas": "Tiene itinerario bilingüe (inglés)."
+   }
+  },
+  {
+   "key": "ingenieria_informatica_en_tecnologias_de_la_informacion",
+   "campus": {
+    "eus": "Uniovi · Gijón",
+    "cas": "Uniovi · Gijón"
+   },
+   "eus": "Ingeniería Informática en Tecnologías de la Información",
+   "cas": "Ingeniería Informática en Tecnologías de la Información",
+   "w": [
+    "R30"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 7.352,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.92,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.836,
+     "f": ""
+    },
+    "2026": {
+     "p": 100,
+     "c": 9.006,
+     "f": "E"
+    }
+   },
+   "note": {
+    "eus": "Ibilbide elebiduna du (ingelesa).",
+    "cas": "Tiene itinerario bilingüe (inglés)."
+   }
+  },
+  {
+   "key": "ingenieria_mecanica",
+   "campus": {
+    "eus": "Uniovi · Gijón",
+    "cas": "Uniovi · Gijón"
+   },
+   "eus": "Ingeniería Mecánica",
+   "cas": "Ingeniería Mecánica",
+   "w": [
+    "R35"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 225,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Ibilbide elebiduna du (ingelesa).",
+    "cas": "Tiene itinerario bilingüe (inglés)."
+   }
+  },
+  {
+   "key": "ingenieria_quimica",
+   "campus": {
+    "eus": "Uniovi · Oviedo",
+    "cas": "Uniovi · Oviedo"
+   },
+   "eus": "Ingeniería Química",
+   "cas": "Ingeniería Química",
+   "w": [
+    "R40"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.178,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.504,
+     "f": "E"
+    },
+    "2026": {
+     "p": 47,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ingenieria_quimica_industrial",
+   "campus": {
+    "eus": "Uniovi · Gijón",
+    "cas": "Uniovi · Gijón"
+   },
+   "eus": "Ingeniería Química Industrial",
+   "cas": "Ingeniería Química Industrial",
+   "w": [
+    "R35"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Ibilbide elebiduna du (ingelesa).",
+    "cas": "Tiene itinerario bilingüe (inglés)."
+   }
+  },
+  {
+   "key": "marina",
+   "campus": {
+    "eus": "Uniovi · Gijón",
+    "cas": "Uniovi · Gijón"
+   },
+   "eus": "Marina",
+   "cas": "Marina",
+   "w": [
+    "R41"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.14,
+     "f": "E"
+    },
+    "2026": {
+     "p": 30,
+     "c": 5.55,
+     "f": "E"
+    }
+   },
+   "note": {
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,1 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa — · frantsesa — · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,1 · francés — · alemán —. 2.ª lengua extranjera: inglés — · francés — · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+   }
+  },
+  {
+   "key": "nautica_y_transporte_maritimo",
+   "campus": {
+    "eus": "Uniovi · Gijón",
+    "cas": "Uniovi · Gijón"
+   },
+   "eus": "Náutica y Transporte Marítimo",
+   "cas": "Náutica y Transporte Marítimo",
+   "w": [
+    "R41"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.514,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.0,
+     "f": ""
+    },
+    "2026": {
+     "p": 30,
+     "c": 9.35,
+     "f": "E"
+    }
+   },
+   "note": {
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,1 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa — · frantsesa — · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,1 · francés — · alemán —. 2.ª lengua extranjera: inglés — · francés — · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+   }
+  }
+ ]
+}

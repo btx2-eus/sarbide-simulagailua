@@ -445,6 +445,17 @@ footer a { color: var(--accent); }
     const u = uniOf(d);
     return S.degrees.filter(id => uniOf(DEG[id]) === u).indexOf(d.id) + 1;
   }
+  // first year with data for the degree's university (or sub-university in a shared pre-registration, e.g. 'UVa · …'):
+  // packs that start later than D.years[0] must not mark every degree as new
+  let firstYr = null;
+  const yrGroup = d => uniOf(d) === 'ehu' ? 'ehu' : uniOf(d) + '|' + String(d.campus && d.campus.cas || '').split(' · ')[0];
+  function firstYear(d) {
+    if (!firstYr) {
+      firstYr = {};
+      for (const x of D.degrees) { const k = yrGroup(x), y = Math.min(...Object.keys(x.h).map(Number)); if (!(k in firstYr) || y < firstYr[k]) firstYr[k] = y; }
+    }
+    return firstYr[yrGroup(d)] ?? YEARS[0];
+  }
   function placeOf(d) {
     const L = t();
     if (d.custom) return esc(d.ul || L.cUniNone);
@@ -1439,7 +1450,7 @@ footer a { color: var(--accent); }
       if (cy) notes.unshift(`<div class="note ${hasPrio(d, cy) ? 'good' : 'prio'}">${hasPrio(d, cy) ? L.prioYes(esc(cyN(cy)), rn) : L.prioNo(esc(cyN(cy)), rn)}${link}</div>`);
       else notes.push(`<div class="note">${L.fpPrio(rn)} ${L.prioPick}${link}</div>`);
     } else if (ctx.fp && !d.custom && uniOf(d) !== 'ehu') { const u = UNIS[uniOf(d)]; notes.push(`<div class="note">${u && u.fpPrio === false && u.fpSrc ? L.prioNone(u.fpSrc) : L.prioOther}</div>`); }
-    if (ys.length < YEARS.length && !d.custom) notes.push(`<div class="note">${L.newDeg}</div>`);
+    if (!d.custom && ys.length < YEARS.filter(y => y >= firstYear(d)).length) notes.push(`<div class="note">${L.newDeg}</div>`);
     if (d.custom) notes.unshift(`<div class="note prio">${L.cNote}</div>`);
     else if (uniOf(d) !== 'ehu') notes.unshift(`<div class="note">${L.oUni(esc(uniName(d.uni)), UNIS[d.uni].src.prein)}</div>`);
     const prev = d.h[LAST - 1];

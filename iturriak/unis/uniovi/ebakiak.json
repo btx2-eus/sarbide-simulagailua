@@ -1,0 +1,1612 @@
+{
+ "2023": [
+  {
+   "n": "Estudios Clásicos y Románicos",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Estudios Ingleses",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Filosofía",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Geografía y Ordenación del Territorio",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 6.398
+  },
+  {
+   "n": "Historia",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Historia del Arte",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Historia y Ciencias de la Música",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Lengua Española y sus Literaturas",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Lenguas Modernas y sus Literaturas",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Biología",
+   "town": "Oviedo",
+   "jun": 9.95,
+   "jul": null
+  },
+  {
+   "n": "Biotecnología",
+   "town": "Oviedo",
+   "jun": 11.93,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Matemáticas y Física (A) (predomina Matemáticas)",
+   "town": "Oviedo",
+   "jun": 12.825,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Matemáticas y Física (B) (predomina Física)",
+   "town": "Oviedo",
+   "jun": 12.804,
+   "jul": null
+  },
+  {
+   "n": "Física",
+   "town": "Oviedo",
+   "jun": 11.236,
+   "jul": null
+  },
+  {
+   "n": "Geología",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Matemáticas",
+   "town": "Oviedo",
+   "jun": 12.024,
+   "jul": null
+  },
+  {
+   "n": "(3) Química",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.816
+  },
+  {
+   "n": "Enfermería",
+   "town": "Oviedo",
+   "jun": 12.37,
+   "jul": null
+  },
+  {
+   "n": "(2) Enfermería",
+   "town": "Gijón",
+   "jun": 12.044,
+   "jul": null
+  },
+  {
+   "n": "Fisioterapia",
+   "town": "Oviedo",
+   "jun": 11.84,
+   "jul": null
+  },
+  {
+   "n": "Logopedia",
+   "town": "Oviedo",
+   "jun": 9.88,
+   "jul": null
+  },
+  {
+   "n": "Medicina",
+   "town": "Oviedo",
+   "jun": 12.874,
+   "jul": null
+  },
+  {
+   "n": "Odontología",
+   "town": "Oviedo",
+   "jun": 12.484,
+   "jul": null
+  },
+  {
+   "n": "Psicología",
+   "town": "Oviedo",
+   "jun": 11.325,
+   "jul": null
+  },
+  {
+   "n": "(1) Terapia Ocupacional",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.961
+  },
+  {
+   "n": "(3) Administración y Dirección de Empresas",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "(4) Comercio y Marketing",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "(4) Contabilidad y Finanzas",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Derecho",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Doble Grado en ADE y Derecho",
+   "town": "Oviedo",
+   "jun": 10.702,
+   "jul": null
+  },
+  {
+   "n": "(3) Economía",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "(1) Educación Social",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Gestión y Administración Pública (Online)",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Maestro en Educación Infantil",
+   "town": "Oviedo",
+   "jun": 8.796,
+   "jul": null
+  },
+  {
+   "n": "(1) Maestro en Educación Infantil",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 10.608
+  },
+  {
+   "n": "(3) Maestro en Educación Primaria",
+   "town": "Oviedo",
+   "jun": 9.516,
+   "jul": null
+  },
+  {
+   "n": "(1) Maestro en Educación Primaria",
+   "town": "Oviedo",
+   "jun": 6.016,
+   "jul": null
+  },
+  {
+   "n": "Pedagogía",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 9.318
+  },
+  {
+   "n": "Relaciones Laborales y Recursos Humanos",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Trabajo Social",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "(4) Turismo",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ciencia e Ingeniería de Datos",
+   "town": "Gijón",
+   "jun": 7.752,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Ingeniería Civil e Ingeniería de los (4*) Recursos Mineros y Energéticos",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Doble Grado en Ingen. en Tecnologías y Servicios de Telecomunicación y Ciencia e Ingeniería de Datos",
+   "town": "Gijón",
+   "jun": 11.336,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Ingeniería Informática del Software y Matemáticas",
+   "town": "Oviedo",
+   "jun": 12.513,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Ingen. Informática en Tecnologías de la Información y Ciencia e Ingeniería de Datos",
+   "town": "Gijón",
+   "jun": 11.852,
+   "jul": null
+  },
+  {
+   "n": "(4) Ingeniería Civil",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería de los Recursos Mineros y (4) Energéticos",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "(3) Ingeniería de Organización Industrial",
+   "town": "Gijón",
+   "jun": 8.642,
+   "jul": null
+  },
+  {
+   "n": "(3) Ingeniería de Tecnologías Industriales",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería de Tecnologías Mineras",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "(3) Ingeniería Eléctrica",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "(3) Ingeniería Electrónica Industrial y Automática",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería en Tecnologías y Servicios de (4) Telecomunicación",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "(4) Ingeniería Forestal y del Medio Natural",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería Geomática",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "(3) Ingeniería Informática del Software",
+   "town": "Oviedo",
+   "jun": 9.652,
+   "jul": null
+  },
+  {
+   "n": "Ingeniería Informática en Tecnologías de la (4) Información",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 7.352
+  },
+  {
+   "n": "(3) Ingeniería Mecánica",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería Química",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "(3) Ingeniería Química Industrial",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Marina",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Náutica y Transporte Marítimo",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  }
+ ],
+ "2024": [
+  {
+   "n": "Estudios Clásicos y Románicos",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Estudios Ingleses",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Filosofía",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Geografía y Ordenación del Territorio",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Historia",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Historia del Arte",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Historia y Ciencias de la Música",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Lengua Española y sus Literaturas",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Lenguas Modernas y sus Literaturas",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Biología",
+   "town": "Oviedo",
+   "jun": 10.734,
+   "jul": null
+  },
+  {
+   "n": "Biotecnología",
+   "town": "Oviedo",
+   "jun": 12.57,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Matemáticas y Física. Opción A (Predomina Matemáticas)",
+   "town": "Oviedo",
+   "jun": 13.033,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Matemáticas y Física. Opción B (Predomina Física)",
+   "town": "Oviedo",
+   "jun": 13.384,
+   "jul": null
+  },
+  {
+   "n": "Física",
+   "town": "Oviedo",
+   "jun": 11.814,
+   "jul": null
+  },
+  {
+   "n": "Geología",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Matemáticas",
+   "town": "Oviedo",
+   "jun": 12.364,
+   "jul": null
+  },
+  {
+   "n": "(3) Química",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 8.834
+  },
+  {
+   "n": "Enfermería",
+   "town": "Oviedo",
+   "jun": 12.24,
+   "jul": null
+  },
+  {
+   "n": "(2) Enfermería",
+   "town": "Gijón",
+   "jun": 12.024,
+   "jul": null
+  },
+  {
+   "n": "Fisioterapia",
+   "town": "Oviedo",
+   "jun": 11.57,
+   "jul": null
+  },
+  {
+   "n": "Logopedia",
+   "town": "Oviedo",
+   "jun": 9.94,
+   "jul": null
+  },
+  {
+   "n": "Medicina",
+   "town": "Oviedo",
+   "jun": 12.89,
+   "jul": null
+  },
+  {
+   "n": "Odontología",
+   "town": "Oviedo",
+   "jun": 12.599,
+   "jul": null
+  },
+  {
+   "n": "Psicología",
+   "town": "Oviedo",
+   "jun": 11.641,
+   "jul": null
+  },
+  {
+   "n": "(1) Terapia Ocupacional",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "(3) Administración y Dirección de Empresas",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 8.002
+  },
+  {
+   "n": "Ciencias de la Actividad Física y del Deporte",
+   "town": "Oviedo",
+   "jun": 11.13,
+   "jul": null
+  },
+  {
+   "n": "(4) Comercio y Marketing",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "(4) Contabilidad y Finanzas",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Criminología",
+   "town": "Oviedo",
+   "jun": 11.446,
+   "jul": null
+  },
+  {
+   "n": "Derecho",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 6.23
+  },
+  {
+   "n": "Doble Grado en ADE y Derecho",
+   "town": "Oviedo",
+   "jun": 10.934,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Criminología y Derecho",
+   "town": "Oviedo",
+   "jun": 11.305,
+   "jul": null
+  },
+  {
+   "n": "(3) Economía",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "(1) Educación Social",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Gestión y Administración Pública (online)",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Maestro en Educación Infantil",
+   "town": "Oviedo",
+   "jun": 9.23,
+   "jul": null
+  },
+  {
+   "n": "(1) Maestro en Educación Infantil",
+   "town": "Oviedo",
+   "jun": 6.043,
+   "jul": null
+  },
+  {
+   "n": "(3) Maestro en Educación Primaria",
+   "town": "Oviedo",
+   "jun": 10.112,
+   "jul": null
+  },
+  {
+   "n": "(1) Maestro en Educación Primaria",
+   "town": "Oviedo",
+   "jun": 8.234,
+   "jul": null
+  },
+  {
+   "n": "Pedagogía",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 7.93
+  },
+  {
+   "n": "Relaciones Laborales y Recursos Humanos",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Trabajo Social",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "(4) Turismo",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ciencia e Ingeniería de Datos",
+   "town": "Gijón",
+   "jun": 10.2,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Ingeniería Civil e Ingeniería de los (4*) Recursos Mineros y Energéticos",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Doble Grado en Ingeniería en Tecnologías y Servicios de Telecomunicación y Ciencia e Ingeniería de Datos",
+   "town": "Gijón",
+   "jun": 11.682,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Ingeniería Informática del Software y Matemáticas",
+   "town": "Oviedo",
+   "jun": 13.402,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Ingeniería Informática en Tecnologías de la Información y Ciencia e Ingeniería de Datos",
+   "town": "Gijón",
+   "jun": 13.336,
+   "jul": null
+  },
+  {
+   "n": "(4) Ingeniería Civil",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería de los Recursos Mineros y (4) Energéticos",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "(3) Ingeniería de Organización Industrial",
+   "town": "Gijón",
+   "jun": 9.196,
+   "jul": null
+  },
+  {
+   "n": "(3) Ingeniería de Tecnologías Industriales",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería de Tecnologías Mineras",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "(3) Ingeniería Eléctrica",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "(3) Ingeniería Electrónica Industrial y Automática",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería en Tecnologías y Servicios (4) de Telecomunicación",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "(4) Ingeniería Forestal y del Medio Natural",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería Geomática",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "(3) Ingeniería Informática del Software",
+   "town": "Oviedo",
+   "jun": 10.534,
+   "jul": null
+  },
+  {
+   "n": "Ingeniería Informática en Tecnologías de la (4) Información",
+   "town": "Gijón",
+   "jun": 7.92,
+   "jul": null
+  },
+  {
+   "n": "(3) Ingeniería Mecánica",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería Química",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 7.178
+  },
+  {
+   "n": "(3) Ingeniería Química Industrial",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Marina",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Náutica y Transporte Marítimo",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 7.514
+  }
+ ],
+ "2025": [
+  {
+   "n": "Estudios Clásicos y Románicos",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Estudios Ingleses",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Filosofía",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.306
+  },
+  {
+   "n": "Geografía y Ordenación del Territorio",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Historia",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Historia del Arte",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Historia y Ciencias de la Música",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Lengua Española y sus Literaturas",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Lenguas Modernas y sus Literaturas",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Biología",
+   "town": "Oviedo",
+   "jun": 10.336,
+   "jul": null
+  },
+  {
+   "n": "Biotecnología",
+   "town": "Oviedo",
+   "jun": 12.123,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Matemáticas y Física. Opción A (Predomina Matemáticas)",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Doble Grado en Matemáticas y Física Opción B (predominina Fisica)",
+   "town": "Oviedo",
+   "jun": 9.559,
+   "jul": null
+  },
+  {
+   "n": "Física",
+   "town": "Oviedo",
+   "jun": 9.991,
+   "jul": null
+  },
+  {
+   "n": "Geología",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Matemáticas",
+   "town": "Oviedo",
+   "jun": 8.536,
+   "jul": null
+  },
+  {
+   "n": "(3) Química",
+   "town": "Oviedo",
+   "jun": 8.328,
+   "jul": null
+  },
+  {
+   "n": "Enfermería",
+   "town": "Oviedo",
+   "jun": 12.116,
+   "jul": null
+  },
+  {
+   "n": "Enfermería (2)",
+   "town": "Gijón",
+   "jun": 11.9,
+   "jul": null
+  },
+  {
+   "n": "Fisioterapia",
+   "town": "Oviedo",
+   "jun": 11.564,
+   "jul": null
+  },
+  {
+   "n": "Logopedia",
+   "town": "Oviedo",
+   "jun": 9.902,
+   "jul": null
+  },
+  {
+   "n": "Medicina",
+   "town": "Oviedo",
+   "jun": 12.784,
+   "jul": null
+  },
+  {
+   "n": "Odontología",
+   "town": "Oviedo",
+   "jun": 12.7,
+   "jul": null
+  },
+  {
+   "n": "Psicología",
+   "town": "Oviedo",
+   "jun": 11.315,
+   "jul": null
+  },
+  {
+   "n": "Terapia Ocupacional (1)",
+   "town": "Oviedo",
+   "jun": 6.57,
+   "jul": null
+  },
+  {
+   "n": "Administración y Dirección de Empresas (3)",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 8.204
+  },
+  {
+   "n": "Ciencias de la Actividad Física y del Deporte",
+   "town": "Oviedo",
+   "jun": 11.152,
+   "jul": null
+  },
+  {
+   "n": "Comercio y Marketing (4)",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 6.14
+  },
+  {
+   "n": "(4) Contabilidad y Finanzas",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Criminología",
+   "town": "Oviedo",
+   "jun": 11.177,
+   "jul": null
+  },
+  {
+   "n": "Derecho",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 7.266
+  },
+  {
+   "n": "Doble Grado en ADE y Derecho",
+   "town": "Oviedo",
+   "jun": 9.984,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Criminología y Derecho",
+   "town": "Oviedo",
+   "jun": 11.164,
+   "jul": null
+  },
+  {
+   "n": "Economía (3)",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Educación Social (1)",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Gestión y Administración Pública (online)",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 6.08
+  },
+  {
+   "n": "Maestro en Educación Infantil",
+   "town": "Oviedo",
+   "jun": 9.402,
+   "jul": null
+  },
+  {
+   "n": "(1) Maestro en Educación Infantil",
+   "town": "Oviedo",
+   "jun": 7.682,
+   "jul": null
+  },
+  {
+   "n": "Maestro en Educación Primaria (3)",
+   "town": "Oviedo",
+   "jun": 10.002,
+   "jul": null
+  },
+  {
+   "n": "(1) Maestro en Educación Primaria",
+   "town": "Oviedo",
+   "jun": 8.316,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Infantil-Primaria",
+   "town": "Oviedo",
+   "jun": 11.258,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Primaria-Infantil",
+   "town": "Oviedo",
+   "jun": 11.298,
+   "jul": null
+  },
+  {
+   "n": "Pedagogía",
+   "town": "Oviedo",
+   "jun": 5.316,
+   "jul": null
+  },
+  {
+   "n": "Relaciones Laborales y Recursos Humanos",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Trabajo Social",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Turismo (4)",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ciencia e Ingeniería de Datos",
+   "town": "Gijón",
+   "jun": 9.014,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Ingeniería Civil e Ingeniería de los Recursos Mineros y Energéticos (4*)",
+   "town": "Mieres",
+   "jun": 7.241,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Ingeniería en Tecnologías y Servicios de Telecomunicación y Ciencia e Ingeniería de Datos",
+   "town": "Gijón",
+   "jun": 12.802,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Ingeniería Informática del Software y Matemáticas",
+   "town": "Oviedo",
+   "jun": 12.804,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Ingeniería Informática en Tecnologías de la Información y Ciencia e Ingeniería de Datos",
+   "town": "Gijón",
+   "jun": 13.248,
+   "jul": null
+  },
+  {
+   "n": "(4) Ingeniería Civil",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería de los Recursos Mineros y Energéticos (4)",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería de Organización Industrial (3)",
+   "town": "Gijón",
+   "jun": 10.218,
+   "jul": null
+  },
+  {
+   "n": "(3) Ingeniería de Tecnologías Industriales",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería de Tecnologías Mineras",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería Eléctrica (3)",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería Electrónica Industrial y Automática (3)",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería en Tecnologías y Servicios (4) de Telecomunicación",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería Forestal y del Medio Natural (4)",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería Geomática",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería Informática del Software (3)",
+   "town": "Oviedo",
+   "jun": 9.182,
+   "jul": null
+  },
+  {
+   "n": "Ingeniería Informática en Tecnologías de la Información (4)",
+   "town": "Gijón",
+   "jun": 7.836,
+   "jul": null
+  },
+  {
+   "n": "Ingeniería Mecánica (3)",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería Química",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 7.504
+  },
+  {
+   "n": "Ingeniería Química Industrial (3)",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Marina",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 6.14
+  },
+  {
+   "n": "Náutica y Transporte Marítimo",
+   "town": "Gijón",
+   "jun": 6.0,
+   "jul": null
+  }
+ ],
+ "2026": [
+  {
+   "n": "Estudios Clásicos y Románicos",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Estudios Ingleses",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Filosofía",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.3
+  },
+  {
+   "n": "Geografía y Ordenación del Territorio",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Historia",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Historia del Arte",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Historia y Ciencias de la Música",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Lengua Española y sus Literaturas",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Lenguas Modernas y sus Literaturas",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Biología",
+   "town": "Oviedo",
+   "jun": 10.5,
+   "jul": null
+  },
+  {
+   "n": "Biotecnología",
+   "town": "Oviedo",
+   "jun": 12.466,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Matemáticas y Física. Opción A (Predomina Matemáticas)",
+   "town": "Oviedo",
+   "jun": 10.61,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Matemáticas y Física Opción B (Predomina Física)",
+   "town": "Oviedo",
+   "jun": 11.128,
+   "jul": null
+  },
+  {
+   "n": "Física",
+   "town": "Oviedo",
+   "jun": 9.955,
+   "jul": null
+  },
+  {
+   "n": "Geología",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Matemáticas",
+   "town": "Oviedo",
+   "jun": 10.114,
+   "jul": null
+  },
+  {
+   "n": "Química (3)",
+   "town": "Oviedo",
+   "jun": 8.092,
+   "jul": null
+  },
+  {
+   "n": "Enfermería",
+   "town": "Oviedo",
+   "jun": 12.241,
+   "jul": null
+  },
+  {
+   "n": "Enfermería (2)",
+   "town": "Gijón",
+   "jun": 12.03,
+   "jul": null
+  },
+  {
+   "n": "Fisioterapia",
+   "town": "Oviedo",
+   "jun": 11.64,
+   "jul": null
+  },
+  {
+   "n": "Logopedia",
+   "town": "Oviedo",
+   "jun": 10.614,
+   "jul": null
+  },
+  {
+   "n": "Medicina",
+   "town": "Oviedo",
+   "jun": 12.9,
+   "jul": null
+  },
+  {
+   "n": "Odontología",
+   "town": "Oviedo",
+   "jun": 12.74,
+   "jul": null
+  },
+  {
+   "n": "Psicología",
+   "town": "Oviedo",
+   "jun": 11.386,
+   "jul": null
+  },
+  {
+   "n": "Terapia Ocupacional (1)",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 8.543
+  },
+  {
+   "n": "Administración y Dirección de Empresas (3)",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ciencias de la Actividad Física y del Deporte",
+   "town": "Oviedo",
+   "jun": 11.264,
+   "jul": null
+  },
+  {
+   "n": "Ciencias de la Actividad Física y del Deporte (1)",
+   "town": "Oviedo",
+   "jun": 9.134,
+   "jul": null
+  },
+  {
+   "n": "Comercio y Marketing (4)",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 6.864
+  },
+  {
+   "n": "(4) Contabilidad y Finanzas",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Criminología",
+   "town": "Oviedo",
+   "jun": 11.016,
+   "jul": null
+  },
+  {
+   "n": "Derecho",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Doble Grado en ADE y Derecho",
+   "town": "Oviedo",
+   "jun": 8.518,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Criminología y Derecho",
+   "town": "Oviedo",
+   "jun": 11.018,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Pedagogía y Educación Social",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 10.111
+  },
+  {
+   "n": "Economía (3)",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Educación Social (1)",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Gestión y Administración Pública (online)",
+   "town": "Gijón",
+   "jun": 5.55,
+   "jul": null
+  },
+  {
+   "n": "Maestro en Educación Infantil",
+   "town": "Oviedo",
+   "jun": 9.316,
+   "jul": null
+  },
+  {
+   "n": "Maestro en Educación Infantil (1)",
+   "town": "Oviedo",
+   "jun": 6.75,
+   "jul": null
+  },
+  {
+   "n": "Maestro en Educación Primaria (3)",
+   "town": "Oviedo",
+   "jun": 9.4,
+   "jul": null
+  },
+  {
+   "n": "Maestro en Educación Primaria (1)",
+   "town": "Oviedo",
+   "jun": 7.272,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Infantil-Primaria",
+   "town": "Oviedo",
+   "jun": 11.202,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Primaria-Infantil",
+   "town": "Oviedo",
+   "jun": 11.74,
+   "jul": null
+  },
+  {
+   "n": "Pedagogía",
+   "town": "Oviedo",
+   "jun": 6.898,
+   "jul": null
+  },
+  {
+   "n": "Relaciones Laborales y Recursos Humanos",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Trabajo Social",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Turismo",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ciencia e Ingeniería de Datos",
+   "town": "Gijón",
+   "jun": 9.232,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Ingeniería Civil e Ingeniería de los Recursos Mineros y Energéticos",
+   "town": "Mieres",
+   "jun": 10.368,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Grado en Ingeniería en Tecnologías y Servicios de Telecomunicación y Ciencia e Ingeniería de Datos",
+   "town": "Gijón",
+   "jun": 10.322,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Ingeniería Informática del Software y Matemáticas",
+   "town": "Oviedo",
+   "jun": 13.0,
+   "jul": null
+  },
+  {
+   "n": "Doble Grado en Grado en Ingeniería Informática en Tecnologías de la Información y Ciencia e Ingeniería de Datos",
+   "town": "Gijón",
+   "jun": 8.154,
+   "jul": null
+  },
+  {
+   "n": "Ingeniería Civil",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 7.2
+  },
+  {
+   "n": "Ingeniería de los Recursos Mineros y Energéticos",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería de Organización Industrial (3)",
+   "town": "Gijón",
+   "jun": 10.794,
+   "jul": null
+  },
+  {
+   "n": "Ingeniería de Tecnologías Industriales (3)",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería de Tecnologías Mineras",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería Eléctrica (3)",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería Electrónica Industrial y Automática (3)",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería en Tecnologías y Servicios de Telecomunicación (4)",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería Forestal y del Medio Natural",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería Geomática",
+   "town": "Mieres",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería Informática del Software (3)",
+   "town": "Oviedo",
+   "jun": 9.348,
+   "jul": null
+  },
+  {
+   "n": "Ingeniería Informática en Tecnologías de la Información (4)",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 9.006
+  },
+  {
+   "n": "Ingeniería Mecánica (3)",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería Química",
+   "town": "Oviedo",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Ingeniería Química Industrial (3)",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.0
+  },
+  {
+   "n": "Marina",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 5.55
+  },
+  {
+   "n": "Náutica y Transporte Marítimo",
+   "town": "Gijón",
+   "jun": 5.0,
+   "jul": 9.35
+  }
+ ]
+}

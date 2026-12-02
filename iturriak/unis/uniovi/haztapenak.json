@@ -1,0 +1,1287 @@
+[
+ {
+  "name": "Estudios Clásicos y Románicos (Oviedo)",
+  "w": {
+   "arte_eszenikoak": 0.1,
+   "geografia": 0.1,
+   "greziera": 0.2,
+   "artearen_historia": 0.1,
+   "mugimenduak": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "latina": 0.2,
+   "atzerri2": 0.1
+  },
+  "langs": null,
+  "it_pt": {
+   "LE2_pt": 0.1,
+   "LE2_it": 0.1
+  }
+ },
+ {
+  "name": "Estudios Ingleses (Oviedo)",
+  "w": {
+   "arte_eszenikoak": 0.1,
+   "geografia": 0.1,
+   "greziera": 0.2,
+   "artearen_historia": 0.1,
+   "enpresa": 0.1,
+   "mugimenduak": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "latina": 0.2,
+   "mate_gz": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null,
+  "it_pt": {
+   "LE2_pt": 0.2,
+   "LE2_it": 0.2
+  }
+ },
+ {
+  "name": "Filosofía (Oviedo)",
+  "w": {
+   "filosofiaren_historia": 0.2,
+   "biologia": 0.1,
+   "fisika": 0.1,
+   "geografia": 0.1,
+   "greziera": 0.2,
+   "artearen_historia": 0.1,
+   "enpresa": 0.1,
+   "mugimenduak": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null,
+  "it_pt": {
+   "LE2_pt": 0.2,
+   "LE2_it": 0.2
+  }
+ },
+ {
+  "name": "Geografía y Ordenación del Territorio (Oviedo)",
+  "w": {
+   "mugimenduak": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.1,
+   "matematika": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null,
+  "it_pt": {
+   "LE2_it": 0.2,
+   "LE2_pt": 0.2
+  }
+ },
+ {
+  "name": "Historia (Oviedo)",
+  "w": {
+   "mugimenduak": 0.1,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.1,
+   "arte_eszenikoak": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null,
+  "it_pt": {
+   "LE2_it": 0.2,
+   "LE2_pt": 0.2
+  }
+ },
+ {
+  "name": "Historia del Arte (Oviedo)",
+  "w": {
+   "mugimenduak": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "arte_eszenikoak": 0.1,
+   "mate_gz": 0.1,
+   "latina": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "diseinua": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "musika_historia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null,
+  "it_pt": {
+   "LE2_it": 0.2,
+   "LE2_pt": 0.2
+  }
+ },
+ {
+  "name": "Historia y Ciencias de la Música (Oviedo)",
+  "w": {
+   "literatura_dramatikoa": 0.2,
+   "mugimenduak": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "musika_analisia": 0.2,
+   "arte_eszenikoak": 0.2,
+   "mate_gz": 0.1,
+   "latina": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "korua": 0.2,
+   "musika_historia": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null,
+  "it_pt": {
+   "LE2_it": 0.2,
+   "LE2_pt": 0.2
+  }
+ },
+ {
+  "name": "Lengua Española y sus Literaturas (Oviedo)",
+  "w": {
+   "literatura_dramatikoa": 0.2,
+   "mugimenduak": 0.1,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "arte_eszenikoak": 0.2,
+   "mate_gz": 0.1,
+   "latina": 0.2,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null,
+  "it_pt": {
+   "LE2_it": 0.2,
+   "LE2_pt": 0.2
+  }
+ },
+ {
+  "name": "Lenguas Modernas y sus Literaturas (Oviedo)",
+  "w": {
+   "literatura_dramatikoa": 0.1,
+   "mugimenduak": 0.1,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "greziera": 0.2,
+   "artearen_historia": 0.1,
+   "arte_eszenikoak": 0.1,
+   "mate_gz": 0.1,
+   "latina": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null,
+  "it_pt": {
+   "LE2_it": 0.2,
+   "LE2_pt": 0.2
+  }
+ },
+ {
+  "name": "Biología (Oviedo)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "zientzia_orokorrak": 0.1,
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Biotecnología (Oviedo)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Doble Grado en Matemáticas y Física (Oviedo)",
+  "w": {
+   "matematika": 0.2,
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.1
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Física (Oviedo)",
+  "w": {
+   "matematika": 0.2,
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.1
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Geología (Oviedo)",
+  "w": {
+   "matematika": 0.2,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "geografia": 0.1
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Matemáticas (Oviedo)",
+  "w": {
+   "matematika": 0.2,
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.1
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Química (Oviedo)",
+  "w": {
+   "mate_gz": 0.1,
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Enfermería (Oviedo)",
+  "w": {
+   "biologia": 0.2,
+   "kimika": 0.2
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Enfermería (Gijón)",
+  "w": {
+   "biologia": 0.2,
+   "kimika": 0.2
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Fisioterapia (Oviedo)",
+  "w": {
+   "biologia": 0.2,
+   "kimika": 0.2
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Logopedia (Oviedo)",
+  "w": {
+   "biologia": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.1,
+   "fisika": 0.1,
+   "matematika": 0.2,
+   "filosofiaren_historia": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null,
+  "it_pt": {
+   "LE2_it": 0.2,
+   "LE2_pt": 0.2
+  }
+ },
+ {
+  "name": "Medicina (Oviedo)",
+  "w": {
+   "kimika": 0.2,
+   "biologia": 0.2
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Odontología (Oviedo)",
+  "w": {
+   "biologia": 0.2,
+   "kimika": 0.2
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Psicología (Oviedo)",
+  "w": {
+   "mate_gz": 0.2,
+   "biologia": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.1,
+   "kimika": 0.1,
+   "filosofiaren_historia": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null,
+  "it_pt": {
+   "LE2_pt": 0.2,
+   "LE2_it": 0.2
+  }
+ },
+ {
+  "name": "Terapia Ocupacional (Oviedo) (1)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "zientzia_orokorrak": 0.1,
+   "biologia": 0.2,
+   "kimika": 0.2,
+   "ingelesa": 0.1
+  },
+  "langs": {
+   "1": {
+    "en": 0.1,
+    "fr": 0,
+    "de": 0
+   },
+   "2": {
+    "en": 0.1,
+    "fr": 0,
+    "de": 0
+   }
+  },
+  "it_pt": {}
+ },
+ {
+  "name": "Administración y Dirección de Empresas (Oviedo)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.1,
+   "ingelesa": 0.2
+  },
+  "langs": {
+   "1": {
+    "en": 0.2,
+    "fr": 0,
+    "de": 0
+   },
+   "2": {
+    "en": 0.2,
+    "fr": 0,
+    "de": 0
+   }
+  },
+  "it_pt": {}
+ },
+ {
+  "name": "Ciencias de la Actividad Física y del Deporte (Oviedo)",
+  "w": {
+   "filosofiaren_historia": 0.1,
+   "gaztelania": 0.1,
+   "arte_eszenikoak": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "biologia": 0.2,
+   "kimika": 0.2,
+   "geografia": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "teknika_grafikoak": 0.1,
+   "mugimenduak": 0.1,
+   "ingelesa": 0.1
+  },
+  "langs": {
+   "1": {
+    "en": 0.1,
+    "fr": 0,
+    "de": 0
+   },
+   "2": {
+    "en": 0.1,
+    "fr": 0,
+    "de": 0
+   }
+  },
+  "it_pt": {}
+ },
+ {
+  "name": "Comercio y Marketing (Gijón)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "ingelesa": 0.2,
+   "atzerri1": 0.1,
+   "atzerri2": 0.1
+  },
+  "langs": {
+   "1": {
+    "en": 0.2,
+    "fr": 0.1,
+    "de": 0.1
+   },
+   "2": {
+    "en": 0.2,
+    "fr": 0.1,
+    "de": 0.1
+   }
+  },
+  "it_pt": {}
+ },
+ {
+  "name": "Contabilidad y Finanzas (Oviedo)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.1,
+   "ingelesa": 0.2
+  },
+  "langs": {
+   "1": {
+    "en": 0.2,
+    "fr": 0,
+    "de": 0
+   },
+   "2": {
+    "en": 0.2,
+    "fr": 0,
+    "de": 0
+   }
+  },
+  "it_pt": {}
+ },
+ {
+  "name": "Criminología (Oviedo)",
+  "w": {
+   "filosofiaren_historia": 0.2,
+   "matematika": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "biologia": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "teknologia": 0.1,
+   "ingelesa": 0.2
+  },
+  "langs": {
+   "1": {
+    "en": 0.2,
+    "fr": 0,
+    "de": 0
+   },
+   "2": {
+    "en": 0.2,
+    "fr": 0,
+    "de": 0
+   }
+  },
+  "it_pt": {}
+ },
+ {
+  "name": "Derecho (Oviedo)",
+  "w": {
+   "filosofiaren_historia": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "ingelesa": 0.2,
+   "atzerri1": 0.1,
+   "atzerri2": 0.1
+  },
+  "langs": {
+   "1": {
+    "en": 0.2,
+    "fr": 0.1,
+    "de": 0.1
+   },
+   "2": {
+    "en": 0.2,
+    "fr": 0.1,
+    "de": 0.1
+   }
+  },
+  "it_pt": {
+   "LE1_it": 0.1,
+   "LE1_pt": 0.1,
+   "LE2_it": 0.1,
+   "LE2_pt": 0.1
+  }
+ },
+ {
+  "name": "Doble Grado en Administración y Dirección de Empresas y Derecho (Oviedo)",
+  "w": {
+   "filosofiaren_historia": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.1,
+   "ingelesa": 0.2,
+   "atzerri1": 0.1,
+   "atzerri2": 0.1
+  },
+  "langs": {
+   "1": {
+    "en": 0.2,
+    "fr": 0.1,
+    "de": 0.1
+   },
+   "2": {
+    "en": 0.2,
+    "fr": 0.1,
+    "de": 0.1
+   }
+  },
+  "it_pt": {
+   "LE1_it": 0.1,
+   "LE1_pt": 0.1,
+   "LE2_it": 0.1,
+   "LE2_pt": 0.1
+  }
+ },
+ {
+  "name": "Doble Grado en Criminología y Derecho (Oviedo)",
+  "w": {
+   "filosofiaren_historia": 0.2,
+   "matematika": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "teknologia": 0.1,
+   "biologia": 0.2,
+   "ingelesa": 0.2,
+   "atzerri1": 0.1,
+   "atzerri2": 0.1
+  },
+  "langs": {
+   "1": {
+    "en": 0.2,
+    "fr": 0.1,
+    "de": 0.1
+   },
+   "2": {
+    "en": 0.2,
+    "fr": 0.1,
+    "de": 0.1
+   }
+  },
+  "it_pt": {
+   "LE1_it": 0.1,
+   "LE1_pt": 0.1,
+   "LE2_it": 0.1,
+   "LE2_pt": 0.1
+  }
+ },
+ {
+  "name": "Economía (Oviedo)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.1,
+   "ingelesa": 0.2
+  },
+  "langs": {
+   "1": {
+    "en": 0.2,
+    "fr": 0,
+    "de": 0
+   },
+   "2": {
+    "en": 0.2,
+    "fr": 0,
+    "de": 0
+   }
+  },
+  "it_pt": {}
+ },
+ {
+  "name": "Educación Social (Oviedo) (1)",
+  "w": {
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "ingelesa": 0.2
+  },
+  "langs": {
+   "1": {
+    "en": 0.2,
+    "fr": 0,
+    "de": 0
+   },
+   "2": {
+    "en": 0.2,
+    "fr": 0,
+    "de": 0
+   }
+  },
+  "it_pt": {}
+ },
+ {
+  "name": "Gestión y Administración Pública (online) (Gijón)",
+  "w": {
+   "matematika": 0.1,
+   "mate_gz": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "ingelesa": 0.2
+  },
+  "langs": {
+   "1": {
+    "en": 0.2,
+    "fr": 0,
+    "de": 0
+   },
+   "2": {
+    "en": 0.2,
+    "fr": 0,
+    "de": 0
+   }
+  },
+  "it_pt": {}
+ },
+ {
+  "name": "Maestro en Educación Infantil (Oviedo)",
+  "w": {
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.1,
+   "gaztelania": 0.2,
+   "arte_eszenikoak": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "mugimenduak": 0.1,
+   "geografia": 0.1,
+   "ingelesa": 0.2
+  },
+  "langs": {
+   "1": {
+    "en": 0.2,
+    "fr": 0.2,
+    "de": 0
+   },
+   "2": {
+    "en": 0.2,
+    "fr": 0.2,
+    "de": 0
+   }
+  },
+  "it_pt": {}
+ },
+ {
+  "name": "Maestro en Educación Primaria (Oviedo)",
+  "w": {
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.1,
+   "gaztelania": 0.2,
+   "arte_eszenikoak": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "mugimenduak": 0.1,
+   "geografia": 0.1,
+   "ingelesa": 0.2
+  },
+  "langs": {
+   "1": {
+    "en": 0.2,
+    "fr": 0.2,
+    "de": 0
+   },
+   "2": {
+    "en": 0.2,
+    "fr": 0.2,
+    "de": 0
+   }
+  },
+  "it_pt": {}
+ },
+ {
+  "name": "Maestro en Educación Infantil (Oviedo) (1)",
+  "w": {
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.1,
+   "gaztelania": 0.2,
+   "arte_eszenikoak": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "mugimenduak": 0.1,
+   "geografia": 0.1,
+   "ingelesa": 0.2
+  },
+  "langs": {
+   "1": {
+    "en": 0.2,
+    "fr": 0.2,
+    "de": 0
+   },
+   "2": {
+    "en": 0.2,
+    "fr": 0.2,
+    "de": 0
+   }
+  },
+  "it_pt": {}
+ },
+ {
+  "name": "Maestro en Educación Primaria (Oviedo) (1)",
+  "w": {
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.1,
+   "gaztelania": 0.2,
+   "arte_eszenikoak": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "mugimenduak": 0.1,
+   "geografia": 0.1,
+   "ingelesa": 0.2
+  },
+  "langs": {
+   "1": {
+    "en": 0.2,
+    "fr": 0.2,
+    "de": 0
+   },
+   "2": {
+    "en": 0.2,
+    "fr": 0.2,
+    "de": 0
+   }
+  },
+  "it_pt": {}
+ },
+ {
+  "name": "Doble grado en Educación Infantil-Primaria",
+  "w": {
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.1,
+   "gaztelania": 0.2,
+   "arte_eszenikoak": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "mugimenduak": 0.1,
+   "geografia": 0.1,
+   "ingelesa": 0.2
+  },
+  "langs": {
+   "1": {
+    "en": 0.2,
+    "fr": 0.2,
+    "de": 0
+   },
+   "2": {
+    "en": 0.2,
+    "fr": 0.2,
+    "de": 0
+   }
+  },
+  "it_pt": {}
+ },
+ {
+  "name": "Doble grado en Educación Primaria-Infantil",
+  "w": {
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.1,
+   "gaztelania": 0.2,
+   "arte_eszenikoak": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "mugimenduak": 0.1,
+   "geografia": 0.1,
+   "ingelesa": 0.2
+  },
+  "langs": {
+   "1": {
+    "en": 0.2,
+    "fr": 0.2,
+    "de": 0
+   },
+   "2": {
+    "en": 0.2,
+    "fr": 0.2,
+    "de": 0
+   }
+  },
+  "it_pt": {}
+ },
+ {
+  "name": "Pedagogía (Oviedo)",
+  "w": {
+   "filosofiaren_historia": 0.2,
+   "arte_eszenikoak": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "mugimenduak": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.1,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.1,
+   "geologia": 0.1,
+   "kimika": 0.1
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Relaciones Laborales y Recursos Humanos (Oviedo)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.1,
+   "ingelesa": 0.2
+  },
+  "langs": {
+   "1": {
+    "en": 0.2,
+    "fr": 0,
+    "de": 0
+   },
+   "2": {
+    "en": 0.2,
+    "fr": 0,
+    "de": 0
+   }
+  },
+  "it_pt": {}
+ },
+ {
+  "name": "Trabajo Social (Gijón)",
+  "w": {
+   "mate_gz": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Turismo (Gijón)",
+  "w": {
+   "matematika": 0.1,
+   "mate_gz": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "artearen_historia": 0.2,
+   "ingelesa": 0.2,
+   "atzerri1": 0.1,
+   "atzerri2": 0.1
+  },
+  "langs": {
+   "1": {
+    "en": 0.2,
+    "fr": 0.1,
+    "de": 0.1
+   },
+   "2": {
+    "en": 0.2,
+    "fr": 0.1,
+    "de": 0.1
+   }
+  },
+  "it_pt": {}
+ },
+ {
+  "name": "Ciencia e Ingeniería de Datos (Gijón)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Doble Grado en Ingeniería Civil e Ingeniería de los Recursos Mineros y Energéticos (Mieres)",
+  "w": {
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Doble Grado en Ingeniería en Tecnologías y Servicios de Telecomunicación y Ciencia e Ingeniería de Datos (Gijón)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.1,
+   "teknologia": 0.2,
+   "enpresa": 0.1
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Doble Grado en Ingeniería Informática del Software y Matemáticas (Oviedo)",
+  "w": {
+   "biologia": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "teknologia": 0.2
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Doble Grado en Ingeniería Informática en Tecnologías de la Información y Ciencia e Ingeniería de Datos (Gijón)",
+  "w": {
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Ingeniería Civil (Mieres)",
+  "w": {
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "teknologia": 0.2
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Ingeniería de los Recursos Mineros y Energéticos (Mieres)",
+  "w": {
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Ingeniería de Organización Industrial (Gijón)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Ingeniería de Tecnologías Industriales (Gijón)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Ingeniería de Tecnologías Mineras (Mieres)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "zientzia_orokorrak": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "teknologia": 0.2,
+   "enpresa": 0.1
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Ingeniería Eléctrica (Gijón)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Ingeniería Electrónica Industrial y Automática (Gijón)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Ingeniería en Tecnologías y Servicios de Telecomunicación (Gijón)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.1,
+   "teknologia": 0.2,
+   "enpresa": 0.1
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Ingeniería Forestal y del Medio Natural (Mieres)",
+  "w": {
+   "matematika": 0.2,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.1,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.2
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Ingeniería Geomática (Mieres)",
+  "w": {
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Ingeniería Informática del Software (Oviedo)",
+  "w": {
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Ingeniería Informática en Tecnologías de la Información (Gijón)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Ingeniería Mecánica (Gijón)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Ingeniería Química (Oviedo)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.1
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Ingeniería Química Industrial (Gijón)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2
+  },
+  "langs": null,
+  "it_pt": {}
+ },
+ {
+  "name": "Marina (Gijón)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "diseinua": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "ingelesa": 0.1
+  },
+  "langs": {
+   "1": {
+    "en": 0.1,
+    "fr": 0,
+    "de": 0
+   },
+   "2": {
+    "en": 0,
+    "fr": 0,
+    "de": 0
+   }
+  },
+  "it_pt": {}
+ },
+ {
+  "name": "Náutica y Transporte Marítimo (Gijón)",
+  "w": {
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "diseinua": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "ingelesa": 0.1
+  },
+  "langs": {
+   "1": {
+    "en": 0.1,
+    "fr": 0,
+    "de": 0
+   },
+   "2": {
+    "en": 0,
+    "fr": 0,
+    "de": 0
+   }
+  },
+  "it_pt": {}
+ }
+]
