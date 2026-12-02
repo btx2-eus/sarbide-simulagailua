@@ -1,0 +1,8575 @@
+{
+ "uni": {
+  "code": "ciug",
+  "short": {
+   "eus": "Galizia",
+   "cas": "Galicia"
+  },
+  "pub": {
+   "eus": "Galiziako Unibertsitateen arteko Batzordeak (CiUG)",
+   "cas": "la Comisión Interuniversitaria de Galicia (CiUG)"
+  },
+  "name": {
+   "eus": "Galiziako unibertsitate publikoak (UDC, USC, UVigo; aurre-matrikula bakarra)",
+   "cas": "Universidades públicas de Galicia (UDC, USC, UVigo; preinscripción única)"
+  },
+  "comm": {
+   "eus": "Galizia",
+   "cas": "Galicia"
+  },
+  "max": 10,
+  "src": {
+   "cuts": "https://www.ciug.gal/link/ikGQdeoAhRyqWwqR",
+   "weights": "https://www.ciug.gal/link/rd6FHHnF3QTLFWxJ",
+   "prein": "https://www.ciug.gal/admision-sug"
+  },
+  "fpPrio": false,
+  "fpSrc": "https://www.ciug.gal/link/MVWLAYijgV7WgwRp",
+  "checked": "2026-12-02"
+ },
+ "weights": {
+  "R1": {
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "latina": 0.1,
+   "artearen_historia": 0.1,
+   "greziera": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "fisika": 0.2,
+   "enpresa": 0.2,
+   "biologia": 0.2
+  },
+  "R2": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "kimika": 0.2,
+   "geologia": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "teknologia": 0.1
+  },
+  "R3": {
+   "enpresa": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.2,
+   "matematika": 0.1,
+   "mate_gz": 0.1,
+   "geografia": 0.1,
+   "atzerri2": 0.2
+  },
+  "R4": {
+   "arte_eszenikoak": 0.1,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "diseinua": 0.1,
+   "fisika": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.2,
+   "latina": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.2,
+   "atzerri2": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "teknologia": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "teknika_grafikoak": 0.2,
+   "korua": 0.2,
+   "musika_analisia": 0.2,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "mugimenduak": 0.2
+  },
+  "R5": {
+   "biologia": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.2,
+   "latina": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "teknologia": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "teknika_grafikoak": 0.2,
+   "korua": 0.2,
+   "musika_analisia": 0.2,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "mugimenduak": 0.2
+  },
+  "R6": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.2
+  },
+  "R7": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "kimika": 0.2,
+   "geografia": 0.1,
+   "geologia": 0.2,
+   "teknologia": 0.2
+  },
+  "R8": {
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.2
+  },
+  "R9": {
+   "enpresa": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "mugimenduak": 0.1
+  },
+  "R10": {
+   "enpresa": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.2,
+   "latina": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "mugimenduak": 0.1
+  },
+  "R11": {
+   "arte_eszenikoak": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "musika_analisia": 0.1,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.1,
+   "mugimenduak": 0.2
+  },
+  "R12": {
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "geologia": 0.1,
+   "teknologia": 0.1
+  },
+  "R13": {
+   "enpresa": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "mugimenduak": 0.1
+  },
+  "R14": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2
+  },
+  "R15": {
+   "oinarri_artistikoak": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "fisika": 0.2,
+   "enpresa": 0.2,
+   "biologia": 0.2
+  },
+  "R16": {
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "musika_analisia": 0.1,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.1,
+   "mugimenduak": 0.2,
+   "enpresa": 0.2,
+   "diseinua": 0.1,
+   "arte_eszenikoak": 0.1
+  },
+  "R17": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "teknologia": 0.2
+  },
+  "R18": {
+   "teknologia": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "geologia": 0.2,
+   "geografia": 0.1,
+   "kimika": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "biologia": 0.2
+  },
+  "R19": {
+   "arte_eszenikoak": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "artearen_historia": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "teknika_grafikoak": 0.2,
+   "mugimenduak": 0.2
+  },
+  "R20": {
+   "latina": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "teknologia": 0.2,
+   "musika_analisia": 0.1,
+   "musika_historia": 0.1,
+   "artearen_historia": 0.1,
+   "greziera": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "fisika": 0.2,
+   "enpresa": 0.2,
+   "biologia": 0.2,
+   "arte_eszenikoak": 0.2
+  },
+  "R21": {
+   "arte_eszenikoak": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.2,
+   "latina": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.1,
+   "atzerri2": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "teknika_grafikoak": 0.2,
+   "korua": 0.2,
+   "musika_analisia": 0.2,
+   "musika_historia": 0.2,
+   "mugimenduak": 0.1
+  },
+  "R22": {
+   "enpresa": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "mugimenduak": 0.1
+  },
+  "R23": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "geologia": 0.2,
+   "teknologia": 0.2
+  },
+  "R24": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "R25": {
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.2,
+   "latina": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.1,
+   "atzerri2": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "mugimenduak": 0.2
+  },
+  "R26": {
+   "arte_eszenikoak": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "artearen_historia": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "teknika_grafikoak": 0.1,
+   "mugimenduak": 0.1
+  },
+  "R27": {
+   "arte_eszenikoak": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.2,
+   "latina": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.1,
+   "atzerri2": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "teknika_grafikoak": 0.2,
+   "korua": 0.2,
+   "musika_analisia": 0.2,
+   "musika_historia": 0.2,
+   "mugimenduak": 0.2
+  },
+  "R28": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "kimika": 0.2,
+   "geologia": 0.2,
+   "zientzia_orokorrak": 0.1
+  },
+  "R29": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "geologia": 0.2,
+   "zientzia_orokorrak": 0.2
+  },
+  "R30": {
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2
+  },
+  "R31": {
+   "marrazketa_teknikoa": 0.2,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "geologia": 0.2,
+   "teknologia": 0.2
+  },
+  "R32": {
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.1,
+   "teknologia": 0.2
+  },
+  "R33": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "geologia": 0.2,
+   "teknologia": 0.2
+  },
+  "R34": {
+   "marrazketa_teknikoa": 0.2,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2
+  },
+  "R35": {
+   "arte_eszenikoak": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "geografia": 0.1,
+   "atzerri2": 0.2,
+   "musika_analisia": 0.1,
+   "musika_historia": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "mugimenduak": 0.1
+  },
+  "R36": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "kimika": 0.2,
+   "geologia": 0.1
+  },
+  "R37": {
+   "enpresa": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2
+  },
+  "R38": {
+   "arte_eszenikoak": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "mugimenduak": 0.1
+  },
+  "R39": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.1
+  },
+  "R40": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2
+  },
+  "R41": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2
+  },
+  "R42": {
+   "arte_eszenikoak": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "geografia": 0.1,
+   "atzerri2": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "mugimenduak": 0.1
+  },
+  "R43": {
+   "arte_eszenikoak": 0.1,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.2,
+   "atzerri2": 0.2,
+   "korua": 0.2,
+   "musika_analisia": 0.2,
+   "musika_historia": 0.2,
+   "mugimenduak": 0.2
+  },
+  "R44": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "geologia": 0.1,
+   "teknologia": 0.2
+  },
+  "R45": {
+   "arte_eszenikoak": 0.1,
+   "enpresa": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "musika_historia": 0.2,
+   "mugimenduak": 0.1
+  },
+  "R46": {
+   "arte_eszenikoak": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "musika_analisia": 0.2,
+   "musika_historia": 0.2,
+   "mugimenduak": 0.2
+  },
+  "R47": {
+   "arte_eszenikoak": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.1,
+   "atzerri2": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "mugimenduak": 0.1
+  },
+  "R48": {
+   "arte_eszenikoak": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.1,
+   "atzerri2": 0.2,
+   "literatura_dramatikoa": 0.1,
+   "mugimenduak": 0.1
+  },
+  "R49": {
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2
+  },
+  "R50": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.2
+  },
+  "R51": {
+   "arte_eszenikoak": 0.1,
+   "biologia": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.2,
+   "latina": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "teknologia": 0.1,
+   "musika_historia": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "mugimenduak": 0.2
+  },
+  "R52": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "enpresa": 0.2
+  },
+  "R53": {
+   "enpresa": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "musika_historia": 0.1,
+   "mugimenduak": 0.1
+  },
+  "R54": {
+   "arte_eszenikoak": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "teknika_grafikoak": 0.1,
+   "mugimenduak": 0.2
+  },
+  "R55": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.1
+  },
+  "R56": {
+   "biologia": 0.1,
+   "enpresa": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "atzerri2": 0.2,
+   "zientzia_orokorrak": 0.2
+  },
+  "R57": {
+   "arte_eszenikoak": 0.1,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "mugimenduak": 0.1
+  },
+  "R58": {
+   "arte_eszenikoak": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "teknika_grafikoak": 0.2,
+   "korua": 0.2,
+   "musika_analisia": 0.2,
+   "musika_historia": 0.2,
+   "mugimenduak": 0.2
+  },
+  "R59": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2
+  },
+  "R60": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.2,
+   "geologia": 0.1,
+   "teknologia": 0.2
+  },
+  "R61": {
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "geologia": 0.1,
+   "teknologia": 0.2
+  },
+  "R62": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "geologia": 0.1,
+   "teknologia": 0.1
+  },
+  "R63": {
+   "arte_eszenikoak": 0.1,
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.1,
+   "fisika": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "artearen_historia": 0.1,
+   "matematika": 0.1,
+   "mate_gz": 0.1,
+   "kimika": 0.1,
+   "geografia": 0.2,
+   "geologia": 0.2,
+   "teknologia": 0.1
+  },
+  "R64": {
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.1,
+   "teknologia": 0.2
+  },
+  "R65": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "kimika": 0.2
+  },
+  "R66": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "artearen_historia": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2
+  },
+  "R67": {
+   "arte_eszenikoak": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "teknika_grafikoak": 0.2,
+   "korua": 0.2,
+   "musika_analisia": 0.2,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "mugimenduak": 0.2
+  },
+  "R68": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "kimika": 0.2,
+   "geografia": 0.1,
+   "geologia": 0.2,
+   "teknologia": 0.2
+  },
+  "R69": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "geologia": 0.2,
+   "teknologia": 0.2,
+   "mugimenduak": 0.2
+  },
+  "R70": {
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.1
+  },
+  "R71": {
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "artearen_historia": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "kimika": 0.1,
+   "geografia": 0.1,
+   "geologia": 0.1,
+   "marrazketa_teknikoa_ap": 0.2,
+   "teknologia": 0.2,
+   "marrazketa_artistikoa": 0.1,
+   "teknika_grafikoak": 0.1
+  },
+  "R72": {
+   "arte_eszenikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "mugimenduak": 0.1
+  },
+  "R73": {
+   "arte_eszenikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "literatura_dramatikoa": 0.1,
+   "mugimenduak": 0.1
+  },
+  "R74": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.2,
+   "korua": 0.2
+  },
+  "R75": {
+   "arte_eszenikoak": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "artearen_historia": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "kimika": 0.1,
+   "geografia": 0.1,
+   "geologia": 0.1,
+   "teknologia": 0.1
+  },
+  "R76": {
+   "biologia": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2
+  },
+  "R77": {
+   "arte_eszenikoak": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "artearen_historia": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "teknika_grafikoak": 0.2,
+   "korua": 0.1,
+   "musika_analisia": 0.2,
+   "musika_historia": 0.2,
+   "mugimenduak": 0.1
+  },
+  "R78": {
+   "biologia": 0.2,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.2,
+   "latina": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2,
+   "mugimenduak": 0.1
+  },
+  "R79": {
+   "enpresa": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.2,
+   "atzerri2": 0.2
+  },
+  "R80": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.2
+  },
+  "R81": {
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "teknologia": 0.2
+  },
+  "R82": {
+   "marrazketa_teknikoa": 0.2,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.1
+  },
+  "R83": {
+   "arte_eszenikoak": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "artearen_historia": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.1,
+   "atzerri2": 0.2
+  },
+  "R84": {
+   "arte_eszenikoak": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "geografia": 0.1,
+   "atzerri2": 0.2,
+   "zientzia_orokorrak": 0.1,
+   "mugimenduak": 0.1
+  }
+ },
+ "degrees": [
+  {
+   "key": "10010",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Administración e Dirección de Empresas",
+   "cas": "Administración e Dirección de Empresas",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.226,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.36,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.578,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 8.084,
+     "f": "E"
+    },
+    "2026": {
+     "p": 85,
+     "c": 6.435,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "10020",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Ciencia e Tecnoloxía dos Alimentos",
+   "cas": "Ciencia e Tecnoloxía dos Alimentos",
+   "w": [
+    "R2"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.68,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.514,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.4,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.214,
+     "f": "E"
+    },
+    "2026": {
+     "p": 42,
+     "c": 5.044,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "10030",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Ciencias Ambientais",
+   "cas": "Ciencias Ambientais",
+   "w": [
+    "R2"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.632,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.37,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.9,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.252,
+     "f": "E"
+    },
+    "2026": {
+     "p": 42,
+     "c": 5.227,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "10050",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Dereito",
+   "cas": "Dereito",
+   "w": [
+    "R3"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.502,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.508,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.569,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.622,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 8.048,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "10060",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Educación Infantil",
+   "cas": "Educación Infantil",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.426,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.5,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.68,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.036,
+     "f": ""
+    },
+    "2026": {
+     "p": 75,
+     "c": 8.276,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "10070",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Educación Primaria",
+   "cas": "Educación Primaria",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.566,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.418,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.518,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.982,
+     "f": ""
+    },
+    "2026": {
+     "p": 75,
+     "c": 8.756,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "10080",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Educación Social",
+   "cas": "Educación Social",
+   "w": [
+    "R5"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.79,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 6.256,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.622,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 5.962,
+     "f": ""
+    },
+    "2026": {
+     "p": 75,
+     "c": 6.592,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "10090",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Enfermaría",
+   "cas": "Enfermaría",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.132,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.94,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.88,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.982,
+     "f": ""
+    },
+    "2026": {
+     "p": 57,
+     "c": 11.072,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia.",
+    "cas": "Centro adscrito."
+   }
+  },
+  {
+   "key": "10100",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Enxeñaría Agraria",
+   "cas": "Enxeñaría Agraria",
+   "w": [
+    "R7"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.46,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.945,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.52,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.532,
+     "f": "E"
+    },
+    "2026": {
+     "p": 39,
+     "c": 5.066,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "10110",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Enxeñaría Informática",
+   "cas": "Enxeñaría Informática",
+   "w": [
+    "R8"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.08,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.34,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.89,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.74,
+     "f": ""
+    },
+    "2026": {
+     "p": 137,
+     "c": 5.82,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "10112",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Enxeñaría Informática (PARS: grao + mestrado)",
+   "cas": "Enxeñaría Informática (PARS: grao + mestrado)",
+   "w": [
+    "R8"
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.568,
+     "f": ""
+    },
+    "2026": {
+     "p": 5,
+     "c": 7.77,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "PARS: gradua eta masterra ibilbide jarraituan (plaza gutxi); haztapenak oinarrizko graduarenak.",
+    "cas": "PARS: grado y máster en recorrido sucesivo (pocas plazas); ponderaciones del grado de base."
+   }
+  },
+  {
+   "key": "10120",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Traballo Social",
+   "cas": "Traballo Social",
+   "w": [
+    "R9"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.074,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 5.732,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.981,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.006,
+     "f": "E"
+    },
+    "2026": {
+     "p": 75,
+     "c": 5.714,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "10130",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Turismo",
+   "cas": "Turismo",
+   "w": [
+    "R10"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.25,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.142,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.566,
+     "f": "E"
+    },
+    "2026": {
+     "p": 45,
+     "c": 5.07,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "10140",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Xeografía e Historia",
+   "cas": "Xeografía e Historia",
+   "w": [
+    "R11"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.122,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 5.52,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.528,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.342,
+     "f": "E"
+    },
+    "2026": {
+     "p": 40,
+     "c": 5.846,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "10150",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Enxeñaría Aeroespacial",
+   "cas": "Enxeñaría Aeroespacial",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.898,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.09,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.064,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.13,
+     "f": ""
+    },
+    "2026": {
+     "p": 45,
+     "c": 12.052,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "10152",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Enxeñaría Aeroespacial (PARS: grao + mestrado)",
+   "cas": "Enxeñaría Aeroespacial (PARS: grao + mestrado)",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 12.348,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.336,
+     "f": ""
+    },
+    "2026": {
+     "p": 5,
+     "c": 13.01,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "PARS: gradua eta masterra ibilbide jarraituan (plaza gutxi); haztapenak oinarrizko graduarenak.",
+    "cas": "PARS: grado y máster en recorrido sucesivo (pocas plazas); ponderaciones del grado de base."
+   }
+  },
+  {
+   "key": "10170",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Relacións Internacionais",
+   "cas": "Relacións Internacionais",
+   "w": [
+    "R13"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.02,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.168,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.37,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.458,
+     "f": ""
+    },
+    "2026": {
+     "p": 22,
+     "c": 11.682,
+     "f": ""
+    }
+   },
+   "req": {
+    "eus": "Onarpen-baldintza espezifikoak ditu (atzerriko hizkuntza): ikus graduaren webgunea.",
+    "cas": "Tiene requisitos de admisión específicos (lengua extranjera): ver la web del grado."
+   }
+  },
+  {
+   "key": "10400",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Intelixencia Artificial",
+   "cas": "Intelixencia Artificial",
+   "w": [
+    "R14"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.858,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.92,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.036,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.09,
+     "f": ""
+    },
+    "2026": {
+     "p": 45,
+     "c": 8.743,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "11020",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "ADE + Dereito",
+   "cas": "ADE + Dereito",
+   "w": [
+    "R15"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.658,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.322,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.652,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.586,
+     "f": ""
+    },
+    "2026": {
+     "p": 20,
+     "c": 9.732,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "11030",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Turismo + Xeografía e Historia",
+   "cas": "Turismo + Xeografía e Historia",
+   "w": [
+    "R16"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.494,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 8.018,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.482,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.714,
+     "f": "E"
+    },
+    "2026": {
+     "p": 10,
+     "c": 6.786,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "11040",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "ADE + Enxeñaría Informática",
+   "cas": "ADE + Enxeñaría Informática",
+   "w": [
+    "R17"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.976,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.046,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.55,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.312,
+     "f": ""
+    },
+    "2026": {
+     "p": 6,
+     "c": 7.726,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "11050",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Enxeñaría Agraria + Ciencias Ambientais",
+   "cas": "Enxeñaría Agraria + Ciencias Ambientais",
+   "w": [
+    "R18"
+   ],
+   "h": {
+    "2025": {
+     "p": null,
+     "c": 8.079,
+     "f": "E"
+    },
+    "2026": {
+     "p": 6,
+     "c": 5.118,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "11060",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Enxeñaría Agraria + Ciencia e Tecnoloxía dos Alimentos",
+   "cas": "Enxeñaría Agraria + Ciencia e Tecnoloxía dos Alimentos",
+   "w": [
+    "R18"
+   ],
+   "h": {
+    "2025": {
+     "p": null,
+     "c": 7.138,
+     "f": ""
+    },
+    "2026": {
+     "p": 6,
+     "c": 8.758,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "11070",
+   "campus": {
+    "eus": "UVigo · Ourense",
+    "cas": "UVigo · Ourense"
+   },
+   "eus": "Enxeñaría Informática + Intelixencia Artificial",
+   "cas": "Enxeñaría Informática + Intelixencia Artificial",
+   "w": [
+    "R14"
+   ],
+   "h": {
+    "2025": {
+     "p": null,
+     "c": 9.946,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 10.992,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "20010",
+   "campus": {
+    "eus": "UVigo · Pontevedra",
+    "cas": "UVigo · Pontevedra"
+   },
+   "eus": "Belas Artes",
+   "cas": "Belas Artes",
+   "w": [
+    "R19"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.768,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.682,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 10.324,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.108,
+     "f": "E"
+    },
+    "2026": {
+     "p": 130,
+     "c": 5.438,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "20020",
+   "campus": {
+    "eus": "UVigo · Pontevedra",
+    "cas": "UVigo · Pontevedra"
+   },
+   "eus": "Ciencias da Actividade Física e do Deporte",
+   "cas": "Ciencias da Actividade Física e do Deporte",
+   "w": [
+    "R20"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.22,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.41,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.966,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.48,
+     "f": ""
+    },
+    "2026": {
+     "p": 100,
+     "c": 10.01,
+     "f": ""
+    }
+   },
+   "req": {
+    "eus": "Proba espezifikoa gainditu behar da (plazen eskaintza, CiUG).",
+    "cas": "Hay que superar una prueba específica (oferta de plazas, CiUG)."
+   }
+  },
+  {
+   "key": "20030",
+   "campus": {
+    "eus": "UVigo · Pontevedra",
+    "cas": "UVigo · Pontevedra"
+   },
+   "eus": "Comunicación Audiovisual",
+   "cas": "Comunicación Audiovisual",
+   "w": [
+    "R21"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.02,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.636,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.818,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.608,
+     "f": ""
+    },
+    "2026": {
+     "p": 45,
+     "c": 8.6,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "20040",
+   "campus": {
+    "eus": "UVigo · Pontevedra",
+    "cas": "UVigo · Pontevedra"
+   },
+   "eus": "Dirección e Xestión Pública",
+   "cas": "Dirección e Xestión Pública",
+   "w": [
+    "R22"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.44,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 7.282,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.2,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.832,
+     "f": "E"
+    },
+    "2026": {
+     "p": 20,
+     "c": 5.518,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "20041",
+   "campus": {
+    "eus": "UVigo · Pontevedra",
+    "cas": "UVigo · Pontevedra"
+   },
+   "eus": "Dirección e Xestión Pública (en liña)",
+   "cas": "Dirección e Xestión Pública (en liña)",
+   "w": [
+    "R22"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.5,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.14,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 25,
+     "c": 6.156,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "20050",
+   "campus": {
+    "eus": "UVigo · Pontevedra",
+    "cas": "UVigo · Pontevedra"
+   },
+   "eus": "Educación Infantil",
+   "cas": "Educación Infantil",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.856,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.186,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.154,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.594,
+     "f": ""
+    },
+    "2026": {
+     "p": 75,
+     "c": 8.856,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "20060",
+   "campus": {
+    "eus": "UVigo · Pontevedra",
+    "cas": "UVigo · Pontevedra"
+   },
+   "eus": "Educación Primaria",
+   "cas": "Educación Primaria",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.522,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.23,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.026,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.55,
+     "f": ""
+    },
+    "2026": {
+     "p": 75,
+     "c": 9.01,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "20070",
+   "campus": {
+    "eus": "UVigo · Pontevedra",
+    "cas": "UVigo · Pontevedra"
+   },
+   "eus": "Enfermaría",
+   "cas": "Enfermaría",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.17,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.08,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.812,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.0,
+     "f": ""
+    },
+    "2026": {
+     "p": 55,
+     "c": 11.0,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia.",
+    "cas": "Centro adscrito."
+   }
+  },
+  {
+   "key": "20080",
+   "campus": {
+    "eus": "UVigo · Pontevedra",
+    "cas": "UVigo · Pontevedra"
+   },
+   "eus": "Enxeñaría Forestal",
+   "cas": "Enxeñaría Forestal",
+   "w": [
+    "R23"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.68,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.83,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.059,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 45,
+     "c": 5.112,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "20100",
+   "campus": {
+    "eus": "UVigo · Pontevedra",
+    "cas": "UVigo · Pontevedra"
+   },
+   "eus": "Fisioterapia",
+   "cas": "Fisioterapia",
+   "w": [
+    "R24"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.782,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.956,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.662,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.686,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 10.98,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "20110",
+   "campus": {
+    "eus": "UVigo · Pontevedra",
+    "cas": "UVigo · Pontevedra"
+   },
+   "eus": "Publicidade e Relacións Públicas",
+   "cas": "Publicidade e Relacións Públicas",
+   "w": [
+    "R25"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.406,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.21,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.138,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.412,
+     "f": ""
+    },
+    "2026": {
+     "p": 95,
+     "c": 7.67,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "20120",
+   "campus": {
+    "eus": "UVigo · Pontevedra",
+    "cas": "UVigo · Pontevedra"
+   },
+   "eus": "Deseño",
+   "cas": "Deseño",
+   "w": [
+    "R26"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 8.442,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.156,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.486,
+     "f": ""
+    },
+    "2026": {
+     "p": 45,
+     "c": 8.95,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "21010",
+   "campus": {
+    "eus": "UVigo · Pontevedra",
+    "cas": "UVigo · Pontevedra"
+   },
+   "eus": "Comunicación Audiovisual + Publicidade e Relacións Públicas",
+   "cas": "Comunicación Audiovisual + Publicidade e Relacións Públicas",
+   "w": [
+    "R27"
+   ],
+   "h": {
+    "2026": {
+     "p": 10,
+     "c": 9.264,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "30010",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Administración e Dirección de Empresas",
+   "cas": "Administración e Dirección de Empresas",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.278,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 8.764,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.75,
+     "f": "E"
+    },
+    "2026": {
+     "p": 200,
+     "c": 5.963,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "30030",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Bioloxía",
+   "cas": "Bioloxía",
+   "w": [
+    "R28"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.004,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.152,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.292,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.944,
+     "f": ""
+    },
+    "2026": {
+     "p": 75,
+     "c": 8.877,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "30040",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Ciencias do Mar",
+   "cas": "Ciencias do Mar",
+   "w": [
+    "R29"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.074,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 6.15,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 5.008,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 5.878,
+     "f": ""
+    },
+    "2026": {
+     "p": 70,
+     "c": 7.41,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "30050",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Comercio",
+   "cas": "Comercio",
+   "w": [
+    "R30"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.098,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.06,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.426,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 90,
+     "c": 5.46,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "30060",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Dereito",
+   "cas": "Dereito",
+   "w": [
+    "R3"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.0,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.1,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.29,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.163,
+     "f": ""
+    },
+    "2026": {
+     "p": 70,
+     "c": 8.63,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "30070",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Economía",
+   "cas": "Economía",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.03,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.17,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 8.484,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 8.8,
+     "f": "E"
+    },
+    "2026": {
+     "p": 60,
+     "c": 5.308,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "30080",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Educación Infantil",
+   "cas": "Educación Infantil",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.62,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 5.026,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.016,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 8.44,
+     "f": "E"
+    },
+    "2026": {
+     "p": 75,
+     "c": 5.086,
+     "f": "E"
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia, matrikula-baldintza ekonomiko altuagoekin (\"condicións económicas superiores\").",
+    "cas": "Centro adscrito con condiciones económicas superiores (matrícula más cara)."
+   }
+  },
+  {
+   "key": "30090",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Educación Primaria",
+   "cas": "Educación Primaria",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.458,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 5.58,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 8.506,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 9.636,
+     "f": "E"
+    },
+    "2026": {
+     "p": 75,
+     "c": 5.346,
+     "f": "E"
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia, matrikula-baldintza ekonomiko altuagoekin (\"condicións económicas superiores\").",
+    "cas": "Centro adscrito con condiciones económicas superiores (matrícula más cara)."
+   }
+  },
+  {
+   "key": "30100",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Enfermaría (Meixoeiro)",
+   "cas": "Enfermaría (Meixoeiro)",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.32,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.11,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.122,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.036,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 11.209,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia.",
+    "cas": "Centro adscrito."
+   }
+  },
+  {
+   "key": "30110",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Enfermaría (Povisa)",
+   "cas": "Enfermaría (Povisa)",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.884,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.582,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.34,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.61,
+     "f": ""
+    },
+    "2026": {
+     "p": 77,
+     "c": 10.51,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia, matrikula-baldintza ekonomiko altuagoekin (\"condicións económicas superiores\").",
+    "cas": "Centro adscrito con condiciones económicas superiores (matrícula más cara)."
+   }
+  },
+  {
+   "key": "30120",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Enxeñaría da Enerxía",
+   "cas": "Enxeñaría da Enerxía",
+   "w": [
+    "R31"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.24,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.58,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.292,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": 5.836,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "30130",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Enxeñaría de Tecnoloxías de Telecomunicación",
+   "cas": "Enxeñaría de Tecnoloxías de Telecomunicación",
+   "w": [
+    "R32"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.34,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.102,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.88,
+     "f": "E"
+    },
+    "2026": {
+     "p": 115,
+     "c": 5.698,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "30131",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Enxeñaría de Tecnoloxías de Telecomunicación (en inglés)",
+   "cas": "Enxeñaría de Tecnoloxías de Telecomunicación (en inglés)",
+   "w": [
+    "R32"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.586,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 10.212,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.678,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.326,
+     "f": "E"
+    },
+    "2026": {
+     "p": 20,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "30132",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Enxeñaría de Tecnoloxías de Telecomunicación (PARS: grao + mestrado)",
+   "cas": "Enxeñaría de Tecnoloxías de Telecomunicación (PARS: grao + mestrado)",
+   "w": [
+    "R32"
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 5.362,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.158,
+     "f": "E"
+    },
+    "2026": {
+     "p": 15,
+     "c": 5.16,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "PARS: gradua eta masterra ibilbide jarraituan (plaza gutxi); haztapenak oinarrizko graduarenak.",
+    "cas": "PARS: grado y máster en recorrido sucesivo (pocas plazas); ponderaciones del grado de base."
+   }
+  },
+  {
+   "key": "30140",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Enxeñaría dos Recursos Mineiros e Enerxéticos",
+   "cas": "Enxeñaría dos Recursos Mineiros e Enerxéticos",
+   "w": [
+    "R33"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.464,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.082,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 30,
+     "c": 5.738,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "30150",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Enxeñaría Eléctrica",
+   "cas": "Enxeñaría Eléctrica",
+   "w": [
+    "R34"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.23,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.42,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 7.65,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "30160",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Enxeñaría Electrónica Industrial e Automática",
+   "cas": "Enxeñaría Electrónica Industrial e Automática",
+   "w": [
+    "R34"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.734,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.972,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.626,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.29,
+     "f": ""
+    },
+    "2026": {
+     "p": 70,
+     "c": 8.5,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "30170",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Enxeñaría en Organización Industrial",
+   "cas": "Enxeñaría en Organización Industrial",
+   "w": [
+    "R34"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.552,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.31,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.998,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.462,
+     "f": ""
+    },
+    "2026": {
+     "p": 64,
+     "c": 8.508,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "30180",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Enxeñaría en Química Industrial",
+   "cas": "Enxeñaría en Química Industrial",
+   "w": [
+    "R34"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.61,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.206,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 8.628,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.36,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 6.06,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "30190",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Enxeñaría en Tecnoloxías Industriais",
+   "cas": "Enxeñaría en Tecnoloxías Industriais",
+   "w": [
+    "R34"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.372,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 7.15,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.996,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.74,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 9.414,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "30191",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Enxeñaría en Tecnoloxías Industriais (en inglés)",
+   "cas": "Enxeñaría en Tecnoloxías Industriais (en inglés)",
+   "w": [
+    "R34"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.098,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.4,
+     "f": "E"
+    },
+    "2026": {
+     "p": 20,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "30192",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Enxeñaría en Tecnoloxías Industriais (PARS: grao + mestrado)",
+   "cas": "Enxeñaría en Tecnoloxías Industriais (PARS: grao + mestrado)",
+   "w": [
+    "R34"
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 9.318,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.41,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 6.487,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "PARS: gradua eta masterra ibilbide jarraituan (plaza gutxi); haztapenak oinarrizko graduarenak.",
+    "cas": "PARS: grado y máster en recorrido sucesivo (pocas plazas); ponderaciones del grado de base."
+   }
+  },
+  {
+   "key": "30200",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Enxeñaría Mecánica",
+   "cas": "Enxeñaría Mecánica",
+   "w": [
+    "R34"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.38,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.94,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.559,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.928,
+     "f": ""
+    },
+    "2026": {
+     "p": 110,
+     "c": 10.356,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "30220",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Linguas Estranxeiras",
+   "cas": "Linguas Estranxeiras",
+   "w": [
+    "R35"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.565,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.758,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.374,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.114,
+     "f": "E"
+    },
+    "2026": {
+     "p": 50,
+     "c": 5.112,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "30230",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Química",
+   "cas": "Química",
+   "w": [
+    "R36"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.592,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.79,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.804,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.876,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 8.484,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "30240",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Relacións Laborais e Recursos Humanos",
+   "cas": "Relacións Laborais e Recursos Humanos",
+   "w": [
+    "R37"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.36,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.89,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.096,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.082,
+     "f": "E"
+    },
+    "2026": {
+     "p": 65,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "30250",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Tradución e Interpretación (Español-Inglés)",
+   "cas": "Tradución e Interpretación (Español-Inglés)",
+   "w": [
+    "R38"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.572,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.29,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.564,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.64,
+     "f": "E"
+    },
+    "2026": {
+     "p": 60,
+     "c": 5.356,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "30260",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Tradución e Interpretación (Español-Francés)",
+   "cas": "Tradución e Interpretación (Español-Francés)",
+   "w": [
+    "R38"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.294,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.58,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.0,
+     "f": ""
+    },
+    "2026": {
+     "p": 20,
+     "c": 5.122,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "30270",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Tradución e Interpretación (Galego-Inglés)",
+   "cas": "Tradución e Interpretación (Galego-Inglés)",
+   "w": [
+    "R38"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.69,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.002,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.26,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.382,
+     "f": "E"
+    },
+    "2026": {
+     "p": 40,
+     "c": 6.208,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "30300",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Enxeñaría Biomédica",
+   "cas": "Enxeñaría Biomédica",
+   "w": [
+    "R39"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.623,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.632,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.788,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.056,
+     "f": ""
+    },
+    "2026": {
+     "p": 36,
+     "c": 10.892,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "30302",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Enxeñaría Biomédica (PARS: grao + mestrado)",
+   "cas": "Enxeñaría Biomédica (PARS: grao + mestrado)",
+   "w": [
+    "R39"
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 7.954,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.55,
+     "f": ""
+    },
+    "2026": {
+     "p": 8,
+     "c": 12.258,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "PARS: gradua eta masterra ibilbide jarraituan (plaza gutxi); haztapenak oinarrizko graduarenak.",
+    "cas": "PARS: grado y máster en recorrido sucesivo (pocas plazas); ponderaciones del grado de base."
+   }
+  },
+  {
+   "key": "30310",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Filoloxía Aplicada Galega e Española",
+   "cas": "Filoloxía Aplicada Galega e Española",
+   "w": [
+    "R35"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.97,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.724,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 11.18,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.676,
+     "f": "E"
+    },
+    "2026": {
+     "p": 50,
+     "c": 6.656,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "30320",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Enxeñaría da Automoción (dual)",
+   "cas": "Enxeñaría da Automoción (dual)",
+   "w": [
+    "R34"
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 10.842,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.841,
+     "f": ""
+    },
+    "2026": {
+     "p": 20,
+     "c": 10.998,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "31010",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "ADE + Dereito",
+   "cas": "ADE + Dereito",
+   "w": [
+    "R15"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.06,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.514,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.268,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.566,
+     "f": ""
+    },
+    "2026": {
+     "p": 40,
+     "c": 10.2,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "31020",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Enxeñaría Biomédica + Enxeñaría en Electrónica Industrial e Automática",
+   "cas": "Enxeñaría Biomédica + Enxeñaría en Electrónica Industrial e Automática",
+   "w": [
+    "R40"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.208,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.801,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.084,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.168,
+     "f": ""
+    },
+    "2026": {
+     "p": 6,
+     "c": 10.939,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "31030",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Enxeñaría Biomédica + Enxeñaría Mecánica",
+   "cas": "Enxeñaría Biomédica + Enxeñaría Mecánica",
+   "w": [
+    "R40"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.816,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.728,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.672,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.768,
+     "f": ""
+    },
+    "2026": {
+     "p": 6,
+     "c": 11.214,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "31040",
+   "campus": {
+    "eus": "UVigo · Vigo",
+    "cas": "UVigo · Vigo"
+   },
+   "eus": "Enxeñaría Mecánica + Enxeñaría en Electrónica Industrial e Automática",
+   "cas": "Enxeñaría Mecánica + Enxeñaría en Electrónica Industrial e Automática",
+   "w": [
+    "R34"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.16,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.594,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.336,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.216,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 11.436,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40010",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Administración e Dirección de Empresas",
+   "cas": "Administración e Dirección de Empresas",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.744,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.38,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.27,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.214,
+     "f": ""
+    },
+    "2026": {
+     "p": 200,
+     "c": 6.764,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40020",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Bioloxía",
+   "cas": "Bioloxía",
+   "w": [
+    "R28"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.366,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.33,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.15,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.706,
+     "f": ""
+    },
+    "2026": {
+     "p": 100,
+     "c": 9.676,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40030",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Ciencia Política e da Administración",
+   "cas": "Ciencia Política e da Administración",
+   "w": [
+    "R9"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.26,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.106,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 125,
+     "c": 6.176,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "40040",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Comunicación Audiovisual",
+   "cas": "Comunicación Audiovisual",
+   "w": [
+    "R21"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.564,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.32,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.66,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.542,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 9.282,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40050",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Dereito",
+   "cas": "Dereito",
+   "w": [
+    "R3"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.609,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.093,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.276,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.326,
+     "f": ""
+    },
+    "2026": {
+     "p": 170,
+     "c": 9.464,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40060",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Economía",
+   "cas": "Economía",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.5,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 6.08,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 5.15,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.9,
+     "f": "E"
+    },
+    "2026": {
+     "p": 125,
+     "c": 7.694,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "40070",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Educación Social",
+   "cas": "Educación Social",
+   "w": [
+    "R5"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.91,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.0,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.94,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.77,
+     "f": ""
+    },
+    "2026": {
+     "p": 75,
+     "c": 7.652,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40080",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Enfermaría",
+   "cas": "Enfermaría",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.368,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.42,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.732,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.554,
+     "f": ""
+    },
+    "2026": {
+     "p": 150,
+     "c": 11.682,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40090",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Enxeñaría Informática",
+   "cas": "Enxeñaría Informática",
+   "w": [
+    "R8"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.392,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.16,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.398,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.086,
+     "f": ""
+    },
+    "2026": {
+     "p": 94,
+     "c": 9.944,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40100",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Enxeñaría Química",
+   "cas": "Enxeñaría Química",
+   "w": [
+    "R41"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.12,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.927,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.362,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.916,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 9.6,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40110",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Farmacia",
+   "cas": "Farmacia",
+   "w": [
+    "R24"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.569,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.876,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.566,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.86,
+     "f": ""
+    },
+    "2026": {
+     "p": 195,
+     "c": 10.599,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40120",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Filoloxía Clásica",
+   "cas": "Filoloxía Clásica",
+   "w": [
+    "R42"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.14,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.95,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.514,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.806,
+     "f": "E"
+    },
+    "2026": {
+     "p": 50,
+     "c": 7.076,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "40130",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Filosofía",
+   "cas": "Filosofía",
+   "w": [
+    "R43"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.518,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 7.71,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 5.62,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 5.798,
+     "f": ""
+    },
+    "2026": {
+     "p": 65,
+     "c": 7.54,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40140",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Física",
+   "cas": "Física",
+   "w": [
+    "R44"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.012,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.76,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.706,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.71,
+     "f": ""
+    },
+    "2026": {
+     "p": 89,
+     "c": 11.808,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40150",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Historia",
+   "cas": "Historia",
+   "w": [
+    "R45"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.808,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.98,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.28,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.286,
+     "f": ""
+    },
+    "2026": {
+     "p": 100,
+     "c": 8.738,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40160",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Historia da Arte",
+   "cas": "Historia da Arte",
+   "w": [
+    "R46"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.474,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 6.93,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.32,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.094,
+     "f": "E"
+    },
+    "2026": {
+     "p": 90,
+     "c": 5.605,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "40170",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Lingua e Literatura Españolas",
+   "cas": "Lingua e Literatura Españolas",
+   "w": [
+    "R47"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.08,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.69,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.362,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 5.978,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 7.626,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "40180",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Lingua e Literatura Galegas",
+   "cas": "Lingua e Literatura Galegas",
+   "w": [
+    "R48"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.8,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.61,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.244,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.178,
+     "f": "E"
+    },
+    "2026": {
+     "p": 50,
+     "c": 6.636,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "40190",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Lingua e Literatura Inglesas",
+   "cas": "Lingua e Literatura Inglesas",
+   "w": [
+    "R48"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.56,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 5.33,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 5.59,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 100,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "40200",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Linguas e Literaturas Modernas",
+   "cas": "Linguas e Literaturas Modernas",
+   "w": [
+    "R48"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.49,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.056,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.222,
+     "f": "E"
+    },
+    "2026": {
+     "p": 75,
+     "c": 5.518,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "40210",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Matemáticas",
+   "cas": "Matemáticas",
+   "w": [
+    "R49"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.33,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.26,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.286,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.254,
+     "f": ""
+    },
+    "2026": {
+     "p": 113,
+     "c": 11.996,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40220",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Medicina",
+   "cas": "Medicina",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.792,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.69,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.612,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.742,
+     "f": ""
+    },
+    "2026": {
+     "p": 403,
+     "c": 12.64,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40230",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Mestre en Educación Infantil",
+   "cas": "Mestre en Educación Infantil",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.258,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.466,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.752,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.37,
+     "f": ""
+    },
+    "2026": {
+     "p": 61,
+     "c": 9.538,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40240",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Mestre en Educación Primaria",
+   "cas": "Mestre en Educación Primaria",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.722,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.92,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.71,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.856,
+     "f": ""
+    },
+    "2026": {
+     "p": 112,
+     "c": 9.776,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40250",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Odontoloxía",
+   "cas": "Odontoloxía",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.399,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.436,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.57,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.723,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 12.816,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40260",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Óptica e Optometría",
+   "cas": "Óptica e Optometría",
+   "w": [
+    "R50"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.97,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.882,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.904,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.188,
+     "f": ""
+    },
+    "2026": {
+     "p": 55,
+     "c": 9.18,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40270",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Pedagoxía",
+   "cas": "Pedagoxía",
+   "w": [
+    "R51"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.11,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.428,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.421,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.969,
+     "f": ""
+    },
+    "2026": {
+     "p": 75,
+     "c": 8.596,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40280",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Psicoloxía",
+   "cas": "Psicoloxía",
+   "w": [
+    "R52"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.45,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.942,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.024,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.306,
+     "f": ""
+    },
+    "2026": {
+     "p": 150,
+     "c": 11.33,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40290",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Química",
+   "cas": "Química",
+   "w": [
+    "R36"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.924,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.08,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.0,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.298,
+     "f": ""
+    },
+    "2026": {
+     "p": 85,
+     "c": 9.856,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40300",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Relacións Laborais e Recursos Humanos",
+   "cas": "Relacións Laborais e Recursos Humanos",
+   "w": [
+    "R37"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.648,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 5.266,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 5.23,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.464,
+     "f": "E"
+    },
+    "2026": {
+     "p": 90,
+     "c": 5.18,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40310",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Traballo Social",
+   "cas": "Traballo Social",
+   "w": [
+    "R9"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.994,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.304,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.976,
+     "f": "E"
+    },
+    "2026": {
+     "p": 80,
+     "c": 5.042,
+     "f": "E"
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia, matrikula-baldintza ekonomiko altuagoekin (\"condicións económicas superiores\").",
+    "cas": "Centro adscrito con condiciones económicas superiores (matrícula más cara)."
+   }
+  },
+  {
+   "key": "40320",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Xeografía e Ordenación do Territorio",
+   "cas": "Xeografía e Ordenación do Territorio",
+   "w": [
+    "R53"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.11,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.374,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.146,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.976,
+     "f": "E"
+    },
+    "2026": {
+     "p": 50,
+     "c": 5.138,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "40330",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Xornalismo",
+   "cas": "Xornalismo",
+   "w": [
+    "R54"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.64,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.74,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.88,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.292,
+     "f": ""
+    },
+    "2026": {
+     "p": 75,
+     "c": 9.226,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40340",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Biotecnoloxía",
+   "cas": "Biotecnoloxía",
+   "w": [
+    "R55"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.93,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.398,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.418,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.339,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 12.114,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40350",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Criminoloxía",
+   "cas": "Criminoloxía",
+   "w": [
+    "R56"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.438,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.62,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.492,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.97,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 9.814,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "40370",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Xestión de Empresas Hostaleiras",
+   "cas": "Xestión de Empresas Hostaleiras",
+   "w": [
+    "R57"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.48,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.018,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.088,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.418,
+     "f": ""
+    },
+    "2026": {
+     "p": 90,
+     "c": 7.242,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia, matrikula-baldintza ekonomiko altuagoekin (\"condicións económicas superiores\"). Galiziako Ostalaritza Goi Zentroan (CSHG) ere matrikulatu behar da.",
+    "cas": "Centro adscrito con condiciones económicas superiores (matrícula más cara). Hay que formalizar también la matrícula en el Centro Superior de Hostelería de Galicia (CSHG)."
+   }
+  },
+  {
+   "key": "40400",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Intelixencia Artificial",
+   "cas": "Intelixencia Artificial",
+   "w": [
+    "R14"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.008,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.19,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.184,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.846,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 10.412,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "41010",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Comunicación Audiovisual + Xornalismo",
+   "cas": "Comunicación Audiovisual + Xornalismo",
+   "w": [
+    "R58"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.942,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.372,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.418,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.522,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 12.556,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "41030",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Enxeñaría Informática + Matemáticas",
+   "cas": "Enxeñaría Informática + Matemáticas",
+   "w": [
+    "R59"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 13.36,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 13.0,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 13.188,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.728,
+     "f": ""
+    },
+    "2026": {
+     "p": 12,
+     "c": 12.234,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "41040",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Matemáticas + Física",
+   "cas": "Matemáticas + Física",
+   "w": [
+    "R60"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 13.282,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 13.456,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 13.278,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 13.314,
+     "f": ""
+    },
+    "2026": {
+     "p": 12,
+     "c": 13.172,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "41050",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Química + Bioloxía",
+   "cas": "Química + Bioloxía",
+   "w": [
+    "R28"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.68,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.87,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.182,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.694,
+     "f": ""
+    },
+    "2026": {
+     "p": 20,
+     "c": 9.766,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "41060",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Química + Física",
+   "cas": "Química + Física",
+   "w": [
+    "R36"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.162,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.178,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.284,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.304,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 10.726,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "41070",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Farmacia + Óptica e Optometría",
+   "cas": "Farmacia + Óptica e Optometría",
+   "w": [
+    "R50"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.92,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.908,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.317,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.974,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 11.454,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "41080",
+   "campus": {
+    "eus": "USC · Santiago de Compostela",
+    "cas": "USC · Santiago de Compostela"
+   },
+   "eus": "Mestre en Educación Infantil + Primaria",
+   "cas": "Mestre en Educación Infantil + Primaria",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.692,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.494,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.012,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.114,
+     "f": ""
+    },
+    "2026": {
+     "p": 16,
+     "c": 11.102,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "50010",
+   "campus": {
+    "eus": "USC · Lugo",
+    "cas": "USC · Lugo"
+   },
+   "eus": "Administración e Dirección de Empresas",
+   "cas": "Administración e Dirección de Empresas",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.186,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.54,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.128,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.006,
+     "f": "E"
+    },
+    "2026": {
+     "p": 70,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "50040",
+   "campus": {
+    "eus": "USC · Lugo",
+    "cas": "USC · Lugo"
+   },
+   "eus": "Enfermaría",
+   "cas": "Enfermaría",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.236,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.722,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.97,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.054,
+     "f": ""
+    },
+    "2026": {
+     "p": 77,
+     "c": 11.111,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia.",
+    "cas": "Centro adscrito."
+   }
+  },
+  {
+   "key": "50060",
+   "campus": {
+    "eus": "USC · Lugo",
+    "cas": "USC · Lugo"
+   },
+   "eus": "Enxeñaría Civil",
+   "cas": "Enxeñaría Civil",
+   "w": [
+    "R61"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.788,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.42,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.112,
+     "f": "E"
+    },
+    "2026": {
+     "p": 45,
+     "c": 5.672,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "50090",
+   "campus": {
+    "eus": "USC · Lugo",
+    "cas": "USC · Lugo"
+   },
+   "eus": "Enxeñaría Forestal e do Medio Natural",
+   "cas": "Enxeñaría Forestal e do Medio Natural",
+   "w": [
+    "R23"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.12,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.68,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.896,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.476,
+     "f": "E"
+    },
+    "2026": {
+     "p": 45,
+     "c": 5.164,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "50100",
+   "campus": {
+    "eus": "USC · Lugo",
+    "cas": "USC · Lugo"
+   },
+   "eus": "Enxeñaría de Procesos Químicos Industriais",
+   "cas": "Enxeñaría de Procesos Químicos Industriais",
+   "w": [
+    "R62"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.41,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.676,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.756,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 45,
+     "c": 5.292,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "50110",
+   "campus": {
+    "eus": "USC · Lugo",
+    "cas": "USC · Lugo"
+   },
+   "eus": "Mestre en Educación Infantil",
+   "cas": "Mestre en Educación Infantil",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.38,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.56,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.502,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.948,
+     "f": ""
+    },
+    "2026": {
+     "p": 82,
+     "c": 8.156,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "50120",
+   "campus": {
+    "eus": "USC · Lugo",
+    "cas": "USC · Lugo"
+   },
+   "eus": "Mestre en Educación Primaria",
+   "cas": "Mestre en Educación Primaria",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.292,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.51,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.066,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.854,
+     "f": ""
+    },
+    "2026": {
+     "p": 82,
+     "c": 8.814,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "50130",
+   "campus": {
+    "eus": "USC · Lugo",
+    "cas": "USC · Lugo"
+   },
+   "eus": "Nutrición Humana e Dietética",
+   "cas": "Nutrición Humana e Dietética",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.111,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.718,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.206,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.6,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 7.554,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "50140",
+   "campus": {
+    "eus": "USC · Lugo",
+    "cas": "USC · Lugo"
+   },
+   "eus": "Relacións Laborais e Recursos Humanos",
+   "cas": "Relacións Laborais e Recursos Humanos",
+   "w": [
+    "R37"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.17,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.662,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.276,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.146,
+     "f": "E"
+    },
+    "2026": {
+     "p": 45,
+     "c": 5.398,
+     "f": "E"
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia, matrikula-baldintza ekonomiko altuagoekin (\"condicións económicas superiores\").",
+    "cas": "Centro adscrito con condiciones económicas superiores (matrícula más cara)."
+   }
+  },
+  {
+   "key": "50150",
+   "campus": {
+    "eus": "USC · Lugo",
+    "cas": "USC · Lugo"
+   },
+   "eus": "Veterinaria",
+   "cas": "Veterinaria",
+   "w": [
+    "R50"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.287,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.168,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.27,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.3,
+     "f": ""
+    },
+    "2026": {
+     "p": 110,
+     "c": 10.946,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "50180",
+   "campus": {
+    "eus": "USC · Lugo",
+    "cas": "USC · Lugo"
+   },
+   "eus": "Enxeñaría Agrícola e Agroalimentaria",
+   "cas": "Enxeñaría Agrícola e Agroalimentaria",
+   "w": [
+    "R7"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.314,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 8.67,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.69,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 5.766,
+     "f": "E"
+    },
+    "2026": {
+     "p": 45,
+     "c": 6.036,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "50190",
+   "campus": {
+    "eus": "USC · Lugo",
+    "cas": "USC · Lugo"
+   },
+   "eus": "Paisaxe",
+   "cas": "Paisaxe",
+   "w": [
+    "R63"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.2,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.988,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.622,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.556,
+     "f": "E"
+    },
+    "2026": {
+     "p": 45,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "50200",
+   "campus": {
+    "eus": "USC · Lugo",
+    "cas": "USC · Lugo"
+   },
+   "eus": "Robótica",
+   "cas": "Robótica",
+   "w": [
+    "R64"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.98,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.23,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.38,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.012,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 5.85,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "50210",
+   "campus": {
+    "eus": "USC · Lugo",
+    "cas": "USC · Lugo"
+   },
+   "eus": "Bioquímica",
+   "cas": "Bioquímica",
+   "w": [
+    "R65"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.936,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.962,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.332,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.705,
+     "f": ""
+    },
+    "2026": {
+     "p": 45,
+     "c": 10.0,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "50220",
+   "campus": {
+    "eus": "USC · Lugo",
+    "cas": "USC · Lugo"
+   },
+   "eus": "Empresa e Tecnoloxía (presencial)",
+   "cas": "Empresa e Tecnoloxía (presencial)",
+   "w": [
+    "R66"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.78,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.56,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.36,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.094,
+     "f": "E"
+    },
+    "2026": {
+     "p": 45,
+     "c": 6.89,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "50221",
+   "campus": {
+    "eus": "USC · Lugo",
+    "cas": "USC · Lugo"
+   },
+   "eus": "Empresa e Tecnoloxía (en liña)",
+   "cas": "Empresa e Tecnoloxía (en liña)",
+   "w": [
+    "R66"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 6.0,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.75,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.18,
+     "f": "E"
+    },
+    "2026": {
+     "p": 10,
+     "c": 5.61,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "50230",
+   "campus": {
+    "eus": "USC · Lugo",
+    "cas": "USC · Lugo"
+   },
+   "eus": "Xestión Cultural (presencial)",
+   "cas": "Xestión Cultural (presencial)",
+   "w": [
+    "R67"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.32,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.5,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.158,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 8.38,
+     "f": "E"
+    },
+    "2026": {
+     "p": 25,
+     "c": 6.69,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "50231",
+   "campus": {
+    "eus": "USC · Lugo",
+    "cas": "USC · Lugo"
+   },
+   "eus": "Xestión Cultural (en liña)",
+   "cas": "Xestión Cultural (en liña)",
+   "w": [
+    "R67"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 5.714,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.038,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.55,
+     "f": "E"
+    },
+    "2026": {
+     "p": 20,
+     "c": 5.04,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "51020",
+   "campus": {
+    "eus": "USC · Lugo",
+    "cas": "USC · Lugo"
+   },
+   "eus": "Enxeñaría Agrícola e Agroalimentaria + Enxeñaría Forestal e do Medio Natural",
+   "cas": "Enxeñaría Agrícola e Agroalimentaria + Enxeñaría Forestal e do Medio Natural",
+   "w": [
+    "R68"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.73,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.638,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 5.568,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.0,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "51030",
+   "campus": {
+    "eus": "USC · Lugo",
+    "cas": "USC · Lugo"
+   },
+   "eus": "Mestre en Educación Infantil + Primaria",
+   "cas": "Mestre en Educación Infantil + Primaria",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.448,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.128,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.618,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.572,
+     "f": ""
+    },
+    "2026": {
+     "p": 16,
+     "c": 10.06,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "51040",
+   "campus": {
+    "eus": "USC · Lugo",
+    "cas": "USC · Lugo"
+   },
+   "eus": "Grao aberto en Enxeñarías (USC)",
+   "cas": "Grao aberto en Enxeñarías (USC)",
+   "w": [
+    "R69"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.433,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.874,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.79,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.164,
+     "f": "E"
+    },
+    "2026": {
+     "p": 10,
+     "c": 5.68,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Gradu irekia: lehen ikasturtea komuna da, eta gero gradua aukeratzen da.",
+    "cas": "Grado abierto: el primer curso es común y después se elige el grado."
+   }
+  },
+  {
+   "key": "60010",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Administración e Dirección de Empresas",
+   "cas": "Administración e Dirección de Empresas",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.62,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.44,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.55,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.272,
+     "f": ""
+    },
+    "2026": {
+     "p": 180,
+     "c": 7.56,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "60030",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Bioloxía",
+   "cas": "Bioloxía",
+   "w": [
+    "R28"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.1,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.78,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.576,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.482,
+     "f": ""
+    },
+    "2026": {
+     "p": 70,
+     "c": 9.156,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "60040",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Ciencias da Actividade Física e do Deporte",
+   "cas": "Ciencias da Actividade Física e do Deporte",
+   "w": [
+    "R20"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.234,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.74,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.36,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.07,
+     "f": ""
+    },
+    "2026": {
+     "p": 120,
+     "c": 10.596,
+     "f": ""
+    }
+   },
+   "req": {
+    "eus": "Proba espezifikoa gainditu behar da (plazen eskaintza, CiUG).",
+    "cas": "Hay que superar una prueba específica (oferta de plazas, CiUG)."
+   }
+  },
+  {
+   "key": "60050",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Ciencias Empresariais",
+   "cas": "Ciencias Empresariais",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.2,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.948,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 8.73,
+     "f": "E"
+    },
+    "2026": {
+     "p": 90,
+     "c": 5.178,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "60060",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Comunicación Audiovisual",
+   "cas": "Comunicación Audiovisual",
+   "w": [
+    "R21"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.17,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.02,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.122,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.022,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 9.428,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "60070",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Dereito",
+   "cas": "Dereito",
+   "w": [
+    "R3"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.806,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.41,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.718,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.934,
+     "f": ""
+    },
+    "2026": {
+     "p": 120,
+     "c": 9.277,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "60080",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Economía",
+   "cas": "Economía",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.54,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.92,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.47,
+     "f": ""
+    },
+    "2026": {
+     "p": 90,
+     "c": 7.27,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "60090",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Educación Infantil",
+   "cas": "Educación Infantil",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.23,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.374,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.3,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.648,
+     "f": ""
+    },
+    "2026": {
+     "p": 120,
+     "c": 8.88,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "60100",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Educación Primaria",
+   "cas": "Educación Primaria",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.122,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.33,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.03,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.896,
+     "f": ""
+    },
+    "2026": {
+     "p": 120,
+     "c": 9.89,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "60110",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Educación Social",
+   "cas": "Educación Social",
+   "w": [
+    "R5"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.85,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.23,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.77,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.21,
+     "f": ""
+    },
+    "2026": {
+     "p": 80,
+     "c": 7.024,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "60120",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Enfermaría",
+   "cas": "Enfermaría",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.438,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.45,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.236,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.67,
+     "f": ""
+    },
+    "2026": {
+     "p": 66,
+     "c": 11.706,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia.",
+    "cas": "Centro adscrito."
+   }
+  },
+  {
+   "key": "60130",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Enxeñaría de Obras Públicas",
+   "cas": "Enxeñaría de Obras Públicas",
+   "w": [
+    "R61"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.544,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.672,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.096,
+     "f": "E"
+    },
+    "2026": {
+     "p": 50,
+     "c": 5.38,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "60140",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Enxeñaría Informática",
+   "cas": "Enxeñaría Informática",
+   "w": [
+    "R8"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.76,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.31,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.52,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.998,
+     "f": ""
+    },
+    "2026": {
+     "p": 259,
+     "c": 8.49,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "60150",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Máquinas Navais",
+   "cas": "Máquinas Navais",
+   "w": [
+    "R70"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.7,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.01,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": 5.356,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "60160",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Náutica e Transporte Marítimo",
+   "cas": "Náutica e Transporte Marítimo",
+   "w": [
+    "R70"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.258,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.88,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.36,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 6.11,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "60170",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Arquitectura Técnica",
+   "cas": "Arquitectura Técnica",
+   "w": [
+    "R71"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.272,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.08,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.908,
+     "f": ""
+    },
+    "2026": {
+     "p": 55,
+     "c": 8.22,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "60180",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Español: Estudos Lingüísticos e Literarios",
+   "cas": "Español: Estudos Lingüísticos e Literarios",
+   "w": [
+    "R72"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.806,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.026,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 10.466,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.888,
+     "f": "E"
+    },
+    "2026": {
+     "p": 30,
+     "c": 6.558,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "60190",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Fisioterapia",
+   "cas": "Fisioterapia",
+   "w": [
+    "R24"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.966,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.9,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.072,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.102,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 11.056,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "60200",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Galego e Portugués: Estudos Lingüísticos e Literarios",
+   "cas": "Galego e Portugués: Estudos Lingüísticos e Literarios",
+   "w": [
+    "R73"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.56,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 7.498,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.698,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.464,
+     "f": ""
+    },
+    "2026": {
+     "p": 40,
+     "c": 5.002,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "60210",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Inglés: Estudos Lingüísticos e Literarios",
+   "cas": "Inglés: Estudos Lingüísticos e Literarios",
+   "w": [
+    "R73"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 8.8,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.254,
+     "f": "E"
+    },
+    "2026": {
+     "p": 100,
+     "c": 5.178,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "60220",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Logopedia",
+   "cas": "Logopedia",
+   "w": [
+    "R74"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.398,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.57,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.91,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.57,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 8.268,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "60230",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Química",
+   "cas": "Química",
+   "w": [
+    "R36"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.538,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.916,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.712,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.045,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 9.114,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "60240",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Relacións Laborais e Recursos Humanos",
+   "cas": "Relacións Laborais e Recursos Humanos",
+   "w": [
+    "R37"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.504,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.37,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.112,
+     "f": "E"
+    },
+    "2026": {
+     "p": 50,
+     "c": 5.624,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia, matrikula-baldintza ekonomiko altuagoekin (\"condicións económicas superiores\").",
+    "cas": "Centro adscrito con condiciones económicas superiores (matrícula más cara)."
+   }
+  },
+  {
+   "key": "60250",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Socioloxía",
+   "cas": "Socioloxía",
+   "w": [
+    "R9"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.304,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.062,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.238,
+     "f": "E"
+    },
+    "2026": {
+     "p": 85,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "60260",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Tecnoloxía da Enxeñaría Civil",
+   "cas": "Tecnoloxía da Enxeñaría Civil",
+   "w": [
+    "R61"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.34,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.625,
+     "f": "E"
+    },
+    "2026": {
+     "p": 50,
+     "c": 6.349,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "60270",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Terapia Ocupacional",
+   "cas": "Terapia Ocupacional",
+   "w": [
+    "R24"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.27,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.91,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.038,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.464,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 8.83,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "60280",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Turismo (presencial)",
+   "cas": "Turismo (presencial)",
+   "w": [
+    "R10"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.536,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.13,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.268,
+     "f": "E"
+    },
+    "2026": {
+     "p": 54,
+     "c": 5.206,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "60281",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Turismo (en liña)",
+   "cas": "Turismo (en liña)",
+   "w": [
+    "R10"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 5.334,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.18,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.06,
+     "f": "E"
+    },
+    "2026": {
+     "p": 10,
+     "c": 5.75,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "60360",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Estudos de Arquitectura",
+   "cas": "Estudos de Arquitectura",
+   "w": [
+    "R75"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.548,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.757,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.658,
+     "f": ""
+    },
+    "2026": {
+     "p": 132,
+     "c": 8.275,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "60370",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Ciencia e Enxeñaría de Datos",
+   "cas": "Ciencia e Enxeñaría de Datos",
+   "w": [
+    "R76"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.452,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.88,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.75,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.702,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 9.658,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "60380",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Creación Dixital, Animación e Videoxogos",
+   "cas": "Creación Dixital, Animación e Videoxogos",
+   "w": [
+    "R77"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.14,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.002,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.15,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.776,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 10.296,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "60390",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Nanociencia e Nanotecnoloxía",
+   "cas": "Nanociencia e Nanotecnoloxía",
+   "w": [
+    "R36"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.121,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.956,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.824,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.91,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 8.28,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "60400",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Intelixencia Artificial",
+   "cas": "Intelixencia Artificial",
+   "w": [
+    "R14"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.21,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.15,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.022,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.382,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 10.214,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "61010",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Bioloxía + Química",
+   "cas": "Bioloxía + Química",
+   "w": [
+    "R28"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.746,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.514,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.576,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.638,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 9.603,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "61020",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Ciencias Empresariais + Turismo",
+   "cas": "Ciencias Empresariais + Turismo",
+   "w": [
+    "R78"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.93,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.0,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.168,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.764,
+     "f": ""
+    },
+    "2026": {
+     "p": 25,
+     "c": 7.136,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "61030",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "ADE + Dereito",
+   "cas": "ADE + Dereito",
+   "w": [
+    "R15"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.53,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.02,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.014,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.364,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 10.628,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "61040",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Español + Galego e Portugués",
+   "cas": "Español + Galego e Portugués",
+   "w": [
+    "R72"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.707,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.568,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.358,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.76,
+     "f": ""
+    },
+    "2026": {
+     "p": 5,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "61050",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Inglés + Español",
+   "cas": "Inglés + Español",
+   "w": [
+    "R72"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.97,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.946,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.174,
+     "f": ""
+    },
+    "2026": {
+     "p": 20,
+     "c": 7.17,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "61060",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Inglés + Galego e Portugués",
+   "cas": "Inglés + Galego e Portugués",
+   "w": [
+    "R73"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.978,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.662,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.516,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 5.658,
+     "f": ""
+    },
+    "2026": {
+     "p": 5,
+     "c": 7.466,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "61070",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Grao aberto en Ciencias Sociais e Xurídicas",
+   "cas": "Grao aberto en Ciencias Sociais e Xurídicas",
+   "w": [
+    "R79"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.908,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 5.42,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.558,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.854,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 9.136,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Gradu irekia: lehen ikasturtea komuna da, eta gero gradua aukeratzen da.",
+    "cas": "Grado abierto: el primer curso es común y después se elige el grado."
+   }
+  },
+  {
+   "key": "61080",
+   "campus": {
+    "eus": "UDC · A Coruña",
+    "cas": "UDC · A Coruña"
+   },
+   "eus": "Enxeñaría Informática + Ciencia e Enxeñaría de Datos",
+   "cas": "Enxeñaría Informática + Ciencia e Enxeñaría de Datos",
+   "w": [
+    "R80"
+   ],
+   "h": {
+    "2025": {
+     "p": null,
+     "c": 10.532,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 11.636,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "70020",
+   "campus": {
+    "eus": "UDC · Ferrol",
+    "cas": "UDC · Ferrol"
+   },
+   "eus": "Enfermaría",
+   "cas": "Enfermaría",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.06,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.932,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.93,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.05,
+     "f": ""
+    },
+    "2026": {
+     "p": 66,
+     "c": 11.052,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "70030",
+   "campus": {
+    "eus": "UDC · Ferrol",
+    "cas": "UDC · Ferrol"
+   },
+   "eus": "Enxeñaría Eléctrica (dual)",
+   "cas": "Enxeñaría Eléctrica (dual)",
+   "w": [
+    "R34"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.31,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.378,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 9.937,
+     "f": "E"
+    },
+    "2026": {
+     "p": 45,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "70040",
+   "campus": {
+    "eus": "UDC · Ferrol",
+    "cas": "UDC · Ferrol"
+   },
+   "eus": "Enxeñaría Electrónica Industrial e Automática",
+   "cas": "Enxeñaría Electrónica Industrial e Automática",
+   "w": [
+    "R34"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.052,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.166,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 45,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "70050",
+   "campus": {
+    "eus": "UDC · Ferrol",
+    "cas": "UDC · Ferrol"
+   },
+   "eus": "Enxeñaría en Deseño Industrial e Desenvolvemento do Produto",
+   "cas": "Enxeñaría en Deseño Industrial e Desenvolvemento do Produto",
+   "w": [
+    "R81"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.336,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.6,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.93,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.158,
+     "f": ""
+    },
+    "2026": {
+     "p": 70,
+     "c": 8.832,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "70070",
+   "campus": {
+    "eus": "UDC · Ferrol",
+    "cas": "UDC · Ferrol"
+   },
+   "eus": "Enxeñaría en Tecnoloxías Industriais",
+   "cas": "Enxeñaría en Tecnoloxías Industriais",
+   "w": [
+    "R34"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.069,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.344,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.41,
+     "f": "E"
+    },
+    "2026": {
+     "p": 45,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "70080",
+   "campus": {
+    "eus": "UDC · Ferrol",
+    "cas": "UDC · Ferrol"
+   },
+   "eus": "Enxeñaría Mecánica",
+   "cas": "Enxeñaría Mecánica",
+   "w": [
+    "R34"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.872,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.73,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.254,
+     "f": ""
+    },
+    "2026": {
+     "p": 45,
+     "c": 9.252,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "70110",
+   "campus": {
+    "eus": "UDC · Ferrol",
+    "cas": "UDC · Ferrol"
+   },
+   "eus": "Podoloxía",
+   "cas": "Podoloxía",
+   "w": [
+    "R50"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.92,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.1,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.3,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.05,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 8.77,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "70120",
+   "campus": {
+    "eus": "UDC · Ferrol",
+    "cas": "UDC · Ferrol"
+   },
+   "eus": "Relacións Laborais e Recursos Humanos",
+   "cas": "Relacións Laborais e Recursos Humanos",
+   "w": [
+    "R37"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.996,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.31,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.002,
+     "f": "E"
+    },
+    "2026": {
+     "p": 45,
+     "c": 5.162,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "70130",
+   "campus": {
+    "eus": "UDC · Ferrol",
+    "cas": "UDC · Ferrol"
+   },
+   "eus": "Enxeñaría Naval e Oceánica",
+   "cas": "Enxeñaría Naval e Oceánica",
+   "w": [
+    "R82"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.69,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.176,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.27,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.322,
+     "f": "E"
+    },
+    "2026": {
+     "p": 45,
+     "c": 6.19,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "70140",
+   "campus": {
+    "eus": "UDC · Ferrol",
+    "cas": "UDC · Ferrol"
+   },
+   "eus": "Xestión Industrial de Moda",
+   "cas": "Xestión Industrial de Moda",
+   "w": [
+    "R83"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.163,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.52,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.358,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.316,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 9.45,
+     "f": ""
+    }
+   },
+   "req": {
+    "eus": "Onarpen-baldintza espezifikoak ditu (atzerriko hizkuntza): ikus graduaren webgunea.",
+    "cas": "Tiene requisitos de admisión específicos (lengua extranjera): ver la web del grado."
+   }
+  },
+  {
+   "key": "70150",
+   "campus": {
+    "eus": "UDC · Ferrol",
+    "cas": "UDC · Ferrol"
+   },
+   "eus": "Xestión Dixital da Información e Documentación",
+   "cas": "Xestión Dixital da Información e Documentación",
+   "w": [
+    "R84"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.238,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.74,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.636,
+     "f": "E"
+    },
+    "2026": {
+     "p": 45,
+     "c": 5.04,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "70170",
+   "campus": {
+    "eus": "UDC · Ferrol",
+    "cas": "UDC · Ferrol"
+   },
+   "eus": "Relacións Internacionais",
+   "cas": "Relacións Internacionais",
+   "w": [
+    "R13"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.208,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.096,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.703,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.678,
+     "f": ""
+    },
+    "2026": {
+     "p": 30,
+     "c": 10.764,
+     "f": ""
+    }
+   },
+   "req": {
+    "eus": "Onarpen-baldintza espezifikoak ditu (atzerriko hizkuntza): ikus graduaren webgunea.",
+    "cas": "Tiene requisitos de admisión específicos (lengua extranjera): ver la web del grado."
+   }
+  },
+  {
+   "key": "71010",
+   "campus": {
+    "eus": "UDC · Ferrol",
+    "cas": "UDC · Ferrol"
+   },
+   "eus": "Enxeñaría Mecánica + Enxeñaría Naval e Oceánica",
+   "cas": "Enxeñaría Mecánica + Enxeñaría Naval e Oceánica",
+   "w": [
+    "R34"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.78,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.51,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.175,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.375,
+     "f": ""
+    },
+    "2026": {
+     "p": 9,
+     "c": 12.0,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "71020",
+   "campus": {
+    "eus": "UDC · Ferrol",
+    "cas": "UDC · Ferrol"
+   },
+   "eus": "Grao aberto en Enxeñaría Industrial",
+   "cas": "Grao aberto en Enxeñaría Industrial",
+   "w": [
+    "R34"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.13,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.41,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.0,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.096,
+     "f": ""
+    },
+    "2026": {
+     "p": 8,
+     "c": 10.554,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Gradu irekia: lehen ikasturtea komuna da, eta gero gradua aukeratzen da.",
+    "cas": "Grado abierto: el primer curso es común y después se elige el grado."
+   }
+  }
+ ]
+}

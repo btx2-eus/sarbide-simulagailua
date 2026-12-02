@@ -1,0 +1,4722 @@
+{
+ "2022": {
+  "10010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "E",
+   "v": 8.226
+  },
+  "10020": {
+   "n": "Grao en Ciencia e Tecnoloxía dos Alimentos",
+   "kind": "E",
+   "v": 7.68
+  },
+  "10030": {
+   "n": "Grao en Ciencias Ambientais",
+   "kind": "E",
+   "v": 5.632
+  },
+  "10050": {
+   "n": "Grao en Dereito",
+   "kind": "O",
+   "v": 7.502
+  },
+  "10060": {
+   "n": "Grao en Educación Infantil",
+   "kind": "O",
+   "v": 8.426
+  },
+  "10070": {
+   "n": "Grao en Educación Primaria",
+   "kind": "O",
+   "v": 9.566
+  },
+  "10080": {
+   "n": "Grao en Educación Social",
+   "kind": "O",
+   "v": 7.79
+  },
+  "10090": {
+   "n": "Grao en Enfermaría",
+   "kind": "O",
+   "v": 11.132
+  },
+  "10100": {
+   "n": "Grao en Enxeñaría Agraria",
+   "kind": "E",
+   "v": 5.46
+  },
+  "10110": {
+   "n": "Grao en Enxeñaría Informática",
+   "kind": "O",
+   "v": 7.08
+  },
+  "10120": {
+   "n": "Grao en Traballo Socia l",
+   "kind": "O",
+   "v": 6.074
+  },
+  "10130": {
+   "n": "Grao en Turismo",
+   "kind": "E",
+   "v": 6.25
+  },
+  "10140": {
+   "n": "Grao en Xeografía e Historia",
+   "kind": "O",
+   "v": 5.122
+  },
+  "10150": {
+   "n": "Grao en Enxeñaría Aeroespacial",
+   "kind": "O",
+   "v": 11.898
+  },
+  "10170": {
+   "n": "Grao en Relacións Internacionais",
+   "kind": "O",
+   "v": 10.02
+  },
+  "10400": {
+   "n": "Grao en Intelixencia Artificial",
+   "kind": "O",
+   "v": 8.858
+  },
+  "11020": {
+   "n": "PCEO ADE e Dereito",
+   "kind": "O",
+   "v": 10.658
+  },
+  "11030": {
+   "n": "PCEO Turismo e Xeografía e Historia",
+   "kind": "E",
+   "v": 5.494
+  },
+  "11040": {
+   "n": "PCEO ADE e Enxeñaría Informática",
+   "kind": "O",
+   "v": 11.976
+  },
+  "20010": {
+   "n": "Grao en Belas Artes",
+   "kind": "E",
+   "v": 9.768
+  },
+  "20020": {
+   "n": "Grao en Ciencias da Actividade Física e do Deporte",
+   "kind": "O",
+   "v": 10.22
+  },
+  "20030": {
+   "n": "Grao en Comunicación Audiovisual",
+   "kind": "O",
+   "v": 9.02
+  },
+  "20040": {
+   "n": "Grao en Dirección e Xestión Pública - Presencial",
+   "kind": "E",
+   "v": 6.44
+  },
+  "20041": {
+   "n": "Grao en Dirección e Xestión Pública – Virtual",
+   "kind": "O",
+   "v": 5.0
+  },
+  "20050": {
+   "n": "Grao en Educación Infantil",
+   "kind": "O",
+   "v": 8.856
+  },
+  "20060": {
+   "n": "Grao en Educación Primaria",
+   "kind": "O",
+   "v": 9.522
+  },
+  "20070": {
+   "n": "Grao en Enfermaría",
+   "kind": "O",
+   "v": 11.17
+  },
+  "20080": {
+   "n": "Grao en Enxeñaría Forestal",
+   "kind": "E",
+   "v": 5.68
+  },
+  "20100": {
+   "n": "Grao en Fisioterapia",
+   "kind": "O",
+   "v": 10.782
+  },
+  "20110": {
+   "n": "Grao en Publicidade e Relacións Públicas",
+   "kind": "O",
+   "v": 7.406
+  },
+  "30010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "E",
+   "v": 5.0
+  },
+  "30030": {
+   "n": "Grao en Bioloxía",
+   "kind": "O",
+   "v": 9.004
+  },
+  "30040": {
+   "n": "Grao en Ciencias do Mar",
+   "kind": "O",
+   "v": 5.074
+  },
+  "30050": {
+   "n": "Grao en Comercio",
+   "kind": "E",
+   "v": 5.098
+  },
+  "30060": {
+   "n": "Grao en Dereito",
+   "kind": "O",
+   "v": 8.0
+  },
+  "30070": {
+   "n": "Grao en Economía",
+   "kind": "E",
+   "v": 6.03
+  },
+  "30080": {
+   "n": "Grao en Educación Infantil",
+   "kind": "O",
+   "v": 5.62
+  },
+  "30090": {
+   "n": "Grao en Educación Primaria",
+   "kind": "O",
+   "v": 7.458
+  },
+  "30100": {
+   "n": "Grao en Enfermaría – Meixoeiro",
+   "kind": "O",
+   "v": 11.32
+  },
+  "30110": {
+   "n": "Grao en Enfermaría – Povisa",
+   "kind": "O",
+   "v": 10.884
+  },
+  "30120": {
+   "n": "Grao en Enxeñaría da Enerxía",
+   "kind": "E",
+   "v": 5.24
+  },
+  "30130": {
+   "n": "Grao en Enxeñaría de Tecnoloxías de Telecomunicación",
+   "kind": "E",
+   "v": 5.34
+  },
+  "30131": {
+   "n": "Grao en Enx. de Tecnoloxías de Telecomunicación (Inglés)",
+   "kind": "E",
+   "v": 6.586
+  },
+  "30140": {
+   "n": "Grao en Enx. dos Recursos Mineiros e Enerxéticos",
+   "kind": "E",
+   "v": 7.464
+  },
+  "30150": {
+   "n": "Grao en Enxeñaría Eléctrica",
+   "kind": "E",
+   "v": 5.0
+  },
+  "30160": {
+   "n": "Grao en Enxeñaría Electrónica Industrial e Automática",
+   "kind": "O",
+   "v": 6.734
+  },
+  "30170": {
+   "n": "Grao en Enxeñaría en Organización Industrial",
+   "kind": "O",
+   "v": 7.552
+  },
+  "30180": {
+   "n": "Grao en Enxeñaría en Química Industrial",
+   "kind": "E",
+   "v": 6.61
+  },
+  "30190": {
+   "n": "Grao en Enxeñaría en Tecnoloxías Industriais",
+   "kind": "E",
+   "v": 9.372
+  },
+  "30191": {
+   "n": "Grao en Enxeñaría en Tecnoloxías Industriais (Inglés)",
+   "kind": "E",
+   "v": 5.0
+  },
+  "30200": {
+   "n": "Grao en Enxeñaría Mecánica",
+   "kind": "O",
+   "v": 8.38
+  },
+  "30220": {
+   "n": "Grao en Linguas Estranxeiras",
+   "kind": "E",
+   "v": 5.565
+  },
+  "30230": {
+   "n": "Grao en Química",
+   "kind": "O",
+   "v": 8.592
+  },
+  "30240": {
+   "n": "Grao en Relacións Laborais e Recursos Humanos",
+   "kind": "E",
+   "v": 5.36
+  },
+  "30250": {
+   "n": "Grao en Tradución e Interpretación (Español-Inglés)",
+   "kind": "O",
+   "v": 9.572
+  },
+  "30260": {
+   "n": "Grao en Tradución e Interpretación (Español-Francés)",
+   "kind": "E",
+   "v": 5.0
+  },
+  "30270": {
+   "n": "Grao en Tradución e Interpretación (Galego-Inglés)",
+   "kind": "E",
+   "v": 6.69
+  },
+  "30300": {
+   "n": "Grao en Enxeñaría Biomédica",
+   "kind": "O",
+   "v": 11.623
+  },
+  "30310": {
+   "n": "Filoloxía aplicada en Galego e Español",
+   "kind": "E",
+   "v": 5.97
+  },
+  "31010": {
+   "n": "PCEO ADE e Dereito",
+   "kind": "O",
+   "v": 11.06
+  },
+  "31020": {
+   "n": "PCEO Enx. Biomédica e Enx. Elect. Industrial e Automática",
+   "kind": "O",
+   "v": 12.208
+  },
+  "31030": {
+   "n": "PCEO Enxeñaría Biomédica e Enxeñaría Mecánica",
+   "kind": "O",
+   "v": 11.816
+  },
+  "31040": {
+   "n": "PCEO Enx. Mecánica e Enx. Electr. Industrial e Automática",
+   "kind": "O",
+   "v": 11.16
+  },
+  "40010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "O",
+   "v": 8.744
+  },
+  "40020": {
+   "n": "Grao en Bioloxía",
+   "kind": "O",
+   "v": 10.366
+  },
+  "40030": {
+   "n": "Grao en Ciencia Política e da Administración",
+   "kind": "E",
+   "v": 5.0
+  },
+  "40040": {
+   "n": "Grao en Comunicación Audiovisual",
+   "kind": "O",
+   "v": 10.564
+  },
+  "40050": {
+   "n": "Grao en Dereito",
+   "kind": "O",
+   "v": 8.609
+  },
+  "40060": {
+   "n": "Grao en Economía",
+   "kind": "O",
+   "v": 5.5
+  },
+  "40070": {
+   "n": "Grao en Educación Social",
+   "kind": "O",
+   "v": 7.91
+  },
+  "40080": {
+   "n": "Grao en Enfermaría",
+   "kind": "O",
+   "v": 11.368
+  },
+  "40090": {
+   "n": "Grao en Enxeñaría Informática",
+   "kind": "O",
+   "v": 11.392
+  },
+  "40100": {
+   "n": "Grao en Enxeñaría Química",
+   "kind": "O",
+   "v": 10.12
+  },
+  "40110": {
+   "n": "Grao en Farmacia",
+   "kind": "O",
+   "v": 10.569
+  },
+  "40120": {
+   "n": "Grao en Filoloxía Clásica",
+   "kind": "E",
+   "v": 7.14
+  },
+  "40130": {
+   "n": "Grao en Filosofía",
+   "kind": "E",
+   "v": 5.518
+  },
+  "40140": {
+   "n": "Grao en Física",
+   "kind": "O",
+   "v": 12.012
+  },
+  "40150": {
+   "n": "Grao en Historia",
+   "kind": "O",
+   "v": 8.808
+  },
+  "40160": {
+   "n": "Grao en Historia da Arte",
+   "kind": "O",
+   "v": 5.474
+  },
+  "40170": {
+   "n": "Grao en Lingua e Literatura Españolas",
+   "kind": "O",
+   "v": 6.08
+  },
+  "40180": {
+   "n": "Grao en Lingua e Literatura Galegas",
+   "kind": "E",
+   "v": 6.8
+  },
+  "40190": {
+   "n": "Grao en Lingua e Literatura Inglesas",
+   "kind": "O",
+   "v": 6.56
+  },
+  "40200": {
+   "n": "Grao en Linguas e Literaturas Modernas",
+   "kind": "E",
+   "v": 5.0
+  },
+  "40210": {
+   "n": "Grao en Matemáticas",
+   "kind": "O",
+   "v": 12.33
+  },
+  "40220": {
+   "n": "Grao en Medicina",
+   "kind": "O",
+   "v": 12.792
+  },
+  "40230": {
+   "n": "Grao en Mestre en Educación Infantil",
+   "kind": "O",
+   "v": 10.258
+  },
+  "40240": {
+   "n": "Grao en Mestre en Educación Primaria",
+   "kind": "O",
+   "v": 10.722
+  },
+  "40250": {
+   "n": "Grao en Odontoloxía",
+   "kind": "O",
+   "v": 12.399
+  },
+  "40260": {
+   "n": "Grao en Óptica e Optometría",
+   "kind": "O",
+   "v": 9.97
+  },
+  "40270": {
+   "n": "Grao en Pedagoxía",
+   "kind": "O",
+   "v": 8.11
+  },
+  "40280": {
+   "n": "Grao en Psicoloxía",
+   "kind": "O",
+   "v": 10.45
+  },
+  "40290": {
+   "n": "Grao en Química",
+   "kind": "O",
+   "v": 9.924
+  },
+  "40300": {
+   "n": "Grao en Relacións Laborais e Recursos Humanos",
+   "kind": "O",
+   "v": 6.648
+  },
+  "40310": {
+   "n": "Grao en Traballo Social",
+   "kind": "E",
+   "v": 8.0
+  },
+  "40320": {
+   "n": "Grao en Xeografía e Ordenación do Territorio",
+   "kind": "E",
+   "v": 6.11
+  },
+  "40330": {
+   "n": "Grao en Xornalismo",
+   "kind": "O",
+   "v": 9.64
+  },
+  "40340": {
+   "n": "Grao en Biotecnoloxía",
+   "kind": "O",
+   "v": 11.93
+  },
+  "40350": {
+   "n": "Grao en Criminoloxía",
+   "kind": "O",
+   "v": 10.438
+  },
+  "40370": {
+   "n": "Grao en Xestión de Empresas Hostaleiras",
+   "kind": "E",
+   "v": 5.48
+  },
+  "40400": {
+   "n": "Grao en Intelixencia Artificial",
+   "kind": "O",
+   "v": 11.008
+  },
+  "41010": {
+   "n": "Simult. dos Graos Comunicación Audiovisual e Xornalismo",
+   "kind": "O",
+   "v": 12.942
+  },
+  "41020": {
+   "n": "Simultaneidade dos Graos de Dereito e Relacións Laborais",
+   "kind": "O",
+   "v": 11.196
+  },
+  "41030": {
+   "n": "Simultaneidade dos Graos de Enx Informática e Matemáticas",
+   "kind": "O",
+   "v": 13.36
+  },
+  "41040": {
+   "n": "Simultaneidade dos Graos de Matemáticas e Física",
+   "kind": "O",
+   "v": 13.282
+  },
+  "41050": {
+   "n": "Simultaneidade dos Graos de Química e Bioloxía",
+   "kind": "O",
+   "v": 11.68
+  },
+  "41060": {
+   "n": "Simultaneidade dos Graos de Química e Física",
+   "kind": "O",
+   "v": 12.162
+  },
+  "41070": {
+   "n": "Simultaneidade dos Graos de Farmacia e Óptica",
+   "kind": "O",
+   "v": 11.92
+  },
+  "41080": {
+   "n": "Simultaneidade en Educación Infantil e Educación Primaria",
+   "kind": "O",
+   "v": 12.692
+  },
+  "50010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "E",
+   "v": 5.186
+  },
+  "50040": {
+   "n": "Grao en Enfermaría",
+   "kind": "O",
+   "v": 11.236
+  },
+  "50060": {
+   "n": "Grao en Enxeñaría Civil",
+   "kind": "E",
+   "v": 5.788
+  },
+  "50090": {
+   "n": "Grao en Enxeñaría Forestal e do Medio Rural",
+   "kind": "E",
+   "v": 6.12
+  },
+  "50100": {
+   "n": "Grao en Enxeñaría de Procesos Químicos Industriais",
+   "kind": "E",
+   "v": 5.41
+  },
+  "50110": {
+   "n": "Grao en Mestre en Educación Infantil",
+   "kind": "O",
+   "v": 8.38
+  },
+  "50120": {
+   "n": "Grao en Mestre en Educación Primaria",
+   "kind": "O",
+   "v": 9.292
+  },
+  "50130": {
+   "n": "Grao en Nutrición Humana e Dietética",
+   "kind": "O",
+   "v": 6.111
+  },
+  "50140": {
+   "n": "Grao en Relacións Laborais e Recursos Humanos",
+   "kind": "E",
+   "v": 6.17
+  },
+  "50150": {
+   "n": "Grao en Veterinaria",
+   "kind": "O",
+   "v": 11.287
+  },
+  "50180": {
+   "n": "Grao en Enxeñaría Agrícola e Agroalimentaria",
+   "kind": "E",
+   "v": 6.314
+  },
+  "50190": {
+   "n": "Grao en Paisaxe",
+   "kind": "E",
+   "v": 6.2
+  },
+  "50200": {
+   "n": "Grao en Robótica",
+   "kind": "O",
+   "v": 6.98
+  },
+  "50210": {
+   "n": "Grao en Bioquímica",
+   "kind": "O",
+   "v": 10.936
+  },
+  "50220": {
+   "n": "Grao en Empresa e Tecnoloxía (Presencial)",
+   "kind": "O",
+   "v": 5.78
+  },
+  "50230": {
+   "n": "Grao en Xestión Cultural (Presencial)",
+   "kind": "E",
+   "v": 6.32
+  },
+  "51020": {
+   "n": "Sim. dos Graos de Enx. Agrícola e Enx. Forestal",
+   "kind": "O",
+   "v": 6.73
+  },
+  "51030": {
+   "n": "Sim. dos Graos de Mestre en Infantil e Primaria",
+   "kind": "O",
+   "v": 11.448
+  },
+  "51040": {
+   "n": "Grao Aberto 5USC Enxeñarías",
+   "kind": "E",
+   "v": 6.433
+  },
+  "60010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "O",
+   "v": 7.62
+  },
+  "60030": {
+   "n": "Grao en Bioloxía",
+   "kind": "O",
+   "v": 9.1
+  },
+  "60040": {
+   "n": "Grao en Ciencias da Actividade Física e do Deporte",
+   "kind": "O",
+   "v": 10.234
+  },
+  "60050": {
+   "n": "Grao en Ciencias Empresariais",
+   "kind": "E",
+   "v": 6.2
+  },
+  "60060": {
+   "n": "Grao en Comunicación Audiovisual",
+   "kind": "O",
+   "v": 9.17
+  },
+  "60070": {
+   "n": "Grao en Dereito",
+   "kind": "O",
+   "v": 8.806
+  },
+  "60080": {
+   "n": "Grao en Economía",
+   "kind": "O",
+   "v": 6.54
+  },
+  "60090": {
+   "n": "Grao en Educación Infantil",
+   "kind": "O",
+   "v": 9.23
+  },
+  "60100": {
+   "n": "Grao en Educación Primaria",
+   "kind": "O",
+   "v": 10.122
+  },
+  "60110": {
+   "n": "Grao en Educación Social",
+   "kind": "O",
+   "v": 7.85
+  },
+  "60120": {
+   "n": "Grao en Enfermaría",
+   "kind": "O",
+   "v": 11.438
+  },
+  "60130": {
+   "n": "Grao en Enxeñaría de Obras Públicas",
+   "kind": "E",
+   "v": 5.0
+  },
+  "60140": {
+   "n": "Grao en Enxeñaría Informática",
+   "kind": "O",
+   "v": 8.76
+  },
+  "60150": {
+   "n": "Grao en Máquinas Navais",
+   "kind": "E",
+   "v": 5.0
+  },
+  "60160": {
+   "n": "Grao en Enxeñaría Náutica e Transporte Marítimo",
+   "kind": "E",
+   "v": 5.258
+  },
+  "60170": {
+   "n": "Grao en Arquitectura Técnica",
+   "kind": "E",
+   "v": 5.272
+  },
+  "60180": {
+   "n": "Grao en Español: Estudos Lingüísticos e Literarios",
+   "kind": "E",
+   "v": 5.806
+  },
+  "60190": {
+   "n": "Grao en Fisioterapia",
+   "kind": "O",
+   "v": 10.966
+  },
+  "60200": {
+   "n": "Grao en Galego-Portugués: Estudos Lingüísticos e Literarios",
+   "kind": "E",
+   "v": 5.56
+  },
+  "60210": {
+   "n": "Grao en Inglés: Estudos Lingüísticos e Literarios",
+   "kind": "E",
+   "v": 5.0
+  },
+  "60220": {
+   "n": "Grao en Logopedia",
+   "kind": "O",
+   "v": 6.398
+  },
+  "60230": {
+   "n": "Grao en Química",
+   "kind": "O",
+   "v": 8.538
+  },
+  "60240": {
+   "n": "Grao en Relacións Laborais e Recursos Humanos",
+   "kind": "E",
+   "v": 5.504
+  },
+  "60250": {
+   "n": "Grao en Socioloxía",
+   "kind": "E",
+   "v": 5.304
+  },
+  "60260": {
+   "n": "Grao en Tecnoloxías da Enxeñaría Civil",
+   "kind": "E",
+   "v": 5.0
+  },
+  "60270": {
+   "n": "Grao en Terapia Ocupacional",
+   "kind": "O",
+   "v": 8.27
+  },
+  "60280": {
+   "n": "Grao en Turismo (Presencial)",
+   "kind": "E",
+   "v": 5.536
+  },
+  "60360": {
+   "n": "Grao en Estudos de Arquitectura",
+   "kind": "E",
+   "v": 5.548
+  },
+  "60370": {
+   "n": "Grao en Ciencia e Enxeñaría de Datos",
+   "kind": "O",
+   "v": 9.452
+  },
+  "60380": {
+   "n": "Grao en Creación Dixital, Animación e Videoxogos",
+   "kind": "O",
+   "v": 11.14
+  },
+  "60390": {
+   "n": "Grao en Nanociencia e Nanotecnoloxía",
+   "kind": "O",
+   "v": 9.121
+  },
+  "60400": {
+   "n": "Grao en Intelixencia Artificial",
+   "kind": "O",
+   "v": 10.21
+  },
+  "61010": {
+   "n": "Simultaneidade dos Graos de Bioloxía e Química",
+   "kind": "O",
+   "v": 10.746
+  },
+  "61020": {
+   "n": "Simultaneidade dos Graos Turismo e CC Empresariais",
+   "kind": "O",
+   "v": 8.93
+  },
+  "61030": {
+   "n": "Simultaneidade de Grao en ADE e Dereito",
+   "kind": "O",
+   "v": 11.53
+  },
+  "61040": {
+   "n": "Simult. dos Graos de Español e Galego e Portugués",
+   "kind": "O",
+   "v": 10.707
+  },
+  "61050": {
+   "n": "Simultaneidade dos Graos de Inglés e Español",
+   "kind": "O",
+   "v": 8.97
+  },
+  "61060": {
+   "n": "Simultaneidade dos Graos de Inglés e Galego e Portugués",
+   "kind": "E",
+   "v": 6.978
+  },
+  "61070": {
+   "n": "Grao Aberto en Ciencias Sociais e Xurídicas",
+   "kind": "O",
+   "v": 8.908
+  },
+  "70020": {
+   "n": "Grao en Enfermaría",
+   "kind": "O",
+   "v": 11.06
+  },
+  "70030": {
+   "n": "Grao en Enxeñaría Eléctrica",
+   "kind": "E",
+   "v": 5.0
+  },
+  "70040": {
+   "n": "Grao en Enxeñaría Electrónica Industrial e Automática",
+   "kind": "E",
+   "v": 5.052
+  },
+  "70050": {
+   "n": "Grao Enx. Deseño Industrial e Desenvolvem. do Produto",
+   "kind": "O",
+   "v": 7.336
+  },
+  "70070": {
+   "n": "Grao en Enxeñaría en Tecnoloxías Industriais",
+   "kind": "E",
+   "v": 5.0
+  },
+  "70080": {
+   "n": "Grao en Enxeñaría Mecánica",
+   "kind": "O",
+   "v": 7.872
+  },
+  "70110": {
+   "n": "Grao en Podoloxía",
+   "kind": "O",
+   "v": 6.92
+  },
+  "70120": {
+   "n": "Grao en Relacións Laborais e Recursos Humanos",
+   "kind": "E",
+   "v": 5.996
+  },
+  "70130": {
+   "n": "Grao en Enxeñaría Naval e Oceánica",
+   "kind": "E",
+   "v": 5.69
+  },
+  "70140": {
+   "n": "Grao en Xestión Industrial da Moda",
+   "kind": "O",
+   "v": 10.163
+  },
+  "70150": {
+   "n": "Grao en Xestión Dixital de Información e Documentación",
+   "kind": "E",
+   "v": 7.238
+  },
+  "70170": {
+   "n": "Grao en Relacións Internacionais",
+   "kind": "O",
+   "v": 9.208
+  },
+  "71010": {
+   "n": "Simult. dos Graos de Enx Mecánica e Enx Naval e Oceánica",
+   "kind": "O",
+   "v": 11.78
+  },
+  "71020": {
+   "n": "Grao Aberto en Enxeñaría Industrial",
+   "kind": "O",
+   "v": 10.13
+  }
+ },
+ "2023": {
+  "10010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "E",
+   "v": 5.36
+  },
+  "10020": {
+   "n": "Grao en Ciencia e Tecnoloxía dos Alimentos",
+   "kind": "E",
+   "v": 6.514
+  },
+  "10030": {
+   "n": "Grao en Ciencias Ambientais",
+   "kind": "E",
+   "v": 5.37
+  },
+  "10050": {
+   "n": "Grao en Dereito",
+   "kind": "O",
+   "v": 7.508
+  },
+  "10060": {
+   "n": "Grao en Educación Infantil",
+   "kind": "O",
+   "v": 8.5
+  },
+  "10070": {
+   "n": "Grao en Educación Primaria",
+   "kind": "O",
+   "v": 9.418
+  },
+  "10080": {
+   "n": "Grao en Educación Social",
+   "kind": "O",
+   "v": 6.256
+  },
+  "10090": {
+   "n": "Grao en Enfermaría (Centro adscrito)",
+   "kind": "O",
+   "v": 10.94
+  },
+  "10100": {
+   "n": "Grao en Enxeñaría Agraria",
+   "kind": "E",
+   "v": 5.945
+  },
+  "10110": {
+   "n": "Grao en Enxeñaría Informática",
+   "kind": "O",
+   "v": 8.34
+  },
+  "10120": {
+   "n": "Grao en Traballo Social",
+   "kind": "E",
+   "v": 5.732
+  },
+  "10130": {
+   "n": "Grao en Turismo",
+   "kind": "O",
+   "v": 5.0
+  },
+  "10140": {
+   "n": "Grao en Xeografía e Historia",
+   "kind": "E",
+   "v": 5.52
+  },
+  "10150": {
+   "n": "Grao en Enxeñaría Aeroespacial",
+   "kind": "O",
+   "v": 12.09
+  },
+  "10170": {
+   "n": "Grao Relacións Internacionais",
+   "kind": "O",
+   "v": 11.168
+  },
+  "10400": {
+   "n": "Grao en Intelixencia Artificial",
+   "kind": "O",
+   "v": 9.92
+  },
+  "11020": {
+   "n": "Simult. do Grao en ADE e o Grao en Dereito",
+   "kind": "O",
+   "v": 9.322
+  },
+  "11030": {
+   "n": "Sim. dos Graos de Turismo e Xeografía e Historia",
+   "kind": "E",
+   "v": 8.018
+  },
+  "11040": {
+   "n": "Sim. dos Graos en ADE e Enxeñaría Informática",
+   "kind": "O",
+   "v": 11.046
+  },
+  "20010": {
+   "n": "Grao en Belas Artes",
+   "kind": "E",
+   "v": 6.682
+  },
+  "20020": {
+   "n": "Grao en CC da Actividade Física e do Deporte",
+   "kind": "O",
+   "v": 9.41
+  },
+  "20030": {
+   "n": "Grao en Comunicación Audiovisual",
+   "kind": "O",
+   "v": 8.636
+  },
+  "20040": {
+   "n": "Grao en Dirección e Xestión Pública",
+   "kind": "E",
+   "v": 7.282
+  },
+  "20041": {
+   "n": "Grao en Dirección e Xestión Pública - Virtual",
+   "kind": "E",
+   "v": 5.5
+  },
+  "20050": {
+   "n": "Grao en Educación Infantil",
+   "kind": "O",
+   "v": 9.186
+  },
+  "20060": {
+   "n": "Grao en Educación Primaria",
+   "kind": "O",
+   "v": 10.23
+  },
+  "20070": {
+   "n": "Grao en Enfermaría (Centro adscrito)",
+   "kind": "O",
+   "v": 11.08
+  },
+  "20080": {
+   "n": "Grao en Enxeñaría Forestal",
+   "kind": "E",
+   "v": 5.83
+  },
+  "20100": {
+   "n": "Grao en Fisioterapia",
+   "kind": "O",
+   "v": 10.956
+  },
+  "20110": {
+   "n": "Grao en Publicidade e Relacións Públicas",
+   "kind": "O",
+   "v": 8.21
+  },
+  "20120": {
+   "n": "Grao en Deseño",
+   "kind": "O",
+   "v": 8.442
+  },
+  "30010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "E",
+   "v": 6.278
+  },
+  "30030": {
+   "n": "Grao en Bioloxía",
+   "kind": "O",
+   "v": 9.152
+  },
+  "30040": {
+   "n": "Grao en Ciencias do Mar",
+   "kind": "O",
+   "v": 6.15
+  },
+  "30050": {
+   "n": "Grao en Comercio",
+   "kind": "E",
+   "v": 5.06
+  },
+  "30060": {
+   "n": "Grao en Dereito",
+   "kind": "O",
+   "v": 7.1
+  },
+  "30070": {
+   "n": "Grao en Economía",
+   "kind": "E",
+   "v": 5.17
+  },
+  "30080": {
+   "n": "Grao en Educación Infantil (Centro adscrito)",
+   "kind": "E",
+   "v": 5.026
+  },
+  "30090": {
+   "n": "Grao en Educación Primaria (Centro adscrito)",
+   "kind": "E",
+   "v": 5.58
+  },
+  "30100": {
+   "n": "Grao en Enfermaría - Meixoeiro (Centro adscrito)",
+   "kind": "O",
+   "v": 11.11
+  },
+  "30110": {
+   "n": "Grao en Enfermaría - POVISA (Centro adscrito)",
+   "kind": "O",
+   "v": 10.582
+  },
+  "30120": {
+   "n": "Grao en Enxeñaría da Enerxía",
+   "kind": "E",
+   "v": 5.58
+  },
+  "30130": {
+   "n": "Grao en Enx. de Tecn. de Telecomunicación",
+   "kind": "E",
+   "v": 5.102
+  },
+  "30131": {
+   "n": "Grao en Enx. de Tecnol. de Telecomunic. - Inglés",
+   "kind": "E",
+   "v": 10.212
+  },
+  "30140": {
+   "n": "Grao en Enx. dos Recursos Mineiros e Enerxéticos",
+   "kind": "E",
+   "v": 5.082
+  },
+  "30150": {
+   "n": "Grao en Enxeñaría Eléctrica",
+   "kind": "E",
+   "v": 5.23
+  },
+  "30160": {
+   "n": "Grao en Enx. Electrónica Industrial e Automática",
+   "kind": "E",
+   "v": 7.972
+  },
+  "30170": {
+   "n": "Grao en Enxeñaría en Organización Industrial",
+   "kind": "O",
+   "v": 7.31
+  },
+  "30180": {
+   "n": "Grao en Enxeñaría en Química Industrial",
+   "kind": "E",
+   "v": 5.206
+  },
+  "30190": {
+   "n": "Grao en Enxeñaría en Tecnoloxías Industriais",
+   "kind": "E",
+   "v": 7.15
+  },
+  "30191": {
+   "n": "Grao en Enx. en Tecnoloxías Industriais - Inglés",
+   "kind": "E",
+   "v": 5.0
+  },
+  "30200": {
+   "n": "Grao en Enxeñaría Mecánica",
+   "kind": "O",
+   "v": 8.94
+  },
+  "30220": {
+   "n": "Grao en Linguas Estranxeiras",
+   "kind": "E",
+   "v": 5.758
+  },
+  "30230": {
+   "n": "Grao en Química",
+   "kind": "O",
+   "v": 7.79
+  },
+  "30240": {
+   "n": "Grao en Relacións Laborais e Recursos Humanos",
+   "kind": "E",
+   "v": 5.89
+  },
+  "30250": {
+   "n": "Grao en Tradución e Interpr. - Español-Inglés",
+   "kind": "O",
+   "v": 8.29
+  },
+  "30260": {
+   "n": "Grao en Tradución e Interpr. - Español-Francés",
+   "kind": "E",
+   "v": 6.294
+  },
+  "30270": {
+   "n": "Grao en Tradución e Interpr. - Galego-Inglés",
+   "kind": "E",
+   "v": 5.002
+  },
+  "30300": {
+   "n": "Grao en Enxeñaría Biomédica",
+   "kind": "O",
+   "v": 11.632
+  },
+  "30310": {
+   "n": "Grao en Filoloxía Aplicada en Galego e Español",
+   "kind": "E",
+   "v": 6.724
+  },
+  "31010": {
+   "n": "Simult. do Grao en ADE e o Grao en Dereito",
+   "kind": "O",
+   "v": 10.514
+  },
+  "31020": {
+   "n": "PCEO Enx. Biomédica e Elect., Industrial e Autom.",
+   "kind": "O",
+   "v": 11.801
+  },
+  "31030": {
+   "n": "PCEO Enxeñaría Biomédica e Enxeñería Mecánica",
+   "kind": "O",
+   "v": 11.728
+  },
+  "31040": {
+   "n": "PCEO Enx. Mecánica e Electr., Ind. e Automática",
+   "kind": "O",
+   "v": 11.594
+  },
+  "40010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "O",
+   "v": 8.38
+  },
+  "40020": {
+   "n": "Grao en Bioloxía",
+   "kind": "O",
+   "v": 10.33
+  },
+  "40030": {
+   "n": "Grao en Ciencia Política e da Administración",
+   "kind": "E",
+   "v": 5.26
+  },
+  "40040": {
+   "n": "Grao en Comunicación Audiovisual",
+   "kind": "O",
+   "v": 10.32
+  },
+  "40050": {
+   "n": "Grao en Dereito",
+   "kind": "O",
+   "v": 9.093
+  },
+  "40060": {
+   "n": "Grao en Economía",
+   "kind": "O",
+   "v": 6.08
+  },
+  "40070": {
+   "n": "Grao en Educación Social",
+   "kind": "O",
+   "v": 8.0
+  },
+  "40080": {
+   "n": "Grao en Enfermaría",
+   "kind": "O",
+   "v": 11.42
+  },
+  "40090": {
+   "n": "Grao en Enxeñaría Informática",
+   "kind": "O",
+   "v": 11.16
+  },
+  "40100": {
+   "n": "Grao en Enxeñaría Química",
+   "kind": "O",
+   "v": 7.927
+  },
+  "40110": {
+   "n": "Grao en Farmacia",
+   "kind": "O",
+   "v": 10.876
+  },
+  "40120": {
+   "n": "Grao en Filoloxía Clásica",
+   "kind": "E",
+   "v": 6.95
+  },
+  "40130": {
+   "n": "Grao en Filosofía",
+   "kind": "O",
+   "v": 7.71
+  },
+  "40140": {
+   "n": "Grao en Física",
+   "kind": "O",
+   "v": 11.76
+  },
+  "40150": {
+   "n": "Grao en Historia",
+   "kind": "O",
+   "v": 8.98
+  },
+  "40160": {
+   "n": "Grao en Historia da Arte",
+   "kind": "E",
+   "v": 6.93
+  },
+  "40170": {
+   "n": "Grao en Lingua e Literatura Españolas",
+   "kind": "O",
+   "v": 8.69
+  },
+  "40180": {
+   "n": "Grao en Lingua e Literatura Galegas",
+   "kind": "E",
+   "v": 5.61
+  },
+  "40190": {
+   "n": "Grao en Lingua e Literatura Inglesas",
+   "kind": "O",
+   "v": 5.33
+  },
+  "40200": {
+   "n": "Grao en Lingua e Literatura Modernas",
+   "kind": "E",
+   "v": 5.49
+  },
+  "40210": {
+   "n": "Grao en Matemáticas",
+   "kind": "O",
+   "v": 12.26
+  },
+  "40220": {
+   "n": "Grao en Medicina",
+   "kind": "O",
+   "v": 12.69
+  },
+  "40230": {
+   "n": "Grao en Mestre en Educación Infantil",
+   "kind": "O",
+   "v": 10.466
+  },
+  "40240": {
+   "n": "Grao en Mestre en Educación Primaria",
+   "kind": "O",
+   "v": 10.92
+  },
+  "40250": {
+   "n": "Grao en Odontoloxía",
+   "kind": "O",
+   "v": 12.436
+  },
+  "40260": {
+   "n": "Grao en Óptica e Optometría",
+   "kind": "O",
+   "v": 8.882
+  },
+  "40270": {
+   "n": "Grao en Pedagoxía",
+   "kind": "O",
+   "v": 9.428
+  },
+  "40280": {
+   "n": "Grao en Psicoloxía",
+   "kind": "O",
+   "v": 10.942
+  },
+  "40290": {
+   "n": "Grao en Química",
+   "kind": "O",
+   "v": 10.08
+  },
+  "40300": {
+   "n": "Grao en Relacións Laborais e Recursos Humanos",
+   "kind": "O",
+   "v": 5.266
+  },
+  "40310": {
+   "n": "Grao en Traballo Social (Centro adscrito)",
+   "kind": "E",
+   "v": 5.994
+  },
+  "40320": {
+   "n": "Grao en Xeografía e Ordenación do Territorio",
+   "kind": "E",
+   "v": 5.374
+  },
+  "40330": {
+   "n": "Grao en Xornalismo",
+   "kind": "O",
+   "v": 9.74
+  },
+  "40340": {
+   "n": "Grao en Biotecnoloxía",
+   "kind": "O",
+   "v": 12.398
+  },
+  "40350": {
+   "n": "Grao en Criminoloxía",
+   "kind": "O",
+   "v": 10.62
+  },
+  "40370": {
+   "n": "Grao en Xestión de Empresas Hostaleiras (Adscrito)",
+   "kind": "E",
+   "v": 6.018
+  },
+  "40400": {
+   "n": "Grao en Intelixencia Artificial",
+   "kind": "O",
+   "v": 11.19
+  },
+  "41010": {
+   "n": "Sim. en Comun. Audiovisual e Xornalismo",
+   "kind": "O",
+   "v": 12.372
+  },
+  "41020": {
+   "n": "Sim. dos Graos de Dereito e Relacións Laborais",
+   "kind": "O",
+   "v": 9.508
+  },
+  "41030": {
+   "n": "Sim. Graos de Enx. Informática e Matemáticas",
+   "kind": "O",
+   "v": 13.0
+  },
+  "41040": {
+   "n": "Simult. dos Graos de Matemáticas e Física",
+   "kind": "O",
+   "v": 13.456
+  },
+  "41050": {
+   "n": "Simultaneidade dos Graos de Química e Bioloxía",
+   "kind": "O",
+   "v": 8.87
+  },
+  "41060": {
+   "n": "Simultaneidade dos Graos de Química e Física",
+   "kind": "O",
+   "v": 12.178
+  },
+  "41070": {
+   "n": "Simult. en Farmacia e Óptica e Optometría",
+   "kind": "O",
+   "v": 10.908
+  },
+  "41080": {
+   "n": "Sim. en Educac. Infantil e Educac. Primaria",
+   "kind": "O",
+   "v": 12.494
+  },
+  "50010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "E",
+   "v": 5.54
+  },
+  "50040": {
+   "n": "Grao en Enfermaría",
+   "kind": "O",
+   "v": 10.722
+  },
+  "50060": {
+   "n": "Grao en Enxeñaría Civil",
+   "kind": "E",
+   "v": 5.0
+  },
+  "50090": {
+   "n": "Grao en Enxeñaría Forestal e do Medio Natural",
+   "kind": "E",
+   "v": 5.68
+  },
+  "50100": {
+   "n": "Grao en Enx. de Procesos Químicos Industriais",
+   "kind": "E",
+   "v": 6.676
+  },
+  "50110": {
+   "n": "Grao en Mestre en Educación Infantil",
+   "kind": "O",
+   "v": 8.56
+  },
+  "50120": {
+   "n": "Grao en Mestre en Educación Primaria",
+   "kind": "O",
+   "v": 9.51
+  },
+  "50130": {
+   "n": "Grao en Nutrición Humana e Dietética",
+   "kind": "O",
+   "v": 7.718
+  },
+  "50140": {
+   "n": "Grao en Rel. Laborais e Rec. Humanos (Adscrito)",
+   "kind": "E",
+   "v": 5.662
+  },
+  "50150": {
+   "n": "Grao en Veterinaria",
+   "kind": "O",
+   "v": 11.168
+  },
+  "50180": {
+   "n": "Grao en Enxeñaría Agrícola e Agroalimentaria",
+   "kind": "E",
+   "v": 8.67
+  },
+  "50190": {
+   "n": "Grao en Paisaxe",
+   "kind": "E",
+   "v": 5.988
+  },
+  "50200": {
+   "n": "Grao en Robótica",
+   "kind": "O",
+   "v": 7.23
+  },
+  "50210": {
+   "n": "Grao en Bioquímica",
+   "kind": "O",
+   "v": 10.962
+  },
+  "50220": {
+   "n": "Grao en Empresa e Tecnoloxía - Presencial",
+   "kind": "O",
+   "v": 7.56
+  },
+  "50221": {
+   "n": "Grao en Empresa e Tecnoloxía - Virtual",
+   "kind": "O",
+   "v": 6.0
+  },
+  "50230": {
+   "n": "Grao en Xestión Cultural - Presencial",
+   "kind": "E",
+   "v": 6.5
+  },
+  "50231": {
+   "n": "Grao en Xestión Cultural - Virtual",
+   "kind": "E",
+   "v": 5.714
+  },
+  "51020": {
+   "n": "Sim. Enx. Agrícola e Agroalimentaria e Forestal",
+   "kind": "O",
+   "v": 7.638
+  },
+  "51030": {
+   "n": "Sim. en Educac. Infantil e Educac. Primaria",
+   "kind": "O",
+   "v": 11.128
+  },
+  "51040": {
+   "n": "Grao Aberto USC Enxeñerías",
+   "kind": "E",
+   "v": 6.874
+  },
+  "60010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "O",
+   "v": 8.44
+  },
+  "60030": {
+   "n": "Grao en Bioloxía",
+   "kind": "O",
+   "v": 9.78
+  },
+  "60040": {
+   "n": "Grao en CC da Actividade Física e do Deporte",
+   "kind": "O",
+   "v": 9.74
+  },
+  "60050": {
+   "n": "Grao en Ciencias Empresariais",
+   "kind": "E",
+   "v": 5.0
+  },
+  "60060": {
+   "n": "Grao en Comunicación Audiovisual",
+   "kind": "O",
+   "v": 9.02
+  },
+  "60070": {
+   "n": "Grao en Dereito",
+   "kind": "O",
+   "v": 8.41
+  },
+  "60080": {
+   "n": "Grao en Economía",
+   "kind": "O",
+   "v": 5.0
+  },
+  "60090": {
+   "n": "Grao en Educación Infantil",
+   "kind": "O",
+   "v": 9.374
+  },
+  "60100": {
+   "n": "Grao en Educación Primaria",
+   "kind": "O",
+   "v": 10.33
+  },
+  "60110": {
+   "n": "Grao en Educación Social",
+   "kind": "O",
+   "v": 7.23
+  },
+  "60120": {
+   "n": "Grao en Enfermaría (Centro adscrito)",
+   "kind": "O",
+   "v": 11.45
+  },
+  "60130": {
+   "n": "Grao en Enxeñaría de Obras Públicas",
+   "kind": "E",
+   "v": 5.544
+  },
+  "60140": {
+   "n": "Grao en Enxeñaría Informática",
+   "kind": "O",
+   "v": 9.31
+  },
+  "60150": {
+   "n": "Grao en Máquinas Navais",
+   "kind": "E",
+   "v": 6.7
+  },
+  "60160": {
+   "n": "Grao en Náutica e Transporte Marítimo",
+   "kind": "E",
+   "v": 5.0
+  },
+  "60170": {
+   "n": "Grao en Arquitectura Técnica",
+   "kind": "E",
+   "v": 6.08
+  },
+  "60180": {
+   "n": "Grao en Español: estudos ling. e literarios",
+   "kind": "E",
+   "v": 6.026
+  },
+  "60190": {
+   "n": "Grao en Fisioterapia",
+   "kind": "O",
+   "v": 10.9
+  },
+  "60200": {
+   "n": "Grao en Galego-Portugués: est. ling. e literarios",
+   "kind": "E",
+   "v": 7.498
+  },
+  "60210": {
+   "n": "Grao en Inglés: estudos lingüísticos e literarios",
+   "kind": "E",
+   "v": 5.0
+  },
+  "60220": {
+   "n": "Grao en Logopedia",
+   "kind": "O",
+   "v": 7.57
+  },
+  "60230": {
+   "n": "Grao en Química",
+   "kind": "O",
+   "v": 8.916
+  },
+  "60240": {
+   "n": "Grao en Relac. Laborais e Rec. Humanos (Adscrito)",
+   "kind": "E",
+   "v": 5.37
+  },
+  "60250": {
+   "n": "Grao en Socioloxía",
+   "kind": "E",
+   "v": 5.0
+  },
+  "60260": {
+   "n": "Grao en Tecnoloxías da Enxeñaría Civil",
+   "kind": "E",
+   "v": 6.34
+  },
+  "60270": {
+   "n": "Grao en Terapia Ocupacional",
+   "kind": "O",
+   "v": 8.91
+  },
+  "60280": {
+   "n": "Grao en Turismo - Presencial",
+   "kind": "E",
+   "v": 5.13
+  },
+  "60281": {
+   "n": "Grao en Turismo - Online",
+   "kind": "E",
+   "v": 5.334
+  },
+  "60360": {
+   "n": "Grao en Estudos de Arquitectura",
+   "kind": "O",
+   "v": 5.0
+  },
+  "60370": {
+   "n": "Grao en Ciencia e Enxeñaría de Datos",
+   "kind": "O",
+   "v": 9.88
+  },
+  "60380": {
+   "n": "Grao en Creación Dixital, Anim. e Videoxogos",
+   "kind": "O",
+   "v": 11.002
+  },
+  "60390": {
+   "n": "Grao en Nanociencia e Nanotecnoloxía",
+   "kind": "O",
+   "v": 9.956
+  },
+  "60400": {
+   "n": "Grao en Intelixencia Artificial",
+   "kind": "O",
+   "v": 11.15
+  },
+  "61010": {
+   "n": "Sim. do Grao en Bioloxía e o Grao en Química",
+   "kind": "O",
+   "v": 10.514
+  },
+  "61020": {
+   "n": "Sim. dos Graos de CC Empresariais e Turismo",
+   "kind": "O",
+   "v": 7.0
+  },
+  "61030": {
+   "n": "Simultaneidade do Grao en ADE e Dereito",
+   "kind": "O",
+   "v": 11.02
+  },
+  "61040": {
+   "n": "Sim. dos Graos de Español e Galego e Portugués",
+   "kind": "O",
+   "v": 11.568
+  },
+  "61050": {
+   "n": "Simultaneidade dos Graos de Inglés e Español",
+   "kind": "O",
+   "v": 5.0
+  },
+  "61060": {
+   "n": "Sim. dos Graos de Inglés e Galego e Portugués",
+   "kind": "O",
+   "v": 5.662
+  },
+  "61070": {
+   "n": "Grao Aberto en Ciencias Sociais e Xurídicas",
+   "kind": "O",
+   "v": 5.42
+  },
+  "70020": {
+   "n": "Grao en Enfermaría",
+   "kind": "O",
+   "v": 10.932
+  },
+  "70030": {
+   "n": "Grao en Enxeñaría Eléctrica - Dual",
+   "kind": "E",
+   "v": 5.31
+  },
+  "70040": {
+   "n": "Grao en Enx. Electrónica Industrial e Automática",
+   "kind": "E",
+   "v": 5.166
+  },
+  "70050": {
+   "n": "Grao en Enx. Deseño Ind. e Desenv. do Produto",
+   "kind": "O",
+   "v": 8.6
+  },
+  "70070": {
+   "n": "Grao en Enxeñaría en Tecnoloxías Industriais",
+   "kind": "E",
+   "v": 6.069
+  },
+  "70080": {
+   "n": "Grao en Enxeñaría Mecánica",
+   "kind": "O",
+   "v": 5.0
+  },
+  "70110": {
+   "n": "Grao en Podoloxía",
+   "kind": "O",
+   "v": 8.1
+  },
+  "70120": {
+   "n": "Grao en Relacións Laborais e Recursos Humanos",
+   "kind": "E",
+   "v": 5.31
+  },
+  "70130": {
+   "n": "Grao en Enxeñaría Naval e Oceánica",
+   "kind": "E",
+   "v": 5.176
+  },
+  "70140": {
+   "n": "Grao en Xestión Industrial da Moda",
+   "kind": "O",
+   "v": 10.52
+  },
+  "70150": {
+   "n": "Grao en Xestión Dixital de Información e Docum.",
+   "kind": "E",
+   "v": 5.0
+  },
+  "70170": {
+   "n": "Grao Relacións Internacionais",
+   "kind": "O",
+   "v": 11.096
+  },
+  "71010": {
+   "n": "Sim. en Enxeñaría Mecánica e Naval e Oceánica",
+   "kind": "O",
+   "v": 9.51
+  },
+  "71020": {
+   "n": "Grao Aberto en Enxeñería Industrial",
+   "kind": "O",
+   "v": 7.41
+  }
+ },
+ "2024": {
+  "10010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "E",
+   "v": 6.578
+  },
+  "10020": {
+   "n": "Grao en Ciencia e Tecnoloxía dos Alimentos",
+   "kind": "E",
+   "v": 5.4
+  },
+  "10030": {
+   "n": "Grao en Ciencias Ambientais",
+   "kind": "E",
+   "v": 5.9
+  },
+  "10050": {
+   "n": "Grao en Dereito",
+   "kind": "O",
+   "v": 7.569
+  },
+  "10060": {
+   "n": "Grao en Educación Infantil",
+   "kind": "O",
+   "v": 8.68
+  },
+  "10070": {
+   "n": "Grao en Educación Primaria",
+   "kind": "O",
+   "v": 9.518
+  },
+  "10080": {
+   "n": "Grao en Educación Social",
+   "kind": "O",
+   "v": 6.622
+  },
+  "10090": {
+   "n": "Grao en Enfermaría (Centro adscrito)",
+   "kind": "O",
+   "v": 10.88
+  },
+  "10100": {
+   "n": "Grao en Enxeñaría Agraria",
+   "kind": "E",
+   "v": 5.52
+  },
+  "10110": {
+   "n": "Grao en Enxeñaría Informática",
+   "kind": "O",
+   "v": 7.89
+  },
+  "10112": {
+   "n": "PARS en Máster vía Grao en Enx. Informática",
+   "kind": "O",
+   "v": 5.0
+  },
+  "10120": {
+   "n": "Grao en Traballo Social",
+   "kind": "E",
+   "v": 7.981
+  },
+  "10130": {
+   "n": "Grao en Turismo",
+   "kind": "E",
+   "v": 5.142
+  },
+  "10140": {
+   "n": "Grao en Xeografía e Historia",
+   "kind": "E",
+   "v": 7.528
+  },
+  "10150": {
+   "n": "Grao en Enxeñaría Aeroespacial",
+   "kind": "O",
+   "v": 12.064
+  },
+  "10152": {
+   "n": "PARS en Máster vía Grao en Enx. Aeroespacial",
+   "kind": "O",
+   "v": 12.348
+  },
+  "10170": {
+   "n": "Grao Relacións Internacionais",
+   "kind": "O",
+   "v": 11.37
+  },
+  "10400": {
+   "n": "Grao en Intelixencia Artificial",
+   "kind": "O",
+   "v": 8.036
+  },
+  "11020": {
+   "n": "Simult. do Grao en ADE e o Grao en Dereito",
+   "kind": "O",
+   "v": 8.652
+  },
+  "11030": {
+   "n": "Sim. dos Graos de Turismo e Xeografía e Historia",
+   "kind": "E",
+   "v": 5.482
+  },
+  "11040": {
+   "n": "Sim. dos Graos en ADE e Enxeñaría Informática",
+   "kind": "O",
+   "v": 9.55
+  },
+  "20010": {
+   "n": "Grao en Belas Artes",
+   "kind": "E",
+   "v": 10.324
+  },
+  "20020": {
+   "n": "Grao en CC da Actividade Física e do Deporte",
+   "kind": "O",
+   "v": 9.966
+  },
+  "20030": {
+   "n": "Grao en Comunicación Audiovisual",
+   "kind": "O",
+   "v": 8.818
+  },
+  "20040": {
+   "n": "Grao en Dirección e Xestión Pública",
+   "kind": "E",
+   "v": 5.2
+  },
+  "20041": {
+   "n": "Grao en Dirección e Xestión Pública - Virtual",
+   "kind": "E",
+   "v": 5.14
+  },
+  "20050": {
+   "n": "Grao en Educación Infantil",
+   "kind": "O",
+   "v": 9.154
+  },
+  "20060": {
+   "n": "Grao en Educación Primaria",
+   "kind": "O",
+   "v": 10.026
+  },
+  "20070": {
+   "n": "Grao en Enfermaría (Centro adscrito)",
+   "kind": "O",
+   "v": 10.812
+  },
+  "20080": {
+   "n": "Grao en Enxeñaría Forestal",
+   "kind": "E",
+   "v": 6.059
+  },
+  "20100": {
+   "n": "Grao en Fisioterapia",
+   "kind": "O",
+   "v": 10.662
+  },
+  "20110": {
+   "n": "Grao en Publicidade e Relacións Públicas",
+   "kind": "O",
+   "v": 8.138
+  },
+  "20120": {
+   "n": "Grao en Deseño",
+   "kind": "O",
+   "v": 9.156
+  },
+  "30010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "E",
+   "v": 8.764
+  },
+  "30030": {
+   "n": "Grao en Bioloxía",
+   "kind": "O",
+   "v": 9.292
+  },
+  "30040": {
+   "n": "Grao en Ciencias do Mar",
+   "kind": "O",
+   "v": 5.008
+  },
+  "30050": {
+   "n": "Grao en Comercio",
+   "kind": "E",
+   "v": 5.426
+  },
+  "30060": {
+   "n": "Grao en Dereito",
+   "kind": "O",
+   "v": 8.29
+  },
+  "30070": {
+   "n": "Grao en Economía",
+   "kind": "E",
+   "v": 8.484
+  },
+  "30080": {
+   "n": "Grao en Educación Infantil (Centro adscrito)",
+   "kind": "E",
+   "v": 6.016
+  },
+  "30090": {
+   "n": "Grao en Educación Primaria (Centro adscrito)",
+   "kind": "E",
+   "v": 8.506
+  },
+  "30100": {
+   "n": "Grao en Enfermaría - Meixoeiro (Centro adscrito)",
+   "kind": "O",
+   "v": 11.122
+  },
+  "30110": {
+   "n": "Grao en Enfermaría - POVISA (Centro adscrito)",
+   "kind": "O",
+   "v": 10.34
+  },
+  "30120": {
+   "n": "Grao en Enxeñaría da Enerxía",
+   "kind": "E",
+   "v": 6.292
+  },
+  "30130": {
+   "n": "Grao en Enx. de Tecn. de Telecomunicación",
+   "kind": "O",
+   "v": 5.0
+  },
+  "30131": {
+   "n": "Grao en Enx. de Tecnol. de Telecomunic. - Inglés",
+   "kind": "E",
+   "v": 6.678
+  },
+  "30132": {
+   "n": "PARS en Máster vía Enx. de Telecomunicación",
+   "kind": "E",
+   "v": 5.362
+  },
+  "30140": {
+   "n": "Grao en Enx. dos Recursos Mineiros e Enerxéticos",
+   "kind": "E",
+   "v": 5.0
+  },
+  "30150": {
+   "n": "Grao en Enxeñaría Eléctrica",
+   "kind": "O",
+   "v": 5.0
+  },
+  "30160": {
+   "n": "Grao en Enx. Electrónica Industrial e Automática",
+   "kind": "O",
+   "v": 7.626
+  },
+  "30170": {
+   "n": "Grao en Enxeñaría en Organización Industrial",
+   "kind": "O",
+   "v": 8.998
+  },
+  "30180": {
+   "n": "Grao en Enxeñaría en Química Industrial",
+   "kind": "E",
+   "v": 8.628
+  },
+  "30190": {
+   "n": "Grao en Enxeñaría en Tecnoloxías Industriais",
+   "kind": "O",
+   "v": 7.996
+  },
+  "30191": {
+   "n": "Grao en Enx. en Tecnoloxías Industriais - Inglés",
+   "kind": "E",
+   "v": 5.098
+  },
+  "30192": {
+   "n": "PARS en Máster vía Eneñaría en Tecnoloxías",
+   "kind": "E",
+   "v": 9.318
+  },
+  "30200": {
+   "n": "Grao en Enxeñaría Mecánica",
+   "kind": "O",
+   "v": 9.559
+  },
+  "30220": {
+   "n": "Grao en Linguas Estranxeiras",
+   "kind": "E",
+   "v": 5.374
+  },
+  "30230": {
+   "n": "Grao en Química",
+   "kind": "O",
+   "v": 8.804
+  },
+  "30240": {
+   "n": "Grao en Relacións Laborais e Recursos Humanos",
+   "kind": "E",
+   "v": 5.096
+  },
+  "30250": {
+   "n": "Grao en Tradución e Interpr. - Español-Inglés",
+   "kind": "O",
+   "v": 7.564
+  },
+  "30260": {
+   "n": "Grao en Tradución e Interpr. - Español-Francés",
+   "kind": "E",
+   "v": 5.58
+  },
+  "30270": {
+   "n": "Grao en Tradución e Interpr. - Galego-Inglés",
+   "kind": "E",
+   "v": 5.26
+  },
+  "30300": {
+   "n": "Grao en Enxeñaría Biomédica",
+   "kind": "O",
+   "v": 11.788
+  },
+  "30302": {
+   "n": "PARS en Máster vía Eneñaría Biomédica",
+   "kind": "O",
+   "v": 7.954
+  },
+  "30310": {
+   "n": "Grao en Filoloxía Aplicada en Galego e Español",
+   "kind": "E",
+   "v": 11.18
+  },
+  "30320": {
+   "n": "Grao en Enxeñaría da Automoción Dual",
+   "kind": "O",
+   "v": 10.842
+  },
+  "31010": {
+   "n": "Simult. do Grao en ADE e o Grao en Dereito",
+   "kind": "O",
+   "v": 10.268
+  },
+  "31020": {
+   "n": "PCEO Enx. Biomédica e Elect., Industrial e Autom.",
+   "kind": "O",
+   "v": 11.084
+  },
+  "31030": {
+   "n": "PCEO Enxeñaría Biomédica e Enxeñería Mecánica",
+   "kind": "O",
+   "v": 11.672
+  },
+  "31040": {
+   "n": "PCEO Enx. Mecánica e Electr., Ind. e Automática",
+   "kind": "O",
+   "v": 11.336
+  },
+  "40010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "O",
+   "v": 8.27
+  },
+  "40020": {
+   "n": "Grao en Bioloxía",
+   "kind": "O",
+   "v": 9.15
+  },
+  "40030": {
+   "n": "Grao en Ciencia Política e da Administración",
+   "kind": "E",
+   "v": 5.106
+  },
+  "40040": {
+   "n": "Grao en Comunicación Audiovisual",
+   "kind": "O",
+   "v": 8.66
+  },
+  "40050": {
+   "n": "Grao en Dereito",
+   "kind": "O",
+   "v": 9.276
+  },
+  "40060": {
+   "n": "Grao en Economía",
+   "kind": "O",
+   "v": 5.15
+  },
+  "40070": {
+   "n": "Grao en Educación Social",
+   "kind": "O",
+   "v": 7.94
+  },
+  "40080": {
+   "n": "Grao en Enfermaría",
+   "kind": "O",
+   "v": 11.732
+  },
+  "40090": {
+   "n": "Grao en Enxeñaría Informática",
+   "kind": "O",
+   "v": 11.398
+  },
+  "40100": {
+   "n": "Grao en Enxeñaría Química",
+   "kind": "O",
+   "v": 9.362
+  },
+  "40110": {
+   "n": "Grao en Farmacia",
+   "kind": "O",
+   "v": 10.566
+  },
+  "40120": {
+   "n": "Grao en Filoloxía Clásica",
+   "kind": "E",
+   "v": 7.514
+  },
+  "40130": {
+   "n": "Grao en Filosofía",
+   "kind": "O",
+   "v": 5.62
+  },
+  "40140": {
+   "n": "Grao en Física",
+   "kind": "O",
+   "v": 11.706
+  },
+  "40150": {
+   "n": "Grao en Historia",
+   "kind": "O",
+   "v": 9.28
+  },
+  "40160": {
+   "n": "Grao en Historia da Arte",
+   "kind": "E",
+   "v": 7.32
+  },
+  "40170": {
+   "n": "Grao en Lingua e Literatura Españolas",
+   "kind": "O",
+   "v": 6.362
+  },
+  "40180": {
+   "n": "Grao en Lingua e Literatura Galegas",
+   "kind": "E",
+   "v": 5.244
+  },
+  "40190": {
+   "n": "Grao en Lingua e Literatura Inglesas",
+   "kind": "O",
+   "v": 5.59
+  },
+  "40200": {
+   "n": "Grao en Lingua e Literatura Modernas",
+   "kind": "E",
+   "v": 5.056
+  },
+  "40210": {
+   "n": "Grao en Matemáticas",
+   "kind": "O",
+   "v": 12.286
+  },
+  "40220": {
+   "n": "Grao en Medicina",
+   "kind": "O",
+   "v": 12.612
+  },
+  "40230": {
+   "n": "Grao en Mestre en Educación Infantil",
+   "kind": "O",
+   "v": 9.752
+  },
+  "40240": {
+   "n": "Grao en Mestre en Educación Primaria",
+   "kind": "O",
+   "v": 10.71
+  },
+  "40250": {
+   "n": "Grao en Odontoloxía",
+   "kind": "O",
+   "v": 12.57
+  },
+  "40260": {
+   "n": "Grao en Óptica e Optometría",
+   "kind": "O",
+   "v": 8.904
+  },
+  "40270": {
+   "n": "Grao en Pedagoxía",
+   "kind": "O",
+   "v": 8.421
+  },
+  "40280": {
+   "n": "Grao en Psicoloxía",
+   "kind": "O",
+   "v": 11.024
+  },
+  "40290": {
+   "n": "Grao en Química",
+   "kind": "O",
+   "v": 9.0
+  },
+  "40300": {
+   "n": "Grao en Relacións Laborais e Recursos Humanos",
+   "kind": "E",
+   "v": 5.23
+  },
+  "40310": {
+   "n": "Grao en Traballo Social (Centro adscrito)",
+   "kind": "E",
+   "v": 5.304
+  },
+  "40320": {
+   "n": "Grao en Xeografía e Ordenación do Territorio",
+   "kind": "E",
+   "v": 5.146
+  },
+  "40330": {
+   "n": "Grao en Xornalismo",
+   "kind": "O",
+   "v": 8.88
+  },
+  "40340": {
+   "n": "Grao en Biotecnoloxía",
+   "kind": "O",
+   "v": 12.418
+  },
+  "40350": {
+   "n": "Grao en Criminoloxía",
+   "kind": "O",
+   "v": 10.492
+  },
+  "40370": {
+   "n": "Grao en Xestión de Empresas Hostaleiras (Adscrito)",
+   "kind": "E",
+   "v": 5.088
+  },
+  "40400": {
+   "n": "Grao en Intelixencia Artificial",
+   "kind": "O",
+   "v": 11.184
+  },
+  "41010": {
+   "n": "Sim. en Comun. Audiovisual e Xornalismo",
+   "kind": "O",
+   "v": 12.418
+  },
+  "41020": {
+   "n": "Sim. dos Graos de Dereito e Relacións Laborais",
+   "kind": "O",
+   "v": 9.308
+  },
+  "41030": {
+   "n": "Sim. Graos de Enx. Informática e Matemáticas",
+   "kind": "O",
+   "v": 13.188
+  },
+  "41040": {
+   "n": "Simult. dos Graos de Matemáticas e Física",
+   "kind": "O",
+   "v": 13.278
+  },
+  "41050": {
+   "n": "Simultaneidade dos Graos de Química e Bioloxía",
+   "kind": "O",
+   "v": 10.182
+  },
+  "41060": {
+   "n": "Simultaneidade dos Graos de Química e Física",
+   "kind": "O",
+   "v": 12.284
+  },
+  "41070": {
+   "n": "Simult. en Farmacia e Óptica e Optometría",
+   "kind": "O",
+   "v": 11.317
+  },
+  "41080": {
+   "n": "Sim. en Educac. Infantil e Educac. Primaria",
+   "kind": "O",
+   "v": 12.012
+  },
+  "50010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "E",
+   "v": 5.128
+  },
+  "50040": {
+   "n": "Grao en Enfermaría",
+   "kind": "O",
+   "v": 10.97
+  },
+  "50060": {
+   "n": "Grao en Enxeñaría Civil",
+   "kind": "E",
+   "v": 7.42
+  },
+  "50090": {
+   "n": "Grao en Enxeñaría Forestal e do Medio Natural",
+   "kind": "E",
+   "v": 6.896
+  },
+  "50100": {
+   "n": "Grao en Enx. de Procesos Químicos Industriais",
+   "kind": "E",
+   "v": 5.756
+  },
+  "50110": {
+   "n": "Grao en Mestre en Educación Infantil",
+   "kind": "O",
+   "v": 8.502
+  },
+  "50120": {
+   "n": "Grao en Mestre en Educación Primaria",
+   "kind": "O",
+   "v": 9.066
+  },
+  "50130": {
+   "n": "Grao en Nutrición Humana e Dietética",
+   "kind": "O",
+   "v": 9.206
+  },
+  "50140": {
+   "n": "Grao en Rel. Laborais e Rec. Humanos (Adscrito)",
+   "kind": "E",
+   "v": 6.276
+  },
+  "50150": {
+   "n": "Grao en Veterinaria",
+   "kind": "O",
+   "v": 11.27
+  },
+  "50180": {
+   "n": "Grao en Enxeñaría Agrícola e Agroalimentaria",
+   "kind": "O",
+   "v": 5.69
+  },
+  "50190": {
+   "n": "Grao en Paisaxe",
+   "kind": "E",
+   "v": 5.622
+  },
+  "50200": {
+   "n": "Grao en Robótica",
+   "kind": "O",
+   "v": 6.38
+  },
+  "50210": {
+   "n": "Grao en Bioquímica",
+   "kind": "O",
+   "v": 7.332
+  },
+  "50220": {
+   "n": "Grao en Empresa e Tecnoloxía - Presencial",
+   "kind": "O",
+   "v": 8.36
+  },
+  "50221": {
+   "n": "Grao en Empresa e Tecnoloxía - Virtual",
+   "kind": "O",
+   "v": 6.75
+  },
+  "50230": {
+   "n": "Grao en Xestión Cultural - Presencial",
+   "kind": "E",
+   "v": 7.158
+  },
+  "50231": {
+   "n": "Grao en Xestión Cultural - Virtual",
+   "kind": "E",
+   "v": 5.038
+  },
+  "51020": {
+   "n": "Sim. Enx. Agrícola e Agroalimentaria e Forestal",
+   "kind": "O",
+   "v": 5.568
+  },
+  "51030": {
+   "n": "Sim. en Educac. Infantil e Educac. Primaria",
+   "kind": "O",
+   "v": 11.618
+  },
+  "51040": {
+   "n": "Grao Aberto USC Enxeñerías",
+   "kind": "E",
+   "v": 5.79
+  },
+  "60010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "O",
+   "v": 8.55
+  },
+  "60030": {
+   "n": "Grao en Bioloxía",
+   "kind": "O",
+   "v": 9.576
+  },
+  "60040": {
+   "n": "Grao en CC da Actividade Física e do Deporte",
+   "kind": "O",
+   "v": 10.36
+  },
+  "60050": {
+   "n": "Grao en Ciencias Empresariais",
+   "kind": "E",
+   "v": 6.948
+  },
+  "60060": {
+   "n": "Grao en Comunicación Audiovisual",
+   "kind": "O",
+   "v": 9.122
+  },
+  "60070": {
+   "n": "Grao en Dereito",
+   "kind": "O",
+   "v": 8.718
+  },
+  "60080": {
+   "n": "Grao en Economía",
+   "kind": "O",
+   "v": 5.92
+  },
+  "60090": {
+   "n": "Grao en Educación Infantil",
+   "kind": "O",
+   "v": 9.3
+  },
+  "60100": {
+   "n": "Grao en Educación Primaria",
+   "kind": "O",
+   "v": 10.03
+  },
+  "60110": {
+   "n": "Grao en Educación Social",
+   "kind": "O",
+   "v": 7.77
+  },
+  "60120": {
+   "n": "Grao en Enfermaría (Centro adscrito)",
+   "kind": "O",
+   "v": 11.236
+  },
+  "60130": {
+   "n": "Grao en Enxeñaría de Obras Públicas",
+   "kind": "E",
+   "v": 5.672
+  },
+  "60140": {
+   "n": "Grao en Enxeñaría Informática",
+   "kind": "O",
+   "v": 9.52
+  },
+  "60150": {
+   "n": "Grao en Máquinas Navais",
+   "kind": "E",
+   "v": 5.01
+  },
+  "60160": {
+   "n": "Grao en Náutica e Transporte Marítimo",
+   "kind": "O",
+   "v": 5.88
+  },
+  "60170": {
+   "n": "Grao en Arquitectura Técnica",
+   "kind": "O",
+   "v": 5.0
+  },
+  "60180": {
+   "n": "Grao en Español: estudos ling. e literarios",
+   "kind": "E",
+   "v": 10.466
+  },
+  "60190": {
+   "n": "Grao en Fisioterapia",
+   "kind": "O",
+   "v": 11.072
+  },
+  "60200": {
+   "n": "Grao en Galego-Portugués: est. ling. e literarios",
+   "kind": "E",
+   "v": 5.698
+  },
+  "60210": {
+   "n": "Grao en Inglés: estudos lingüísticos e literarios",
+   "kind": "E",
+   "v": 8.8
+  },
+  "60220": {
+   "n": "Grao en Logopedia",
+   "kind": "O",
+   "v": 7.91
+  },
+  "60230": {
+   "n": "Grao en Química",
+   "kind": "O",
+   "v": 8.712
+  },
+  "60240": {
+   "n": "Grao en Relac. Laborais e Rec. Humanos (Adscrito)",
+   "kind": "E",
+   "v": 5.0
+  },
+  "60250": {
+   "n": "Grao en Socioloxía",
+   "kind": "E",
+   "v": 5.062
+  },
+  "60260": {
+   "n": "Grao en Tecnoloxías da Enxeñaría Civil",
+   "kind": "E",
+   "v": 5.0
+  },
+  "60270": {
+   "n": "Grao en Terapia Ocupacional",
+   "kind": "O",
+   "v": 9.038
+  },
+  "60280": {
+   "n": "Grao en Turismo - Presencial",
+   "kind": "E",
+   "v": 5.0
+  },
+  "60281": {
+   "n": "Grao en Turismo - Online",
+   "kind": "E",
+   "v": 5.18
+  },
+  "60360": {
+   "n": "Grao en Estudos de Arquitectura",
+   "kind": "O",
+   "v": 7.757
+  },
+  "60370": {
+   "n": "Grao en Ciencia e Enxeñaría de Datos",
+   "kind": "O",
+   "v": 9.75
+  },
+  "60380": {
+   "n": "Grao en Creación Dixital, Anim. e Videoxogos",
+   "kind": "O",
+   "v": 11.15
+  },
+  "60390": {
+   "n": "Grao en Nanociencia e Nanotecnoloxía",
+   "kind": "O",
+   "v": 9.824
+  },
+  "60400": {
+   "n": "Grao en Intelixencia Artificial",
+   "kind": "O",
+   "v": 11.022
+  },
+  "61010": {
+   "n": "Sim. do Grao en Bioloxía e o Grao en Química",
+   "kind": "O",
+   "v": 10.576
+  },
+  "61020": {
+   "n": "Sim. dos Graos de CC Empresariais e Turismo",
+   "kind": "O",
+   "v": 7.168
+  },
+  "61030": {
+   "n": "Simultaneidade do Grao en ADE e Dereito",
+   "kind": "O",
+   "v": 11.014
+  },
+  "61040": {
+   "n": "Sim. dos Graos de Español e Galego e Portugués",
+   "kind": "O",
+   "v": 10.358
+  },
+  "61050": {
+   "n": "Simultaneidade dos Graos de Inglés e Español",
+   "kind": "O",
+   "v": 5.946
+  },
+  "61060": {
+   "n": "Sim. dos Graos de Inglés e Galego e Portugués",
+   "kind": "O",
+   "v": 6.516
+  },
+  "61070": {
+   "n": "Grao Aberto en Ciencias Sociais e Xurídicas",
+   "kind": "O",
+   "v": 8.558
+  },
+  "70020": {
+   "n": "Grao en Enfermaría",
+   "kind": "O",
+   "v": 10.93
+  },
+  "70030": {
+   "n": "Grao en Enxeñaría Eléctrica - Dual",
+   "kind": "E",
+   "v": 5.378
+  },
+  "70040": {
+   "n": "Grao en Enx. Electrónica Industrial e Automática",
+   "kind": "E",
+   "v": 5.0
+  },
+  "70050": {
+   "n": "Grao en Enx. Deseño Ind. e Desenv. do Produto",
+   "kind": "O",
+   "v": 8.93
+  },
+  "70070": {
+   "n": "Grao en Enxeñaría en Tecnoloxías Industriais",
+   "kind": "E",
+   "v": 6.344
+  },
+  "70080": {
+   "n": "Grao en Enxeñaría Mecánica",
+   "kind": "O",
+   "v": 7.73
+  },
+  "70110": {
+   "n": "Grao en Podoloxía",
+   "kind": "O",
+   "v": 7.3
+  },
+  "70120": {
+   "n": "Grao en Relacións Laborais e Recursos Humanos",
+   "kind": "E",
+   "v": 5.0
+  },
+  "70130": {
+   "n": "Grao en Enxeñaría Naval e Oceánica",
+   "kind": "O",
+   "v": 5.27
+  },
+  "70140": {
+   "n": "Grao en Xestión Industrial da Moda",
+   "kind": "O",
+   "v": 10.358
+  },
+  "70150": {
+   "n": "Grao en Xestión Dixital de Información e Docum.",
+   "kind": "E",
+   "v": 5.74
+  },
+  "70170": {
+   "n": "Grao Relacións Internacionais",
+   "kind": "O",
+   "v": 10.703
+  },
+  "71010": {
+   "n": "Sim. en Enxeñaría Mecánica e Naval e Oceánica",
+   "kind": "O",
+   "v": 11.175
+  },
+  "71020": {
+   "n": "Grao Aberto en Enxeñería Industrial",
+   "kind": "O",
+   "v": 10.0
+  }
+ },
+ "2025": {
+  "10010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "E",
+   "v": 8.084
+  },
+  "10020": {
+   "n": "Grao en Ciencia e Tecnoloxía dos Alimentos",
+   "kind": "E",
+   "v": 5.214
+  },
+  "10030": {
+   "n": "Grao en Ciencias Ambientais",
+   "kind": "E",
+   "v": 5.252
+  },
+  "10050": {
+   "n": "Grao en Dereito",
+   "kind": "O",
+   "v": 7.622
+  },
+  "10060": {
+   "n": "Grao en Educación Infantil",
+   "kind": "O",
+   "v": 8.036
+  },
+  "10070": {
+   "n": "Grao en Educación Primaria",
+   "kind": "O",
+   "v": 8.982
+  },
+  "10080": {
+   "n": "Grao en Educación Social",
+   "kind": "O",
+   "v": 5.962
+  },
+  "10090": {
+   "n": "Grao en Enfermaría (Centro adscrito)",
+   "kind": "O",
+   "v": 10.982
+  },
+  "10100": {
+   "n": "Grao en Enxeñaría Agraria",
+   "kind": "E",
+   "v": 5.532
+  },
+  "10110": {
+   "n": "Grao en Enxeñaría Informática",
+   "kind": "O",
+   "v": 7.74
+  },
+  "10112": {
+   "n": "PARS en Máster vía Grao en Enx. Informática",
+   "kind": "O",
+   "v": 7.568
+  },
+  "10120": {
+   "n": "Grao en Traballo Social",
+   "kind": "E",
+   "v": 5.006
+  },
+  "10130": {
+   "n": "Grao en Turismo",
+   "kind": "E",
+   "v": 5.566
+  },
+  "10140": {
+   "n": "Grao en Xeografía e Historia",
+   "kind": "E",
+   "v": 5.342
+  },
+  "10150": {
+   "n": "Grao en Enxeñaría Aeroespacial",
+   "kind": "O",
+   "v": 12.13
+  },
+  "10152": {
+   "n": "PARS en Máster vía Grao en Enx. Aeroespacial",
+   "kind": "O",
+   "v": 12.336
+  },
+  "10170": {
+   "n": "Grao Relacións Internacionais",
+   "kind": "O",
+   "v": 11.458
+  },
+  "10400": {
+   "n": "Grao en Intelixencia Artificial",
+   "kind": "O",
+   "v": 9.09
+  },
+  "11020": {
+   "n": "Simult. do Grao en ADE e o Grao en Dereito",
+   "kind": "O",
+   "v": 7.586
+  },
+  "11030": {
+   "n": "Sim. dos Graos de Turismo e Xeografía e Historia",
+   "kind": "E",
+   "v": 6.714
+  },
+  "11040": {
+   "n": "Sim. dos Graos en ADE e Enxeñaría Informática",
+   "kind": "O",
+   "v": 9.312
+  },
+  "11050": {
+   "n": "Sim. Enxeñaría Agraria e Ciencias Ambientais",
+   "kind": "E",
+   "v": 8.079
+  },
+  "11060": {
+   "n": "Sim. Enx. Agraria e Ciencia e Tecn. dos Alimentos",
+   "kind": "O",
+   "v": 7.138
+  },
+  "11070": {
+   "n": "Sim. Enx. Informática e Intelixencia Artificial",
+   "kind": "O",
+   "v": 9.946
+  },
+  "20010": {
+   "n": "Grao en Belas Artes",
+   "kind": "E",
+   "v": 5.108
+  },
+  "20020": {
+   "n": "Grao en CC da Actividade Física e do Deporte",
+   "kind": "O",
+   "v": 9.48
+  },
+  "20030": {
+   "n": "Grao en Comunicación Audiovisual",
+   "kind": "O",
+   "v": 8.608
+  },
+  "20040": {
+   "n": "Grao en Dirección e Xestión Pública",
+   "kind": "E",
+   "v": 5.832
+  },
+  "20041": {
+   "n": "Grao en Dirección e Xestión Pública - Virtual",
+   "kind": "E",
+   "v": 6.0
+  },
+  "20050": {
+   "n": "Grao en Educación Infantil",
+   "kind": "O",
+   "v": 8.594
+  },
+  "20060": {
+   "n": "Grao en Educación Primaria",
+   "kind": "O",
+   "v": 9.55
+  },
+  "20070": {
+   "n": "Grao en Enfermaría (Centro adscrito)",
+   "kind": "O",
+   "v": 11.0
+  },
+  "20080": {
+   "n": "Grao en Enxeñaría Forestal",
+   "kind": "E",
+   "v": 5.0
+  },
+  "20100": {
+   "n": "Grao en Fisioterapia",
+   "kind": "O",
+   "v": 10.686
+  },
+  "20110": {
+   "n": "Grao en Publicidade e Relacións Públicas",
+   "kind": "O",
+   "v": 8.412
+  },
+  "20120": {
+   "n": "Grao en Deseño",
+   "kind": "O",
+   "v": 8.486
+  },
+  "30010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "E",
+   "v": 7.75
+  },
+  "30030": {
+   "n": "Grao en Bioloxía",
+   "kind": "O",
+   "v": 8.944
+  },
+  "30040": {
+   "n": "Grao en Ciencias do Mar",
+   "kind": "O",
+   "v": 5.878
+  },
+  "30050": {
+   "n": "Grao en Comercio",
+   "kind": "O",
+   "v": 5.0
+  },
+  "30060": {
+   "n": "Grao en Dereito",
+   "kind": "O",
+   "v": 8.163
+  },
+  "30070": {
+   "n": "Grao en Economía",
+   "kind": "E",
+   "v": 8.8
+  },
+  "30080": {
+   "n": "Grao en Educación Infantil (Centro adscrito)",
+   "kind": "E",
+   "v": 8.44
+  },
+  "30090": {
+   "n": "Grao en Educación Primaria (Centro adscrito)",
+   "kind": "E",
+   "v": 9.636
+  },
+  "30100": {
+   "n": "Grao en Enfermaría - Meixoeiro (Centro adscrito)",
+   "kind": "O",
+   "v": 11.036
+  },
+  "30110": {
+   "n": "Grao en Enfermaría - POVISA (Centro adscrito)",
+   "kind": "O",
+   "v": 10.61
+  },
+  "30120": {
+   "n": "Grao en Enxeñaría da Enerxía",
+   "kind": "O",
+   "v": 5.0
+  },
+  "30130": {
+   "n": "Grao en Enx. de Tecn. de Telecomunicación",
+   "kind": "E",
+   "v": 6.88
+  },
+  "30131": {
+   "n": "Grao en Enx. de Tecnol. de Telecomunic. - Inglés",
+   "kind": "E",
+   "v": 5.326
+  },
+  "30132": {
+   "n": "PARS en Máster vía Enx. de Telecomunicación",
+   "kind": "E",
+   "v": 5.158
+  },
+  "30140": {
+   "n": "Grao en Enx. dos Recursos Mineiros e Enerxéticos",
+   "kind": "E",
+   "v": 5.0
+  },
+  "30150": {
+   "n": "Grao en Enxeñaría Eléctrica",
+   "kind": "O",
+   "v": 6.42
+  },
+  "30160": {
+   "n": "Grao en Enx. Electrónica Industrial e Automática",
+   "kind": "O",
+   "v": 7.29
+  },
+  "30170": {
+   "n": "Grao en Enxeñaría en Organización Industrial",
+   "kind": "O",
+   "v": 9.462
+  },
+  "30180": {
+   "n": "Grao en Enxeñaría en Química Industrial",
+   "kind": "O",
+   "v": 5.36
+  },
+  "30190": {
+   "n": "Grao en Enxeñaría en Tecnoloxías Industriais",
+   "kind": "O",
+   "v": 7.74
+  },
+  "30191": {
+   "n": "Grao en Enx. en Tecnoloxías Industriais - Inglés",
+   "kind": "E",
+   "v": 7.4
+  },
+  "30192": {
+   "n": "PARS en Máster vía Eneñaría en Tecnoloxías",
+   "kind": "O",
+   "v": 5.41
+  },
+  "30200": {
+   "n": "Grao en Enxeñaría Mecánica",
+   "kind": "O",
+   "v": 9.928
+  },
+  "30220": {
+   "n": "Grao en Linguas Estranxeiras",
+   "kind": "E",
+   "v": 5.114
+  },
+  "30230": {
+   "n": "Grao en Química",
+   "kind": "O",
+   "v": 8.876
+  },
+  "30240": {
+   "n": "Grao en Relacións Laborais e Recursos Humanos",
+   "kind": "E",
+   "v": 5.082
+  },
+  "30250": {
+   "n": "Grao en Tradución e Interpr. - Español-Inglés",
+   "kind": "E",
+   "v": 7.64
+  },
+  "30260": {
+   "n": "Grao en Tradución e Interpr. - Español-Francés",
+   "kind": "O",
+   "v": 6.0
+  },
+  "30270": {
+   "n": "Grao en Tradución e Interpr. - Galego-Inglés",
+   "kind": "E",
+   "v": 5.382
+  },
+  "30300": {
+   "n": "Grao en Enxeñaría Biomédica",
+   "kind": "O",
+   "v": 10.056
+  },
+  "30302": {
+   "n": "PARS en Máster vía Eneñaría Biomédica",
+   "kind": "O",
+   "v": 11.55
+  },
+  "30310": {
+   "n": "Grao en Filoloxía Aplicada en Galego e Español",
+   "kind": "E",
+   "v": 5.676
+  },
+  "30320": {
+   "n": "Grao en Enxeñaría da Automoción Dual",
+   "kind": "O",
+   "v": 10.841
+  },
+  "31010": {
+   "n": "Simult. do Grao en ADE e o Grao en Dereito",
+   "kind": "O",
+   "v": 9.566
+  },
+  "31020": {
+   "n": "PCEO Enx. Biomédica e Elect., Industrial e Autom.",
+   "kind": "O",
+   "v": 11.168
+  },
+  "31030": {
+   "n": "PCEO Enxeñaría Biomédica e Enxeñería Mecánica",
+   "kind": "O",
+   "v": 11.768
+  },
+  "31040": {
+   "n": "PCEO Enx. Mecánica e Electr., Ind. e Automática",
+   "kind": "O",
+   "v": 11.216
+  },
+  "40010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "O",
+   "v": 7.214
+  },
+  "40020": {
+   "n": "Grao en Bioloxía",
+   "kind": "O",
+   "v": 9.706
+  },
+  "40030": {
+   "n": "Grao en Ciencia Política e da Administración",
+   "kind": "E",
+   "v": 5.0
+  },
+  "40040": {
+   "n": "Grao en Comunicación Audiovisual",
+   "kind": "O",
+   "v": 9.542
+  },
+  "40050": {
+   "n": "Grao en Dereito",
+   "kind": "O",
+   "v": 9.326
+  },
+  "40060": {
+   "n": "Grao en Economía",
+   "kind": "E",
+   "v": 7.9
+  },
+  "40070": {
+   "n": "Grao en Educación Social",
+   "kind": "O",
+   "v": 7.77
+  },
+  "40080": {
+   "n": "Grao en Enfermaría",
+   "kind": "O",
+   "v": 11.554
+  },
+  "40090": {
+   "n": "Grao en Enxeñaría Informática",
+   "kind": "O",
+   "v": 10.086
+  },
+  "40100": {
+   "n": "Grao en Enxeñaría Química",
+   "kind": "O",
+   "v": 9.916
+  },
+  "40110": {
+   "n": "Grao en Farmacia",
+   "kind": "O",
+   "v": 10.86
+  },
+  "40120": {
+   "n": "Grao en Filoloxía Clásica",
+   "kind": "E",
+   "v": 5.806
+  },
+  "40130": {
+   "n": "Grao en Filosofía",
+   "kind": "O",
+   "v": 5.798
+  },
+  "40140": {
+   "n": "Grao en Física",
+   "kind": "O",
+   "v": 11.71
+  },
+  "40150": {
+   "n": "Grao en Historia",
+   "kind": "O",
+   "v": 7.286
+  },
+  "40160": {
+   "n": "Grao en Historia da Arte",
+   "kind": "E",
+   "v": 5.094
+  },
+  "40170": {
+   "n": "Grao en Lingua e Literatura Españolas",
+   "kind": "O",
+   "v": 5.978
+  },
+  "40180": {
+   "n": "Grao en Lingua e Literatura Galegas",
+   "kind": "E",
+   "v": 5.178
+  },
+  "40190": {
+   "n": "Grao en Lingua e Literatura Inglesas",
+   "kind": "O",
+   "v": 5.0
+  },
+  "40200": {
+   "n": "Grao en Lingua e Literatura Modernas",
+   "kind": "E",
+   "v": 5.222
+  },
+  "40210": {
+   "n": "Grao en Matemáticas",
+   "kind": "O",
+   "v": 12.254
+  },
+  "40220": {
+   "n": "Grao en Medicina",
+   "kind": "O",
+   "v": 12.742
+  },
+  "40230": {
+   "n": "Grao en Mestre en Educación Infantil",
+   "kind": "O",
+   "v": 9.37
+  },
+  "40240": {
+   "n": "Grao en Mestre en Educación Primaria",
+   "kind": "O",
+   "v": 9.856
+  },
+  "40250": {
+   "n": "Grao en Odontoloxía",
+   "kind": "O",
+   "v": 12.723
+  },
+  "40260": {
+   "n": "Grao en Óptica e Optometría",
+   "kind": "O",
+   "v": 7.188
+  },
+  "40270": {
+   "n": "Grao en Pedagoxía",
+   "kind": "O",
+   "v": 8.969
+  },
+  "40280": {
+   "n": "Grao en Psicoloxía",
+   "kind": "O",
+   "v": 11.306
+  },
+  "40290": {
+   "n": "Grao en Química",
+   "kind": "O",
+   "v": 10.298
+  },
+  "40300": {
+   "n": "Grao en Relacións Laborais e Recursos Humanos",
+   "kind": "E",
+   "v": 7.464
+  },
+  "40310": {
+   "n": "Grao en Traballo Social (Centro adscrito)",
+   "kind": "E",
+   "v": 5.976
+  },
+  "40320": {
+   "n": "Grao en Xeografía e Ordenación do Territorio",
+   "kind": "E",
+   "v": 5.976
+  },
+  "40330": {
+   "n": "Grao en Xornalismo",
+   "kind": "O",
+   "v": 8.292
+  },
+  "40340": {
+   "n": "Grao en Biotecnoloxía",
+   "kind": "O",
+   "v": 12.339
+  },
+  "40350": {
+   "n": "Grao en Criminoloxía",
+   "kind": "O",
+   "v": 9.97
+  },
+  "40370": {
+   "n": "Grao en Xestión de Empresas Hostaleiras (Adscrito)",
+   "kind": "O",
+   "v": 5.418
+  },
+  "40400": {
+   "n": "Grao en Intelixencia Artificial",
+   "kind": "O",
+   "v": 10.846
+  },
+  "41010": {
+   "n": "Sim. en Comun. Audiovisual e Xornalismo",
+   "kind": "O",
+   "v": 12.522
+  },
+  "41020": {
+   "n": "Sim. dos Graos de Dereito e Relacións Laborais",
+   "kind": "O",
+   "v": 9.006
+  },
+  "41030": {
+   "n": "Sim. Graos de Enx. Informática e Matemáticas",
+   "kind": "O",
+   "v": 12.728
+  },
+  "41040": {
+   "n": "Simult. dos Graos de Matemáticas e Física",
+   "kind": "O",
+   "v": 13.314
+  },
+  "41050": {
+   "n": "Simultaneidade dos Graos de Química e Bioloxía",
+   "kind": "O",
+   "v": 9.694
+  },
+  "41060": {
+   "n": "Simultaneidade dos Graos de Química e Física",
+   "kind": "O",
+   "v": 11.304
+  },
+  "41070": {
+   "n": "Simult. en Farmacia e Óptica e Optometría",
+   "kind": "O",
+   "v": 10.974
+  },
+  "41080": {
+   "n": "Sim. en Educac. Infantil e Educac. Primaria",
+   "kind": "O",
+   "v": 12.114
+  },
+  "50010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "E",
+   "v": 5.006
+  },
+  "50040": {
+   "n": "Grao en Enfermaría",
+   "kind": "O",
+   "v": 11.054
+  },
+  "50060": {
+   "n": "Grao en Enxeñaría Civil",
+   "kind": "E",
+   "v": 5.112
+  },
+  "50090": {
+   "n": "Grao en Enxeñaría Forestal e do Medio Natural",
+   "kind": "E",
+   "v": 6.476
+  },
+  "50100": {
+   "n": "Grao en Enx. de Procesos Químicos Industriais",
+   "kind": "E",
+   "v": 5.0
+  },
+  "50110": {
+   "n": "Grao en Mestre en Educación Infantil",
+   "kind": "O",
+   "v": 7.948
+  },
+  "50120": {
+   "n": "Grao en Mestre en Educación Primaria",
+   "kind": "O",
+   "v": 8.854
+  },
+  "50130": {
+   "n": "Grao en Nutrición Humana e Dietética",
+   "kind": "O",
+   "v": 8.6
+  },
+  "50140": {
+   "n": "Grao en Rel. Laborais e Rec. Humanos (Adscrito)",
+   "kind": "E",
+   "v": 5.146
+  },
+  "50150": {
+   "n": "Grao en Veterinaria",
+   "kind": "O",
+   "v": 11.3
+  },
+  "50180": {
+   "n": "Grao en Enxeñaría Agrícola e Agroalimentaria",
+   "kind": "E",
+   "v": 5.766
+  },
+  "50190": {
+   "n": "Grao en Paisaxe",
+   "kind": "E",
+   "v": 6.556
+  },
+  "50200": {
+   "n": "Grao en Robótica",
+   "kind": "O",
+   "v": 6.012
+  },
+  "50210": {
+   "n": "Grao en Bioquímica",
+   "kind": "O",
+   "v": 7.705
+  },
+  "50220": {
+   "n": "Grao en Empresa e Tecnoloxía - Presencial",
+   "kind": "E",
+   "v": 7.094
+  },
+  "50221": {
+   "n": "Grao en Empresa e Tecnoloxía - Virtual",
+   "kind": "E",
+   "v": 6.18
+  },
+  "50230": {
+   "n": "Grao en Xestión Cultural - Presencial",
+   "kind": "E",
+   "v": 8.38
+  },
+  "50231": {
+   "n": "Grao en Xestión Cultural - Virtual",
+   "kind": "E",
+   "v": 5.55
+  },
+  "51020": {
+   "n": "Sim. Enx. Agrícola e Agroalimentaria e Forestal",
+   "kind": "O",
+   "v": 7.0
+  },
+  "51030": {
+   "n": "Sim. en Educac. Infantil e Educac. Primaria",
+   "kind": "O",
+   "v": 8.572
+  },
+  "51040": {
+   "n": "Grao Aberto USC Enxeñerías",
+   "kind": "E",
+   "v": 5.164
+  },
+  "60010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "O",
+   "v": 8.272
+  },
+  "60030": {
+   "n": "Grao en Bioloxía",
+   "kind": "O",
+   "v": 9.482
+  },
+  "60040": {
+   "n": "Grao en CC da Actividade Física e do Deporte",
+   "kind": "O",
+   "v": 10.07
+  },
+  "60050": {
+   "n": "Grao en Ciencias Empresariais",
+   "kind": "E",
+   "v": 8.73
+  },
+  "60060": {
+   "n": "Grao en Comunicación Audiovisual",
+   "kind": "O",
+   "v": 9.022
+  },
+  "60070": {
+   "n": "Grao en Dereito",
+   "kind": "O",
+   "v": 8.934
+  },
+  "60080": {
+   "n": "Grao en Economía",
+   "kind": "O",
+   "v": 6.47
+  },
+  "60090": {
+   "n": "Grao en Educación Infantil",
+   "kind": "O",
+   "v": 8.648
+  },
+  "60100": {
+   "n": "Grao en Educación Primaria",
+   "kind": "O",
+   "v": 9.896
+  },
+  "60110": {
+   "n": "Grao en Educación Social",
+   "kind": "O",
+   "v": 7.21
+  },
+  "60120": {
+   "n": "Grao en Enfermaría (Centro adscrito)",
+   "kind": "O",
+   "v": 11.67
+  },
+  "60130": {
+   "n": "Grao en Enxeñaría de Obras Públicas",
+   "kind": "E",
+   "v": 7.096
+  },
+  "60140": {
+   "n": "Grao en Enxeñaría Informática",
+   "kind": "O",
+   "v": 7.998
+  },
+  "60150": {
+   "n": "Grao en Máquinas Navais",
+   "kind": "E",
+   "v": 5.0
+  },
+  "60160": {
+   "n": "Grao en Náutica e Transporte Marítimo",
+   "kind": "O",
+   "v": 6.36
+  },
+  "60170": {
+   "n": "Grao en Arquitectura Técnica",
+   "kind": "O",
+   "v": 7.908
+  },
+  "60180": {
+   "n": "Grao en Español: estudos ling. e literarios",
+   "kind": "E",
+   "v": 7.888
+  },
+  "60190": {
+   "n": "Grao en Fisioterapia",
+   "kind": "O",
+   "v": 11.102
+  },
+  "60200": {
+   "n": "Grao en Galego-Portugués: est. ling. e literarios",
+   "kind": "O",
+   "v": 7.464
+  },
+  "60210": {
+   "n": "Grao en Inglés: estudos lingüísticos e literarios",
+   "kind": "E",
+   "v": 5.254
+  },
+  "60220": {
+   "n": "Grao en Logopedia",
+   "kind": "O",
+   "v": 7.57
+  },
+  "60230": {
+   "n": "Grao en Química",
+   "kind": "O",
+   "v": 9.045
+  },
+  "60240": {
+   "n": "Grao en Relac. Laborais e Rec. Humanos (Adscrito)",
+   "kind": "E",
+   "v": 5.112
+  },
+  "60250": {
+   "n": "Grao en Socioloxía",
+   "kind": "E",
+   "v": 5.238
+  },
+  "60260": {
+   "n": "Grao en Tecnoloxías da Enxeñaría Civil",
+   "kind": "E",
+   "v": 6.625
+  },
+  "60270": {
+   "n": "Grao en Terapia Ocupacional",
+   "kind": "O",
+   "v": 9.464
+  },
+  "60280": {
+   "n": "Grao en Turismo - Presencial",
+   "kind": "E",
+   "v": 5.268
+  },
+  "60281": {
+   "n": "Grao en Turismo - Online",
+   "kind": "E",
+   "v": 6.06
+  },
+  "60360": {
+   "n": "Grao en Estudos de Arquitectura",
+   "kind": "O",
+   "v": 8.658
+  },
+  "60370": {
+   "n": "Grao en Ciencia e Enxeñaría de Datos",
+   "kind": "O",
+   "v": 9.702
+  },
+  "60380": {
+   "n": "Grao en Creación Dixital, Anim. e Videoxogos",
+   "kind": "O",
+   "v": 10.776
+  },
+  "60390": {
+   "n": "Grao en Nanociencia e Nanotecnoloxía",
+   "kind": "O",
+   "v": 6.91
+  },
+  "60400": {
+   "n": "Grao en Intelixencia Artificial",
+   "kind": "O",
+   "v": 10.382
+  },
+  "61010": {
+   "n": "Sim. do Grao en Bioloxía e o Grao en Química",
+   "kind": "O",
+   "v": 9.638
+  },
+  "61020": {
+   "n": "Sim. dos Graos de CC Empresariais e Turismo",
+   "kind": "O",
+   "v": 6.764
+  },
+  "61030": {
+   "n": "Simultaneidade do Grao en ADE e Dereito",
+   "kind": "O",
+   "v": 10.364
+  },
+  "61040": {
+   "n": "Sim. dos Graos de Español e Galego e Portugués",
+   "kind": "O",
+   "v": 11.76
+  },
+  "61050": {
+   "n": "Simultaneidade dos Graos de Inglés e Español",
+   "kind": "O",
+   "v": 7.174
+  },
+  "61060": {
+   "n": "Sim. dos Graos de Inglés e Galego e Portugués",
+   "kind": "O",
+   "v": 5.658
+  },
+  "61070": {
+   "n": "Grao Aberto en Ciencias Sociais e Xurídicas",
+   "kind": "O",
+   "v": 8.854
+  },
+  "61080": {
+   "n": "Sim. Enx. Informática e Ciencia e Enx. de Datos",
+   "kind": "O",
+   "v": 10.532
+  },
+  "70020": {
+   "n": "Grao en Enfermaría",
+   "kind": "O",
+   "v": 11.05
+  },
+  "70030": {
+   "n": "Grao en Enxeñaría Eléctrica - Dual",
+   "kind": "E",
+   "v": 9.937
+  },
+  "70040": {
+   "n": "Grao en Enx. Electrónica Industrial e Automática",
+   "kind": "O",
+   "v": 5.0
+  },
+  "70050": {
+   "n": "Grao en Enx. Deseño Ind. e Desenv. do Produto",
+   "kind": "O",
+   "v": 9.158
+  },
+  "70070": {
+   "n": "Grao en Enxeñaría en Tecnoloxías Industriais",
+   "kind": "E",
+   "v": 7.41
+  },
+  "70080": {
+   "n": "Grao en Enxeñaría Mecánica",
+   "kind": "O",
+   "v": 9.254
+  },
+  "70110": {
+   "n": "Grao en Podoloxía",
+   "kind": "O",
+   "v": 8.05
+  },
+  "70120": {
+   "n": "Grao en Relacións Laborais e Recursos Humanos",
+   "kind": "E",
+   "v": 5.002
+  },
+  "70130": {
+   "n": "Grao en Enxeñaría Naval e Oceánica",
+   "kind": "E",
+   "v": 7.322
+  },
+  "70140": {
+   "n": "Grao en Xestión Industrial da Moda",
+   "kind": "O",
+   "v": 10.316
+  },
+  "70150": {
+   "n": "Grao en Xestión Dixital de Información e Docum.",
+   "kind": "E",
+   "v": 5.636
+  },
+  "70170": {
+   "n": "Grao Relacións Internacionais",
+   "kind": "O",
+   "v": 10.678
+  },
+  "71010": {
+   "n": "Sim. en Enxeñaría Mecánica e Naval e Oceánica",
+   "kind": "O",
+   "v": 10.375
+  },
+  "71020": {
+   "n": "Grao Aberto en Enxeñería Industrial",
+   "kind": "O",
+   "v": 9.096
+  }
+ },
+ "2026": {
+  "10010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "E",
+   "v": 6.435
+  },
+  "10020": {
+   "n": "Grao en Ciencia e Tecnoloxía dos Alimentos",
+   "kind": "E",
+   "v": 5.044
+  },
+  "10030": {
+   "n": "Grao en Ciencias Ambientais",
+   "kind": "E",
+   "v": 5.227
+  },
+  "10050": {
+   "n": "Grao en Dereito",
+   "kind": "O",
+   "v": 8.048
+  },
+  "10060": {
+   "n": "Grao en Educación Infantil",
+   "kind": "O",
+   "v": 8.276
+  },
+  "10070": {
+   "n": "Grao en Educación Primaria",
+   "kind": "O",
+   "v": 8.756
+  },
+  "10080": {
+   "n": "Grao en Educación Social",
+   "kind": "O",
+   "v": 6.592
+  },
+  "10090": {
+   "n": "Grao en Enfermaría",
+   "kind": "O",
+   "v": 11.072
+  },
+  "10100": {
+   "n": "Grao en Enxeñaría Agraria",
+   "kind": "E",
+   "v": 5.066
+  },
+  "10110": {
+   "n": "Grao en Enxeñaría Informática",
+   "kind": "O",
+   "v": 5.82
+  },
+  "10112": {
+   "n": "PARS en Máster vía Grao en Enx. Informática",
+   "kind": "O",
+   "v": 7.77
+  },
+  "10120": {
+   "n": "Grao en Traballo Social",
+   "kind": "E",
+   "v": 5.714
+  },
+  "10130": {
+   "n": "Grao en Turismo",
+   "kind": "E",
+   "v": 5.07
+  },
+  "10140": {
+   "n": "Grao en Xeografía e Historia",
+   "kind": "O",
+   "v": 5.846
+  },
+  "10150": {
+   "n": "Grao en Enxeñaría Aeroespacial",
+   "kind": "O",
+   "v": 12.052
+  },
+  "10152": {
+   "n": "PARS en Máster vía Grao en Enx. Aeroespacial",
+   "kind": "O",
+   "v": 13.01
+  },
+  "10170": {
+   "n": "Grao Relacións Internacionais",
+   "kind": "O",
+   "v": 11.682
+  },
+  "10400": {
+   "n": "Grao en Intelixencia Artificial",
+   "kind": "O",
+   "v": 8.743
+  },
+  "11020": {
+   "n": "Simult. do Grao en ADE e o Grao en Dereito",
+   "kind": "O",
+   "v": 9.732
+  },
+  "11030": {
+   "n": "Sim. dos Graos de Turismo e Xeografía e Historia",
+   "kind": "E",
+   "v": 6.786
+  },
+  "11040": {
+   "n": "Sim. dos Graos en ADE e Enxeñaría Informática",
+   "kind": "O",
+   "v": 7.726
+  },
+  "11050": {
+   "n": "Sim. Enxeñaría Agraria e Ciencias Ambientais",
+   "kind": "O",
+   "v": 5.118
+  },
+  "11060": {
+   "n": "Sim. Enx. Agraria e Ciencia e Tecn. dos Alimentos",
+   "kind": "O",
+   "v": 8.758
+  },
+  "11070": {
+   "n": "Sim. Enx. Informática e Intelixencia Artificial",
+   "kind": "O",
+   "v": 10.992
+  },
+  "20010": {
+   "n": "Grao en Belas Artes",
+   "kind": "E",
+   "v": 5.438
+  },
+  "20020": {
+   "n": "Grao en CC da Actividade Física e do Deporte",
+   "kind": "O",
+   "v": 10.01
+  },
+  "20030": {
+   "n": "Grao en Comunicación Audiovisual",
+   "kind": "O",
+   "v": 8.6
+  },
+  "20040": {
+   "n": "Grao en Dirección e Xestión Pública",
+   "kind": "O",
+   "v": 5.518
+  },
+  "20041": {
+   "n": "Grao en Dirección e Xestión Pública - Virtual",
+   "kind": "E",
+   "v": 6.156
+  },
+  "20050": {
+   "n": "Grao en Educación Infantil",
+   "kind": "O",
+   "v": 8.856
+  },
+  "20060": {
+   "n": "Grao en Educación Primaria",
+   "kind": "O",
+   "v": 9.01
+  },
+  "20070": {
+   "n": "Grao en Enfermaría",
+   "kind": "O",
+   "v": 11.0
+  },
+  "20080": {
+   "n": "Grao en Enxeñaría Forestal",
+   "kind": "E",
+   "v": 5.112
+  },
+  "20100": {
+   "n": "Grao en Fisioterapia",
+   "kind": "O",
+   "v": 10.98
+  },
+  "20110": {
+   "n": "Grao en Publicidade e Relacións Públicas",
+   "kind": "O",
+   "v": 7.67
+  },
+  "20120": {
+   "n": "Grao en Deseño",
+   "kind": "O",
+   "v": 8.95
+  },
+  "21010": {
+   "n": "Simult. dos Graos en Com. Audiov. e Publicidade",
+   "kind": "O",
+   "v": 9.264
+  },
+  "30010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "O",
+   "v": 5.963
+  },
+  "30030": {
+   "n": "Grao en Bioloxía",
+   "kind": "O",
+   "v": 8.877
+  },
+  "30040": {
+   "n": "Grao en Ciencias do Mar",
+   "kind": "O",
+   "v": 7.41
+  },
+  "30050": {
+   "n": "Grao en Comercio",
+   "kind": "O",
+   "v": 5.46
+  },
+  "30060": {
+   "n": "Grao en Dereito",
+   "kind": "O",
+   "v": 8.63
+  },
+  "30070": {
+   "n": "Grao en Economía",
+   "kind": "O",
+   "v": 5.308
+  },
+  "30080": {
+   "n": "Grao en Educación Infantil",
+   "kind": "E",
+   "v": 5.086
+  },
+  "30090": {
+   "n": "Grao en Educación Primaria",
+   "kind": "E",
+   "v": 5.346
+  },
+  "30100": {
+   "n": "Grao en Enfermaría - Meixoeiro",
+   "kind": "O",
+   "v": 11.209
+  },
+  "30110": {
+   "n": "Grao en Enfermaría - POVISA",
+   "kind": "O",
+   "v": 10.51
+  },
+  "30120": {
+   "n": "Grao en Enxeñaría da Enerxía",
+   "kind": "O",
+   "v": 5.836
+  },
+  "30130": {
+   "n": "Grao en Enx. de Tecn. de Telecomunicación",
+   "kind": "E",
+   "v": 5.698
+  },
+  "30131": {
+   "n": "Grao en Enx. de Tecnol. de Telecomunic. - Inglés",
+   "kind": "O",
+   "v": 5.0
+  },
+  "30132": {
+   "n": "PARS en Máster vía Enx. de Telecomunicación",
+   "kind": "O",
+   "v": 5.16
+  },
+  "30140": {
+   "n": "Grao en Enx. dos Recurs. Mineiros e Enerxéticos",
+   "kind": "E",
+   "v": 5.738
+  },
+  "30150": {
+   "n": "Grao en Enxeñaría Eléctrica",
+   "kind": "O",
+   "v": 7.65
+  },
+  "30160": {
+   "n": "Grao en Enx. Electrónica Industrial e Automática",
+   "kind": "O",
+   "v": 8.5
+  },
+  "30170": {
+   "n": "Grao en Enxeñaría en Organización Industrial",
+   "kind": "O",
+   "v": 8.508
+  },
+  "30180": {
+   "n": "Grao en Enxeñaría en Química Industrial",
+   "kind": "O",
+   "v": 6.06
+  },
+  "30190": {
+   "n": "Grao en Enxeñaría en Tecnoloxías Industriais",
+   "kind": "O",
+   "v": 9.414
+  },
+  "30191": {
+   "n": "Grao en Enx. en Tecnoloxías Industriais - Inglés",
+   "kind": "O",
+   "v": 5.0
+  },
+  "30192": {
+   "n": "PARS en Máster vía Eneñaría en Tecnoloxías",
+   "kind": "O",
+   "v": 6.487
+  },
+  "30200": {
+   "n": "Grao en Enxeñaría Mecánica",
+   "kind": "O",
+   "v": 10.356
+  },
+  "30220": {
+   "n": "Grao en Linguas Estranxeiras",
+   "kind": "E",
+   "v": 5.112
+  },
+  "30230": {
+   "n": "Grao en Química",
+   "kind": "O",
+   "v": 8.484
+  },
+  "30240": {
+   "n": "Grao en Relacións Laborais e Recursos Humanos",
+   "kind": "O",
+   "v": 5.0
+  },
+  "30250": {
+   "n": "Grao en Tradución e Interpr. - Español-Inglés",
+   "kind": "E",
+   "v": 5.356
+  },
+  "30260": {
+   "n": "Grao en Tradución e Interpr. - Español-Francés",
+   "kind": "E",
+   "v": 5.122
+  },
+  "30270": {
+   "n": "Grao en Tradución e Interpr. - Galego-Inglés",
+   "kind": "E",
+   "v": 6.208
+  },
+  "30300": {
+   "n": "Grao en Enxeñaría Biomédica",
+   "kind": "O",
+   "v": 10.892
+  },
+  "30302": {
+   "n": "PARS en Máster vía Eneñaría Biomédica",
+   "kind": "O",
+   "v": 12.258
+  },
+  "30310": {
+   "n": "Grao en Filoloxía Aplicada en Galego e Español",
+   "kind": "E",
+   "v": 6.656
+  },
+  "30320": {
+   "n": "Grao en Enxeñaría da Automoción Dual",
+   "kind": "O",
+   "v": 10.998
+  },
+  "31010": {
+   "n": "Simult. do Grao en ADE e o Grao en Dereito",
+   "kind": "O",
+   "v": 10.2
+  },
+  "31020": {
+   "n": "PCEO Enx. Biomédica e Elect., Industrial e Autom.",
+   "kind": "O",
+   "v": 10.939
+  },
+  "31030": {
+   "n": "PCEO Enxeñaría Biomédica e Enxeñería Mecánica",
+   "kind": "O",
+   "v": 11.214
+  },
+  "31040": {
+   "n": "PCEO Enx. Mecánica e Electr., Ind. e Automática",
+   "kind": "O",
+   "v": 11.436
+  },
+  "40010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "O",
+   "v": 6.764
+  },
+  "40020": {
+   "n": "Grao en Bioloxía",
+   "kind": "O",
+   "v": 9.676
+  },
+  "40030": {
+   "n": "Grao en Ciencia Política e da Administración",
+   "kind": "E",
+   "v": 6.176
+  },
+  "40040": {
+   "n": "Grao en Comunicación Audiovisual",
+   "kind": "O",
+   "v": 9.282
+  },
+  "40050": {
+   "n": "Grao en Dereito",
+   "kind": "O",
+   "v": 9.464
+  },
+  "40060": {
+   "n": "Grao en Economía",
+   "kind": "E",
+   "v": 7.694
+  },
+  "40070": {
+   "n": "Grao en Educación Social",
+   "kind": "O",
+   "v": 7.652
+  },
+  "40080": {
+   "n": "Grao en Enfermaría",
+   "kind": "O",
+   "v": 11.682
+  },
+  "40090": {
+   "n": "Grao en Enxeñaría Informática",
+   "kind": "O",
+   "v": 9.944
+  },
+  "40100": {
+   "n": "Grao en Enxeñaría Química",
+   "kind": "O",
+   "v": 9.6
+  },
+  "40110": {
+   "n": "Grao en Farmacia",
+   "kind": "O",
+   "v": 10.599
+  },
+  "40120": {
+   "n": "Grao en Filoloxía Clásica",
+   "kind": "E",
+   "v": 7.076
+  },
+  "40130": {
+   "n": "Grao en Filosofía",
+   "kind": "O",
+   "v": 7.54
+  },
+  "40140": {
+   "n": "Grao en Física",
+   "kind": "O",
+   "v": 11.808
+  },
+  "40150": {
+   "n": "Grao en Historia",
+   "kind": "O",
+   "v": 8.738
+  },
+  "40160": {
+   "n": "Grao en Historia da Arte",
+   "kind": "E",
+   "v": 5.605
+  },
+  "40170": {
+   "n": "Grao en Lingua e Literatura Españolas",
+   "kind": "E",
+   "v": 7.626
+  },
+  "40180": {
+   "n": "Grao en Lingua e Literatura Galegas",
+   "kind": "E",
+   "v": 6.636
+  },
+  "40190": {
+   "n": "Grao en Lingua e Literatura Inglesas",
+   "kind": "O",
+   "v": 5.0
+  },
+  "40200": {
+   "n": "Grao en Lingua e Literatura Modernas",
+   "kind": "E",
+   "v": 5.518
+  },
+  "40210": {
+   "n": "Grao en Matemáticas",
+   "kind": "O",
+   "v": 11.996
+  },
+  "40220": {
+   "n": "Grao en Medicina",
+   "kind": "O",
+   "v": 12.64
+  },
+  "40230": {
+   "n": "Grao en Mestre en Educación Infantil",
+   "kind": "O",
+   "v": 9.538
+  },
+  "40240": {
+   "n": "Grao en Mestre en Educación Primaria",
+   "kind": "O",
+   "v": 9.776
+  },
+  "40250": {
+   "n": "Grao en Odontoloxía",
+   "kind": "O",
+   "v": 12.816
+  },
+  "40260": {
+   "n": "Grao en Óptica e Optometría",
+   "kind": "O",
+   "v": 9.18
+  },
+  "40270": {
+   "n": "Grao en Pedagoxía",
+   "kind": "O",
+   "v": 8.596
+  },
+  "40280": {
+   "n": "Grao en Psicoloxía",
+   "kind": "O",
+   "v": 11.33
+  },
+  "40290": {
+   "n": "Grao en Química",
+   "kind": "O",
+   "v": 9.856
+  },
+  "40300": {
+   "n": "Grao en Relacións Laborais e Recursos Humanos",
+   "kind": "O",
+   "v": 5.18
+  },
+  "40310": {
+   "n": "Grao en Traballo Social",
+   "kind": "E",
+   "v": 5.042
+  },
+  "40320": {
+   "n": "Grao en Xeografía e Ordenación do Territorio",
+   "kind": "E",
+   "v": 5.138
+  },
+  "40330": {
+   "n": "Grao en Xornalismo",
+   "kind": "O",
+   "v": 9.226
+  },
+  "40340": {
+   "n": "Grao en Biotecnoloxía",
+   "kind": "O",
+   "v": 12.114
+  },
+  "40350": {
+   "n": "Grao en Criminoloxía",
+   "kind": "O",
+   "v": 9.814
+  },
+  "40370": {
+   "n": "Grao en Xestión de Empresas Hostaleiras",
+   "kind": "O",
+   "v": 7.242
+  },
+  "40400": {
+   "n": "Grao en Intelixencia Artificial",
+   "kind": "O",
+   "v": 10.412
+  },
+  "41010": {
+   "n": "Sim. en Comun. Audiovisual e Xornalismo",
+   "kind": "O",
+   "v": 12.556
+  },
+  "41030": {
+   "n": "Sim. Graos de Enx. Informática e Matemáticas",
+   "kind": "O",
+   "v": 12.234
+  },
+  "41040": {
+   "n": "Simult. dos Graos de Matemáticas e Física",
+   "kind": "O",
+   "v": 13.172
+  },
+  "41050": {
+   "n": "Simultaneidade dos Graos de Química e Bioloxía",
+   "kind": "O",
+   "v": 9.766
+  },
+  "41060": {
+   "n": "Simultaneidade dos Graos de Química e Física",
+   "kind": "O",
+   "v": 10.726
+  },
+  "41070": {
+   "n": "Simult. en Farmacia e Óptica e Optometría",
+   "kind": "O",
+   "v": 11.454
+  },
+  "41080": {
+   "n": "Sim. en Educac. Infantil e Educac. Primaria",
+   "kind": "O",
+   "v": 11.102
+  },
+  "50010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "E",
+   "v": 5.0
+  },
+  "50040": {
+   "n": "Grao en Enfermaría",
+   "kind": "O",
+   "v": 11.111
+  },
+  "50060": {
+   "n": "Grao en Enxeñaría Civil",
+   "kind": "E",
+   "v": 5.672
+  },
+  "50090": {
+   "n": "Grao en Enxeñaría Forestal e do Medio Natural",
+   "kind": "E",
+   "v": 5.164
+  },
+  "50100": {
+   "n": "Grao en Enx. de Procesos Químicos Industriais",
+   "kind": "E",
+   "v": 5.292
+  },
+  "50110": {
+   "n": "Grao en Mestre en Educación Infantil",
+   "kind": "O",
+   "v": 8.156
+  },
+  "50120": {
+   "n": "Grao en Mestre en Educación Primaria",
+   "kind": "O",
+   "v": 8.814
+  },
+  "50130": {
+   "n": "Grao en Nutrición Humana e Dietética",
+   "kind": "O",
+   "v": 7.554
+  },
+  "50140": {
+   "n": "Grao en Relacións Laborais e Recursos Humanos",
+   "kind": "E",
+   "v": 5.398
+  },
+  "50150": {
+   "n": "Grao en Veterinaria",
+   "kind": "O",
+   "v": 10.946
+  },
+  "50180": {
+   "n": "Grao en Enxeñaría Agrícola e Agroalimentaria",
+   "kind": "E",
+   "v": 6.036
+  },
+  "50190": {
+   "n": "Grao en Paisaxe",
+   "kind": "E",
+   "v": 5.0
+  },
+  "50200": {
+   "n": "Grao en Robótica",
+   "kind": "O",
+   "v": 5.85
+  },
+  "50210": {
+   "n": "Grao en Bioquímica",
+   "kind": "O",
+   "v": 10.0
+  },
+  "50220": {
+   "n": "Grao en Empresa e Tecnoloxía - Presencial",
+   "kind": "O",
+   "v": 6.89
+  },
+  "50221": {
+   "n": "Grao en Empresa e Tecnoloxía - Virtual",
+   "kind": "O",
+   "v": 5.61
+  },
+  "50230": {
+   "n": "Grao en Xestión Cultural - Presencial",
+   "kind": "E",
+   "v": 6.69
+  },
+  "50231": {
+   "n": "Grao en Xestión Cultural - Virtual",
+   "kind": "E",
+   "v": 5.04
+  },
+  "51020": {
+   "n": "Sim. Enx. Agrícola e Agroalimentaria e Forestal",
+   "kind": "O",
+   "v": 5.0
+  },
+  "51030": {
+   "n": "Sim. en Educac. Infantil e Educac. Primaria",
+   "kind": "O",
+   "v": 10.06
+  },
+  "51040": {
+   "n": "Grao Aberto USC Enxeñerías",
+   "kind": "O",
+   "v": 5.68
+  },
+  "60010": {
+   "n": "Grao en Administración e Dirección de Empresas",
+   "kind": "O",
+   "v": 7.56
+  },
+  "60030": {
+   "n": "Grao en Bioloxía",
+   "kind": "O",
+   "v": 9.156
+  },
+  "60040": {
+   "n": "Grao en CC da Actividade Física e do Deporte",
+   "kind": "O",
+   "v": 10.596
+  },
+  "60050": {
+   "n": "Grao en Ciencias Empresariais",
+   "kind": "E",
+   "v": 5.178
+  },
+  "60060": {
+   "n": "Grao en Comunicación Audiovisual",
+   "kind": "O",
+   "v": 9.428
+  },
+  "60070": {
+   "n": "Grao en Dereito",
+   "kind": "O",
+   "v": 9.277
+  },
+  "60080": {
+   "n": "Grao en Economía",
+   "kind": "O",
+   "v": 7.27
+  },
+  "60090": {
+   "n": "Grao en Educación Infantil",
+   "kind": "O",
+   "v": 8.88
+  },
+  "60100": {
+   "n": "Grao en Educación Primaria",
+   "kind": "O",
+   "v": 9.89
+  },
+  "60110": {
+   "n": "Grao en Educación Social",
+   "kind": "O",
+   "v": 7.024
+  },
+  "60120": {
+   "n": "Grao en Enfermaría",
+   "kind": "O",
+   "v": 11.706
+  },
+  "60130": {
+   "n": "Grao en Enxeñaría de Obras Públicas",
+   "kind": "O",
+   "v": 5.38
+  },
+  "60140": {
+   "n": "Grao en Enxeñaría Informática",
+   "kind": "O",
+   "v": 8.49
+  },
+  "60150": {
+   "n": "Grao en Máquinas Navais",
+   "kind": "E",
+   "v": 5.356
+  },
+  "60160": {
+   "n": "Grao en Náutica e Transporte Marítimo",
+   "kind": "O",
+   "v": 6.11
+  },
+  "60170": {
+   "n": "Grao en Arquitectura Técnica",
+   "kind": "O",
+   "v": 8.22
+  },
+  "60180": {
+   "n": "Grao en Español: estudos ling. e literarios",
+   "kind": "E",
+   "v": 6.558
+  },
+  "60190": {
+   "n": "Grao en Fisioterapia",
+   "kind": "O",
+   "v": 11.056
+  },
+  "60200": {
+   "n": "Grao en Galego-Portugués: est. ling. e literarios",
+   "kind": "E",
+   "v": 5.002
+  },
+  "60210": {
+   "n": "Grao en Inglés: estudos lingüísticos e literarios",
+   "kind": "E",
+   "v": 5.178
+  },
+  "60220": {
+   "n": "Grao en Logopedia",
+   "kind": "O",
+   "v": 8.268
+  },
+  "60230": {
+   "n": "Grao en Química",
+   "kind": "O",
+   "v": 9.114
+  },
+  "60240": {
+   "n": "Grao en Relacións Laborais e Recursos Humanos",
+   "kind": "O",
+   "v": 5.624
+  },
+  "60250": {
+   "n": "Grao en Socioloxía",
+   "kind": "E",
+   "v": 5.0
+  },
+  "60260": {
+   "n": "Grao en Tecnoloxías da Enxeñaría Civil",
+   "kind": "O",
+   "v": 6.349
+  },
+  "60270": {
+   "n": "Grao en Terapia Ocupacional",
+   "kind": "O",
+   "v": 8.83
+  },
+  "60280": {
+   "n": "Grao en Turismo - Presencial",
+   "kind": "E",
+   "v": 5.206
+  },
+  "60281": {
+   "n": "Grao en Turismo - Online",
+   "kind": "E",
+   "v": 5.75
+  },
+  "60360": {
+   "n": "Grao en Estudos de Arquitectura",
+   "kind": "O",
+   "v": 8.275
+  },
+  "60370": {
+   "n": "Grao en Ciencia e Enxeñaría de Datos",
+   "kind": "O",
+   "v": 9.658
+  },
+  "60380": {
+   "n": "Grao en Creación Dixital, Anim. e Videoxogos",
+   "kind": "O",
+   "v": 10.296
+  },
+  "60390": {
+   "n": "Grao en Nanociencia e Nanotecnoloxía",
+   "kind": "O",
+   "v": 8.28
+  },
+  "60400": {
+   "n": "Grao en Intelixencia Artificial",
+   "kind": "O",
+   "v": 10.214
+  },
+  "61010": {
+   "n": "Sim. do Grao en Bioloxía e o Grao en Química",
+   "kind": "O",
+   "v": 9.603
+  },
+  "61020": {
+   "n": "Sim. dos Graos de CC Empresariais e Turismo",
+   "kind": "O",
+   "v": 7.136
+  },
+  "61030": {
+   "n": "Simultaneidade do Grao en ADE e Dereito",
+   "kind": "O",
+   "v": 10.628
+  },
+  "61040": {
+   "n": "Sim. dos Graos de Español e Galego e Portugués",
+   "kind": "O",
+   "v": 5.0
+  },
+  "61050": {
+   "n": "Simultaneidade dos Graos de Inglés e Español",
+   "kind": "O",
+   "v": 7.17
+  },
+  "61060": {
+   "n": "Sim. dos Graos de Inglés e Galego e Portugués",
+   "kind": "E",
+   "v": 7.466
+  },
+  "61070": {
+   "n": "Grao Aberto en Ciencias Sociais e Xurídicas",
+   "kind": "O",
+   "v": 9.136
+  },
+  "61080": {
+   "n": "Sim. Enx. Informática e Ciencia e Enx. de Datos",
+   "kind": "O",
+   "v": 11.636
+  },
+  "70020": {
+   "n": "Grao en Enfermaría",
+   "kind": "O",
+   "v": 11.052
+  },
+  "70030": {
+   "n": "Grao en Enxeñaría Eléctrica - Dual",
+   "kind": "O",
+   "v": 5.0
+  },
+  "70040": {
+   "n": "Grao en Enx. Electrónica Industrial e Automática",
+   "kind": "O",
+   "v": 5.0
+  },
+  "70050": {
+   "n": "Grao en Enx. Deseño Ind. e Desenv. do Produto",
+   "kind": "O",
+   "v": 8.832
+  },
+  "70070": {
+   "n": "Grao en Enxeñaría en Tecnoloxías Industriais",
+   "kind": "O",
+   "v": 5.0
+  },
+  "70080": {
+   "n": "Grao en Enxeñaría Mecánica",
+   "kind": "O",
+   "v": 9.252
+  },
+  "70110": {
+   "n": "Grao en Podoloxía",
+   "kind": "O",
+   "v": 8.77
+  },
+  "70120": {
+   "n": "Grao en Relacións Laborais e Recursos Humanos",
+   "kind": "E",
+   "v": 5.162
+  },
+  "70130": {
+   "n": "Grao en Enxeñaría Naval e Oceánica",
+   "kind": "O",
+   "v": 6.19
+  },
+  "70140": {
+   "n": "Grao en Xestión Industrial da Moda",
+   "kind": "O",
+   "v": 9.45
+  },
+  "70150": {
+   "n": "Grao en Xestión Dixital de Información e Docum.",
+   "kind": "E",
+   "v": 5.04
+  },
+  "70170": {
+   "n": "Grao Relacións Internacionais",
+   "kind": "O",
+   "v": 10.764
+  },
+  "71010": {
+   "n": "Sim. en Enxeñaría Mecánica e Naval e Oceánica",
+   "kind": "O",
+   "v": 12.0
+  },
+  "71020": {
+   "n": "Grao Aberto en Enxeñería Industrial",
+   "kind": "O",
+   "v": 10.554
+  }
+ }
+}
