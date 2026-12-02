@@ -1,6 +1,6 @@
-<title>EHU sarbide-simulagailua</title>
+<title>Unibertsitate publikorako sarbide-simulagailua</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Kalkulatu zure onarpen-nota eta alderatu EHUko azken 5 urteetako ebaki-notekin. / Calcula tu nota de admisión y compárala con las notas de corte de la EHU de los últimos 5 años.">
+<meta name="description" content="Kalkulatu zure onarpen-nota eta alderatu EHUko eta beste unibertsitate publiko batzuetako azken urteetako ebaki-notekin. / Calcula tu nota de admisión y compárala con las notas de corte de los últimos años de la EHU y otras universidades públicas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Atkinson+Hyperlegible+Mono:wght@500&display=swap">
@@ -450,8 +450,8 @@ footer a { color: var(--accent); }
   // ---------------------------------------------------------------- texts
   const T = {
     eu: {
-      title: 'EHU sarbide-simulagailua',
-      lead: 'Sartu zure notak (batxilergoa eta USaP, edo goi-mailako LH zikloa), aukeratu 8 gradu arte, eta ikusi azken bost urteetako ebaki-notekin sartuko zinatekeen.',
+      title: 'Unibertsitate publikorako sarbide-simulagailua',
+      lead: 'Sartu zure notak (batxilergoa eta USaP, edo goi-mailako LH zikloa), aukeratu EHUko eta beste unibertsitate publiko batzuetako graduak, eta ikusi azken urteetako ebaki-notekin sartuko zinatekeen.',
       viaL: 'Nondik zatoz?', viaBtx: 'Batxilergoa', viaFp: 'LH: goi-mailako zikloa',
       fpS: 'Goi-mailako zikloa (LH)', fpNmc: 'Zikloaren nota',
       fpHint: 'Sarbide-nota (NAU) zikloaren nota da: tituluan agertzen dena edo, ez badago, espedientearen batez bestekoa. Ez duzu sarbide-fasea egin behar.',
@@ -524,7 +524,7 @@ footer a { color: var(--accent); }
       pGrades: 'Sartutako notak', pDate: 'Data', pAdm: 'Onarpen-fasea', pNone: 'ez',
       pCourse: (k, n) => `${k} ikasgai, batez bestekoa ${n}`,
       addAdm: '+ Ikasgaia gehitu', pick: 'Aukeratu ikasgaia…',
-      s4: 'Graduak', s4hint: 'Aurre-matrikulan bezala, 8 gradu arte, lehentasun-ordenan.',
+      s4: 'Graduak', s4hint: 'Aurre-matrikulan bezala, lehentasun-ordenan. Unibertsitate bakoitzak bere zerrenda eta muga du (EHU: 8 gradu).',
       search: 'Bilatu gradua (adib. Erizaintza, Psikologia…)',
       all: 'Denak', campus: { araba: 'Araba', bizkaia: 'Bizkaia', gipuzkoa: 'Gipuzkoa' },
       noMatch: 'Ez dago bat datorren gradurik.', full: '8 gradu aukeratu dituzu. Kendu bat beste bat gehitzeko.',
@@ -602,13 +602,13 @@ footer a { color: var(--accent); }
         '* = plazak bete gabe; E = ohiko deialdian plazak bete gabe, eta ezohikoan emandako nota.',
         'Haztapenak: EHUren 2026-2027 eta hurrengo ikasturteetarako taula.',
       ],
-      disclaimer: 'Tresna ez-ofiziala, orientatzeko. Datuak EHUren PDF ofizialetatik eskuz jasoak (2026-11-30). Egiaztatu beti iturrian.',
+      disclaimer: 'Tresna ez-ofiziala, orientatzeko. Datuak unibertsitateen agiri ofizialetatik jasoak (EHU: 2026-11-30; besteak: 2026-12). Egiaztatu beti iturrian.',
       src: 'Iturriak', srcCuts: 'Gutxieneko notak (EHU)', srcW: 'Haztapen-taula 2026-27 (EHU)', srcGuide: 'Sarbide-gida 2026-27 (EHU)',
       saved: 'Zure notak gailu honetan bakarrik gordetzen dira.',
     },
     es: {
-      title: 'Simulador de acceso a la EHU',
-      lead: 'Introduce tus notas (bachillerato y PAU, o ciclo de FP de grado superior), elige hasta 8 grados y mira si habrías entrado con las notas de corte de los últimos cinco años.',
+      title: 'Simulador de acceso a la universidad pública',
+      lead: 'Introduce tus notas (bachillerato y PAU, o ciclo de FP de grado superior), elige grados de la EHU y de otras universidades públicas, y mira si habrías entrado con las notas de corte de los últimos años.',
       viaL: '¿Desde dónde accedes?', viaBtx: 'Bachillerato', viaFp: 'FP: ciclo de grado superior',
       fpS: 'Ciclo de grado superior (FP)', fpNmc: 'Nota del ciclo',
       fpHint: 'La nota de acceso (NAU) es la del ciclo: la que figura en el título o, si no figura, la media del expediente. No tienes que hacer la fase de acceso.',
@@ -681,7 +681,7 @@ footer a { color: var(--accent); }
       pGrades: 'Notas introducidas', pDate: 'Fecha', pAdm: 'Fase de admisión', pNone: 'no',
       pCourse: (k, n) => `${k} materias, media ${n}`,
       addAdm: '+ Añadir materia', pick: 'Elige materia…',
-      s4: 'Grados', s4hint: 'Como en la preinscripción: hasta 8 grados, por orden de preferencia.',
+      s4: 'Grados', s4hint: 'Como en la preinscripción, por orden de preferencia. Cada universidad tiene su lista y su límite (EHU: 8 grados).',
       search: 'Busca un grado (p. ej. Enfermería, Psicología…)',
       all: 'Todos', campus: { araba: 'Álava', bizkaia: 'Bizkaia', gipuzkoa: 'Gipuzkoa' },
       noMatch: 'No hay grados que coincidan.', full: 'Ya tienes 8 grados. Quita uno para añadir otro.',
@@ -756,7 +756,7 @@ footer a { color: var(--accent); }
         '* = quedaron plazas libres; E = en la ordinaria quedaron plazas libres, y la nota es la de la extraordinaria.',
         'Ponderaciones: tabla de la EHU para el curso 2026-2027 y siguientes.',
       ],
-      disclaimer: 'Herramienta no oficial, orientativa. Datos transcritos a mano de los PDF oficiales de la EHU (30-11-2026). Compruébalos siempre en la fuente.',
+      disclaimer: 'Herramienta no oficial, orientativa. Datos tomados de los documentos oficiales de cada universidad (EHU: 30-11-2026; resto: 12-2026). Compruébalos siempre en la fuente.',
       src: 'Fuentes', srcCuts: 'Notas mínimas (EHU)', srcW: 'Tabla de ponderaciones 2026-27 (EHU)', srcGuide: 'Guía de acceso 2026-27 (EHU)',
       saved: 'Tus notas solo se guardan en este dispositivo.',
     },

@@ -1,6 +1,6 @@
-# EHU sarbide-simulagailua
+# Unibertsitate publikorako sarbide-simulagailua
 
-BTX2ko ikasleentzako (eta tutore, orientatzaile eta familientzako) tresna: batxilergoko eta USaPeko notak sartuta, onarpen-nota kalkulatzen du eta 8 gradu arte alderatzen ditu EHUren azken 5 urteetako ebaki-notekin. EUS/CAS.
+BTX2ko ikasleentzako (eta tutore, orientatzaile eta familientzako) tresna: batxilergoko eta USaPeko notak sartuta, onarpen-nota kalkulatzen du eta graduak alderatzen ditu EHUren (8 gradu arte, azken 5 urteak) eta beste unibertsitate publiko batzuen (UPNA, Madril, Errioxa) ebaki-notekin. EUS/CAS. Lehen izena: "EHU sarbide-simulagailua".
 
 ## Fitxategiak
 
