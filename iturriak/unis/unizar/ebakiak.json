@@ -1,0 +1,1493 @@
+{
+"2022": {
+"ZARAGOZA|ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS": {
+"c": 5.905,
+"ph": "Ex"
+},
+"ZARAGOZA|BIOTECNOLOGÍA": {
+"c": 12.456,
+"ph": "Or"
+},
+"ZARAGOZA|CIENCIA Y TECNOLOGÍA DE LOS ALIMENTOS": {
+"c": 6.746,
+"ph": "Ex"
+},
+"ZARAGOZA|DERECHO": {
+"c": 7.546,
+"ph": "Or"
+},
+"ZARAGOZA|ECONOMÍA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|ENFERMERÍA": {
+"c": 11.321,
+"ph": "Or"
+},
+"ZARAGOZA|ESTUDIOS CLÁSICOS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|ESTUDIOS EN ARQUITECTURA": {
+"c": 9.704,
+"ph": "Or"
+},
+"ZARAGOZA|ESTUDIOS INGLESES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|FILOLOGÍA HISPÁNICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|FILOSOFÍA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|FINANZAS Y CONTABILIDAD": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|FÍSICA": {
+"c": 11.321,
+"ph": "Or"
+},
+"ZARAGOZA|FISIOTERAPIA": {
+"c": 10.88,
+"ph": "Or"
+},
+"ZARAGOZA|GEOGRAFÍA Y ORDENACIÓN DEL TERRITORIO": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|GEOLOGÍA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|HISTORIA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|HISTORIA DEL ARTE": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INFORMACIÓN Y DOCUMENTACIÓN": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERÍA DE TECNOLOGÍAS INDUSTRIALES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERÍA DE TECNOLOGÍAS Y SERVICIOS DE TELECOMUNICACIÓN": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERÍA ELÉCTRICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERÍA ELECTRÓNICA Y AUTOMÁTICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERIA EN DISEÑO INDUSTRIAL Y DESARROLLO DE PRODUCTO": {
+"c": 8.766,
+"ph": "Or"
+},
+"ZARAGOZA|INGENIERÍA INFORMÁTICA": {
+"c": 11.0,
+"ph": "Or"
+},
+"ZARAGOZA|INGENIERÍA MECÁNICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERÍA QUÍMICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|LENGUAS MODERNAS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|MAGISTERIO EN EDUCACIÓN INFANTIL": {
+"c": 9.392,
+"ph": "Or"
+},
+"ZARAGOZA|MAGISTERIO EN EDUCACIÓN PRIMARIA": {
+"c": 9.424,
+"ph": "Or"
+},
+"ZARAGOZA|MARKETING E INVESTIGACIÓN DE MERCADOS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|MATEMÁTICAS": {
+"c": 11.486,
+"ph": "Or"
+},
+"ZARAGOZA|MEDICINA": {
+"c": 12.9,
+"ph": "Or"
+},
+"ZARAGOZA|ÓPTICA Y OPTOMETRÍA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|PERIODISMO": {
+"c": 9.882,
+"ph": "Or"
+},
+"ZARAGOZA|PROG. CONJ. DERECHO Y ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS": {
+"c": 11.714,
+"ph": "Or"
+},
+"ZARAGOZA|PROG. CONJ. FÍSICA Y MATEMÁTICAS": {
+"c": 13.579,
+"ph": "Or"
+},
+"ZARAGOZA|PROG. CONJ. MATEMÁTICAS E INGENIERÍA INFORMÁTICA": {
+"c": 12.878,
+"ph": "Or"
+},
+"ZARAGOZA|QUÍMICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|RELACIONES LABORALES Y RECURSOS HUMANOS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|TERAPIA OCUPACIONAL": {
+"c": 7.6,
+"ph": "Or"
+},
+"ZARAGOZA|TRABAJO SOCIAL": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|TURISMO": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|VETERINARIA": {
+"c": 11.386,
+"ph": "Or"
+},
+"LA ALMUNIA|ARQUITECTURA TÉCNICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"LA ALMUNIA|INGENIERÍA CIVIL": {
+"c": 5.0,
+"ph": "Or"
+},
+"LA ALMUNIA|INGENIERIA DE DATOS EN PROCESOS INDUSTRIALES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"LA ALMUNIA|INGENIERÍA DE ORGANIZACIÓN INDUSTRIAL": {
+"c": 5.0,
+"ph": "Ex"
+},
+"LA ALMUNIA|INGENIERÍA MECATRÓNICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"LA ALMUNIA|PROG. CONJ. ING. MECATRÓNICA E ING. ORGANIZACIÓN INDUSTRIAL": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|CIENCIAS AMBIENTALES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|CIENCIAS DE LA ACTIVIDAD FÍSICA Y DEL DEPORTE": {
+"c": 10.22,
+"ph": "Or"
+},
+"HUESCA|ENFERMERÍA": {
+"c": 10.877,
+"ph": "Or"
+},
+"HUESCA|GESTIÓN Y ADMINISTRACIÓN PÚBLICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|INGENIERÍA AGROALIMENTARIA Y DEL MEDIO RURAL": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|MAGISTERIO EN EDUCACIÓN INFANTIL": {
+"c": 7.12,
+"ph": "Or"
+},
+"HUESCA|MAGISTERIO EN EDUCACIÓN PRIMARIA": {
+"c": 7.352,
+"ph": "Or"
+},
+"HUESCA|MEDICINA": {
+"c": 12.817,
+"ph": "Or"
+},
+"HUESCA|NUTRICIÓN HUMANA Y DIETÉTICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|ODONTOLOGÍA": {
+"c": 12.399,
+"ph": "Or"
+},
+"HUESCA|PROG. CONJ. NUTRICIÓN HUM. Y DIETÉTICA Y CC. ACTIVIDAD FÍSICA Y DEPORTE": {
+"c": 11.466,
+"ph": "Or"
+},
+"TERUEL|ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|BELLAS ARTES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|ENFERMERÍA": {
+"c": 10.871,
+"ph": "Or"
+},
+"TERUEL|INGENIERÍA ELECTRÓNICA Y AUTOMÁTICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|INGENIERÍA INFORMÁTICA": {
+"c": 9.279,
+"ph": "Or"
+},
+"TERUEL|MAGISTERIO EN EDUCACIÓN INFANTIL": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|MAGISTERIO EN EDUCACIÓN PRIMARIA": {
+"c": 6.653,
+"ph": "Ex"
+},
+"TERUEL|PROG. CONJ. INGENIERÍA INFORMÁTICA Y ADE": {
+"c": 6.2,
+"ph": "Or"
+},
+"TERUEL|PSICOLOGÍA": {
+"c": 8.445,
+"ph": "Or"
+},
+"_nocut": [
+"TERUEL|PV = Preferente acceso U.Z. Estudio vinculado con su opción de acceso.",
+"TERUEL|PNV = Preferente acceso U.Z. Estudio no vinculado con su opción de acceso.",
+"TERUEL|NPV = No acceso U.Z. Estudio vinculado con su opción de acceso.",
+"TERUEL|NPNV = No acceso U.Z. Estudio no vinculado con su opición de acceso.",
+"TERUEL|DEPORTISTAS: Alto Nivel (an); Alto Rendimiento (a,b,c,d,e,f,g)."
+]
+},
+"2023": {
+"ZARAGOZA|ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|BIOTECNOLOGÍA": {
+"c": 11.955,
+"ph": "Or"
+},
+"ZARAGOZA|CIENCIA Y TECNOLOGÍA DE LOS ALIMENTOS": {
+"c": 6.59,
+"ph": "Or"
+},
+"ZARAGOZA|DERECHO": {
+"c": 8.934,
+"ph": "Or"
+},
+"ZARAGOZA|ECONOMÍA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|ENFERMERÍA": {
+"c": 11.488,
+"ph": "Or"
+},
+"ZARAGOZA|ESTUDIOS CLÁSICOS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|ESTUDIOS EN ARQUITECTURA": {
+"c": 10.464,
+"ph": "Or"
+},
+"ZARAGOZA|ESTUDIOS INGLESES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|FILOLOGÍA HISPÁNICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|FILOSOFÍA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|FINANZAS Y CONTABILIDAD": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|FÍSICA": {
+"c": 11.652,
+"ph": "Or"
+},
+"ZARAGOZA|FISIOTERAPIA": {
+"c": 10.634,
+"ph": "Or"
+},
+"ZARAGOZA|GEOGRAFÍA Y ORDENACIÓN DEL TERRITORIO": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|GEOLOGÍA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|HISTORIA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|HISTORIA DEL ARTE": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INFORMACIÓN Y DOCUMENTACIÓN": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERÍA DE TECNOLOGÍAS INDUSTRIALES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERÍA DE TECNOLOGÍAS Y SERVICIOS DE TELECOMUNICACIÓN": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERÍA ELÉCTRICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERÍA ELECTRÓNICA Y AUTOMÁTICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERIA EN DISEÑO INDUSTRIAL Y DESARROLLO DE PRODUCTO": {
+"c": 10.29,
+"ph": "Or"
+},
+"ZARAGOZA|INGENIERÍA INFORMÁTICA": {
+"c": 10.47,
+"ph": "Or"
+},
+"ZARAGOZA|INGENIERÍA MECÁNICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERÍA QUÍMICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|LENGUAS MODERNAS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|MAGISTERIO EN EDUCACIÓN INFANTIL": {
+"c": 9.08,
+"ph": "Or"
+},
+"ZARAGOZA|MAGISTERIO EN EDUCACIÓN PRIMARIA": {
+"c": 9.545,
+"ph": "Or"
+},
+"ZARAGOZA|MARKETING E INVESTIGACIÓN DE MERCADOS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|MATEMÁTICAS": {
+"c": 11.782,
+"ph": "Or"
+},
+"ZARAGOZA|MEDICINA": {
+"c": 12.651,
+"ph": "Or"
+},
+"ZARAGOZA|ÓPTICA Y OPTOMETRÍA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|PERIODISMO": {
+"c": 9.345,
+"ph": "Or"
+},
+"ZARAGOZA|PROG. CONJ. DERECHO Y ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS": {
+"c": 11.714,
+"ph": "Or"
+},
+"ZARAGOZA|PROG. CONJ. FÍSICA Y MATEMÁTICAS": {
+"c": 13.411,
+"ph": "Or"
+},
+"ZARAGOZA|PROG. CONJ. MATEMÁTICAS E INGENIERÍA INFORMÁTICA": {
+"c": 12.92,
+"ph": "Or"
+},
+"ZARAGOZA|QUÍMICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|RELACIONES LABORALES Y RECURSOS HUMANOS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|TERAPIA OCUPACIONAL": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|TRABAJO SOCIAL": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|TURISMO": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|VETERINARIA": {
+"c": 11.164,
+"ph": "Or"
+},
+"LA ALMUNIA|ARQUITECTURA TÉCNICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"LA ALMUNIA|INGENIERÍA CIVIL": {
+"c": 5.0,
+"ph": "Ex"
+},
+"LA ALMUNIA|INGENIERIA DE DATOS EN PROCESOS INDUSTRIALES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"LA ALMUNIA|INGENIERÍA DE ORGANIZACIÓN INDUSTRIAL": {
+"c": 5.0,
+"ph": "Ex"
+},
+"LA ALMUNIA|INGENIERÍA MECATRÓNICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"LA ALMUNIA|PROG. CONJ. ING. MECATRÓNICA E ING. ORGANIZACIÓN INDUSTRIAL": {
+"c": 7.016,
+"ph": "Or"
+},
+"HUESCA|ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|CIENCIAS AMBIENTALES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|CIENCIAS DE LA ACTIVIDAD FÍSICA Y DEL DEPORTE": {
+"c": 9.723,
+"ph": "Or"
+},
+"HUESCA|ENFERMERÍA": {
+"c": 10.947,
+"ph": "Or"
+},
+"HUESCA|GESTIÓN Y ADMINISTRACIÓN PÚBLICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|INGENIERÍA AGROALIMENTARIA Y DEL MEDIO RURAL": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|MAGISTERIO EN EDUCACIÓN INFANTIL": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|MAGISTERIO EN EDUCACIÓN PRIMARIA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|MEDICINA": {
+"c": 12.601,
+"ph": "Or"
+},
+"HUESCA|NUTRICIÓN HUMANA Y DIETÉTICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|ODONTOLOGÍA": {
+"c": 12.237,
+"ph": "Or"
+},
+"HUESCA|PROG. CONJ. NUTRICIÓN HUM. Y DIETÉTICA Y CC. ACTIVIDAD FÍSICA Y DEPORTE": {
+"c": 11.28,
+"ph": "Or"
+},
+"TERUEL|ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|BELLAS ARTES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|ENFERMERÍA": {
+"c": 10.861,
+"ph": "Or"
+},
+"TERUEL|INGENIERÍA ELECTRÓNICA Y AUTOMÁTICA": {
+"c": 5.14,
+"ph": "Or"
+},
+"TERUEL|INGENIERÍA INFORMÁTICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|MAGISTERIO EN EDUCACIÓN INFANTIL": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|MAGISTERIO EN EDUCACIÓN PRIMARIA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|PROG. CONJ. INGENIERÍA INFORMÁTICA Y ADE": {
+"c": 8.93,
+"ph": "Or"
+},
+"TERUEL|PSICOLOGÍA": {
+"c": 8.228,
+"ph": "Or"
+},
+"_nocut": [
+"TERUEL|PV = Preferente acceso U.Z. Estudio vinculado con su opción de acceso.",
+"TERUEL|PNV = Preferente acceso U.Z. Estudio no vinculado con su opción de",
+"TERUEL|NPV  = No acceso U.Z. Estudio vinculado con su opción de acceso.",
+"TERUEL|NPNV = No acceso U.Z. Estudio no vinculado con su opición de acceso.",
+"TERUEL|DEPORTISTAS: Alto Nivel (an); Alto Rendimiento (a, b, c ,d, e, f, g)."
+]
+},
+"2024": {
+"ZARAGOZA|ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS": {
+"c": 6.77,
+"ph": "Or"
+},
+"ZARAGOZA|BIOTECNOLOGÍA": {
+"c": 11.82,
+"ph": "Or"
+},
+"ZARAGOZA|CIENCIA Y TECNOLOGÍA DE LOS ALIMENTOS": {
+"c": 7.047,
+"ph": "Ex"
+},
+"ZARAGOZA|DERECHO": {
+"c": 9.886,
+"ph": "Or"
+},
+"ZARAGOZA|ECONOMÍA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|ENFERMERÍA": {
+"c": 11.741,
+"ph": "Or"
+},
+"ZARAGOZA|ESTUDIOS CLÁSICOS": {
+"c": 5.0,
+"ph": "Or"
+},
+"ZARAGOZA|ESTUDIOS EN ARQUITECTURA": {
+"c": 10.362,
+"ph": "Or"
+},
+"ZARAGOZA|ESTUDIOS INGLESES": {
+"c": 9.27,
+"ph": "Ex"
+},
+"ZARAGOZA|FILOLOGÍA HISPÁNICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|FILOSOFÍA": {
+"c": 5.0,
+"ph": "Or"
+},
+"ZARAGOZA|FINANZAS Y CONTABILIDAD": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|FÍSICA": {
+"c": 12.163,
+"ph": "Or"
+},
+"ZARAGOZA|FISIOTERAPIA": {
+"c": 11.19,
+"ph": "Or"
+},
+"ZARAGOZA|GEOGRAFÍA Y ORDENACIÓN DEL TERRITORIO": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|GEOLOGÍA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|HISTORIA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|HISTORIA DEL ARTE": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INFORMACIÓN Y DOCUMENTACIÓN": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERÍA BIOMÉDICA": {
+"c": 10.93,
+"ph": "Or"
+},
+"ZARAGOZA|INGENIERÍA DE TECNOLOGÍAS INDUSTRIALES": {
+"c": 9.189,
+"ph": "Or"
+},
+"ZARAGOZA|INGENIERÍA DE TECNOLOGÍAS DE TELECOMUNICACIÓN": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERÍA ELÉCTRICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERÍA ELECTRÓNICA Y AUTOMÁTICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERIA EN DISEÑO INDUSTRIAL Y DESARROLLO DE PRODUCTO": {
+"c": 10.339,
+"ph": "Or"
+},
+"ZARAGOZA|INGENIERÍA INFORMÁTICA": {
+"c": 10.527,
+"ph": "Or"
+},
+"ZARAGOZA|INGENIERÍA MECÁNICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERÍA QUÍMICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|LENGUAS MODERNAS": {
+"c": 5.0,
+"ph": "Or"
+},
+"ZARAGOZA|MAGISTERIO EN EDUCACIÓN INFANTIL": {
+"c": 9.723,
+"ph": "Or"
+},
+"ZARAGOZA|MAGISTERIO EN EDUCACIÓN PRIMARIA": {
+"c": 10.355,
+"ph": "Or"
+},
+"ZARAGOZA|MARKETING E INVESTIGACIÓN DE MERCADOS": {
+"c": 8.481,
+"ph": "Ex"
+},
+"ZARAGOZA|MATEMÁTICAS": {
+"c": 8.927,
+"ph": "Or"
+},
+"ZARAGOZA|MEDICINA": {
+"c": 12.738,
+"ph": "Or"
+},
+"ZARAGOZA|ÓPTICA Y OPTOMETRÍA": {
+"c": 5.134,
+"ph": "Ex"
+},
+"ZARAGOZA|PERIODISMO": {
+"c": 8.486,
+"ph": "Or"
+},
+"ZARAGOZA|PROG. CONJ. DERECHO Y ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS": {
+"c": 12.425,
+"ph": "Or"
+},
+"ZARAGOZA|PROG. CONJ. FÍSICA Y MATEMÁTICAS": {
+"c": 13.427,
+"ph": "Or"
+},
+"ZARAGOZA|PROG. CONJ. MATEMÁTICAS E INGENIERÍA INFORMÁTICA": {
+"c": 12.66,
+"ph": "Or"
+},
+"ZARAGOZA|QUÍMICA": {
+"c": 5.134,
+"ph": "Ex"
+},
+"ZARAGOZA|RELACIONES LABORALES Y RECURSOS HUMANOS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|TERAPIA OCUPACIONAL": {
+"c": 7.23,
+"ph": "Or"
+},
+"ZARAGOZA|TRABAJO SOCIAL": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|TURISMO": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|VETERINARIA": {
+"c": 11.279,
+"ph": "Or"
+},
+"LA ALMUNIA|ARQUITECTURA TÉCNICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"LA ALMUNIA|INGENIERÍA CIVIL": {
+"c": 5.0,
+"ph": "Or"
+},
+"LA ALMUNIA|INGENIERIA DE DATOS EN PROCESOS INDUSTRIALES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"LA ALMUNIA|INGENIERÍA DE ORGANIZACIÓN INDUSTRIAL": {
+"c": 5.0,
+"ph": "Ex"
+},
+"LA ALMUNIA|INGENIERÍA MECATRÓNICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"LA ALMUNIA|PROG. CONJ. ING. MECATRÓNICA E ING. ORGANIZACIÓN INDUSTRIAL": {
+"c": 11.313,
+"ph": "Ex"
+},
+"HUESCA|ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|CIENCIAS AMBIENTALES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|CIENCIAS DE LA ACTIVIDAD FÍSICA Y DEL DEPORTE": {
+"c": 10.613,
+"ph": "Or"
+},
+"HUESCA|ENFERMERÍA": {
+"c": 11.386,
+"ph": "Or"
+},
+"HUESCA|GESTIÓN Y ADMINISTRACIÓN PÚBLICA": {
+"c": 5.801,
+"ph": "Or"
+},
+"HUESCA|INGENIERÍA AGROALIMENTARIA Y DEL MEDIO RURAL": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|MAGISTERIO EN EDUCACIÓN INFANTIL": {
+"c": 7.104,
+"ph": "Or"
+},
+"HUESCA|MAGISTERIO EN EDUCACIÓN PRIMARIA": {
+"c": 8.71,
+"ph": "Or"
+},
+"HUESCA|MEDICINA": {
+"c": 12.639,
+"ph": "Or"
+},
+"HUESCA|NUTRICIÓN HUMANA Y DIETÉTICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|ODONTOLOGÍA": {
+"c": 12.42,
+"ph": "Or"
+},
+"HUESCA|PROG. CONJ. NUTRICIÓN HUM. Y DIETÉTICA Y CC. ACTIVIDAD FÍSICA Y DEPORTE": {
+"c": 10.59,
+"ph": "Or"
+},
+"TERUEL|ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|BELLAS ARTES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|ENFERMERÍA": {
+"c": 11.185,
+"ph": "Or"
+},
+"TERUEL|INGENIERÍA ELECTRÓNICA Y AUTOMÁTICA": {
+"c": 6.69,
+"ph": "Or"
+},
+"TERUEL|INGENIERÍA INFORMÁTICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|MAGISTERIO EN EDUCACIÓN INFANTIL": {
+"c": 6.77,
+"ph": "Ex"
+},
+"TERUEL|MAGISTERIO EN EDUCACIÓN PRIMARIA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|PROG. CONJ. INGENIERÍA INFORMÁTICA Y ADE": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|PSICOLOGÍA": {
+"c": 9.25,
+"ph": "Or"
+},
+"_nocut": [
+"TERUEL|PV = Preferente acceso U.Z. Estudio vinculado con su opción de acceso.",
+"TERUEL|PNV = Preferente acceso U.Z. Estudio no vinculado con su opción de acceso.",
+"TERUEL|NPV = No acceso U.Z. Estudio vinculado con su opción de acceso.",
+"TERUEL|NPNV = No acceso U.Z. Estudio no vinculado con su opición de acceso.",
+"TERUEL|DEPORTISTAS: Alto Nivel (AN); Alto Rendimiento (A,B,C,D,E,F o G)."
+]
+},
+"2025": {
+"ZARAGOZA|ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS": {
+"c": 6.678,
+"ph": "Or"
+},
+"ZARAGOZA|BIOTECNOLOGÍA": {
+"c": 11.985,
+"ph": "Or"
+},
+"ZARAGOZA|CIENCIA Y TECNOLOGÍA DE LOS ALIMENTOS": {
+"c": 8.83,
+"ph": "Or"
+},
+"ZARAGOZA|DERECHO": {
+"c": 10.118,
+"ph": "Or"
+},
+"ZARAGOZA|ECONOMÍA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|ENFERMERÍA": {
+"c": 11.679,
+"ph": "Or"
+},
+"ZARAGOZA|ESTUDIOS CLÁSICOS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|ESTUDIOS EN ARQUITECTURA": {
+"c": 9.565,
+"ph": "Or"
+},
+"ZARAGOZA|ESTUDIOS INGLESES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|FILOLOGÍA HISPÁNICA": {
+"c": 7.36,
+"ph": "Ex"
+},
+"ZARAGOZA|FILOSOFÍA": {
+"c": 9.354,
+"ph": "Ex"
+},
+"ZARAGOZA|FINANZAS Y CONTABILIDAD": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|FÍSICA": {
+"c": 10.375,
+"ph": "Or"
+},
+"ZARAGOZA|FISIOTERAPIA": {
+"c": 11.054,
+"ph": "Or"
+},
+"ZARAGOZA|GEOGRAFÍA, TERRITORIO y MEDIO AMBIENTE": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|GEOLOGÍA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|GESTIÓN DE INFORMACIÓN Y CONTENIDOS DIGITALES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|HISTORIA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|HISTORIA DEL ARTE": {
+"c": 5.0,
+"ph": "Or"
+},
+"ZARAGOZA|INGENIERÍA BIOMÉDICA": {
+"c": 11.143,
+"ph": "Or"
+},
+"ZARAGOZA|INGENIERÍA DE TECNOLOGÍAS DE TELECOMUNICACIÓN": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERÍA DE TECNOLOGÍAS INDUSTRIALES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERÍA ELÉCTRICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERÍA ELECTRÓNICA Y AUTOMÁTICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERIA EN DISEÑO INDUSTRIAL Y DESARROLLO DE PRODUCTO": {
+"c": 9.32,
+"ph": "Or"
+},
+"ZARAGOZA|INGENIERÍA INFORMÁTICA": {
+"c": 7.561,
+"ph": "Or"
+},
+"ZARAGOZA|INGENIERÍA MECÁNICA": {
+"c": 8.194,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERÍA QUÍMICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|LENGUAS MODERNAS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|MAGISTERIO EN EDUCACIÓN INFANTIL": {
+"c": 9.959,
+"ph": "Or"
+},
+"ZARAGOZA|MAGISTERIO EN EDUCACIÓN PRIMARIA": {
+"c": 10.152,
+"ph": "Or"
+},
+"ZARAGOZA|MARKETING E INVESTIGACIÓN DE MERCADOS": {
+"c": 6.774,
+"ph": "Or"
+},
+"ZARAGOZA|MATEMÁTICAS": {
+"c": 10.006,
+"ph": "Or"
+},
+"ZARAGOZA|MEDICINA": {
+"c": 12.661,
+"ph": "Or"
+},
+"ZARAGOZA|ÓPTICA Y OPTOMETRÍA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|PERIODISMO": {
+"c": 9.431,
+"ph": "Or"
+},
+"ZARAGOZA|PROG. CONJ. DERECHO Y ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS": {
+"c": 12.187,
+"ph": "Or"
+},
+"ZARAGOZA|PROG. CONJ. FÍSICA Y MATEMÁTICAS": {
+"c": 13.117,
+"ph": "Or"
+},
+"ZARAGOZA|PROG. CONJ. MATEMÁTICAS E INGENIERÍA INFORMÁTICA": {
+"c": 12.78,
+"ph": "Or"
+},
+"ZARAGOZA|QUÍMICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|RELACIONES LABORALES Y RECURSOS HUMANOS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|TERAPIA OCUPACIONAL": {
+"c": 8.029,
+"ph": "Or"
+},
+"ZARAGOZA|TRABAJO SOCIAL": {
+"c": 5.0,
+"ph": "Or"
+},
+"ZARAGOZA|TURISMO": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|VETERINARIA": {
+"c": 11.334,
+"ph": "Or"
+},
+"LA ALMUNIA|ARQUITECTURA TÉCNICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"LA ALMUNIA|INGENIERÍA CIVIL": {
+"c": 5.0,
+"ph": "Ex"
+},
+"LA ALMUNIA|INGENIERIA DE DATOS EN PROCESOS INDUSTRIALES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"LA ALMUNIA|INGENIERÍA DE ORGANIZACIÓN INDUSTRIAL (MODALIDAD PRESENCIAL)": {
+"c": 5.0,
+"ph": "Ex"
+},
+"LA ALMUNIA|INGENIERÍA DE ORGANIZACIÓN INDUSTRIAL (MODALIDAD VIRTUAL)": {
+"c": 5.0,
+"ph": "Ex"
+},
+"LA ALMUNIA|INGENIERÍA MECATRÓNICA": {
+"c": 9.582,
+"ph": "Ex"
+},
+"LA ALMUNIA|PROG. CONJ. ING. MECATRÓNICA E ING. ORGANIZACIÓN INDUSTRIAL": {
+"c": 7.086,
+"ph": "Or"
+},
+"HUESCA|ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS": {
+"c": 5.0,
+"ph": "Or"
+},
+"HUESCA|CIENCIAS AMBIENTALES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|CIENCIAS DE LA ACTIVIDAD FÍSICA Y DEL DEPORTE": {
+"c": 10.233,
+"ph": "Or"
+},
+"HUESCA|ENFERMERÍA": {
+"c": 11.212,
+"ph": "Or"
+},
+"HUESCA|GESTIÓN Y ADMINISTRACIÓN PÚBLICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|INGENIERÍA AGROALIMENTARIA Y DEL MEDIO RURAL": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|MAGISTERIO EN EDUCACIÓN INFANTIL": {
+"c": 7.365,
+"ph": "Or"
+},
+"HUESCA|MAGISTERIO EN EDUCACIÓN PRIMARIA": {
+"c": 8.841,
+"ph": "Or"
+},
+"HUESCA|MEDICINA": {
+"c": 12.577,
+"ph": "Or"
+},
+"HUESCA|NUTRICIÓN HUMANA Y DIETÉTICA": {
+"c": 9.243,
+"ph": "Ex"
+},
+"HUESCA|ODONTOLOGÍA": {
+"c": 12.45,
+"ph": "Or"
+},
+"HUESCA|PROG. CONJ. NUTRICIÓN HUM. Y DIETÉTICA Y CC. ACTIVIDAD FÍSICA Y DEPORTE": {
+"c": 10.239,
+"ph": "Or"
+},
+"TERUEL|ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|BELLAS ARTES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|ENFERMERÍA": {
+"c": 10.777,
+"ph": "Or"
+},
+"TERUEL|INGENIERÍA ELECTRÓNICA Y AUTOMÁTICA": {
+"c": 7.08,
+"ph": "Or"
+},
+"TERUEL|INGENIERÍA INFORMÁTICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|MAGISTERIO EN EDUCACIÓN INFANTIL": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|MAGISTERIO EN EDUCACIÓN PRIMARIA": {
+"c": 7.783,
+"ph": "Ex"
+},
+"TERUEL|PROG. CONJ. INGENIERÍA INFORMÁTICA Y ADMINISTRACIÓN Y DIRECCIÓN DE": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|PSICOLOGÍA": {
+"c": 8.796,
+"ph": "Or"
+}
+},
+"2026": {
+"ZARAGOZA|ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS": {
+"c": 6.964,
+"ph": "Ex"
+},
+"ZARAGOZA|BIOTECNOLOGÍA": {
+"c": 11.616,
+"ph": "Or"
+},
+"ZARAGOZA|CIENCIA Y TECNOLOGÍA DE LOS ALIMENTOS": {
+"c": 7.93,
+"ph": "Or"
+},
+"ZARAGOZA|DERECHO": {
+"c": 9.38,
+"ph": "Or"
+},
+"ZARAGOZA|ECONOMÍA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|ENFERMERÍA": {
+"c": 11.47,
+"ph": "Or"
+},
+"ZARAGOZA|ESTUDIOS CLÁSICOS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|ESTUDIOS EN ARQUITECTURA": {
+"c": 9.656,
+"ph": "Or"
+},
+"ZARAGOZA|ESTUDIOS INGLESES": {
+"c": 8.104,
+"ph": "Ex"
+},
+"ZARAGOZA|FILOLOGÍA HISPÁNICA": {
+"c": 5.652,
+"ph": "Or"
+},
+"ZARAGOZA|FILOSOFÍA": {
+"c": 7.555,
+"ph": "Ex"
+},
+"ZARAGOZA|FINANZAS Y CONTABILIDAD": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|FÍSICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|FISIOTERAPIA": {
+"c": 11.045,
+"ph": "Or"
+},
+"ZARAGOZA|GEOGRAFÍA, TERRITORIO y MEDIO AMBIENTE": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|GEOLOGÍA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|GESTIÓN DE INFORMACIÓN Y CONTENIDOS DIGITALES": {
+"c": 7.819,
+"ph": "Ex"
+},
+"ZARAGOZA|HISTORIA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|HISTORIA DEL ARTE": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERÍA BIOMÉDICA": {
+"c": 11.442,
+"ph": "Or"
+},
+"ZARAGOZA|INGENIERÍA DE TECNOLOGÍAS DE TELECOMUNICACIÓN": {
+"c": 8.535,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERÍA DE TECNOLOGÍAS INDUSTRIALES": {
+"c": 9.197,
+"ph": "Or"
+},
+"ZARAGOZA|INGENIERÍA ELÉCTRICA": {
+"c": 11.416,
+"ph": "Ex"
+},
+"ZARAGOZA|INGENIERÍA ELECTRÓNICA Y AUTOMÁTICA": {
+"c": 5.995,
+"ph": "Or"
+},
+"ZARAGOZA|INGENIERIA EN DISEÑO INDUSTRIAL Y DESARROLLO DE PRODUCTO": {
+"c": 9.726,
+"ph": "Or"
+},
+"ZARAGOZA|INGENIERÍA INFORMÁTICA": {
+"c": 8.23,
+"ph": "Or"
+},
+"ZARAGOZA|INGENIERÍA MECÁNICA": {
+"c": 7.787,
+"ph": "Or"
+},
+"ZARAGOZA|INGENIERÍA QUÍMICA": {
+"c": 10.464,
+"ph": "Ex"
+},
+"ZARAGOZA|INTERNATIONAL BUSINESS": {
+"c": 10.204,
+"ph": "Or"
+},
+"ZARAGOZA|LENGUAS MODERNAS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|MAGISTERIO EN EDUCACIÓN INFANTIL": {
+"c": 9.531,
+"ph": "Or"
+},
+"ZARAGOZA|MAGISTERIO EN EDUCACIÓN PRIMARIA": {
+"c": 10.036,
+"ph": "Or"
+},
+"ZARAGOZA|MARKETING E INVESTIGACIÓN DE MERCADOS": {
+"c": 6.65,
+"ph": "Or"
+},
+"ZARAGOZA|MATEMÁTICAS": {
+"c": 9.772,
+"ph": "Or"
+},
+"ZARAGOZA|MEDICINA": {
+"c": 12.668,
+"ph": "Or"
+},
+"ZARAGOZA|ÓPTICA Y OPTOMETRÍA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|PERIODISMO": {
+"c": 9.754,
+"ph": "Or"
+},
+"ZARAGOZA|PROG. CONJ. DERECHO Y ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS": {
+"c": 11.171,
+"ph": "Or"
+},
+"ZARAGOZA|PROG. CONJ. FILOLOGÍA HISPÁNICA Y ESTUDIOS CLÁSICOS": {
+"c": 12.814,
+"ph": "Or"
+},
+"ZARAGOZA|PROG. CONJ. FÍSICA Y MATEMÁTICAS": {
+"c": 13.319,
+"ph": "Or"
+},
+"ZARAGOZA|PROG. CONJ. MATEMÁTICAS E INGENIERÍA INFORMÁTICA": {
+"c": 12.596,
+"ph": "Or"
+},
+"ZARAGOZA|QUÍMICA": {
+"c": 6.77,
+"ph": "Ex"
+},
+"ZARAGOZA|RELACIONES LABORALES Y RECURSOS HUMANOS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|TERAPIA OCUPACIONAL": {
+"c": 7.958,
+"ph": "Or"
+},
+"ZARAGOZA|TRABAJO SOCIAL": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|TURISMO": {
+"c": 5.0,
+"ph": "Ex"
+},
+"ZARAGOZA|VETERINARIA": {
+"c": 11.251,
+"ph": "Or"
+},
+"LA ALMUNIA|ARQUITECTURA TÉCNICA": {
+"c": 8.121,
+"ph": "Ex"
+},
+"LA ALMUNIA|INGENIERÍA CIVIL": {
+"c": 5.0,
+"ph": "Ex"
+},
+"LA ALMUNIA|INGENIERIA DE DATOS EN PROCESOS INDUSTRIALES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"LA ALMUNIA|INGENIERÍA DE ORGANIZACIÓN INDUSTRIAL (MODALIDAD PRESENCIAL)": {
+"c": 6.614,
+"ph": "Ex"
+},
+"LA ALMUNIA|INGENIERÍA DE ORGANIZACIÓN INDUSTRIAL (MODALIDAD VIRTUAL)": {
+"c": 7.1,
+"ph": "Ex"
+},
+"LA ALMUNIA|INGENIERÍA MECATRÓNICA": {
+"c": 7.677,
+"ph": "Ex"
+},
+"LA ALMUNIA|PROG. CONJ. ING. MECATRÓNICA E ING. ORGANIZACIÓN INDUSTRIAL": {
+"c": 8.82,
+"ph": "Or"
+},
+"HUESCA|ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|CIENCIAS AMBIENTALES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|CIENCIAS DE LA ACTIVIDAD FÍSICA Y DEL DEPORTE": {
+"c": 10.286,
+"ph": "Or"
+},
+"HUESCA|ENFERMERÍA": {
+"c": 11.161,
+"ph": "Or"
+},
+"HUESCA|GESTIÓN Y ADMINISTRACIÓN PÚBLICA (MODALIDAD PRESENCIAL)": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|GESTIÓN Y ADMINISTRACIÓN PÚBLICA (MODALIDAD VIRTUAL)": {
+"c": 5.0,
+"ph": "Ex"
+},
+"HUESCA|INGENIERÍA AGROALIMENTARIA Y DEL MEDIO RURAL": {
+"c": 7.0,
+"ph": "Ex"
+},
+"HUESCA|MAGISTERIO EN EDUCACIÓN INFANTIL": {
+"c": 8.03,
+"ph": "Or"
+},
+"HUESCA|MAGISTERIO EN EDUCACIÓN PRIMARIA": {
+"c": 8.653,
+"ph": "Or"
+},
+"HUESCA|MEDICINA": {
+"c": 12.344,
+"ph": "Or"
+},
+"HUESCA|NUTRICIÓN HUMANA Y DIETÉTICA": {
+"c": 9.76,
+"ph": "Ex"
+},
+"HUESCA|ODONTOLOGÍA": {
+"c": 12.471,
+"ph": "Or"
+},
+"HUESCA|PROG. CONJ. NUTRICIÓN HUM. Y DIETÉTICA Y CC. ACTIVIDAD FÍSICA Y DEPORTE": {
+"c": 10.881,
+"ph": "Or"
+},
+"TERUEL|ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|BELLAS ARTES": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|ENFERMERÍA": {
+"c": 10.848,
+"ph": "Or"
+},
+"TERUEL|INGENIERÍA ELECTRÓNICA Y AUTOMÁTICA (MODALIDAD PRESENCIAL)": {
+"c": 6.59,
+"ph": "Or"
+},
+"TERUEL|INGENIERÍA ELECTRÓNICA Y AUTOMÁTICA (MODALIDAD VIRTUAL)": {
+"c": 7.667,
+"ph": "Or"
+},
+"TERUEL|INGENIERÍA INFORMÁTICA": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|MAGISTERIO EN EDUCACIÓN INFANTIL": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|MAGISTERIO EN EDUCACIÓN PRIMARIA": {
+"c": 6.87,
+"ph": "Ex"
+},
+"TERUEL|MEDICINA": {
+"c": 12.322,
+"ph": "Or"
+},
+"TERUEL|PROG. CONJ. INGENIERÍA INFORMÁTICA Y ADMINISTRACIÓN Y DIRECCIÓN DE": {
+"c": 5.0,
+"ph": "Ex"
+},
+"TERUEL|PSICOLOGÍA": {
+"c": 8.347,
+"ph": "Or"
+}
+}
+}

@@ -1,6 +1,6 @@
 # Unibertsitate publikorako sarbide-simulagailua
 
-BTX2ko ikasleentzako (eta tutore, orientatzaile eta familientzako) tresna: batxilergoko eta USaPeko notak sartuta, onarpen-nota kalkulatzen du eta graduak alderatzen ditu EHUren (8 gradu arte, azken 5 urteak) eta beste unibertsitate publiko batzuen (UPNA, Madril, Errioxa, Katalunia) ebaki-notekin. EUS/CAS. Lehen izena: "EHU sarbide-simulagailua".
+BTX2ko ikasleentzako (eta tutore, orientatzaile eta familientzako) tresna: batxilergoko eta USaPeko notak sartuta, onarpen-nota kalkulatzen du eta graduak alderatzen ditu EHUren (8 gradu arte, azken 5 urteak) eta beste unibertsitate publiko batzuen (UPNA, Madril, Errioxa, Katalunia, Aragoi) ebaki-notekin. EUS/CAS. Lehen izena: "EHU sarbide-simulagailua".
 
 ## Fitxategiak
 
@@ -21,7 +21,7 @@ BTX2ko ikasleentzako (eta tutore, orientatzaile eta familientzako) tresna: batxi
 
 ## Urtero eguneratzeko (uztaila/iraila)
 
-Paketeak (UPNA, Madril, Errioxa, Katalunia): urteko laburpena argitaratzean, eguneratu `iturriak/unis/<kodea>/sortu.py`-ko taula (urte berria gehitu, zaharrena kendu) eta haztapen-PDF berria; gero build.
+Paketeak (UPNA, Madril, Errioxa, Katalunia, Aragoi): urteko laburpena argitaratzean, eguneratu `iturriak/unis/<kodea>/sortu.py`-ko taula (urte berria gehitu, zaharrena kendu) eta haztapen-PDF berria; gero build.
 
 
 1. Deskargatu EHUren PDF berria `iturriak/`-era eta errendatu: `pdftoppm -r 300 -png URTEA.pdf iturriak/img_URTEA`.
@@ -49,5 +49,5 @@ Paketeak (UPNA, Madril, Errioxa, Katalunia): urteko laburpena argitaratzean, egu
 - Batxilergoko ikasgaiak (ikasgaiz ikasgai): goitibeherako zerrenda, 76/2023 Dekretuko izen ofizialekin (11.–15. art.: komunak eta modalitatekoak; II. eranskina: aukerakoak), EUS/CAS. "Beste bat" aukerarekin ikastetxearen ikasgaia idatz daiteke. Errenkadek `s` (ikasgaiaren id-a, `BS` txantiloian) gordetzen dute; testu librean gordetako datu zaharrak `migrateRows()`-ek bihurtzen ditu.
 - Beste unibertsitateak (2026-12-01, 0. eta 1. faseak):
   - **Eskuzko modua**: "Beste unibertsitate batzuk (eskuz)" atala. Ikasleak gradua, unibertsitatea, ebaki-notak (azken ikasturtekoa derrigorrezkoa, 5–14) eta haztapenak sartzen ditu; `S.custom`-en gordetzen da (id-ak `x1`, `x2`…, haztapenak `D.weights['x:<id>']`). Gehienez 8.
-  - **Datu-paketeak**: unibertsitate bakoitza `iturriak/unis/<kodea>/pack.json` (formatua: `iturriak/unis/README.md`), `tresnak/check_pack.py`-rekin egiaztatua; `build_data.py`-k automatikoki gehitzen ditu (`D.unis`, graduen `uni` eremua). Paketeak daudenean bakarrik agertzen dira unibertsitate-iragazkia eta zerrenda bereiziak (unibertsitate bakoitzak bere aurre-matrikulako ordena eta muga, `max`). Paketeak: UPNA (Nafarroa, 41 gradu, `iturriak/unis/upna/`) Madril (barruti bakarra: UCM, UAM, UAH, UC3M, UPM, URJC; 557 gradu, `iturriak/unis/madrid/`) Errioxa (UR, 21 gradu, `iturriak/unis/ur/`) eta Katalunia (aurre-matrikula bakarra: UB, UAB, UPC, UPF, UdL, UdG, URV; 414 gradu, `iturriak/unis/cat/`). Ikus bakoitzaren README-a. Hurrengoak: erkidego bat urrats bakoitzeko.
+  - **Datu-paketeak**: unibertsitate bakoitza `iturriak/unis/<kodea>/pack.json` (formatua: `iturriak/unis/README.md`), `tresnak/check_pack.py`-rekin egiaztatua; `build_data.py`-k automatikoki gehitzen ditu (`D.unis`, graduen `uni` eremua). Paketeak daudenean bakarrik agertzen dira unibertsitate-iragazkia eta zerrenda bereiziak (unibertsitate bakoitzak bere aurre-matrikulako ordena eta muga, `max`). Paketeak: UPNA (Nafarroa, 41 gradu, `iturriak/unis/upna/`) Madril (barruti bakarra: UCM, UAM, UAH, UC3M, UPM, URJC; 557 gradu, `iturriak/unis/madrid/`) Errioxa (UR, 21 gradu, `iturriak/unis/ur/`), Katalunia (aurre-matrikula bakarra: UB, UAB, UPC, UPF, UdL, UdG, URV; 414 gradu, `iturriak/unis/cat/`) eta Aragoi (Zaragozako Unibertsitatea: Zaragoza, Huesca, Teruel, La Almunia; 77 gradu, `iturriak/unis/unizar/`). Ikus bakoitzaren README-a. Hurrengoak: erkidego bat urrats bakoitzeko.
   - Logika: ikaslearen sarbide-nota (BN, SF / LHko nota) bera da leku guztietan; helmugako haztapenak eta ebaki-notak bakarrik aldatzen dira.

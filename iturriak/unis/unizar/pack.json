@@ -1,0 +1,3748 @@
+{
+ "uni": {
+  "code": "unizar",
+  "short": {
+   "eus": "Aragoi",
+   "cas": "Aragón"
+  },
+  "pub": {
+   "eus": "Zaragozako Unibertsitateak",
+   "cas": "la Universidad de Zaragoza"
+  },
+  "name": {
+   "eus": "Zaragozako Unibertsitatea (UZ)",
+   "cas": "Universidad de Zaragoza (UZ)"
+  },
+  "comm": {
+   "eus": "Aragoi",
+   "cas": "Aragón"
+  },
+  "max": 10,
+  "src": {
+   "cuts": "https://academico.unizar.es/acceso-admision-grado/corte",
+   "weights": "https://academico.unizar.es/acceso-admision-grado/ponder",
+   "prein": "https://academico.unizar.es/acceso-admision-grado/admision/admis"
+  },
+  "checked": "2026-12-02"
+ },
+ "weights": {
+  "R1": {
+   "artearen_historia": 0.1,
+   "atzerri1": 0.1,
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "filosofiaren_historia": 0.1,
+   "fisika": 0.1,
+   "geografia": 0.1,
+   "greziera": 0.1,
+   "kimika": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2
+  },
+  "R2": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2
+  },
+  "R3": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2,
+   "zientzia_orokorrak": 0.1
+  },
+  "R4": {
+   "artearen_historia": 0.1,
+   "atzerri1": 0.2,
+   "enpresa": 0.2,
+   "filosofiaren_historia": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.1
+  },
+  "R5": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "kimika": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.1
+  },
+  "R6": {
+   "arte_eszenikoak": 0.2,
+   "artearen_historia": 0.2,
+   "atzerri1": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "mate_gz": 0.1,
+   "mugimenduak": 0.1,
+   "oinarri_artistikoak": 0.2
+  },
+  "R7": {
+   "biologia": 0.1,
+   "diseinua": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.1
+  },
+  "R8": {
+   "arte_eszenikoak": 0.1,
+   "artearen_historia": 0.2,
+   "atzerri1": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "filosofiaren_historia": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "mate_gz": 0.1,
+   "mugimenduak": 0.1,
+   "oinarri_artistikoak": 0.2
+  },
+  "R9": {
+   "arte_eszenikoak": 0.2,
+   "artearen_historia": 0.2,
+   "atzerri1": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "mate_gz": 0.1,
+   "mugimenduak": 0.1,
+   "oinarri_artistikoak": 0.2
+  },
+  "R10": {
+   "arte_eszenikoak": 0.1,
+   "artearen_historia": 0.2,
+   "atzerri1": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "mugimenduak": 0.2,
+   "oinarri_artistikoak": 0.2
+  },
+  "R11": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.1
+  },
+  "R12": {
+   "arte_eszenikoak": 0.1,
+   "artearen_historia": 0.2,
+   "atzerri1": 0.2,
+   "biologia": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.1,
+   "oinarri_artistikoak": 0.1
+  },
+  "R13": {
+   "arte_eszenikoak": 0.1,
+   "artearen_historia": 0.2,
+   "atzerri1": 0.1,
+   "biologia": 0.1,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "fisika": 0.1,
+   "gaztelania": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "kimika": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.1,
+   "mugimenduak": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "teknologia": 0.2,
+   "zientzia_orokorrak": 0.2
+  },
+  "R14": {
+   "arte_eszenikoak": 0.1,
+   "artearen_historia": 0.2,
+   "atzerri1": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.1,
+   "mugimenduak": 0.1,
+   "musika_historia": 0.2,
+   "oinarri_artistikoak": 0.2
+  },
+  "R15": {
+   "arte_eszenikoak": 0.2,
+   "artearen_historia": 0.2,
+   "atzerri1": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "marrazketa_teknikoa_ap": 0.2,
+   "mate_gz": 0.1,
+   "mugimenduak": 0.2,
+   "musika_analisia": 0.2,
+   "musika_historia": 0.2,
+   "oinarri_artistikoak": 0.2
+  },
+  "R16": {
+   "biologia": 0.2,
+   "diseinua": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "R17": {
+   "biologia": 0.1,
+   "diseinua": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "R18": {
+   "biologia": 0.1,
+   "diseinua": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "R19": {
+   "biologia": 0.1,
+   "diseinua": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "R20": {
+   "arte_eszenikoak": 0.1,
+   "artearen_historia": 0.2,
+   "atzerri1": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "filosofiaren_historia": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "literatura_dramatikoa": 0.1,
+   "mate_gz": 0.1,
+   "mugimenduak": 0.2,
+   "oinarri_artistikoak": 0.2
+  },
+  "R21": {
+   "arte_eszenikoak": 0.2,
+   "artearen_historia": 0.2,
+   "atzerri1": 0.2,
+   "biologia": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.1,
+   "fisika": 0.1,
+   "gaztelania": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.2,
+   "kimika": 0.1,
+   "korua": 0.1,
+   "latina": 0.2,
+   "literatura_dramatikoa": 0.1,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.1,
+   "musika_analisia": 0.2,
+   "musika_historia": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "teknika_grafikoak": 0.1,
+   "zientzia_orokorrak": 0.2
+  },
+  "R22": {
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2
+  },
+  "R23": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2
+  },
+  "R24": {
+   "arte_eszenikoak": 0.1,
+   "artearen_historia": 0.2,
+   "atzerri1": 0.2,
+   "biologia": 0.1,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "fisika": 0.1,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.2,
+   "kimika": 0.1,
+   "korua": 0.1,
+   "latina": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "marrazketa_artistikoa": 0.1,
+   "marrazketa_teknikoa_ap": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "zientzia_orokorrak": 0.2
+  },
+  "R25": {
+   "artearen_historia": 0.1,
+   "atzerri1": 0.1,
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "filosofiaren_historia": 0.2,
+   "fisika": 0.1,
+   "geografia": 0.1,
+   "greziera": 0.1,
+   "kimika": 0.1,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2
+  },
+  "R26": {
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2
+  },
+  "R27": {
+   "artearen_historia": 0.1,
+   "enpresa": 0.2,
+   "filosofiaren_historia": 0.2,
+   "fisika": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2
+  },
+  "R28": {
+   "artearen_historia": 0.1,
+   "atzerri1": 0.1,
+   "enpresa": 0.2,
+   "filosofiaren_historia": 0.2,
+   "fisika": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.1
+  },
+  "R29": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "kimika": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.1,
+   "teknologia": 0.1,
+   "zientzia_orokorrak": 0.1
+  },
+  "R30": {
+   "biologia": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "geografia": 0.1,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "R31": {
+   "biologia": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "R32": {
+   "biologia": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "R33": {
+   "biologia": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "R34": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "zientzia_orokorrak": 0.2
+  },
+  "R35": {
+   "arte_eszenikoak": 0.2,
+   "artearen_historia": 0.1,
+   "biologia": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.2,
+   "filosofiaren_historia": 0.1,
+   "fisika": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "kimika": 0.1,
+   "korua": 0.1,
+   "latina": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "marrazketa_artistikoa": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "marrazketa_teknikoa_ap": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.1,
+   "mugimenduak": 0.2,
+   "musika_analisia": 0.1,
+   "musika_historia": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "teknika_grafikoak": 0.1,
+   "teknologia": 0.1,
+   "zientzia_orokorrak": 0.2
+  },
+  "R36": {
+   "artearen_historia": 0.1,
+   "atzerri1": 0.2,
+   "enpresa": 0.2,
+   "filosofiaren_historia": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.1
+  },
+  "R37": {
+   "biologia": 0.2,
+   "diseinua": 0.1,
+   "fisika": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "R38": {
+   "biologia": 0.2,
+   "enpresa": 0.2,
+   "fisika": 0.1,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.1
+  },
+  "R39": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.1
+  },
+  "R40": {
+   "biologia": 0.2,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.1
+  },
+  "R41": {
+   "arte_eszenikoak": 0.2,
+   "artearen_historia": 0.2,
+   "atzerri1": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.1,
+   "filosofiaren_historia": 0.2,
+   "geografia": 0.1,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "literatura_dramatikoa": 0.1,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "mate_gz": 0.1,
+   "mugimenduak": 0.2,
+   "musika_analisia": 0.1,
+   "musika_historia": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "teknika_grafikoak": 0.2
+  },
+  "R42": {
+   "artearen_historia": 0.1,
+   "biologia": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.2,
+   "filosofiaren_historia": 0.1,
+   "fisika": 0.2,
+   "geografia": 0.1,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "kimika": 0.1,
+   "latina": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "R43": {
+   "biologia": 0.2,
+   "enpresa": 0.1,
+   "filosofiaren_historia": 0.1,
+   "fisika": 0.1,
+   "kimika": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.1,
+   "teknologia": 0.1
+  }
+ },
+ "degrees": [
+  {
+   "key": "h_administracion_y_direccion_de_empresas",
+   "campus": {
+    "eus": "Huesca",
+    "cas": "Huesca"
+   },
+   "eus": "Enpresen Administrazioa eta Zuzendaritza",
+   "cas": "Administración y Dirección de Empresas",
+   "w": [
+    "R1"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": ""
+    },
+    "2026": {
+     "p": 65,
+     "c": 5.0,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "t_administracion_y_direccion_de_empresas",
+   "campus": {
+    "eus": "Teruel",
+    "cas": "Teruel"
+   },
+   "eus": "Enpresen Administrazioa eta Zuzendaritza",
+   "cas": "Administración y Dirección de Empresas",
+   "w": [
+    "R1"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 45,
+     "c": 5.0,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_administracion_y_direccion_de_empresas",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Enpresen Administrazioa eta Zuzendaritza",
+   "cas": "Administración y Dirección de Empresas",
+   "w": [
+    "R1"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.905,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.77,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.678,
+     "f": ""
+    },
+    "2026": {
+     "p": 325,
+     "c": 6.964,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "la_arquitectura_tecnica",
+   "campus": {
+    "eus": "La Almunia de Doña Godina",
+    "cas": "La Almunia de Doña Godina"
+   },
+   "eus": "Arkitektura Teknikoa",
+   "cas": "Arquitectura Técnica",
+   "w": [
+    "R30"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 45,
+     "c": 8.121,
+     "f": "E"
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia (EUPLA, La Almuniako Udalak kudeatua): UZren prezio ofizialak gehi matrikula osagarria.",
+    "cas": "Centro adscrito (EUPLA, gestionado por el Ayuntamiento de La Almunia): precios oficiales de la UZ más una matrícula complementaria."
+   }
+  },
+  {
+   "key": "t_bellas_artes",
+   "campus": {
+    "eus": "Teruel",
+    "cas": "Teruel"
+   },
+   "eus": "Arte Ederrak",
+   "cas": "Bellas Artes",
+   "w": [
+    "R41"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 55,
+     "c": 5.0,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_biotecnologia",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Bioteknologia",
+   "cas": "Biotecnología",
+   "w": [
+    "R2"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.456,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.955,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.82,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.985,
+     "f": ""
+    },
+    "2026": {
+     "p": 66,
+     "c": 11.616,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "h_ciencias_ambientales",
+   "campus": {
+    "eus": "Huesca",
+    "cas": "Huesca"
+   },
+   "eus": "Ingurumen Zientziak",
+   "cas": "Ciencias Ambientales",
+   "w": [
+    "R34"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 54,
+     "c": 5.0,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "h_ciencias_de_la_actividad_fisica_y_del_deporte",
+   "campus": {
+    "eus": "Huesca",
+    "cas": "Huesca"
+   },
+   "eus": "Jarduera Fisikoaren eta Kirolaren Zientziak",
+   "cas": "Ciencias de la Actividad Física y del Deporte",
+   "w": [
+    "R35"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.22,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.723,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.613,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.233,
+     "f": ""
+    },
+    "2026": {
+     "p": 62,
+     "c": 10.286,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "z_ciencia_y_tecnologia_de_los_alimentos",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Elikagaien Zientzia eta Teknologia",
+   "cas": "Ciencia y Tecnología de los Alimentos",
+   "w": [
+    "R3"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.746,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.59,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.047,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 8.83,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 7.93,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "z_derecho",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Zuzenbidea",
+   "cas": "Derecho",
+   "w": [
+    "R4"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.546,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.934,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.886,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.118,
+     "f": ""
+    },
+    "2026": {
+     "p": 308,
+     "c": 9.38,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "z_economia",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Ekonomia",
+   "cas": "Economía",
+   "w": [
+    "R1"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 200,
+     "c": 5.0,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_empresa_internacional_international_business",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Nazioarteko Enpresa / International Business",
+   "cas": "Empresa Internacional / International Business",
+   "w": [
+    "R1"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2026": {
+     "p": 75,
+     "c": 10.204,
+     "f": ""
+    }
+   },
+   "req": {
+    "eus": "Ingelesa B2 egiaztatu behar da, ziurtagiri ofizial batekin.",
+    "cas": "Hay que acreditar inglés B2 con un certificado oficial."
+   }
+  },
+  {
+   "key": "h_enfermeria",
+   "campus": {
+    "eus": "Huesca",
+    "cas": "Huesca"
+   },
+   "eus": "Erizaintza",
+   "cas": "Enfermería",
+   "w": [
+    "R5"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.877,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.947,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.386,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.212,
+     "f": ""
+    },
+    "2026": {
+     "p": 59,
+     "c": 11.161,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "t_enfermeria",
+   "campus": {
+    "eus": "Teruel",
+    "cas": "Teruel"
+   },
+   "eus": "Erizaintza",
+   "cas": "Enfermería",
+   "w": [
+    "R5"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.871,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.861,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.185,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.777,
+     "f": ""
+    },
+    "2026": {
+     "p": 36,
+     "c": 10.848,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "z_enfermeria",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Erizaintza",
+   "cas": "Enfermería",
+   "w": [
+    "R5"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.321,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.488,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.741,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.679,
+     "f": ""
+    },
+    "2026": {
+     "p": 176,
+     "c": 11.47,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "z_estudios_clasicos",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Ikasketa Klasikoak",
+   "cas": "Estudios Clásicos",
+   "w": [
+    "R6"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 25,
+     "c": 5.0,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_estudios_en_arquitectura",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Arkitektura Ikasketak",
+   "cas": "Estudios en Arquitectura",
+   "w": [
+    "R7"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.704,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.464,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.362,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.565,
+     "f": ""
+    },
+    "2026": {
+     "p": 75,
+     "c": 9.656,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "z_estudios_ingleses",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Ingeles Ikasketak",
+   "cas": "Estudios Ingleses",
+   "w": [
+    "R8"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 9.27,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 100,
+     "c": 8.104,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_filologia_hispanica",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Filologia Hispanikoa",
+   "cas": "Filología Hispánica",
+   "w": [
+    "R9"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.36,
+     "f": "E"
+    },
+    "2026": {
+     "p": 65,
+     "c": 5.652,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "z_filosofia",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Filosofia",
+   "cas": "Filosofía",
+   "w": [
+    "R10"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.354,
+     "f": "E"
+    },
+    "2026": {
+     "p": 60,
+     "c": 7.555,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_finanzas_y_contabilidad",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Finantzak eta Kontabilitatea",
+   "cas": "Finanzas y Contabilidad",
+   "w": [
+    "R1"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 150,
+     "c": 5.0,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_fisica",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Fisika",
+   "cas": "Física",
+   "w": [
+    "R2"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.321,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.652,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.163,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.375,
+     "f": ""
+    },
+    "2026": {
+     "p": 100,
+     "c": 5.0,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_fisioterapia",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Fisioterapia",
+   "cas": "Fisioterapia",
+   "w": [
+    "R11"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.88,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.634,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.19,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.054,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 11.045,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "z_geografia_territorio_y_medio_ambiente",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Geografia, Lurraldea eta Ingurumena",
+   "cas": "Geografía, Territorio y Medio Ambiente",
+   "w": [
+    "R12"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 30,
+     "c": 5.0,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_geologia",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Geologia",
+   "cas": "Geología",
+   "w": [
+    "R2"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 50,
+     "c": 5.0,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_gestion_de_informacion_y_contenidos_digitales",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Informazioaren eta Eduki Digitalen Kudeaketa",
+   "cas": "Gestión de Información y Contenidos Digitales",
+   "w": [
+    "R13"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 30,
+     "c": 7.819,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "h_gestion_y_administracion_publica_modalidad_presencial",
+   "campus": {
+    "eus": "Huesca",
+    "cas": "Huesca"
+   },
+   "eus": "Kudeaketa eta Administrazio Publikoa (aurrez aurrekoa)",
+   "cas": "Gestión y Administración Pública (modalidad presencial)",
+   "w": [
+    "R36"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.801,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 25,
+     "c": 5.0,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "h_gestion_y_administracion_publica_modalidad_virtual",
+   "campus": {
+    "eus": "Huesca",
+    "cas": "Huesca"
+   },
+   "eus": "Kudeaketa eta Administrazio Publikoa (birtuala)",
+   "cas": "Gestión y Administración Pública (modalidad virtual)",
+   "w": [
+    "R36"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2026": {
+     "p": 40,
+     "c": 5.0,
+     "f": "E"
+    }
+   },
+   "note": {
+    "eus": "Modalitate birtuala (online).",
+    "cas": "Modalidad virtual (en línea)."
+   }
+  },
+  {
+   "key": "z_historia",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Historia",
+   "cas": "Historia",
+   "w": [
+    "R14"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 150,
+     "c": 5.0,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_historia_del_arte",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Artearen Historia",
+   "cas": "Historia del Arte",
+   "w": [
+    "R15"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": ""
+    },
+    "2026": {
+     "p": 108,
+     "c": 5.0,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "h_ingenieria_agroalimentaria_y_del_medio_rural",
+   "campus": {
+    "eus": "Huesca",
+    "cas": "Huesca"
+   },
+   "eus": "Nekazaritzako Elikagaien eta Landa Inguruneko Ingeniaritza",
+   "cas": "Ingeniería Agroalimentaria y del Medio Rural",
+   "w": [
+    "R37"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 50,
+     "c": 7.0,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_ingenieria_biomedica",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Ingeniaritza Biomedikoa",
+   "cas": "Ingeniería Biomédica",
+   "w": [
+    "R16"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 10.93,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.143,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 11.442,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "la_ingenieria_civil",
+   "campus": {
+    "eus": "La Almunia de Doña Godina",
+    "cas": "La Almunia de Doña Godina"
+   },
+   "eus": "Ingeniaritza Zibila",
+   "cas": "Ingeniería Civil",
+   "w": [
+    "R30"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 54,
+     "c": 5.0,
+     "f": "E"
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia (EUPLA, La Almuniako Udalak kudeatua): UZren prezio ofizialak gehi matrikula osagarria.",
+    "cas": "Centro adscrito (EUPLA, gestionado por el Ayuntamiento de La Almunia): precios oficiales de la UZ más una matrícula complementaria."
+   }
+  },
+  {
+   "key": "la_ingenieria_de_datos_en_procesos_industriales",
+   "campus": {
+    "eus": "La Almunia de Doña Godina",
+    "cas": "La Almunia de Doña Godina"
+   },
+   "eus": "Datuen Ingeniaritza Prozesu Industrialetan",
+   "cas": "Ingeniería de Datos en Procesos Industriales",
+   "w": [
+    "R31"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 60,
+     "c": 5.0,
+     "f": "E"
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia (EUPLA, La Almuniako Udalak kudeatua): UZren prezio ofizialak gehi matrikula osagarria.",
+    "cas": "Centro adscrito (EUPLA, gestionado por el Ayuntamiento de La Almunia): precios oficiales de la UZ más una matrícula complementaria."
+   }
+  },
+  {
+   "key": "la_ingenieria_de_organizacion_industrial_modalidad_presencial",
+   "campus": {
+    "eus": "La Almunia de Doña Godina",
+    "cas": "La Almunia de Doña Godina"
+   },
+   "eus": "Antolakuntza Industrialeko Ingeniaritza (aurrez aurrekoa)",
+   "cas": "Ingeniería de Organización Industrial (modalidad presencial)",
+   "w": [
+    "R32"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 40,
+     "c": 6.614,
+     "f": "E"
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia (EUPLA, La Almuniako Udalak kudeatua): UZren prezio ofizialak gehi matrikula osagarria.",
+    "cas": "Centro adscrito (EUPLA, gestionado por el Ayuntamiento de La Almunia): precios oficiales de la UZ más una matrícula complementaria."
+   }
+  },
+  {
+   "key": "la_ingenieria_de_organizacion_industrial_modalidad_virtual",
+   "campus": {
+    "eus": "La Almunia de Doña Godina",
+    "cas": "La Almunia de Doña Godina"
+   },
+   "eus": "Antolakuntza Industrialeko Ingeniaritza (birtuala)",
+   "cas": "Ingeniería de Organización Industrial (modalidad virtual)",
+   "w": [
+    "R32"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 20,
+     "c": 7.1,
+     "f": "E"
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia (EUPLA, La Almuniako Udalak kudeatua): UZren prezio ofizialak gehi matrikula osagarria. Modalitate birtuala (online).",
+    "cas": "Centro adscrito (EUPLA, gestionado por el Ayuntamiento de La Almunia): precios oficiales de la UZ más una matrícula complementaria. Modalidad virtual (en línea)."
+   }
+  },
+  {
+   "key": "z_ingenieria_de_tecnologias_de_telecomunicacion",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Telekomunikazio Teknologien Ingeniaritza",
+   "cas": "Ingeniería de Tecnologías de Telecomunicación",
+   "w": [
+    "R17"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 90,
+     "c": 8.535,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_ingenieria_de_tecnologias_industriales",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Teknologia Industrialen Ingeniaritza",
+   "cas": "Ingeniería de Tecnologías Industriales",
+   "w": [
+    "R18"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 9.189,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 180,
+     "c": 9.197,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "z_ingenieria_electrica",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Ingeniaritza Elektrikoa",
+   "cas": "Ingeniería Eléctrica",
+   "w": [
+    "R18"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 81,
+     "c": 11.416,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_ingenieria_electronica_y_automatica",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Ingeniaritza Elektronikoa eta Automatikoa",
+   "cas": "Ingeniería Electrónica y Automática",
+   "w": [
+    "R18"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 108,
+     "c": 5.995,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "t_ingenieria_electronica_y_automatica_modalidad_presencial",
+   "campus": {
+    "eus": "Teruel",
+    "cas": "Teruel"
+   },
+   "eus": "Ingeniaritza Elektronikoa eta Automatikoa (aurrez aurrekoa)",
+   "cas": "Ingeniería Electrónica y Automática (modalidad presencial)",
+   "w": [
+    "R18"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.14,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.69,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.08,
+     "f": ""
+    },
+    "2026": {
+     "p": 23,
+     "c": 6.59,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "t_ingenieria_electronica_y_automatica_modalidad_virtual",
+   "campus": {
+    "eus": "Teruel",
+    "cas": "Teruel"
+   },
+   "eus": "Ingeniaritza Elektronikoa eta Automatikoa (birtuala)",
+   "cas": "Ingeniería Electrónica y Automática (modalidad virtual)",
+   "w": [
+    "R18"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2026": {
+     "p": 10,
+     "c": 7.667,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Modalitate birtuala (online).",
+    "cas": "Modalidad virtual (en línea)."
+   }
+  },
+  {
+   "key": "z_ingenieria_en_diseno_industrial_y_desarrollo_de_producto",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Diseinu Industrialeko eta Produktu Garapeneko Ingeniaritza",
+   "cas": "Ingeniería en Diseño Industrial y Desarrollo de Producto",
+   "w": [
+    "R19"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.766,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.29,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.339,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.32,
+     "f": ""
+    },
+    "2026": {
+     "p": 82,
+     "c": 9.726,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "t_ingenieria_informatica",
+   "campus": {
+    "eus": "Teruel",
+    "cas": "Teruel"
+   },
+   "eus": "Informatika Ingeniaritza",
+   "cas": "Ingeniería Informática",
+   "w": [
+    "R17"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.279,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 48,
+     "c": 5.0,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_ingenieria_informatica",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Informatika Ingeniaritza",
+   "cas": "Ingeniería Informática",
+   "w": [
+    "R17"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.0,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.47,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.527,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.561,
+     "f": ""
+    },
+    "2026": {
+     "p": 190,
+     "c": 8.23,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "z_ingenieria_mecanica",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Ingeniaritza Mekanikoa",
+   "cas": "Ingeniería Mecánica",
+   "w": [
+    "R18"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 8.194,
+     "f": "E"
+    },
+    "2026": {
+     "p": 216,
+     "c": 7.787,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "la_ingenieria_mecatronica",
+   "campus": {
+    "eus": "La Almunia de Doña Godina",
+    "cas": "La Almunia de Doña Godina"
+   },
+   "eus": "Ingeniaritza Mekatronikoa",
+   "cas": "Ingeniería Mecatrónica",
+   "w": [
+    "R33"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 9.582,
+     "f": "E"
+    },
+    "2026": {
+     "p": 60,
+     "c": 7.677,
+     "f": "E"
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia (EUPLA, La Almuniako Udalak kudeatua): UZren prezio ofizialak gehi matrikula osagarria.",
+    "cas": "Centro adscrito (EUPLA, gestionado por el Ayuntamiento de La Almunia): precios oficiales de la UZ más una matrícula complementaria."
+   }
+  },
+  {
+   "key": "z_ingenieria_quimica",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Ingeniaritza Kimikoa",
+   "cas": "Ingeniería Química",
+   "w": [
+    "R18"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 85,
+     "c": 10.464,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_lenguas_modernas",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Hizkuntza Modernoak",
+   "cas": "Lenguas Modernas",
+   "w": [
+    "R20"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 55,
+     "c": 5.0,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "h_magisterio_en_educacion_infantil",
+   "campus": {
+    "eus": "Huesca",
+    "cas": "Huesca"
+   },
+   "eus": "Haur Hezkuntzako Irakasletza",
+   "cas": "Magisterio en Educación Infantil",
+   "w": [
+    "R21"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.12,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.104,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.365,
+     "f": ""
+    },
+    "2026": {
+     "p": 120,
+     "c": 8.03,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "t_magisterio_en_educacion_infantil",
+   "campus": {
+    "eus": "Teruel",
+    "cas": "Teruel"
+   },
+   "eus": "Haur Hezkuntzako Irakasletza",
+   "cas": "Magisterio en Educación Infantil",
+   "w": [
+    "R21"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.77,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 120,
+     "c": 5.0,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_magisterio_en_educacion_infantil",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Haur Hezkuntzako Irakasletza",
+   "cas": "Magisterio en Educación Infantil",
+   "w": [
+    "R21"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.392,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.08,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.723,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.959,
+     "f": ""
+    },
+    "2026": {
+     "p": 120,
+     "c": 9.531,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "h_magisterio_en_educacion_primaria",
+   "campus": {
+    "eus": "Huesca",
+    "cas": "Huesca"
+   },
+   "eus": "Lehen Hezkuntzako Irakasletza",
+   "cas": "Magisterio en Educación Primaria",
+   "w": [
+    "R21"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.352,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 8.71,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.841,
+     "f": ""
+    },
+    "2026": {
+     "p": 120,
+     "c": 8.653,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "t_magisterio_en_educacion_primaria",
+   "campus": {
+    "eus": "Teruel",
+    "cas": "Teruel"
+   },
+   "eus": "Lehen Hezkuntzako Irakasletza",
+   "cas": "Magisterio en Educación Primaria",
+   "w": [
+    "R21"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.653,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.783,
+     "f": "E"
+    },
+    "2026": {
+     "p": 120,
+     "c": 6.87,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_magisterio_en_educacion_primaria",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Lehen Hezkuntzako Irakasletza",
+   "cas": "Magisterio en Educación Primaria",
+   "w": [
+    "R21"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.424,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.545,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.355,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.152,
+     "f": ""
+    },
+    "2026": {
+     "p": 240,
+     "c": 10.036,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "z_marketing_e_investigacion_de_mercados",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Marketina eta Merkatu Ikerketa",
+   "cas": "Marketing e Investigación de Mercados",
+   "w": [
+    "R1"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 8.481,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.774,
+     "f": ""
+    },
+    "2026": {
+     "p": 150,
+     "c": 6.65,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "z_matematicas",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Matematika",
+   "cas": "Matemáticas",
+   "w": [
+    "R22"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.486,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.782,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.927,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.006,
+     "f": ""
+    },
+    "2026": {
+     "p": 110,
+     "c": 9.772,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "h_medicina",
+   "campus": {
+    "eus": "Huesca",
+    "cas": "Huesca"
+   },
+   "eus": "Medikuntza",
+   "cas": "Medicina",
+   "w": [
+    "R5"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.817,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.601,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.639,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.577,
+     "f": ""
+    },
+    "2026": {
+     "p": 45,
+     "c": 12.344,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "t_medicina",
+   "campus": {
+    "eus": "Teruel",
+    "cas": "Teruel"
+   },
+   "eus": "Medikuntza",
+   "cas": "Medicina",
+   "w": [
+    "R5"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2026": {
+     "p": 45,
+     "c": 12.322,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Gradu berria 2026-27an: Teruelen ematen da, Zaragozako Medikuntza Fakultatearen kudeaketarekin.",
+    "cas": "Nuevo en 2026-27: se imparte en Teruel, gestionado por la Facultad de Medicina de Zaragoza."
+   }
+  },
+  {
+   "key": "z_medicina",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Medikuntza",
+   "cas": "Medicina",
+   "w": [
+    "R5"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.9,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.651,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.738,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.661,
+     "f": ""
+    },
+    "2026": {
+     "p": 220,
+     "c": 12.668,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "h_nutricion_humana_y_dietetica",
+   "campus": {
+    "eus": "Huesca",
+    "cas": "Huesca"
+   },
+   "eus": "Giza Nutrizioa eta Dietetika",
+   "cas": "Nutrición Humana y Dietética",
+   "w": [
+    "R38"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 9.243,
+     "f": "E"
+    },
+    "2026": {
+     "p": 56,
+     "c": 9.76,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "h_odontologia",
+   "campus": {
+    "eus": "Huesca",
+    "cas": "Huesca"
+   },
+   "eus": "Odontologia",
+   "cas": "Odontología",
+   "w": [
+    "R39"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.399,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.237,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.42,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.45,
+     "f": ""
+    },
+    "2026": {
+     "p": 36,
+     "c": 12.471,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "z_optica_y_optometria",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Optika eta Optometria",
+   "cas": "Óptica y Optometría",
+   "w": [
+    "R23"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.134,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 60,
+     "c": 5.0,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_periodismo",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Kazetaritza",
+   "cas": "Periodismo",
+   "w": [
+    "R24"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.882,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.345,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.486,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.431,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 9.754,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "z_programa_conjunto_derecho_y_administracion_y_direccion_de_empresas_dade",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Zuzenbidea + Enpresen Administrazioa eta Zuzendaritza (programa bateratua, DADE)",
+   "cas": "Programa conjunto Derecho y Administración y Dirección de Empresas (DADE)",
+   "w": [
+    "R25"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.714,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.714,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.425,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.187,
+     "f": ""
+    },
+    "2026": {
+     "p": 80,
+     "c": 11.171,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "z_programa_conjunto_filologia_hispanica_y_estudios_clasicos",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Filologia Hispanikoa + Ikasketa Klasikoak (programa bateratua)",
+   "cas": "Programa conjunto Filología Hispánica y Estudios Clásicos",
+   "w": [
+    "R9"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2026": {
+     "p": 5,
+     "c": 12.814,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "z_programa_conjunto_fisica_y_matematicas_fismat",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Fisika + Matematika (programa bateratua, FisMat)",
+   "cas": "Programa conjunto Física y Matemáticas (FisMat)",
+   "w": [
+    "R26"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 13.579,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 13.411,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 13.427,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 13.117,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 13.319,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "t_programa_conjunto_ingenieria_informatica_y_administracion_y_direccion_de_empresas",
+   "campus": {
+    "eus": "Teruel",
+    "cas": "Teruel"
+   },
+   "eus": "Informatika Ingeniaritza + Enpresen Administrazioa eta Zuzendaritza (programa bateratua)",
+   "cas": "Programa conjunto Ingeniería Informática y Administración y Dirección de Empresas",
+   "w": [
+    "R42"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.2,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.93,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 10,
+     "c": 5.0,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "la_programa_conjunto_ingenieria_mecatronica_e_ingenieria_de_organizacion_industrial",
+   "campus": {
+    "eus": "La Almunia de Doña Godina",
+    "cas": "La Almunia de Doña Godina"
+   },
+   "eus": "Ingeniaritza Mekatronikoa + Antolakuntza Industrialeko Ingeniaritza (programa bateratua)",
+   "cas": "Programa conjunto Ingeniería Mecatrónica e Ingeniería de Organización Industrial",
+   "w": [
+    "R33"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 7.016,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.313,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.086,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 8.82,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia (EUPLA, La Almuniako Udalak kudeatua): UZren prezio ofizialak gehi matrikula osagarria.",
+    "cas": "Centro adscrito (EUPLA, gestionado por el Ayuntamiento de La Almunia): precios oficiales de la UZ más una matrícula complementaria."
+   }
+  },
+  {
+   "key": "z_programa_conjunto_matematicas_e_ingenieria_informatica",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Matematika + Informatika Ingeniaritza (programa bateratua)",
+   "cas": "Programa conjunto Matemáticas e Ingeniería Informática",
+   "w": [
+    "R17"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.878,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.92,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.66,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.78,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 12.596,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "h_programa_conjunto_nutricion_humana_y_dietetica_y_ciencias_de_la_actividad_fisica_y_del_deporte",
+   "campus": {
+    "eus": "Huesca",
+    "cas": "Huesca"
+   },
+   "eus": "Giza Nutrizioa eta Dietetika + Jarduera Fisikoaren eta Kirolaren Zientziak (programa bateratua)",
+   "cas": "Programa conjunto Nutrición Humana y Dietética y Ciencias de la Actividad Física y del Deporte",
+   "w": [
+    "R40"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.466,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.28,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.59,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.239,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 10.881,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "t_psicologia",
+   "campus": {
+    "eus": "Teruel",
+    "cas": "Teruel"
+   },
+   "eus": "Psikologia",
+   "cas": "Psicología",
+   "w": [
+    "R43"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.445,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.228,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.25,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.796,
+     "f": ""
+    },
+    "2026": {
+     "p": 85,
+     "c": 8.347,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "z_quimica",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Kimika",
+   "cas": "Química",
+   "w": [
+    "R2"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.134,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 150,
+     "c": 6.77,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_relaciones_laborales_y_recursos_humanos",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Lan Harremanak eta Giza Baliabideak",
+   "cas": "Relaciones Laborales y Recursos Humanos",
+   "w": [
+    "R27"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2026": {
+     "p": 180,
+     "c": 5.0,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_terapia_ocupacional",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Terapia Okupazionala",
+   "cas": "Terapia Ocupacional",
+   "w": [
+    "R5"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.6,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.23,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.029,
+     "f": ""
+    },
+    "2026": {
+     "p": 80,
+     "c": 7.958,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "z_trabajo_social",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Gizarte Lana",
+   "cas": "Trabajo Social",
+   "w": [
+    "R28"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.0,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.0,
+     "f": ""
+    },
+    "2026": {
+     "p": 180,
+     "c": 5.0,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "z_veterinaria",
+   "campus": {
+    "eus": "Zaragoza",
+    "cas": "Zaragoza"
+   },
+   "eus": "Albaitaritza",
+   "cas": "Veterinaria",
+   "w": [
+    "R29"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.386,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.164,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.279,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.334,
+     "f": ""
+    },
+    "2026": {
+     "p": 146,
+     "c": 11.251,
+     "f": ""
+    }
+   }
+  }
+ ]
+}
