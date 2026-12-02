@@ -210,6 +210,9 @@ def main():
             'src': {'cuts': 'https://www.uc3m.es/grado/admision/notas-corte',
                     'weights': 'https://www.comunidad.madrid/docs/2026-11/ponderaciones-27-28_10-11-26.pdf',
                     'prein': 'https://www.comunidad.madrid/educacion/solicitud-plaza-universitaria-preinscripcion'},
+            # LHko lehentasunik ez (lanbide-familia → adarra): onarpen-notaren arabera bakarrik (DUM 2026-27 akordioa, 11. atala); egiaztatua 2026-12-02
+            'fpPrio': False,
+            'fpSrc': 'https://www.ucm.es/file/acuerdo-universidades-dum-26-27?ver=',
             'checked': '2026-12-01',
         },
         'weights': {row: weights[wk] for wk, row in used.items()},

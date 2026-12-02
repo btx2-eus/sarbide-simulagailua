@@ -475,6 +475,7 @@ footer a { color: var(--accent); }
       prioNo: (c, r) => `Ez duzu lehentasunik: zure zikloa (${c}) ez dago gradu honen adarrari (${r}) lotuta. Lehentasuna dutenak zure aurretik doaz, eta ebaki-notek ez dute hori islatzen.`,
       prioPick: 'Aukeratu zure zikloa (01) lehentasuna duzun jakiteko.', tagNoPrio: 'Lehentasunik ez',
       prioOther: 'Lanbide-familiaren araberako lehentasuna EHUrena da, eta hemen ez da erakusten. Egiaztatu unibertsitate honen onarpen-arauak.',
+      prioNone: url => `Unibertsitate honetan ez dago lanbide-familiaren araberako lehentasunik: plazak onarpen-notaren arabera esleitzen dira, eskaerako lehentasun-ordenarekin. <a href="${url}" target="_blank" rel="noopener">Iturria</a>.`,
       wipe: 'Inprimakia hustu', wiped: 'Inprimakia hustu da.', wiped2: 'Zure notak eta graduak kendu dira.', undo: 'Desegin', undoDrop: 'Ados',
       sampleBanner: 'Adibideko notak dira.', sampleBanner2: 'Aldatu zureak jartzeko, edo hasi hutsetik.',
       clear: 'Hutsetik hasi', example: 'Adibidea kargatu',
@@ -633,6 +634,7 @@ footer a { color: var(--accent); }
       prioNo: (c, r) => `Sin prioridad: tu ciclo (${c}) no está vinculado a la rama de este grado (${r}). Quienes tienen prioridad van por delante, y las notas de corte no lo reflejan.`,
       prioPick: 'Elige tu ciclo (01) para saber si tienes prioridad.', tagNoPrio: 'Sin prioridad',
       prioOther: 'La prioridad por familia profesional es de la EHU y aquí no se muestra. Consulta las normas de admisión de esta universidad.',
+      prioNone: url => `En esta universidad no hay prioridad por familia profesional: las plazas se adjudican por nota de admisión, según el orden de preferencias de la solicitud. <a href="${url}" target="_blank" rel="noopener">Fuente</a>.`,
       wipe: 'Vaciar formulario', wiped: 'Formulario vaciado.', wiped2: 'Se han quitado tus notas y grados.', undo: 'Deshacer', undoDrop: 'Vale',
       sampleBanner: 'Son notas de ejemplo.', sampleBanner2: 'Cámbialas por las tuyas o empieza de cero.',
       clear: 'Empezar de cero', example: 'Cargar ejemplo',
@@ -1430,7 +1432,7 @@ footer a { color: var(--accent); }
       const link = ` <a href="${FP_URL}" target="_blank" rel="noopener">${L.fpPrioLink}</a>`;
       if (cy) notes.unshift(`<div class="note ${hasPrio(d, cy) ? 'good' : 'prio'}">${hasPrio(d, cy) ? L.prioYes(esc(cyN(cy)), rn) : L.prioNo(esc(cyN(cy)), rn)}${link}</div>`);
       else notes.push(`<div class="note">${L.fpPrio(rn)} ${L.prioPick}${link}</div>`);
-    } else if (ctx.fp && !d.custom && uniOf(d) !== 'ehu') notes.push(`<div class="note">${L.prioOther}</div>`);
+    } else if (ctx.fp && !d.custom && uniOf(d) !== 'ehu') { const u = UNIS[uniOf(d)]; notes.push(`<div class="note">${u && u.fpPrio === false && u.fpSrc ? L.prioNone(u.fpSrc) : L.prioOther}</div>`); }
     if (ys.length < YEARS.length && !d.custom) notes.push(`<div class="note">${L.newDeg}</div>`);
     if (d.custom) notes.unshift(`<div class="note prio">${L.cNote}</div>`);
     else if (uniOf(d) !== 'ehu') notes.unshift(`<div class="note">${L.oUni(esc(uniName(d.uni)), UNIS[d.uni].src.prein)}</div>`);

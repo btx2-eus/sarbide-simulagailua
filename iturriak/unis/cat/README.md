@@ -48,3 +48,7 @@ Generalitatearen agiriek ez dute adarra ematen. `sortu.py`-ko `RAMA_RULES`: izen
 - Hezkuntzako graduak (oharra 19): **gaitasun pertsonaleko proba (PAP)**.
 - Oharrak: otsailean hasten dena (06), birtuala (14), Lleida/Igualada (11), PARS gradua + masterra (28), UPFko Grau Obert (07).
 - Urtero berrikusi eskaintzaren PDFko oharrak (B2 ingelesa, 26, gaur zentro atxikietan bakarrik).
+
+## LHko lehentasuna
+
+Ez dago lanbide-familia → jakintza-adarra lehentasunik (EHUn bai): plazak onarpen-notaren arabera esleitzen dira. Iturria: Generalitatearen ohiko galderak: "per un ordre de nota rigorós". RD 534/2024, 23.2 art.: aukerakoa da unibertsitateentzat. `sortu.py`-n `fpPrio: False` eta `fpSrc`; simulagailuak ohar hori erakusten du LH bidean. Egiaztatua 2026-12-02.

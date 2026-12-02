@@ -27,3 +27,7 @@ Ikasgai berriak `SUBJ`-en: `marrazketa_teknikoa_ap` (Dibujo Técnico Aplicado a 
 - Jakintza-adarra: BOEko ikasketa-planak (Datuen Zientzia = Zientziak; Elikagaien Prozesu… = Ingeniaritza; JFKZ = Osasun Zientziak).
 - Aurre-matrikula: gehienez 6 gradu, lehentasun-ordenan (https://www.unavarra.es/sites/estudios/acceso-y-admision/admision-en-estudios-de-grado/haz-tu-preinscripcion.html).
 - Euskarazko izenak: UPNAren zerrenda elebidunetatik ("Ingeniaritza Mekanikoa" zuzenduta; gradu bikoitzak "eta"-rekin eta "(gradu bikoitza)").
+
+## LHko lehentasuna
+
+Ez dago lanbide-familia → jakintza-adarra lehentasunik (EHUn bai): plazak onarpen-notaren arabera esleitzen dira. Iturria: UPNA: sarbide-bideen orria eta Foru Agindua 114/2024 (ez dago lehentasun-klausularik). RD 534/2024, 23.2 art.: aukerakoa da unibertsitateentzat. `sortu.py`-n `fpPrio: False` eta `fpSrc`; simulagailuak ohar hori erakusten du LH bidean. Egiaztatua 2026-12-02.

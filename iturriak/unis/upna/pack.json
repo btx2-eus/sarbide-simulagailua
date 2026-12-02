@@ -16,6 +16,8 @@
    "weights": "https://www2.unavarra.es/gesadj/Estudios/acceso_matricula/Anexoponderacion_2027_2028_cas.pdf",
    "prein": "https://www.unavarra.es/sites/estudios/acceso-y-admision/admision-en-estudios-de-grado/haz-tu-preinscripcion.html"
   },
+  "fpPrio": false,
+  "fpSrc": "https://www.unavarra.es/sites/estudios/acceso-y-admision/admision-en-estudios-de-grado/vias-de-acceso.html",
   "checked": "2026-12-01"
  },
  "weights": {

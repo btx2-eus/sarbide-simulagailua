@@ -40,3 +40,7 @@ python3 tresnak/build_data.py && python3 tresnak/build_html.py
 - Baldintzak: Hizkuntzaren Teknologia, ingelesa B2 (graduaren orria, "Requisito de idioma"). Beste gradu-orriek ez dute baldintzarik.
 - Gradu bikoitza Ingeniaritza Agrikola + Enologia (PCEO, 50 plaza) webgunean agertzen da, baina ez 2026-27ko ebaki-notetan ez plazen taulan → ez da sartu. Ebaki-nota duenean, gehitu.
 - Euskarazko izenak: geureak (URk ez du euskarazko izenik).
+
+## LHko lehentasuna
+
+Ez dago lanbide-familia → jakintza-adarra lehentasunik (EHUn bai): plazak onarpen-notaren arabera esleitzen dira. Iturria: UR onarpen- eta matrikula-araudia, 6.3 art.. RD 534/2024, 23.2 art.: aukerakoa da unibertsitateentzat. `sortu.py`-n `fpPrio: False` eta `fpSrc`; simulagailuak ohar hori erakusten du LH bidean. Egiaztatua 2026-12-02.

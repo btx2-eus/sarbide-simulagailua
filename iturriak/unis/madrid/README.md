@@ -39,3 +39,7 @@ Normas de solicitud 2026-27 (3.3 eta 2.2): Lehen Hezkuntza (Gaztelania ≥ 5 sar
 - Gradu-izenak gaztelaniaz (izen ofizialak) bi hizkuntzetan.
 - Jakintza-adarra: PDFko ataletik; gradu bikoitzetan, osagaien adarrak (unibertsitate berean aurkitzen badira).
 - Campusa: izenaren parentesitik (Móstoles, Fuenlabrada, Vicálvaro, Alcorcón, Aranjuez, Colmenarejo, Leganés, Guadalajara…); UAH lehenetsia Alcalá de Henares; UCM/UAM/UPM: Madril hiria (ez da idazten).
+
+## LHko lehentasuna
+
+Ez dago lanbide-familia → jakintza-adarra lehentasunik (EHUn bai): plazak onarpen-notaren arabera esleitzen dira. Iturria: DUM 2026-27 akordioa, 11. atala. RD 534/2024, 23.2 art.: aukerakoa da unibertsitateentzat. `sortu.py`-n `fpPrio: False` eta `fpSrc`; simulagailuak ohar hori erakusten du LH bidean. Egiaztatua 2026-12-02.

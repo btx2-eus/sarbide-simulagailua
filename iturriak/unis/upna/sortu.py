@@ -138,6 +138,9 @@ def main():
                 'weights': 'https://www2.unavarra.es/gesadj/Estudios/acceso_matricula/Anexoponderacion_2027_2028_cas.pdf',
                 'prein': 'https://www.unavarra.es/sites/estudios/acceso-y-admision/admision-en-estudios-de-grado/haz-tu-preinscripcion.html',
             },
+            # LHko lehentasunik ez (lanbide-familia → adarra): onarpen-notaren arabera bakarrik (UPNA, sarbide-bideak; Foru Agindua 114/2024); egiaztatua 2026-12-02
+            'fpPrio': False,
+            'fpSrc': 'https://www.unavarra.es/sites/estudios/acceso-y-admision/admision-en-estudios-de-grado/vias-de-acceso.html',
             'checked': '2026-12-01',
         },
         'weights': W,

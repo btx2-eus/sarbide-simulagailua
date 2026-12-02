@@ -238,6 +238,9 @@ def main():
             'src': {'cuts': 'https://academico.unizar.es/acceso-admision-grado/corte',
                     'weights': 'https://academico.unizar.es/acceso-admision-grado/ponder',
                     'prein': 'https://academico.unizar.es/acceso-admision-grado/admision/admis'},
+            # LHko lehentasunik ez (lanbide-familia → adarra): onarpen-notaren arabera bakarrik (UZ onarpen-araudia, 6.3 art. (2025-06-25)); egiaztatua 2026-12-02
+            'fpPrio': False,
+            'fpSrc': 'https://academico.unizar.es/sites/academico/files/archivos/acceso/norma/acuerdoadm.pdf',
             'checked': '2026-12-02',
         },
         'weights': weights,

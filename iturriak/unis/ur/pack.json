@@ -23,6 +23,8 @@
    "weights": "https://www.unirioja.es/administracion-y-servicios/oficina-de-estudiantes/calculo-de-la-nota-de-admision/",
    "prein": "https://www.unirioja.es/administracion-y-servicios/oficina-de-estudiantes/solicitud-de-admision-a-grados/"
   },
+  "fpPrio": false,
+  "fpSrc": "https://unirioja.sharepoint.com/:b:/s/academica_publico/IQAmOc9JBz8EQaddAZghRjSzAUR15xMgyDipPcu3vA-tjro",
   "checked": "2026-12-02"
  },
  "weights": {

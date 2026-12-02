@@ -113,6 +113,9 @@ def main():
                 'weights': 'https://www.unirioja.es/administracion-y-servicios/oficina-de-estudiantes/calculo-de-la-nota-de-admision/',
                 'prein': 'https://www.unirioja.es/administracion-y-servicios/oficina-de-estudiantes/solicitud-de-admision-a-grados/',
             },
+            # LHko lehentasunik ez (lanbide-familia → adarra): onarpen-notaren arabera bakarrik (UR onarpen-araudia, 6.3 art. (2025-03-31, 2026-05-26ko aldaketarekin)); egiaztatua 2026-12-02
+            'fpPrio': False,
+            'fpSrc': 'https://unirioja.sharepoint.com/:b:/s/academica_publico/IQAmOc9JBz8EQaddAZghRjSzAUR15xMgyDipPcu3vA-tjro',
             'checked': '2026-12-02',
         },
         'weights': {k: W[k] for k in sorted(W)},

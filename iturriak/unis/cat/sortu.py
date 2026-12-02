@@ -176,6 +176,9 @@ def main():
             'src': {'cuts': 'https://universitats.gencat.cat/ca/preinscripcions/notes-tall/',
                     'weights': 'https://universitats.gencat.cat/web/.content/02_preinscripcio/enllac-documents/Ponderacions-2027_v2.pdf',
                     'prein': 'https://universitats.gencat.cat/ca/preinscripcions/'},
+            # LHko lehentasunik ez (lanbide-familia → adarra): onarpen-notaren arabera bakarrik (Generalitatea, ohiko galderak); egiaztatua 2026-12-02
+            'fpPrio': False,
+            'fpSrc': 'https://universitats.gencat.cat/ca/acces-universitat/preguntes-frequents-acces-universitat/',
             'checked': '2026-12-02',
         },
         'weights': weights,

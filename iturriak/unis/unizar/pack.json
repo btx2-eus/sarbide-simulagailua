@@ -23,6 +23,8 @@
    "weights": "https://academico.unizar.es/acceso-admision-grado/ponder",
    "prein": "https://academico.unizar.es/acceso-admision-grado/admision/admis"
   },
+  "fpPrio": false,
+  "fpSrc": "https://academico.unizar.es/sites/academico/files/archivos/acceso/norma/acuerdoadm.pdf",
   "checked": "2026-12-02"
  },
  "weights": {

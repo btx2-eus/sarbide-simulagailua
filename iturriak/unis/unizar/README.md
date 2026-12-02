@@ -49,3 +49,7 @@ Haztapen-taulako "Rama de conocimiento" zutabea: AH → 1, C → 2, CS → 3, SJ
 - Ingeniería Biomédica: hizkuntza-baldintza atzerritarrentzat bakarrik (gaztelania) → ez da jarri.
 - Oharrak: EUPLA (matrikula osagarria), modalitate birtualak, Medikuntza Teruelen (berria 2026-27an).
 - Urtero berrikusi: ebaki-nota "Definitivas" berriak (urria-azaroa), haztapen-taula berria, plazen erabakia (martxoa) eta liburuxkako "Nuevos estudios".
+
+## LHko lehentasuna
+
+Ez dago lanbide-familia → jakintza-adarra lehentasunik (EHUn bai): plazak onarpen-notaren arabera esleitzen dira. Iturria: UZ, 2025-06-25eko onarpen-erabakia, 6.3 art.. RD 534/2024, 23.2 art.: aukerakoa da unibertsitateentzat. `sortu.py`-n `fpPrio: False` eta `fpSrc`; simulagailuak ohar hori erakusten du LH bidean. Egiaztatua 2026-12-02.

@@ -23,6 +23,8 @@
    "weights": "https://universitats.gencat.cat/web/.content/02_preinscripcio/enllac-documents/Ponderacions-2027_v2.pdf",
    "prein": "https://universitats.gencat.cat/ca/preinscripcions/"
   },
+  "fpPrio": false,
+  "fpSrc": "https://universitats.gencat.cat/ca/acces-universitat/preguntes-frequents-acces-universitat/",
   "checked": "2026-12-02"
  },
  "weights": {

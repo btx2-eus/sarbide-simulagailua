@@ -23,6 +23,8 @@
 "weights": "https://www.comunidad.madrid/docs/2026-11/ponderaciones-27-28_10-11-26.pdf",
 "prein": "https://www.comunidad.madrid/educacion/solicitud-plaza-universitaria-preinscripcion"
 },
+"fpPrio": false,
+"fpSrc": "https://www.ucm.es/file/acuerdo-universidades-dum-26-27?ver=",
 "checked": "2026-12-01"
 },
 "weights": {

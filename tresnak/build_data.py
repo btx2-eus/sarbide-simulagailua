@@ -272,7 +272,7 @@ for pf in sorted(glob.glob(os.path.join(IT, 'unis', '*', 'pack.json'))):
     if problems:
         raise SystemExit(f'{pf}:\n  - ' + '\n  - '.join(problems))
     u = pack['uni']; code = u['code']
-    UNIS[code] = {k: u[k] for k in ('short', 'name', 'comm', 'max', 'src', 'checked', 'pub') if k in u}
+    UNIS[code] = {k: u[k] for k in ('short', 'name', 'comm', 'max', 'src', 'checked', 'pub', 'fpPrio', 'fpSrc') if k in u}
     for row, w in pack['weights'].items():
         W[f'{code}:{row}'] = {'w': w, 'prio': False, 'rama': None}
     for d in pack['degrees']:
