@@ -1,0 +1,5152 @@
+{
+"uva": [
+{
+"name": "Gº en Administración y Dirección de Empresas",
+"campus": [
+"Segovia"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Administración y Dirección de Empresas",
+"campus": [
+"Soria"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Administración y Dirección de Empresas",
+"campus": [
+"Valladolid"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Antropología Social y Cultural",
+"campus": [
+"Palencia"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+{
+"name": "Gº en Biomedicina y Terapias Avanzadas",
+"campus": [
+"Valladolid"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Biotecnología",
+"campus": [
+"Palencia"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "Gº en Ciencias de la Actividad Física y del Deporte",
+"campus": [
+"Soria"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.1,
+"fisika": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"kimika": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"musika_analisia": 0.1,
+"musika_historia": 0.1,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Gº en Ciencias Gastronómicas",
+"campus": [
+"Palencia"
+],
+"w": {
+"biologia": 0.2,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"kimika": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.1,
+"mugimenduak": 0.1
+}
+},
+{
+"name": "Gº en Comercio",
+"campus": [
+"Valladolid"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Comunicación Digital",
+"campus": [
+"Segovia"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.1,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"geologia": 0.1,
+"greziera": 0.1,
+"kimika": 0.1,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+{
+"name": "Gº en Criminología",
+"campus": [
+"Valladolid"
+],
+"w": {
+"artearen_historia": 0.1,
+"biologia": 0.2,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"kimika": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Gº en Derecho",
+"campus": [
+"Segovia"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.1
+}
+},
+{
+"name": "Gº en Derecho",
+"campus": [
+"Valladolid"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.1
+}
+},
+{
+"name": "Gº en Economía",
+"campus": [
+"Valladolid"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Educación Infantil",
+"campus": [
+"Palencia"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Gº en Educación Infantil",
+"campus": [
+"Segovia"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Gº en Educación Infantil",
+"campus": [
+"Soria"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Gº en Educación Infantil",
+"campus": [
+"Valladolid"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Gº en Educación Primaria",
+"campus": [
+"Palencia"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Gº en Educación Primaria",
+"campus": [
+"Segovia"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Gº en Educación Primaria",
+"campus": [
+"Soria"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Gº en Educación Primaria",
+"campus": [
+"Valladolid"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Gº en Educación Social",
+"campus": [
+"Palencia"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Gº en Educación Social",
+"campus": [
+"Valladolid"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Gº en Enfermería",
+"campus": [
+"Palencia"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Enfermería",
+"campus": [
+"Soria"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Enfermería",
+"campus": [
+"Valladolid"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Enfermería",
+"campus": [
+"Segovia"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Enología",
+"campus": [
+"Palencia"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.1,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Gº en Español: Lengua y Literatura",
+"campus": [
+"Valladolid"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Gº en Estadística",
+"campus": [
+"Valladolid"
+],
+"w": {
+"biologia": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Estudios Clásicos",
+"campus": [
+"Valladolid"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Gº en Estudios Ingleses",
+"campus": [
+"Valladolid"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Gº en Farmacia",
+"campus": [
+"Valladolid"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.1,
+"kimika": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Filosofía",
+"campus": [
+"Valladolid"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Gº en Finanzas, Banca y Seguros",
+"campus": [
+"Valladolid"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Física",
+"campus": [
+"Valladolid"
+],
+"w": {
+"biologia": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.1,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Fisioterapia",
+"campus": [
+"Soria"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Fundamentos de la Arquitectura",
+"campus": [
+"Valladolid"
+],
+"w": {
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Gº en Geografía y Planificación Territorial",
+"campus": [
+"Valladolid"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Gº en Historia",
+"campus": [
+"Valladolid"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Gº en Historia del Arte",
+"campus": [
+"Valladolid"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+{
+"name": "Gº en Historia y Ciencias de la Música",
+"campus": [
+"Valladolid"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+{
+"name": "Gº en Ingeniería Agraria y Energética",
+"campus": [
+"Soria"
+],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Gº en Ingeniería Agrícola y del Medio Rural",
+"campus": [
+"Palencia"
+],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Gº en Ingeniería Biomédica",
+"campus": [
+"Valladolid"
+],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Gº en Ingenieria de las Industrias Agrarias y Alimentarias",
+"campus": [
+"Palencia"
+],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Gº en Ingeniería de Tecnologías de Telecomunicación",
+"campus": [
+"Valladolid"
+],
+"w": {
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Gº en Ingeniería Eléctrica",
+"campus": [
+"Valladolid"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Gº en Ingeniería en Diseño Industrial y Desarrollo de Producto",
+"campus": [
+"Valladolid"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Gº en Ingeniería en Electrónica Industrial y Automática",
+"campus": [
+"Valladolid"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Gº en Ingeniería en Organización Industrial",
+"campus": [
+"Valladolid"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Gº en Ingeniería en Tecnologías Industriales",
+"campus": [
+"Valladolid"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Gº en Ingeniería Energética",
+"campus": [
+"Valladolid"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Gº en Ingeniería Forestal y del Medio Natural",
+"campus": [
+"Palencia"
+],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Gº en Ingeniería Forestal: Industrias Forestales",
+"campus": [
+"Soria"
+],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Gº en Ingeniería Informática",
+"campus": [
+"Valladolid"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "Gº en Ingeniería Informática de Servicios y Aplicaciones",
+"campus": [
+"Segovia"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "Gº en Ingeniería Mecánica",
+"campus": [
+"Valladolid"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Gº en Ingeniería Química",
+"campus": [
+"Valladolid"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Gº en Lenguas Modernas y sus Literaturas",
+"campus": [
+"Valladolid"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Gº en Logopedia",
+"campus": [
+"Valladolid"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Marketing e Investigación de Mercados",
+"campus": [
+"Valladolid"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Matemáticas",
+"campus": [
+"Valladolid"
+],
+"w": {
+"biologia": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Medicina",
+"campus": [
+"Valladolid"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Nutrición Humana y Dietética",
+"campus": [
+"Valladolid"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Óptica y Optometría",
+"campus": [
+"Valladolid"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Periodismo",
+"campus": [
+"Valladolid"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.1,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"geologia": 0.1,
+"greziera": 0.1,
+"kimika": 0.1,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"marrazketa_teknikoa_ap": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.1
+}
+},
+{
+"name": "Gº en Publicidad y Relaciones Públicas",
+"campus": [
+"Segovia"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.1,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"geologia": 0.1,
+"greziera": 0.1,
+"kimika": 0.1,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+{
+"name": "Gº en Química",
+"campus": [
+"Valladolid"
+],
+"w": {
+"biologia": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Relaciones Internacionales",
+"campus": [
+"Valladolid"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+{
+"name": "Gº en Relaciones Laborales y Recursos Humanos",
+"campus": [
+"Palencia"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Relaciones Laborales y Recursos Humanos",
+"campus": [
+"Segovia"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Relaciones Laborales y Recursos Humanos",
+"campus": [
+"Soria"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Trabajo Social",
+"campus": [
+"Valladolid"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+{
+"name": "Gº en Traducción e Interpretación",
+"campus": [
+"Soria"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Gº en Turismo",
+"campus": [
+"Segovia"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Comercio y Gº en Relaciones Laborales y Recursos Humanos",
+"campus": [
+"Palencia",
+"Valladolid"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Derecho y Gº en Administración y Dirección de Empresas",
+"campus": [
+"Valladolid"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Educación Infantil y Gº en Educación Primaria",
+"campus": [
+"Palencia"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Gº en Educación Infantil y Gº en Educación Primaria",
+"campus": [
+"Segovia"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Gº en Enología y Gº en Ing. de las Industrias Agrarias y Alimentarias",
+"campus": [
+"Palencia"
+],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Gº en Estadística y Gº en Ingeniería Informática",
+"campus": [
+"Valladolid"
+],
+"w": {
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "Gº en Física y Gº en Matemáticas",
+"campus": [
+"Valladolid"
+],
+"w": {
+"biologia": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Física y Gº en Química",
+"campus": [
+"Valladolid"
+],
+"w": {
+"biologia": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.1,
+"matematika": 0.2
+}
+},
+{
+"name": "Gº en Ingeniería Agrícola y del Medio Rural y Gº en Ingeniería de las Industrias Agrarias y Alimentarias",
+"campus": [
+"Palencia"
+],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Gº en Ingeniería Agrícola y del Medio Rural y Gº en Ingeniería Forestal y del Medio Natural",
+"campus": [
+"Palencia"
+],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Gº en Ingeniería de Tecnologías de Telecomunicación y Gº en Administración y Dirección de Empresas",
+"campus": [
+"Valladolid"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"fisika": 0.2,
+"geografia": 0.2,
+"kimika": 0.1,
+"latina": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Gº en Matemáticas y Gº en Ingeniería Informática de Servicios y Aplicaciones",
+"campus": [
+"Segovia",
+"Valladolid"
+],
+"w": {
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "Gº en Matemáticas y Gº en Ingeniería Informática de Servicios y Aplicaciones",
+"campus": [
+"Segovia",
+"Valladolid"
+],
+"w": {
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "Gº en Publicidad y Relaciones Públicas y Gº en Turismo",
+"campus": [
+"Segovia"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.1,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"geologia": 0.1,
+"greziera": 0.1,
+"kimika": 0.1,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+{
+"name": "Gº en Relaciones Laborales y Recursos Humanos y Gº en Administración y Dirección de Empresas",
+"campus": [
+"Soria"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+}
+],
+"usal": [
+{
+"name": "DT Grado en Traducción e Interpretación y Grado en Derecho",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "DT Grado en Filosofía y Grado en Ciencia Política y Administración Pública",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "DT Grado en Física y Grado en Matemáticas",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "DT Grado en Biotecnología y Grado en Farmacia",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "DT Grado en Farmacia y Grado en Gestión de Pequeñas y Medianas Empresas",
+"campus": [
+"Salamanca"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"fisika": 0.1,
+"geografia": 0.2,
+"kimika": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "DT Grado Administración y Dirección de Empresas y Grado en Derecho",
+"campus": [
+"Salamanca"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "DT Grado Administración y Dirección de Empresas y Grado en Traducción e Interpretación",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "DT Grado Educación Primaria y Grado Educación Infantil",
+"campus": [
+"Salamanca",
+"Zamora",
+"Ávila"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "DT Grado en Derecho y Grado en Ciencia Política y Administración Pública",
+"campus": [
+"Salamanca"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+{
+"name": "DT Grado en Derecho y Grado en Criminología",
+"campus": [
+"Salamanca"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"kimika": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "DT Grado en Gestión de Pequeñas y Medianas Empresas y Grado en Relaciones Laborales y RR.HH.",
+"campus": [
+"Salamanca"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+{
+"name": "DT Grado en Gestión del Turismo (Avila) y Grado en Gestión de Pequeñas y Medianas Empresas",
+"campus": [
+"Ávila"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "DT Grado en Información y Documentación y Grado en Ciencia Política y Administración Pública",
+"campus": [
+"Salamanca"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+{
+"name": "DT Grado en Información y Documentación y Grado en Historia",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "DT Grado en Sociología y Grado en Ciencia Política y Administración Pública",
+"campus": [
+"Salamanca"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+{
+"name": "DT Grado en Antropología y Grado en Filosofía",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "DT Grado Administración y Dirección de Empresas y Grado en Ingeniería Informática",
+"campus": [
+"Salamanca"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"fisika": 0.2,
+"geografia": 0.2,
+"kimika": 0.1,
+"latina": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "DT Grado en Estadística y Grado en Ingeniería Informática",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "DT Grado en Ingeniería Civil y Grado en Ingeniería de la Energía y Recursos Minerales",
+"campus": [
+"Ávila"
+],
+"w": {
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "DT Grado en Ingeniería de Materiales y Grado en Ingeniería Mecánica",
+"campus": [
+"Zamora"
+],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "DT Grado en Ingeniería Eléctrica y Grado en Ingeniería Electrónica Industrial y Automática",
+"campus": [
+"Béjar"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "DT Grado en Ingeniería Eléctrica y Grado en Ingeniería Mecánica",
+"campus": [
+"Béjar"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "DT Grado en Ingeniería Mecánica y Grado en Ingeniería Electrónica Ind. y Automática",
+"campus": [
+"Béjar"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Administración y Dirección de Empresas",
+"campus": [
+"Salamanca"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Antropología",
+"campus": [
+"Salamanca"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+{
+"name": "Arquitectura Técnica",
+"campus": [
+"Zamora"
+],
+"w": {
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Audiología General",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Bellas Artes",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.1,
+"diseinua": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mugimenduak": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+{
+"name": "Biología",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"zientzia_orokorrak": 0.1
+}
+},
+{
+"name": "Biotecnología",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "Ciencia Política y en Administración Pública",
+"campus": [
+"Salamanca"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+{
+"name": "Ciencias Ambientales",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Comunicación y Creación Audiovisual",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.1,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"geologia": 0.1,
+"greziera": 0.1,
+"kimika": 0.1,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+{
+"name": "Criminología",
+"campus": [
+"Salamanca"
+],
+"w": {
+"artearen_historia": 0.1,
+"biologia": 0.2,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"kimika": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Derecho",
+"campus": [
+"Salamanca"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.1
+}
+},
+{
+"name": "Desarrollo de Aplicaciones 3D Interactivas y Videojuegos",
+"campus": [
+"Zamora"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "Economía",
+"campus": [
+"Salamanca"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Educación Social",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "y Enfermería",
+"campus": [
+"Salamanca",
+"Zamora",
+"Ávila"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Estadística",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Estudios Alemanes",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Estudios Árabes e Islámicos",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Estudios de Asia Oriental",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Estudios Franceses",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Estudios Globales/Global Studies",
+"campus": [
+"Salamanca"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+{
+"name": "Estudios Hebreos y Arameos",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Estudios Ingleses",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Estudios Italianos",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Estudios Portugueses y Brasileños",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Farmacia",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.1,
+"kimika": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Filología Clásica",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Filología Hispánica",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Filosofía",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Física",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.1,
+"matematika": 0.2
+}
+},
+{
+"name": "Fisioterapia",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Geografía",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Geología",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.1,
+"matematika": 0.2,
+"zientzia_orokorrak": 0.1
+}
+},
+{
+"name": "Gestión del Turismo",
+"campus": [
+"Ávila"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Gestión Pequeñas y Medianas Empresas",
+"campus": [
+"Salamanca"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Historia",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Historia del Arte",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+{
+"name": "Historia y Ciencias de la Música",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Humanidades",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Información y Documentación",
+"campus": [
+"Salamanca"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+{
+"name": "Ingeniería Agrícola",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.1,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Ingeniería Agroalimentaria",
+"campus": [
+"Zamora"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.1,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Ingeniería Civil",
+"campus": [
+"Zamora",
+"Ávila"
+],
+"w": {
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería de la Energía y Recursos Minerales",
+"campus": [
+"Ávila"
+],
+"w": {
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería de Materiales",
+"campus": [
+"Zamora"
+],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "Ingeniería Eléctrica",
+"campus": [
+"Béjar"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería Electrónica Industrial y Automática",
+"campus": [
+"Béjar"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería en Geoinformación y Geomática",
+"campus": [
+"Ávila"
+],
+"w": {
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería Geológica",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería Informática",
+"campus": [
+"Salamanca"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "Ingeniería Informática en Sistemas de Información",
+"campus": [
+"Zamora"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "Ingeniería Mecánica",
+"campus": [
+"Béjar",
+"Zamora"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería Mecatrónica y Robótica",
+"campus": [
+"Béjar"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería Química",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "Lenguas, Literaturas y Culturas Románicas",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "y Maestro Educación Infantil",
+"campus": [
+"Salamanca",
+"Zamora",
+"Ávila"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "y Maestro Educación Primaria",
+"campus": [
+"Salamanca",
+"Zamora",
+"Ávila"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Matemáticas",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Medicina",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Odontología",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Pedagogía",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Piloto de Aviación Comercial y Operaciones Aéreas",
+"campus": [
+"Salamanca"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "Psicología",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.2,
+"filosofiaren_historia": 0.1,
+"fisika": 0.1,
+"kimika": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Química",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Relaciones Laborales y Recursos Humanos",
+"campus": [
+"Salamanca",
+"Zamora"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+{
+"name": "Seguridad",
+"campus": [
+"Ávila"
+],
+"w": {
+"artearen_historia": 0.1,
+"biologia": 0.1,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"kimika": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Sociología",
+"campus": [
+"Salamanca"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+{
+"name": "Terapia Ocupacional",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Trabajo Social",
+"campus": [
+"Salamanca"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+{
+"name": "Traducción e Interpretación",
+"campus": [
+"Salamanca"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Veterinaria",
+"campus": [
+"Salamanca"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"matematika": 0.2
+}
+}
+],
+"ule": [
+{
+"name": "Administración y Dirección de Empresas",
+"campus": [
+"León"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Biología",
+"campus": [
+"León"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"zientzia_orokorrak": 0.1
+}
+},
+{
+"name": "Biotecnología",
+"campus": [
+"León"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "Ciencia y Tecnología de los Alimentos",
+"campus": [
+"León"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Ciencias Ambientales",
+"campus": [
+"León"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Ciencias de la Actividad Física y del Deporte",
+"campus": [
+"León"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.1,
+"fisika": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"kimika": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"musika_analisia": 0.1,
+"musika_historia": 0.1,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Ciencias Gastronómicas",
+"campus": [
+"León"
+],
+"w": {
+"biologia": 0.2,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"kimika": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.1,
+"mugimenduak": 0.1
+}
+},
+{
+"name": "Comercio Internacional",
+"campus": [
+"León"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Derecho",
+"campus": [
+"León"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.1
+}
+},
+{
+"name": "Economía",
+"campus": [
+"León"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Educación Infantil",
+"campus": [
+"León"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Educación Primaria",
+"campus": [
+"León"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Educación Social",
+"campus": [
+"León"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Enfermería",
+"campus": [
+"León",
+"Ponferrada"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Filología Moderna: Inglés",
+"campus": [
+"León"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Finanzas",
+"campus": [
+"León"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Fisioterapia",
+"campus": [
+"Ponferrada"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Geografía y Ordenación del Territorio",
+"campus": [
+"León"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Historia",
+"campus": [
+"León"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Historia del Arte",
+"campus": [
+"León"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+{
+"name": "Información y Documentación (online)",
+"campus": [
+"León"
+],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.1,
+"atzerri1": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.1,
+"zientzia_orokorrak": 0.1
+}
+},
+{
+"name": "Ingeniería Aeroespacial",
+"campus": [
+"León"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería Agraria",
+"campus": [
+"León"
+],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería de Datos e Inteligencia Artificial",
+"campus": [
+"León"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "Ingeniería de la Energía",
+"campus": [
+"León"
+],
+"w": {
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería Eléctrica",
+"campus": [
+"León"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería en Electrónica Industrial y Automática",
+"campus": [
+"León"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería en Geotecnologías y Topografía",
+"campus": [
+"Ponferrada"
+],
+"w": {
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería Forestal y del Medio Natural",
+"campus": [
+"Ponferrada"
+],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería Informática",
+"campus": [
+"León"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "Ingeniería Mecánica",
+"campus": [
+"León"
+],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería Minera",
+"campus": [
+"León"
+],
+"w": {
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Lengua Española y su Literatura",
+"campus": [
+"León"
+],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Marketing e Investigación de Mercados",
+"campus": [
+"León"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Medicina",
+"campus": [
+"León"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Nutrición Humana y Dietética",
+"campus": [
+"Ponferrada"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Podología",
+"campus": [
+"Ponferrada"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Relaciones Laborales y Recursos Humanos",
+"campus": [
+"León"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+{
+"name": "Trabajo Social",
+"campus": [
+"León"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+{
+"name": "Turismo",
+"campus": [
+"León"
+],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Veterinaria",
+"campus": [
+"León"
+],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"matematika": 0.2
+}
+}
+],
+"ubu": [
+{
+"name": "Ciencias Gastronómicas",
+"campus": [],
+"w": {
+"biologia": 0.2,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"kimika": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.1,
+"mugimenduak": 0.1
+}
+},
+{
+"name": "Ciencia y Tecnología de los Alimentos",
+"campus": [],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Matemática Aplicada y Computación",
+"campus": [],
+"w": {
+"biologia": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Química",
+"campus": [],
+"w": {
+"biologia": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"kimika": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Enfermería",
+"campus": [],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Medicina",
+"campus": [],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Psicología",
+"campus": [],
+"w": {
+"biologia": 0.2,
+"filosofiaren_historia": 0.1,
+"fisika": 0.1,
+"kimika": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Terapia Ocupacional",
+"campus": [],
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Administración y Dirección de Empresas",
+"campus": [],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Finanzas y Contabilidad",
+"campus": [],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Turismo",
+"campus": [],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Ciencia Política y Gestión Pública",
+"campus": [],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+{
+"name": "Derecho",
+"campus": [],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.1
+}
+},
+{
+"name": "Relaciones Laborales y Recursos Humanos",
+"campus": [],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1
+}
+},
+{
+"name": "Educación Social",
+"campus": [],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Maestro en Educación Infantil",
+"campus": [],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Maestro en Educación Primaria",
+"campus": [],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Pedagogía",
+"campus": [],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"kimika": 0.2,
+"korua": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.2,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+{
+"name": "Comunicación Audiovisual",
+"campus": [],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"biologia": 0.1,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"geologia": 0.1,
+"greziera": 0.1,
+"kimika": 0.1,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+{
+"name": "Diseño de Videojuegos",
+"campus": [],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.1,
+"atzerri1": 0.1,
+"biologia": 0.1,
+"diseinua": 0.2,
+"enpresa": 0.1,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"fisika": 0.1,
+"geografia": 0.1,
+"greziera": 0.1,
+"kimika": 0.1,
+"latina": 0.1,
+"marrazketa_teknikoa": 0.1,
+"marrazketa_teknikoa_ap": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "Español: Lengua y Literatura",
+"campus": [],
+"w": {
+"arte_eszenikoak": 0.2,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"gaztelania": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Historia y Patrimonio",
+"campus": [],
+"w": {
+"arte_eszenikoak": 0.1,
+"artearen_historia": 0.2,
+"atzerri1": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"espainiako_historia": 0.2,
+"filosofiaren_historia": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"musika_historia": 0.2,
+"oinarri_artistikoak": 0.2
+}
+},
+{
+"name": "Arquitectura Técnica",
+"campus": [],
+"w": {
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería Agroalimentaria y del Medio Rural",
+"campus": [],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería Civil",
+"campus": [],
+"w": {
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería de la Salud",
+"campus": [],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería de Organización Industrial",
+"campus": [],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería Electrónica Industrial y Automática",
+"campus": [],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería Informática",
+"campus": [],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "Ingeniería Mecánica",
+"campus": [],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Tecnologías Digitales para la Empresa",
+"campus": [],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.1
+}
+},
+{
+"name": "Derecho y Administración y Dirección de Empresas",
+"campus": [],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"filosofiaren_historia": 0.1,
+"geografia": 0.2,
+"mate_gz": 0.2,
+"matematika": 0.2
+}
+},
+{
+"name": "Derecho y Ciencia Política y Gestión Pública",
+"campus": [],
+"w": {
+"artearen_historia": 0.1,
+"atzerri1": 0.2,
+"enpresa": 0.2,
+"espainiako_historia": 0.1,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2
+}
+},
+{
+"name": "Ingeniería Agrolaimentaria y del Medio Rural e Ingeniería de Organización Industrial",
+"campus": [],
+"w": {
+"biologia": 0.2,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"mate_gz": 0.1,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería Civil y Arquitectura Técnica",
+"campus": [],
+"w": {
+"biologia": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+{
+"name": "Ingeniería Mecánica e Ingeniería Electrónica Industrial y Automática",
+"campus": [],
+"w": {
+"diseinua": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"kimika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+}
+]
+}

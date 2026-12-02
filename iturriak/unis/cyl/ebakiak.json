@@ -1,0 +1,9644 @@
+{
+"ubu": {
+"2022": [
+{
+"c": 8.19,
+"campus": null,
+"f": "",
+"name": "Doble Grado en Derecho y Administración y Dirección de Empresas",
+"p": null,
+"src": "8,190"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Doble Grado en Derecho y Ciencia Política y Gestión Pública",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Doble Grado en Ingeniería Agroalimentaria y del Medio Rural e Ingeniería de Organización Industrial",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Doble Grado en Ingeniería Civil y Arquitectura Técnica",
+"p": null,
+"src": "G"
+},
+{
+"c": 11.188,
+"campus": null,
+"f": "",
+"name": "Doble Grado en Ingeniería Mecánica e Ingeniería Electrónica Industrial y Automática",
+"p": null,
+"src": "11,188"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Administración y Dirección de Empresas",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Arquitectura Técnica",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ciencia Política y Gestión Pública - Virtual",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ciencia Política y Gestión Pública - Presencial",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ciencia y Tecnología de los Alimentos",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Comunicación Audiovisual",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Derecho",
+"p": null,
+"src": "G"
+},
+{
+"c": 8.024,
+"campus": null,
+"f": "",
+"name": "Grado en Diseño de Videojuegos",
+"p": null,
+"src": "8,024"
+},
+{
+"c": 5.474,
+"campus": null,
+"f": "",
+"name": "Grado en Educación Social",
+"p": null,
+"src": "5,474"
+},
+{
+"c": 11.012,
+"campus": null,
+"f": "",
+"name": "Grado en Enfermería",
+"p": null,
+"src": "11,012"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Español: Lengua y Literatura - Virtual",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Español: Lengua y Literatura - Presencial",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Finanzas y Contabilidad",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Historia y Patrimonio - Virtual",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Historia y Patrimonio - Presencial",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Agroalimentaria y del Medio Rural",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Civil",
+"p": null,
+"src": "G"
+},
+{
+"c": 9.254,
+"campus": null,
+"f": "",
+"name": "Grado en Ingeniería de la Salud",
+"p": null,
+"src": "9,254"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería de Organización Industrial",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Electrónica Industrial y Automática",
+"p": null,
+"src": "G"
+},
+{
+"c": 5.996,
+"campus": null,
+"f": "",
+"name": "Grado en Ingeniería Informática - Virtual",
+"p": null,
+"src": "5,996"
+},
+{
+"c": 5.996,
+"campus": null,
+"f": "",
+"name": "Grado en Ingeniería Informática - Presencial",
+"p": null,
+"src": "5,996"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Mecánica",
+"p": null,
+"src": "G"
+},
+{
+"c": 6.25,
+"campus": null,
+"f": "",
+"name": "Grado en Maestro de Educación Infantil",
+"p": null,
+"src": "6,250"
+},
+{
+"c": 6.44,
+"campus": null,
+"f": "",
+"name": "Grado en Maestro de Educación Primaria",
+"p": null,
+"src": "6,440"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Pedagogía",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Química",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Relaciones Laborales y Recursos Humanos",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Terapia Ocupacional",
+"p": null,
+"src": "7,710*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Turismo - Virtual",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Turismo - Presencial",
+"p": null,
+"src": "G"
+}
+],
+"2023": [
+{
+"c": 9.379,
+"campus": null,
+"f": "",
+"name": "Doble Grado en Derecho y Administración y Dirección de Empresas",
+"p": null,
+"src": "9,379"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Doble Grado en Derecho y Ciencia Política y Gestión Pública",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Doble Grado en Ingeniería Agroalimentaria y del Medio Rural e Ingeniería de Organización Industrial",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Doble Grado en Ingeniería Civil y Arquitectura Técnica",
+"p": null,
+"src": "G"
+},
+{
+"c": 10.619,
+"campus": null,
+"f": "",
+"name": "Doble Grado en Ingeniería Mecánica e Ingeniería Electrónica Industrial y Automática",
+"p": null,
+"src": "10,619"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Administración y Dirección de Empresas",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Arquitectura Técnica",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ciencia Política y Gestión Pública - Virtual",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ciencia Política y Gestión Pública - Presencial",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ciencia y Tecnología de los Alimentos",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Comunicación Audiovisual",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Derecho",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Diseño de Videojuegos",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Educación Social",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": 11.036,
+"campus": null,
+"f": "",
+"name": "Grado en Enfermería",
+"p": null,
+"src": "11,036"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Español: Lengua y Literatura - Virtual",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Español: Lengua y Literatura - Presencial",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Finanzas y Contabilidad",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Historia y Patrimonio - Virtual",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Historia y Patrimonio - Presencial",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Agroalimentaria y del Medio Rural",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Civil",
+"p": null,
+"src": "G"
+},
+{
+"c": 9.384,
+"campus": null,
+"f": "",
+"name": "Grado en Ingeniería de la Salud",
+"p": null,
+"src": "9,384"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería de Organización Industrial",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Electrónica Industrial y Automática",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Informática - Virtual",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": 6.321,
+"campus": null,
+"f": "",
+"name": "Grado en Ingeniería Informática - Presencial",
+"p": null,
+"src": "6,321"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Mecánica",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Maestro de Educación Infantil",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Maestro de Educación Primaria",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Pedagogía",
+"p": null,
+"src": "G"
+},
+{
+"c": 7.57,
+"campus": null,
+"f": "",
+"name": "Grado en Psicología - Virtual",
+"p": null,
+"src": "7,570"
+},
+{
+"c": 10.259,
+"campus": null,
+"f": "",
+"name": "Grado en Psicología - Presencial",
+"p": null,
+"src": "10,259"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Química",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Relaciones Laborales y Recursos Humanos",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Tecnologías Digitales para la Empresa",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Terapia Ocupacional",
+"p": null,
+"src": "7,074*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Turismo - Virtual",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Turismo - Presencial",
+"p": null,
+"src": "G"
+}
+],
+"2024": [
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Doble Grado en Derecho y Administración y Dirección de Empresas",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Doble Grado en Derecho y Ciencia Política y Gestión Pública",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Doble Grado en Ingeniería Agroalimentaria y del Medio Rural e Ingeniería de Organización Industrial",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Doble Grado en Ingeniería Civil y Arquitectura Técnica",
+"p": null,
+"src": "G"
+},
+{
+"c": 10.921,
+"campus": null,
+"f": "",
+"name": "Doble Grado en Ingeniería Mecánica e Ingeniería Electrónica Industrial y Automática",
+"p": null,
+"src": "10,921"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Administración y Dirección de Empresas",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Arquitectura Técnica",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ciencia Política y Gestión Pública - Virtual",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ciencia Política y Gestión Pública - Presencial",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ciencia y Tecnología de los Alimentos",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ciencias Gastronómicas (conjunto: Burgos, León y Valladolid)",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Comunicación Audiovisual",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Derecho",
+"p": null,
+"src": "G"
+},
+{
+"c": 5.8,
+"campus": null,
+"f": "",
+"name": "Grado en Diseño de Videojuegos",
+"p": null,
+"src": "5,800"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Educación Social",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": 11.2,
+"campus": null,
+"f": "",
+"name": "Grado en Enfermería",
+"p": null,
+"src": "11,200"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Español: Lengua y Literatura - Virtual",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Español: Lengua y Literatura - Presencial",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Finanzas y Contabilidad",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Historia y Patrimonio - Virtual",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Historia y Patrimonio - Presencial",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Agroalimentaria y del Medio Rural",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Civil",
+"p": null,
+"src": "G"
+},
+{
+"c": 8.532,
+"campus": null,
+"f": "",
+"name": "Grado en Ingeniería de la Salud",
+"p": null,
+"src": "8,532"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería de Organización Industrial",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Electrónica Industrial y Automática",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Informática - Virtual",
+"p": null,
+"src": "9,387*"
+},
+{
+"c": 6.762,
+"campus": null,
+"f": "",
+"name": "Grado en Ingeniería Informática - Presencial",
+"p": null,
+"src": "6,762"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Mecánica",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Maestro de Educación Infantil",
+"p": null,
+"src": "7,781*"
+},
+{
+"c": 5.089,
+"campus": null,
+"f": "",
+"name": "Grado en Maestro de Educación Primaria",
+"p": null,
+"src": "5,089"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Pedagogía",
+"p": null,
+"src": "G"
+},
+{
+"c": 8.558,
+"campus": null,
+"f": "",
+"name": "Grado en Psicología - Virtual",
+"p": null,
+"src": "8,558"
+},
+{
+"c": 10.118,
+"campus": null,
+"f": "",
+"name": "Grado en Psicología - Presencial",
+"p": null,
+"src": "10,118"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Química",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Relaciones Laborales y Recursos Humanos",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Tecnologías Digitales para la Empresa",
+"p": null,
+"src": "G"
+},
+{
+"c": 5.295,
+"campus": null,
+"f": "",
+"name": "Grado en Terapia Ocupacional",
+"p": null,
+"src": "5,295"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Turismo - Virtual",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Turismo - Presencial",
+"p": null,
+"src": "G"
+}
+],
+"2025": [
+{
+"c": 7.285,
+"campus": null,
+"f": "",
+"name": "Doble Grado en Derecho y Administración y Dirección de Empresas",
+"p": null,
+"src": "7,285"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Doble Grado en Derecho y Ciencia Política y Gestión Pública",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Doble Grado en Ingeniería Agroalimentaria y del Medio Rural e Ingeniería de Organización Industrial",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Doble Grado en Ingeniería Civil y Arquitectura Técnica",
+"p": null,
+"src": "G"
+},
+{
+"c": 10.649,
+"campus": null,
+"f": "",
+"name": "Doble Grado en Ingeniería Mecánica e Ingeniería Electrónica Industrial y Automática",
+"p": null,
+"src": "10,649"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Administración y Dirección de Empresas",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Arquitectura Técnica",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ciencia Política y Gestión Pública - Virtual",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ciencia Política y Gestión Pública - Presencial",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ciencia y Tecnología de los Alimentos",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ciencias Gastronómicas (conjunto: Burgos, León y Valladolid)",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Comunicación Audiovisual",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Derecho",
+"p": null,
+"src": "G"
+},
+{
+"c": 6.43,
+"campus": null,
+"f": "",
+"name": "Grado en Diseño de Videojuegos",
+"p": null,
+"src": "6,430"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Educación Social",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": 11.23,
+"campus": null,
+"f": "",
+"name": "Grado en Enfermería",
+"p": null,
+"src": "11,230"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Español: Lengua y Literatura - Virtual",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Español: Lengua y Literatura - Presencial",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Finanzas y Contabilidad",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Historia y Patrimonio - Virtual",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Historia y Patrimonio - Presencial",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Agroalimentaria y del Medio Rural",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Civil",
+"p": null,
+"src": "G"
+},
+{
+"c": 8.922,
+"campus": null,
+"f": "",
+"name": "Grado en Ingeniería de la Salud",
+"p": null,
+"src": "8,922"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería de Organización Industrial",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Electrónica Industrial y Automática",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Informática - Virtual",
+"p": null,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Informática - Presencial",
+"p": null,
+"src": "6,763*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Mecánica",
+"p": null,
+"src": "G"
+},
+{
+"c": 6.77,
+"campus": null,
+"f": "",
+"name": "Grado en Maestro de Educación Infantil",
+"p": null,
+"src": "6,770"
+},
+{
+"c": 7.43,
+"campus": null,
+"f": "",
+"name": "Grado en Maestro de Educación Primaria",
+"p": null,
+"src": "7,430"
+},
+{
+"c": 10.066,
+"campus": null,
+"f": "",
+"name": "Grado en Matemática Aplicada y Computación",
+"p": null,
+"src": "10,066"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Pedagogía",
+"p": null,
+"src": "G"
+},
+{
+"c": 8.705,
+"campus": null,
+"f": "",
+"name": "Grado en Psicología - Virtual",
+"p": null,
+"src": "8,705"
+},
+{
+"c": 9.964,
+"campus": null,
+"f": "",
+"name": "Grado en Psicología - Presencial",
+"p": null,
+"src": "9,964"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Química",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Relaciones Laborales y Recursos Humanos",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Tecnologías Digitales para la Empresa",
+"p": null,
+"src": "G"
+},
+{
+"c": 7.0,
+"campus": null,
+"f": "",
+"name": "Grado en Terapia Ocupacional",
+"p": null,
+"src": "7,000"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Turismo - Virtual",
+"p": null,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Turismo - Presencial",
+"p": null,
+"src": "G"
+}
+],
+"2026": [
+{
+"c": 7.8,
+"campus": null,
+"f": "",
+"name": "Doble Grado en Derecho y Administración y Dirección de Empresas",
+"p": 35,
+"src": "7,800"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Doble Grado en Derecho y Ciencia Política y Gestión Pública",
+"p": 30,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Doble Grado en Ingeniería Agroalimentaria y del Medio Rural e Ingeniería de Organización Industrial",
+"p": 20,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Doble Grado en Ingeniería Civil y Arquitectura Técnica",
+"p": 20,
+"src": "G"
+},
+{
+"c": 10.304,
+"campus": null,
+"f": "",
+"name": "Doble Grado en Ingeniería Mecánica e Ingeniería Electrónica Industrial y Automática",
+"p": 20,
+"src": "10,304"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Administración y Dirección de Empresas",
+"p": 125,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Arquitectura Técnica",
+"p": 76,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ciencia Política y Gestión Pública - Virtual",
+"p": 75,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ciencia Política y Gestión Pública - Presencial",
+"p": 35,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ciencia y Tecnología de los Alimentos",
+"p": 75,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ciencias Gastronómicas (conjunto: Burgos, León y Valladolid)",
+"p": 20,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Comunicación Audiovisual",
+"p": 85,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Derecho",
+"p": 95,
+"src": "7,221*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Diseño de Videojuegos",
+"p": 50,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Educación Social",
+"p": 70,
+"src": "6,936*"
+},
+{
+"c": 11.048,
+"campus": null,
+"f": "",
+"name": "Grado en Enfermería",
+"p": 85,
+"src": "11,048"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Español: Lengua y Literatura - Virtual",
+"p": 100,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Español: Lengua y Literatura - Presencial",
+"p": 20,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Finanzas y Contabilidad",
+"p": 100,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Historia y Patrimonio - Virtual",
+"p": 80,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Historia y Patrimonio - Presencial",
+"p": 40,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Agroalimentaria y del Medio Rural",
+"p": 30,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Civil",
+"p": 90,
+"src": "G"
+},
+{
+"c": 8.17,
+"campus": null,
+"f": "",
+"name": "Grado en Ingeniería de la Salud",
+"p": 40,
+"src": "8,170"
+},
+{
+"c": 7.903,
+"campus": null,
+"f": "",
+"name": "Grado en Ingeniería de Organización Industrial",
+"p": 45,
+"src": "7,903"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Electrónica Industrial y Automática",
+"p": 45,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Informática - Virtual",
+"p": 100,
+"src": "5,000*"
+},
+{
+"c": 6.36,
+"campus": null,
+"f": "",
+"name": "Grado en Ingeniería Informática - Presencial",
+"p": 75,
+"src": "6,360"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Ingeniería Mecánica",
+"p": 100,
+"src": "G"
+},
+{
+"c": 6.0,
+"campus": null,
+"f": "",
+"name": "Grado en Maestro de Educación Infantil",
+"p": 80,
+"src": "6,000"
+},
+{
+"c": 6.833,
+"campus": null,
+"f": "",
+"name": "Grado en Maestro de Educación Primaria",
+"p": 150,
+"src": "6,833"
+},
+{
+"c": 10.234,
+"campus": null,
+"f": "",
+"name": "Grado en Matemática Aplicada y Computación",
+"p": 25,
+"src": "10,234"
+},
+{
+"c": 12.601,
+"campus": null,
+"f": "",
+"name": "Grado en Medicina",
+"p": 72,
+"src": "12,601"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Pedagogía",
+"p": 65,
+"src": "G"
+},
+{
+"c": 8.4,
+"campus": null,
+"f": "",
+"name": "Grado en Psicología - Virtual",
+"p": 75,
+"src": "8,400"
+},
+{
+"c": 10.245,
+"campus": null,
+"f": "",
+"name": "Grado en Psicología - Presencial",
+"p": 60,
+"src": "10,245"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Química",
+"p": 45,
+"src": "5,000*"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Relaciones Laborales y Recursos Humanos",
+"p": 50,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Tecnologías Digitales para la Empresa",
+"p": 25,
+"src": "G"
+},
+{
+"c": 7.125,
+"campus": null,
+"f": "",
+"name": "Grado en Terapia Ocupacional",
+"p": 80,
+"src": "7,125"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Turismo - Virtual",
+"p": 50,
+"src": "G"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Grado en Turismo - Presencial",
+"p": 30,
+"src": "G"
+}
+]
+},
+"ule": {
+"2023": [
+{
+"c": 8.36,
+"campus": null,
+"f": "",
+"name": "G. EN BIOLOGÍA",
+"p": 100,
+"src": ""
+},
+{
+"c": 11.585,
+"campus": null,
+"f": "",
+"name": "G. EN BIOTECNOLOGÍA",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. EN CIENCIAS AMBIENTALES",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "PCEO G. CC. AMBIENTALES Y G. ING. FORESTAL Y MEDIO NAT. (LEÓN)",
+"p": 10,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. FILOLOGÍA MODERNA: INGLÉS",
+"p": 60,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. GEOGRAFÍA Y ORDENACIÓN DEL TERRITORIO",
+"p": 25,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. HISTORIA",
+"p": 35,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. HISTORIA DEL ARTE",
+"p": 20,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. INFORMACION Y DOCUMENTACIÓN (ONLINE)",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. LENGUA ESPAÑOLA Y SU LITERATURA",
+"p": 30,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "PCEO G. HISTORIA E HISTORIA DEL ARTE",
+"p": 40,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS",
+"p": 85,
+"src": ""
+},
+{
+"c": 7.181,
+"campus": null,
+"f": "E",
+"name": "G. COMERCIO INTERNACIONAL",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ECONOMÍA",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. FINANZAS",
+"p": 40,
+"src": ""
+},
+{
+"c": 5.34,
+"campus": null,
+"f": "",
+"name": "G. MARKETING E INVESTIGACIÓN DE MERCADO",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. TURISMO",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "PCEO G. DERECHO Y G. ADMON. Y DIRECC. EMPRESAS",
+"p": 15,
+"src": ""
+},
+{
+"c": 7.539,
+"campus": null,
+"f": "",
+"name": "G. EDUCACIÓN INFANTIL",
+"p": 80,
+"src": ""
+},
+{
+"c": 8.294,
+"campus": null,
+"f": "",
+"name": "G. EDUCACIÓN PRIMARIA",
+"p": 120,
+"src": ""
+},
+{
+"c": 6.93,
+"campus": null,
+"f": "",
+"name": "G. EDUCACIÓN SOCIAL",
+"p": 40,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. TRABAJO SOCIAL",
+"p": 60,
+"src": ""
+},
+{
+"c": 9.341,
+"campus": null,
+"f": "",
+"name": "G. CIENCIAS DE LA ACTIVIDAD FÍSICA Y DEL DEPORTE",
+"p": 100,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. DERECHO",
+"p": 135,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "PCEO G. ADMÓN. Y DIREC. DE EMPRESAS Y G. DERECHO",
+"p": 15,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. REL. LABORALES Y RECURSOS HUMANOS",
+"p": 100,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. CIENCIA Y TECNOLOGÍA DE LOS ALIMENTOS",
+"p": 35,
+"src": ""
+},
+{
+"c": 11.235,
+"campus": null,
+"f": "",
+"name": "G. VETERINARIA",
+"p": 100,
+"src": ""
+},
+{
+"c": 11.8,
+"campus": null,
+"f": "",
+"name": "G. ENFERMERÍA (LEÓN)",
+"p": 100,
+"src": ""
+},
+{
+"c": 11.436,
+"campus": null,
+"f": "",
+"name": "G. ENFERMERÍA (PONFERRADA)",
+"p": 50,
+"src": ""
+},
+{
+"c": 10.592,
+"campus": null,
+"f": "",
+"name": "G. FISIOTERAPIA (PONFERRADA)",
+"p": 50,
+"src": ""
+},
+{
+"c": 7.561,
+"campus": null,
+"f": "",
+"name": "G. NUTRICIÓN HUMANA Y DIETÉTICA",
+"p": 30,
+"src": ""
+},
+{
+"c": 5.8,
+"campus": null,
+"f": "E",
+"name": "G. PODOLOGÍA (PONFERRADA)",
+"p": 45,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. DE LA ENERGÍA",
+"p": 30,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. GEOMÁTICA Y TOPOGRAFÍA (PONFERRADA)",
+"p": 40,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. MINERA",
+"p": 30,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "PCEO G. ING. ELÉCTRICA Y G. ING. ENERGÍA",
+"p": 10,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "PCEO G. ING. MINERA E ING. DE LA ENERGÍA",
+"p": 30,
+"src": ""
+},
+{
+"c": 12.522,
+"campus": null,
+"f": "",
+"name": "G. ING. AEROESPACIAL",
+"p": 60,
+"src": ""
+},
+{
+"c": 10.005,
+"campus": null,
+"f": "",
+"name": "G. ING. DE DATOS E INTELIGENCIA ARTIFICIAL",
+"p": 35,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. ELÉCTRICA",
+"p": 35,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. ELECTRÓNICA INDUSTRIAL Y AUTOMÁTICA",
+"p": 80,
+"src": ""
+},
+{
+"c": 7.631,
+"campus": null,
+"f": "",
+"name": "G. ING. INFORMÁTICA",
+"p": 100,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. MECÁNICA",
+"p": 80,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. AGRARIA",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. FORESTAL Y DEL MEDIO NATURAL (PONFERRADA)",
+"p": 30,
+"src": ""
+}
+],
+"2024": [
+{
+"c": 9.467,
+"campus": null,
+"f": "",
+"name": "G. EN BIOLOGÍA",
+"p": 100,
+"src": ""
+},
+{
+"c": 11.813,
+"campus": null,
+"f": "",
+"name": "G. EN BIOTECNOLOGÍA",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. EN CIENCIAS AMBIENTALES",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "PCEO G. CC. AMBIENTALES Y G. ING. FORESTAL Y MEDIO NAT. (LEÓN)",
+"p": 10,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. FILOLOGÍA MODERNA: INGLÉS",
+"p": 60,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. GEOGRAFÍA Y ORDENACIÓN DEL TERRITORIO",
+"p": 25,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. HISTORIA",
+"p": 35,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. HISTORIA DEL ARTE",
+"p": 20,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. INFORMACION Y DOCUMENTACIÓN (ONLINE)",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. LENGUA ESPAÑOLA Y SU LITERATURA",
+"p": 30,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "PCEO G. HISTORIA E HISTORIA DEL ARTE",
+"p": 40,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS",
+"p": 85,
+"src": ""
+},
+{
+"c": 8.07,
+"campus": null,
+"f": "E",
+"name": "G. COMERCIO INTERNACIONAL",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ECONOMÍA",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. FINANZAS",
+"p": 40,
+"src": ""
+},
+{
+"c": 6.817,
+"campus": null,
+"f": "",
+"name": "G. MARKETING E INVESTIGACIÓN DE MERCADO",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. TURISMO",
+"p": 50,
+"src": ""
+},
+{
+"c": 10.207,
+"campus": null,
+"f": "E",
+"name": "PCEO G. DERECHO Y G. ADMON. Y DIRECC. EMPRESAS",
+"p": 15,
+"src": ""
+},
+{
+"c": 7.958,
+"campus": null,
+"f": "",
+"name": "G. EDUCACIÓN INFANTIL",
+"p": 80,
+"src": ""
+},
+{
+"c": 8.844,
+"campus": null,
+"f": "",
+"name": "G. EDUCACIÓN PRIMARIA",
+"p": 120,
+"src": ""
+},
+{
+"c": 5.778,
+"campus": null,
+"f": "",
+"name": "G. EDUCACIÓN SOCIAL",
+"p": 40,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. TRABAJO SOCIAL",
+"p": 60,
+"src": ""
+},
+{
+"c": 9.951,
+"campus": null,
+"f": "",
+"name": "G. CIENCIAS DE LA ACTIVIDAD FÍSICA Y DEL DEPORTE",
+"p": 100,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. DERECHO",
+"p": 135,
+"src": ""
+},
+{
+"c": 10.207,
+"campus": null,
+"f": "E",
+"name": "PCEO G. ADMÓN. Y DIREC. DE EMPRESAS Y G. DERECHO",
+"p": 15,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. REL. LABORALES Y RECURSOS HUMANOS",
+"p": 100,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. CIENCIA Y TECNOLOGÍA DE LOS ALIMENTOS",
+"p": 35,
+"src": ""
+},
+{
+"c": 11.63,
+"campus": null,
+"f": "",
+"name": "G. VETERINARIA",
+"p": 100,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. CIENCIAS GASTRONÓMICAS",
+"p": 20,
+"src": ""
+},
+{
+"c": 11.564,
+"campus": null,
+"f": "",
+"name": "G. ENFERMERÍA (LEÓN)",
+"p": 100,
+"src": ""
+},
+{
+"c": 11.262,
+"campus": null,
+"f": "",
+"name": "G. ENFERMERÍA (PONFERRADA)",
+"p": 50,
+"src": ""
+},
+{
+"c": 10.725,
+"campus": null,
+"f": "",
+"name": "G. FISIOTERAPIA (PONFERRADA)",
+"p": 50,
+"src": ""
+},
+{
+"c": 8.08,
+"campus": null,
+"f": "",
+"name": "G. NUTRICIÓN HUMANA Y DIETÉTICA (PONFERRADA)",
+"p": 30,
+"src": ""
+},
+{
+"c": 6.625,
+"campus": null,
+"f": "E",
+"name": "G. PODOLOGÍA (PONFERRADA)",
+"p": 45,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. DE LA ENERGÍA",
+"p": 30,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. GEOMÁTICA Y TOPOGRAFÍA (PONFERRADA)",
+"p": 40,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. MINERA",
+"p": 30,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "PCEO G. ING. ELÉCTRICA Y G. ING. ENERGÍA",
+"p": 10,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "PCEO G. ING. MINERA E ING. DE LA ENERGÍA",
+"p": 30,
+"src": ""
+},
+{
+"c": 12.708,
+"campus": null,
+"f": "",
+"name": "G. ING. AEROESPACIAL",
+"p": 60,
+"src": ""
+},
+{
+"c": 10.681,
+"campus": null,
+"f": "",
+"name": "G. ING. DE DATOS E INTELIGENCIA ARTIFICIAL",
+"p": 35,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. ELÉCTRICA",
+"p": 35,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. ELECTRÓNICA INDUSTRIAL Y AUTOMÁTICA",
+"p": 80,
+"src": ""
+},
+{
+"c": 7.939,
+"campus": null,
+"f": "",
+"name": "G. ING. INFORMÁTICA",
+"p": 100,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. MECÁNICA",
+"p": 80,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. AGRARIA",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. FORESTAL Y DEL MEDIO NATURAL (PONFERRADA)",
+"p": 30,
+"src": ""
+}
+],
+"2025": [
+{
+"c": 8.364,
+"campus": null,
+"f": "E",
+"name": "G. EN BIOLOGÍA",
+"p": 100,
+"src": ""
+},
+{
+"c": 11.704,
+"campus": null,
+"f": "",
+"name": "G.EN BIOTECNOLOGÍA",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. EN CIENCIAS AMBIENTALES",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "PCEO G. CC. AMBIENTALES Y G. ING. FORESTAL Y MEDIO NAT. (LEÓN)",
+"p": 10,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. FILOLOGÍA MODERNA: INGLÉS",
+"p": 60,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. GEOGRAFÍA Y ORDENACIÓN DEL TERRITORIO",
+"p": 25,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. HISTORIA",
+"p": 35,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. HISTORIA DEL ARTE",
+"p": 20,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. INFORMACION Y DOCUMENTACIÓN (ONLINE)",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. LENGUA ESPAÑOLA Y SU LITERATURA",
+"p": 30,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "PCEO G. HISTORIA E HISTORIA DEL ARTE",
+"p": 40,
+"src": ""
+},
+{
+"c": 5.236,
+"campus": null,
+"f": "E",
+"name": "G. ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS",
+"p": 85,
+"src": ""
+},
+{
+"c": 9.274,
+"campus": null,
+"f": "",
+"name": "G.COMERCIO INTERNACIONAL",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ECONOMÍA",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. FINANZAS",
+"p": 40,
+"src": ""
+},
+{
+"c": 8.464,
+"campus": null,
+"f": "",
+"name": "G.MARKETING E INVESTIGACIÓN DE MERCADO",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. TURISMO",
+"p": 50,
+"src": ""
+},
+{
+"c": 9.031,
+"campus": null,
+"f": "",
+"name": "PCEO G. DERECHO Y G. ADMON. Y DIRECC. EMPRESAS",
+"p": 15,
+"src": ""
+},
+{
+"c": 8.729,
+"campus": null,
+"f": "",
+"name": "G. EDUCACIÓN INFANTIL",
+"p": 80,
+"src": ""
+},
+{
+"c": 9.088,
+"campus": null,
+"f": "",
+"name": "G. EDUCACIÓN PRIMARIA",
+"p": 120,
+"src": ""
+},
+{
+"c": 7.333,
+"campus": null,
+"f": "",
+"name": "G. EDUCACIÓN SOCIAL",
+"p": 40,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. TRABAJO SOCIAL",
+"p": 60,
+"src": ""
+},
+{
+"c": 10.52,
+"campus": null,
+"f": "",
+"name": "G. CIENCIAS DE LA ACTIVIDAD FÍSICA Y DEL DEPORTE",
+"p": 100,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. DERECHO",
+"p": 135,
+"src": ""
+},
+{
+"c": 9.031,
+"campus": null,
+"f": "",
+"name": "PCEO G. ADMÓN. Y DIREC. DE EMPRESAS Y G. DERECHO",
+"p": 15,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. REL. LABORALES Y RECURSOS HUMANOS",
+"p": 100,
+"src": ""
+},
+{
+"c": 5.109,
+"campus": null,
+"f": "",
+"name": "G. CIENCIA Y TECNOLOGÍA DE LOS ALIMENTOS",
+"p": 35,
+"src": ""
+},
+{
+"c": 11.42,
+"campus": null,
+"f": "",
+"name": "G.VETERINARIA",
+"p": 100,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. CIENCIAS GASTRONÓMICAS",
+"p": 20,
+"src": ""
+},
+{
+"c": 11.45,
+"campus": null,
+"f": "",
+"name": "G. ENFERMERÍA (LEÓN)",
+"p": 100,
+"src": ""
+},
+{
+"c": 11.016,
+"campus": null,
+"f": "",
+"name": "G. ENFERMERÍA (PONFERRADA)",
+"p": 50,
+"src": ""
+},
+{
+"c": 10.744,
+"campus": null,
+"f": "",
+"name": "G. FISIOTERAPIA (PONFERRADA)",
+"p": 50,
+"src": ""
+},
+{
+"c": 7.01,
+"campus": null,
+"f": "",
+"name": "G. NUTRICIÓN HUMANA Y DIETÉTICA (PONFERRADA)",
+"p": 30,
+"src": ""
+},
+{
+"c": 7.91,
+"campus": null,
+"f": "",
+"name": "G. PODOLOGÍA (PONFERRADA)",
+"p": 45,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. DE LA ENERGÍA",
+"p": 30,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. GEOTECNOLOGÍAS Y TOPOGRAFÍA (PONFERRADA)",
+"p": 40,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. MINERA",
+"p": 30,
+"src": ""
+},
+{
+"c": 7.667,
+"campus": null,
+"f": "",
+"name": "PCEO G. ING. ELÉCTRICA Y G. ING. ENERGÍA",
+"p": 10,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "PCEO G. ING. MINERA E ING. DE LA ENERGÍA",
+"p": 30,
+"src": ""
+},
+{
+"c": 12.669,
+"campus": null,
+"f": "",
+"name": "G. ING. AEROESPACIAL",
+"p": 60,
+"src": ""
+},
+{
+"c": 10.786,
+"campus": null,
+"f": "",
+"name": "G.ING. DE DATOS E INTELIGENCIA ARTIFICIAL",
+"p": 35,
+"src": ""
+},
+{
+"c": 5.11,
+"campus": null,
+"f": "",
+"name": "G. ING. ELÉCTRICA",
+"p": 35,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. ELECTRÓNICA INDUSTRIAL Y AUTOMÁTICA",
+"p": 80,
+"src": ""
+},
+{
+"c": 7.766,
+"campus": null,
+"f": "",
+"name": "G.ING. INFORMÁTICA",
+"p": 100,
+"src": ""
+},
+{
+"c": 6.93,
+"campus": null,
+"f": "",
+"name": "G. ING. MECÁNICA",
+"p": 80,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. AGRARIA",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. FORESTAL Y DEL MEDIO NATURAL (PONFERRADA)",
+"p": 30,
+"src": ""
+}
+],
+"2026": [
+{
+"c": 9.116,
+"campus": null,
+"f": "",
+"name": "G. EN BIOLOGÍA",
+"p": 100,
+"src": ""
+},
+{
+"c": 11.244,
+"campus": null,
+"f": "",
+"name": "G.EN BIOTECNOLOGÍA",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. EN CIENCIAS AMBIENTALES",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "PCEO G. CC. AMBIENTALES Y G. ING. FORESTAL Y MEDIO NAT. (LEÓN)",
+"p": 10,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. FILOLOGÍA MODERNA: INGLÉS",
+"p": 60,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. GEOGRAFÍA Y ORDENACIÓN DEL TERRITORIO",
+"p": 25,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. HISTORIA",
+"p": 35,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. HISTORIA DEL ARTE",
+"p": 20,
+"src": ""
+},
+{
+"c": 6.36,
+"campus": null,
+"f": "",
+"name": "G. INFORMACION Y DOCUMENTACIÓN (ONLINE)",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. LENGUA ESPAÑOLA Y SU LITERATURA",
+"p": 30,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "PCEO G. HISTORIA E HISTORIA DEL ARTE",
+"p": 40,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS",
+"p": 85,
+"src": ""
+},
+{
+"c": 9.92,
+"campus": null,
+"f": "",
+"name": "G.COMERCIO INTERNACIONAL",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ECONOMÍA",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. FINANZAS",
+"p": 40,
+"src": ""
+},
+{
+"c": 8.38,
+"campus": null,
+"f": "",
+"name": "G.MARKETING E INVESTIGACIÓN DE MERCADO",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. TURISMO",
+"p": 50,
+"src": ""
+},
+{
+"c": 8.918,
+"campus": null,
+"f": "",
+"name": "PCEO G. DERECHO Y G. ADMON. Y DIRECC. EMPRESAS",
+"p": 15,
+"src": ""
+},
+{
+"c": 7.83,
+"campus": null,
+"f": "",
+"name": "G. EDUCACIÓN INFANTIL",
+"p": 80,
+"src": ""
+},
+{
+"c": 9.032,
+"campus": null,
+"f": "",
+"name": "G. EDUCACIÓN PRIMARIA",
+"p": 120,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. EDUCACIÓN SOCIAL",
+"p": 40,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. TRABAJO SOCIAL",
+"p": 60,
+"src": ""
+},
+{
+"c": 9.089,
+"campus": null,
+"f": "",
+"name": "G. CIENCIAS DE LA ACTIVIDAD FÍSICA Y DEL DEPORTE",
+"p": 100,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. DERECHO",
+"p": 135,
+"src": ""
+},
+{
+"c": 8.918,
+"campus": null,
+"f": "",
+"name": "PCEO G. ADMÓN. Y DIREC. DE EMPRESAS Y G. DERECHO",
+"p": 15,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. REL. LABORALES Y RECURSOS HUMANOS",
+"p": 100,
+"src": ""
+},
+{
+"c": 5.19,
+"campus": null,
+"f": "",
+"name": "G. CIENCIA Y TECNOLOGÍA DE LOS ALIMENTOS",
+"p": 35,
+"src": ""
+},
+{
+"c": 11.268,
+"campus": null,
+"f": "",
+"name": "G.VETERINARIA",
+"p": 100,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. CIENCIAS GASTRONÓMICAS",
+"p": 20,
+"src": ""
+},
+{
+"c": 12.531,
+"campus": null,
+"f": "",
+"name": "G. MEDICINA",
+"p": 80,
+"src": ""
+},
+{
+"c": 11.29,
+"campus": null,
+"f": "",
+"name": "G. ENFERMERÍA (LEÓN)",
+"p": 100,
+"src": ""
+},
+{
+"c": 10.858,
+"campus": null,
+"f": "",
+"name": "G. ENFERMERÍA (PONFERRADA)",
+"p": 50,
+"src": ""
+},
+{
+"c": 10.55,
+"campus": null,
+"f": "",
+"name": "G. FISIOTERAPIA (PONFERRADA)",
+"p": 50,
+"src": ""
+},
+{
+"c": 6.575,
+"campus": null,
+"f": "",
+"name": "G. NUTRICIÓN HUMANA Y DIETÉTICA (PONFERRADA)",
+"p": 30,
+"src": ""
+},
+{
+"c": 7.0,
+"campus": null,
+"f": "",
+"name": "G. PODOLOGÍA (PONFERRADA)",
+"p": 45,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. DE LA ENERGÍA",
+"p": 30,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. GEOTECNOLOGÍAS Y TOPOGRAFÍA (PONFERRADA)",
+"p": 40,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. MINERA",
+"p": 30,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "PCEO G. ING. ELÉCTRICA Y G. ING. ENERGÍA",
+"p": 10,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "PCEO G. ING. MINERA E ING. DE LA ENERGÍA",
+"p": 30,
+"src": ""
+},
+{
+"c": 12.577,
+"campus": null,
+"f": "",
+"name": "G. ING. AEROESPACIAL",
+"p": 60,
+"src": ""
+},
+{
+"c": 9.805,
+"campus": null,
+"f": "",
+"name": "G.ING. DE DATOS E INTELIGENCIA ARTIFICIAL",
+"p": 35,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. ELÉCTRICA",
+"p": 35,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. ELECTRÓNICA INDUSTRIAL Y AUTOMÁTICA",
+"p": 80,
+"src": ""
+},
+{
+"c": 6.446,
+"campus": null,
+"f": "E",
+"name": "G.ING. INFORMÁTICA",
+"p": 100,
+"src": ""
+},
+{
+"c": 6.424,
+"campus": null,
+"f": "",
+"name": "G. ING. MECÁNICA",
+"p": 80,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. AGRARIA",
+"p": 50,
+"src": ""
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "G. ING. FORESTAL Y DEL MEDIO NATURAL (PONFERRADA)",
+"p": 30,
+"src": ""
+}
+]
+},
+"usal": {
+"2022": [
+{
+"c": 8.801,
+"campus": null,
+"f": "",
+"name": "Administración y Dirección de Empresas",
+"p": 150,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.12,
+"campus": null,
+"f": "",
+"name": "Administración y Dirección de Empresas- Derecho",
+"p": 30,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.072,
+"campus": null,
+"f": "",
+"name": "Administración y Dirección de Empresas-Ing. Informática",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 6.803,
+"campus": null,
+"f": "",
+"name": "Administración y Dirección de Empresas-Traduc. e Interpret.",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Antropología",
+"p": 60,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Arquitectura Técnica (EPZ de Zamora)",
+"p": 125,
+"src": "no prioritaria extraord."
+},
+{
+"c": 7.489,
+"campus": null,
+"f": "",
+"name": "Bellas Artes",
+"p": 150,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 10.675,
+"campus": null,
+"f": "",
+"name": "Biología",
+"p": 180,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.998,
+"campus": null,
+"f": "",
+"name": "Biotecnología",
+"p": 35,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 13.368,
+"campus": null,
+"f": "",
+"name": "Biotecnología-Farmacia",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ciencia Política y Administración Pública",
+"p": 65,
+"src": "no prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ciencias Ambientales",
+"p": 100,
+"src": "no prioritaria ordinaria"
+},
+{
+"c": 9.614,
+"campus": null,
+"f": "",
+"name": "Comunicación y Creación Audiovisual",
+"p": 60,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.629,
+"campus": null,
+"f": "",
+"name": "Criminología",
+"p": 145,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.618,
+"campus": null,
+"f": "",
+"name": "Criminología-Derecho",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 8.776,
+"campus": null,
+"f": "",
+"name": "Derecho",
+"p": 205,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.557,
+"campus": null,
+"f": "",
+"name": "Derecho- Ciencia Política y Administración Pública",
+"p": 20,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 8.94,
+"campus": null,
+"f": "",
+"name": "Desarrollo de Aplicaciones 3D Int. y Videojuegos (EPS Zamora)",
+"p": 30,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 8.852,
+"campus": null,
+"f": "",
+"name": "Economía",
+"p": 80,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 8.53,
+"campus": null,
+"f": "",
+"name": "Educación Social",
+"p": 75,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 6.623,
+"campus": null,
+"f": "",
+"name": "Educación Social-Información y Documentación",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.733,
+"campus": null,
+"f": "",
+"name": "Enfermería (EU de Enfermería de Ávila)",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.786,
+"campus": null,
+"f": "",
+"name": "Enfermería (EU de Enfermeria de Zamora)",
+"p": 60,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.563,
+"campus": null,
+"f": "",
+"name": "Enfermería",
+"p": 90,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.056,
+"campus": null,
+"f": "",
+"name": "Estadística",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.151,
+"campus": null,
+"f": "",
+"name": "Estadística-Ingeniería Informática",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Alemanes",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Árabes e Islámicos",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": 7.828,
+"campus": null,
+"f": "",
+"name": "Estudios de Asia Oriental Chino",
+"p": 25,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.352,
+"campus": null,
+"f": "",
+"name": "Estudios de Asia Oriental Coreanos",
+"p": 25,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.75,
+"campus": null,
+"f": "",
+"name": "Estudios de Asia Oriental Japoneses",
+"p": 25,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Franceses",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": 10.368,
+"campus": null,
+"f": "",
+"name": "Estudios Globales/Global Studies",
+"p": 40,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Hebreos y Arameos",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": 7.073,
+"campus": null,
+"f": "",
+"name": "Estudios Ingleses",
+"p": 160,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Italianos",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Portugueses y Brasileños",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": 11.527,
+"campus": null,
+"f": "",
+"name": "Farmacia",
+"p": 190,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.362,
+"campus": null,
+"f": "",
+"name": "Farmacia-Gestión de PYMES",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Filología Clásica",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Filología Hispánica",
+"p": 150,
+"src": "no prioritaria extraord."
+},
+{
+"c": 6.165,
+"campus": null,
+"f": "",
+"name": "Filosofía",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.583,
+"campus": null,
+"f": "",
+"name": "Física",
+"p": 55,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 13.64,
+"campus": null,
+"f": "",
+"name": "Física-Matemáticas",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.996,
+"campus": null,
+"f": "",
+"name": "Fisioterapia",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Geografía",
+"p": 25,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Geología",
+"p": 45,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Gestión de Pequeñas y Medianas Empresas",
+"p": 115,
+"src": "no prioritaria ordinaria"
+},
+{
+"c": 8.599,
+"campus": null,
+"f": "",
+"name": "Gestión de PYMES-Relaciones Laborales y Recursos Humanos",
+"p": 20,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Gestión del Turismo",
+"p": 50,
+"src": "no prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Gestión del Turismo-Gestión de PYMES",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Historia",
+"p": 110,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Historia del Arte",
+"p": 70,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Historia y Ciencias de la Música",
+"p": 45,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Humanidades",
+"p": 30,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Información y Documentación",
+"p": 37,
+"src": "no prioritaria extraord."
+},
+{
+"c": 6.375,
+"campus": null,
+"f": "E",
+"name": "Información y Documentación-Ciencia Política y Admón. P.",
+"p": 15,
+"src": "prioritaria extraord."
+},
+{
+"c": 6.657,
+"campus": null,
+"f": "",
+"name": "Información y Documentación-Historia",
+"p": 15,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Agroalimentaria (EPS de Zamora)",
+"p": 30,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Agrícola",
+"p": 50,
+"src": "no prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Civil (EPS de Ávila)",
+"p": 43,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Civil (EPS de Zamora)",
+"p": 80,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Civil-Ing. de la Energía y Recursos Min. (EPS de Ávila)",
+"p": 15,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería de la Energía y Recursos Minerales (EPS de Ávila)",
+"p": 42,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Eléctrica (ETSII de Béjar)",
+"p": 30,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Electrónica Industrial y Automática (ETSII de Béjar)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Eléctrica-Ing. Electrónica Ind.y Aut. (ETSII de Béjar)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Eléctrica-Ingeniería Mecánica (ETSII de Béjar)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Geológica",
+"p": 45,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería en Geoinformación y Geomática (EPS de Ávila)",
+"p": 40,
+"src": "no prioritaria extraord."
+},
+{
+"c": 9.675,
+"campus": null,
+"f": "",
+"name": "Ingeniería Informática",
+"p": 120,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Informática en Sist. de Información (EPS de Zamora)",
+"p": 42,
+"src": "no prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Informática en Sist. de Inf.-Información y Documentación (EPS de Zamora)",
+"p": 16,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Mecánica (EPS de Zamora)",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Mecánica (ETSII de Béjar)",
+"p": 25,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Mecánica-Ing. Electrón. Ind. y Aut.(ETSII de Béjar)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": 7.137,
+"campus": null,
+"f": "",
+"name": "Ingeniería Química",
+"p": 100,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería de Materiales (EPS de Zamora)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería de Materiales-Ingeniería Mecánica (EPS de Zamora)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Lenguas, Literaturas y Culturas Románicas",
+"p": 25,
+"src": "no prioritaria extraord."
+},
+{
+"c": 5.754,
+"campus": null,
+"f": "E",
+"name": "Maestro en Educación Infantil (EU Educ de Ávila)",
+"p": 70,
+"src": "prioritaria extraord."
+},
+{
+"c": 6.039,
+"campus": null,
+"f": "",
+"name": "Maestro en Educación Infantil (EU Mag de Zamora)",
+"p": 65,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.597,
+"campus": null,
+"f": "",
+"name": "Maestro en Educación Infantil",
+"p": 75,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 7.498,
+"campus": null,
+"f": "E",
+"name": "Maestro en Educación Primaria (EU Educ de Ávila)",
+"p": 70,
+"src": "prioritaria extraord."
+},
+{
+"c": 8.774,
+"campus": null,
+"f": "",
+"name": "Maestro en Ed. Primaria-Maestro en Ed. Infantil (EU Educ de Ávila)",
+"p": 20,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 6.78,
+"campus": null,
+"f": "",
+"name": "Maestro en Educación Primaria (EU Mag de Zamora)",
+"p": 75,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.539,
+"campus": null,
+"f": "",
+"name": "Maestro en Ed. Primaria-Maestro en Ed. Infantil (EU Mag de Zamora)",
+"p": 20,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 10.014,
+"campus": null,
+"f": "",
+"name": "Maestro en Educación Primaria",
+"p": 115,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.805,
+"campus": null,
+"f": "",
+"name": "Maestro en Educación Primaria-Maestro en Ed. Infantil",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.996,
+"campus": null,
+"f": "",
+"name": "Matemáticas",
+"p": 35,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 13.2,
+"campus": null,
+"f": "",
+"name": "Medicina",
+"p": 180,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.953,
+"campus": null,
+"f": "",
+"name": "Odontología",
+"p": 30,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 8.841,
+"campus": null,
+"f": "",
+"name": "Pedagogía",
+"p": 75,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 6.774,
+"campus": null,
+"f": "",
+"name": "Pedagogía-Información y Documentación",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Piloto de Aviación Comercial y Operaciones Aéreas",
+"p": 60,
+"src": "no prioritaria extraord."
+},
+{
+"c": 10.571,
+"campus": null,
+"f": "",
+"name": "Psicología",
+"p": 200,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.727,
+"campus": null,
+"f": "",
+"name": "Química",
+"p": 100,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 6.221,
+"campus": null,
+"f": "E",
+"name": "Relaciones Laborales y Recursos Humanos",
+"p": 90,
+"src": "prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Relaciones Laborales y Rec. Hum. (EU de Relaciones Laborales Zamora)",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": 6.297,
+"campus": null,
+"f": "",
+"name": "Sociología",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 7.34,
+"campus": null,
+"f": "",
+"name": "Sociología-Ciencia Política y Administración Pública",
+"p": 15,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.39,
+"campus": null,
+"f": "",
+"name": "Terapia Ocupacional",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 7.004,
+"campus": null,
+"f": "",
+"name": "Trabajo Social",
+"p": 100,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Traducción e Interpretación Alemán",
+"p": 10,
+"src": "no prioritaria ordinaria"
+},
+{
+"c": 5.351,
+"campus": null,
+"f": "E",
+"name": "Traducción e Interpretación Francés",
+"p": 15,
+"src": "prioritaria extraord."
+},
+{
+"c": 10.43,
+"campus": null,
+"f": "",
+"name": "Traducción e Interpretación Inglés",
+"p": 40,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 13.086,
+"campus": null,
+"f": "",
+"name": "Traducción e Interpretación-Derecho",
+"p": 10,
+"src": "prioritaria ordinaria"
+}
+],
+"2023": [
+{
+"c": 8.956,
+"campus": null,
+"f": "",
+"name": "Administración y Dirección de Empresas",
+"p": 150,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.628,
+"campus": null,
+"f": "",
+"name": "Administración y Dirección de Empresas - Derecho",
+"p": 30,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.703,
+"campus": null,
+"f": "",
+"name": "Administración y Dirección de Empresas - Ing. Informática",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 6.81,
+"campus": null,
+"f": "",
+"name": "Administración y Dirección de Empresas - Traduc. e Interpret.",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Antropología",
+"p": 55,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Antropología - Filosofía",
+"p": 10,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Arquitectura Técnica (EPS de Zamora)",
+"p": 125,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Bellas Artes",
+"p": 150,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Biología",
+"p": 180,
+"src": "no prioritaria extraord."
+},
+{
+"c": 12.59,
+"campus": null,
+"f": "",
+"name": "Biotecnología",
+"p": 35,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 13.529,
+"campus": null,
+"f": "",
+"name": "Biotecnología - Farmacia",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ciencia Política y Administración Pública",
+"p": 65,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ciencias Ambientales",
+"p": 100,
+"src": "no prioritaria extraord."
+},
+{
+"c": 10.17,
+"campus": null,
+"f": "",
+"name": "Comunicación y Creación Audiovisual",
+"p": 60,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 8.225,
+"campus": null,
+"f": "",
+"name": "Criminología",
+"p": 145,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.786,
+"campus": null,
+"f": "",
+"name": "Criminología - Derecho",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 7.476,
+"campus": null,
+"f": "",
+"name": "Derecho",
+"p": 205,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 10.5,
+"campus": null,
+"f": "",
+"name": "Derecho - Ciencia Política y Administración Pública",
+"p": 20,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 7.4,
+"campus": null,
+"f": "",
+"name": "Desarrollo de Aplicaciones 3D Interact. y Videojuegos (EPS Zamora)",
+"p": 30,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.067,
+"campus": null,
+"f": "",
+"name": "Economía",
+"p": 80,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.544,
+"campus": null,
+"f": "E",
+"name": "Educación Social",
+"p": 75,
+"src": "prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Educación Social - Información y Documentación",
+"p": 10,
+"src": "no prioritaria extraord."
+},
+{
+"c": 10.498,
+"campus": null,
+"f": "",
+"name": "Enfermería (EU de Enfermería de Ávila)",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 10.53,
+"campus": null,
+"f": "",
+"name": "Enfermería (EU de Enfermeria de Zamora)",
+"p": 60,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.728,
+"campus": null,
+"f": "",
+"name": "Enfermería",
+"p": 90,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estadística",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": 12.419,
+"campus": null,
+"f": "",
+"name": "Estadística - Ingeniería Informática",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Alemanes",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Árabes e Islámicos",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": 7.224,
+"campus": null,
+"f": "",
+"name": "Estudios de Asia Oriental (chino)",
+"p": 25,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 8.628,
+"campus": null,
+"f": "",
+"name": "Estudios de Asia Oriental (coreano)",
+"p": 25,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 8.543,
+"campus": null,
+"f": "",
+"name": "Estudios de Asia Oriental (japonés)",
+"p": 25,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Franceses",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Globales / Global Studies",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Hebreos y Arameos",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Ingleses",
+"p": 160,
+"src": "no prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Italianos",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Portugueses y Brasileños",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": 9.593,
+"campus": null,
+"f": "",
+"name": "Farmacia",
+"p": 190,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.174,
+"campus": null,
+"f": "",
+"name": "Farmacia - Gestión de Pequeñas y Medianas Empresas",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Filología Clásica",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Filología Hispánica",
+"p": 150,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Filosofía",
+"p": 45,
+"src": "no prioritaria extraord."
+},
+{
+"c": 10.965,
+"campus": null,
+"f": "",
+"name": "Física",
+"p": 55,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.894,
+"campus": null,
+"f": "",
+"name": "Física - Matemáticas",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.48,
+"campus": null,
+"f": "",
+"name": "Fisioterapia",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Geografía",
+"p": 25,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Geología",
+"p": 45,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Gestión de Pequeñas y Medianas Empresas",
+"p": 115,
+"src": "no prioritaria extraord."
+},
+{
+"c": 5.77,
+"campus": null,
+"f": "",
+"name": "Gestión de PYMES - Relaciones Laborales y Recursos Humanos",
+"p": 20,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Gestión del Turismo",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Gestión del Turismo - Gestión de Pequeñas y Medianas Empresas",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Historia",
+"p": 110,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Historia del Arte",
+"p": 70,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Historia y Ciencias de la Música",
+"p": 45,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Humanidades",
+"p": 30,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Información y Documentación",
+"p": 37,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Información y Documentación - Ciencia Política y Admón. Pública",
+"p": 15,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Información y Documentación - Historia",
+"p": 15,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Agroalimentaria (EPS de Zamora)",
+"p": 30,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Agrícola",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Civil (EPS de Ávila)",
+"p": 43,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Civil (EPS de Zamora)",
+"p": 80,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ing. Civil - Ing. de la Energía y Recursos Minerales (EPS de Ávila)",
+"p": 15,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería de la Energía y Recursos Minerales (EPS de Ávila)",
+"p": 42,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Eléctrica (ETSII de Béjar)",
+"p": 30,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Electrónica Industrial y Automática (ETSII de Béjar)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ing. Eléctrica - Ing. Electrónica Industrial y Autom. (ETSII de Béjar)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Eléctrica - Ingeniería Mecánica (ETSII de Béjar)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Geológica",
+"p": 45,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería en Geoinformación y Geomática (EPS de Ávila)",
+"p": 40,
+"src": "no prioritaria extraord."
+},
+{
+"c": 9.662,
+"campus": null,
+"f": "",
+"name": "Ingeniería Informática",
+"p": 120,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 5.559,
+"campus": null,
+"f": "E",
+"name": "Ingeniería Informática en Sistemas de Información (EPS de Zamora)",
+"p": 42,
+"src": "prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Informática en Sistemas de Información - Información y Documentación (EPS de Zamora)",
+"p": 16,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Mecánica (EPS de Zamora)",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Mecánica (ETSII de Béjar)",
+"p": 25,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Mecánica - Ing. Electrónica Industrial y Automática (ETSII de Béjar)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Química",
+"p": 100,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería de Materiales (EPS de Zamora)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería de Materiales - Ingeniería Mecánica (EPS de Zamora)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Lenguas, Literaturas y Culturas Románicas",
+"p": 25,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Maestro en Educación Infantil (EU de Educación de Ávila)",
+"p": 70,
+"src": "no prioritaria extraord."
+},
+{
+"c": 6.426,
+"campus": null,
+"f": "E",
+"name": "Maestro en Educación Infantil (EU de Magisterio de Zamora)",
+"p": 65,
+"src": "prioritaria extraord."
+},
+{
+"c": 9.328,
+"campus": null,
+"f": "",
+"name": "Maestro en Educación Infantil",
+"p": 75,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Maestro en Educación Primaria (EU de Educación de Ávila)",
+"p": 70,
+"src": "no prioritaria extraord."
+},
+{
+"c": 9.273,
+"campus": null,
+"f": "",
+"name": "Maestro en Educación Primaria - Maestro en Educación Infantil (EU de Educación de Ávila)",
+"p": 20,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 7.58,
+"campus": null,
+"f": "E",
+"name": "Maestro en Educación Primaria (EU de Magisterio de Zamora)",
+"p": 75,
+"src": "prioritaria extraord."
+},
+{
+"c": 8.442,
+"campus": null,
+"f": "",
+"name": "Maestro en Educación Primaria - Maestro en Educación Infantil (EU de Magisterio de Zamora)",
+"p": 20,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.561,
+"campus": null,
+"f": "",
+"name": "Maestro en Educación Primaria",
+"p": 115,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.859,
+"campus": null,
+"f": "",
+"name": "Maestro en Educación Primaria - Maestro en Educación Infantil",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.97,
+"campus": null,
+"f": "",
+"name": "Matemáticas",
+"p": 35,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.974,
+"campus": null,
+"f": "",
+"name": "Medicina",
+"p": 207,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.558,
+"campus": null,
+"f": "",
+"name": "Odontología",
+"p": 30,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 7.864,
+"campus": null,
+"f": "",
+"name": "Pedagogía",
+"p": 75,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Pedagogía - Información y Documentación",
+"p": 10,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Piloto de Aviación Comercial y Operaciones Aéreas",
+"p": 60,
+"src": "no prioritaria extraord."
+},
+{
+"c": 10.85,
+"campus": null,
+"f": "",
+"name": "Psicología",
+"p": 200,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Química",
+"p": 100,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Relaciones Laborales y Recursos Humanos",
+"p": 90,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Relaciones Laborales y Recursos Humanos (EU de Relaciones Laborales de Zamora)",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Seguridad",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Sociología",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Sociología - Ciencia Política y Administración Pública",
+"p": 15,
+"src": "no prioritaria extraord."
+},
+{
+"c": 6.934,
+"campus": null,
+"f": "E",
+"name": "Terapia Ocupacional",
+"p": 50,
+"src": "prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Trabajo Social",
+"p": 100,
+"src": "no prioritaria extraord."
+},
+{
+"c": 8.868,
+"campus": null,
+"f": "E",
+"name": "Traducción e Interpretación (alemán)",
+"p": 7,
+"src": "prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Traducción e Interpretación (francés)",
+"p": 18,
+"src": "no prioritaria extraord."
+},
+{
+"c": 5.215,
+"campus": null,
+"f": "",
+"name": "Traducción e Interpretación (inglés)",
+"p": 40,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.389,
+"campus": null,
+"f": "",
+"name": "Traducción e Interpretación - Derecho",
+"p": 10,
+"src": "prioritaria ordinaria"
+}
+],
+"2024": [
+{
+"c": 8.435,
+"campus": null,
+"f": "",
+"name": "Administración y Dirección de Empresas",
+"p": 150,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.467,
+"campus": null,
+"f": "",
+"name": "Administración y Dirección de Empresas- Derecho",
+"p": 30,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.249,
+"campus": null,
+"f": "",
+"name": "Administración y Dirección de Empresas-Ing. Informática",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Administración y Dirección de Empresas-Traduc. e Interpret.",
+"p": 10,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Antropología",
+"p": 55,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Antropología-Filosofía",
+"p": 10,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Arquitectura Técnica (EPZ de Zamora)",
+"p": 125,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Audiología General",
+"p": 40,
+"src": "no prioritaria extraord."
+},
+{
+"c": 8.75,
+"campus": null,
+"f": "E",
+"name": "Bellas Artes",
+"p": 150,
+"src": "prioritaria extraord."
+},
+{
+"c": 9.228,
+"campus": null,
+"f": "",
+"name": "Biología",
+"p": 180,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.608,
+"campus": null,
+"f": "",
+"name": "Biotecnología",
+"p": 35,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 13.395,
+"campus": null,
+"f": "",
+"name": "Biotecnología-Farmacia",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ciencia Política y Administración Pública",
+"p": 60,
+"src": "no prioritaria extr."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ciencias Ambientales",
+"p": 100,
+"src": "no prioritaria extraord."
+},
+{
+"c": 8.914,
+"campus": null,
+"f": "",
+"name": "Comunicación y Creación Audiovisual",
+"p": 60,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.558,
+"campus": null,
+"f": "",
+"name": "Criminología",
+"p": 145,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.61,
+"campus": null,
+"f": "",
+"name": "Criminología-Derecho",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.038,
+"campus": null,
+"f": "",
+"name": "Derecho",
+"p": 205,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.293,
+"campus": null,
+"f": "",
+"name": "Derecho- Ciencia Política y Administración Pública",
+"p": 20,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 7.806,
+"campus": null,
+"f": "",
+"name": "Desarrollo de Aplicaciones 3D Int. y Videojuegos (EPS Zamora)",
+"p": 30,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 8.875,
+"campus": null,
+"f": "",
+"name": "Economía",
+"p": 80,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Educación Social",
+"p": 75,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Educación Social-Información y Documentación",
+"p": 10,
+"src": "no prioritaria extraord."
+},
+{
+"c": 10.949,
+"campus": null,
+"f": "",
+"name": "Enfermería (EU de Enfermería de Ávila)",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 10.93,
+"campus": null,
+"f": "",
+"name": "Enfermería (EU de Enfermeria de Zamora)",
+"p": 60,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.991,
+"campus": null,
+"f": "",
+"name": "Enfermería",
+"p": 90,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 8.772,
+"campus": null,
+"f": "",
+"name": "Estadística",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.698,
+"campus": null,
+"f": "",
+"name": "Estadística-Ingeniería Informática",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Alemanes",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Árabes e Islámicos",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios de Asia Oriental Chino",
+"p": 25,
+"src": "no prioritaria ord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios de Asia Oriental Coreanos",
+"p": 25,
+"src": "no prioritaria extraord."
+},
+{
+"c": 9.243,
+"campus": null,
+"f": "E",
+"name": "Estudios de Asia Oriental Japoneses",
+"p": 25,
+"src": "prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Franceses",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": 8.3,
+"campus": null,
+"f": "",
+"name": "Estudios Globales/Global Studies",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Hebreos y Arameos",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Ingleses",
+"p": 160,
+"src": "no prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Italianos",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Portugueses y Brasileños",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": 10.706,
+"campus": null,
+"f": "",
+"name": "Farmacia",
+"p": 190,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.029,
+"campus": null,
+"f": "",
+"name": "Farmacia-Gestión de PYMES",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Filología Clásica",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Filología Hispánica",
+"p": 150,
+"src": "no prioritaria extraord."
+},
+{
+"c": 7.253,
+"campus": null,
+"f": "E",
+"name": "Filosofía",
+"p": 40,
+"src": "prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Filosofía- Ciencia Política y Administración Pública",
+"p": 10,
+"src": "no prioritaria extraord."
+},
+{
+"c": 11.952,
+"campus": null,
+"f": "",
+"name": "Física",
+"p": 55,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 13.361,
+"campus": null,
+"f": "",
+"name": "Física-Matemáticas",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.564,
+"campus": null,
+"f": "",
+"name": "Fisioterapia",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Geografía",
+"p": 25,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Geología",
+"p": 45,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Gestión de Pequeñas y Medianas Empresas",
+"p": 115,
+"src": "no prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Gestión de PYMES-Relaciones Laborales y Recursos Humanos",
+"p": 20,
+"src": "no prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Gestión del Turismo",
+"p": 50,
+"src": "no prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Gestión del Turismo-Gestión de PYMES",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Historia",
+"p": 110,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Historia del Arte",
+"p": 70,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Historia y Ciencias de la Música",
+"p": 45,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Humanidades",
+"p": 30,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Información y Documentación",
+"p": 37,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Información y Documentación-Ciencia Política y Admón. P.",
+"p": 15,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Información y Documentación-Historia",
+"p": 15,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Agroalimentaria (EPS de Zamora)",
+"p": 30,
+"src": "no prioritaria extraord."
+},
+{
+"c": 7.706,
+"campus": null,
+"f": "E",
+"name": "Ingeniería Agrícola",
+"p": 50,
+"src": "prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Civil (EPS de Ávila)",
+"p": 43,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Civil (EPS de Zamora)",
+"p": 80,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Civil-Ing. de la Energía y Recursos Min. (EPS de Ávila)",
+"p": 15,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería de la Energía y Recursos Minerales (EPS de Ávila)",
+"p": 42,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Eléctrica (ETSII de Béjar)",
+"p": 30,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Electrónica Industrial y Automática (ETSII de Béjar)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Eléctrica-Ing. Electrónica Ind.y Aut. (ETSII de Béjar)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Eléctrica-Ingeniería Mecánica (ETSII de Béjar)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Geológica",
+"p": 45,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería en Geoinformación y Geomática (EPS de Ávila)",
+"p": 40,
+"src": "no prioritaria extraord."
+},
+{
+"c": 9.952,
+"campus": null,
+"f": "",
+"name": "Ingeniería Informática",
+"p": 120,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 5.997,
+"campus": null,
+"f": "",
+"name": "Ingeniería Informática en Sist. de Información (EPS de Zamora)",
+"p": 42,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Informática en Sist. de Inf.-Información y Documentación (EPS de Zamora)",
+"p": 16,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Mecánica (EPS de Zamora)",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Mecánica (ETSII de Béjar)",
+"p": 25,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Mecánica-Ing. Electrón. Ind. y Aut.(ETSII de Béjar)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Química",
+"p": 100,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería de Materiales (EPS Zamora)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería de Materiales-Ingeniería Mecánica (EPS de Zamora)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Lenguas, Literaturas y Culturas Románicas",
+"p": 25,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Maestro en Educación Infantil (Facultad de Educación y Turismo de Ávila)",
+"p": 70,
+"src": "no prioritaria extraord."
+},
+{
+"c": 6.224,
+"campus": null,
+"f": "E",
+"name": "Maestro en Educación Infantil (Facultad de Ciencias de la Educación de Zamora)",
+"p": 65,
+"src": "prioritaria extraord."
+},
+{
+"c": 9.091,
+"campus": null,
+"f": "",
+"name": "Maestro en Educación Infantil",
+"p": 75,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Maestro en Educación Primaria (Facultad. de Educación y Turismo de Ávila)",
+"p": 70,
+"src": "no prioritaria extraord."
+},
+{
+"c": 8.71,
+"campus": null,
+"f": "",
+"name": "Maestro en Ed. Primaria-Maestro en Ed. Infantil (Facultad. de Educación y Turismo de Ávila)",
+"p": 20,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 5.22,
+"campus": null,
+"f": "",
+"name": "Maestro en Educación Primaria (Facultad de Ciencias de la Educación de Zamora)",
+"p": 75,
+"src": "prioritaria ord."
+},
+{
+"c": 7.474,
+"campus": null,
+"f": "",
+"name": "Maestro en Ed. Primaria-Maestro en Ed. Infantil (Facultad de Ciencias de la Educación de Zamora)",
+"p": 20,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.684,
+"campus": null,
+"f": "",
+"name": "Maestro en Educación Primaria",
+"p": 115,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.654,
+"campus": null,
+"f": "",
+"name": "Maestro en Educación Primaria-Maestro en Ed. Infantil",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.891,
+"campus": null,
+"f": "",
+"name": "Matemáticas",
+"p": 35,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 13.025,
+"campus": null,
+"f": "",
+"name": "Medicina",
+"p": 207,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.846,
+"campus": null,
+"f": "",
+"name": "Odontología",
+"p": 30,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Pedagogía",
+"p": 75,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Pedagogía-Información y Documentación",
+"p": 10,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Piloto de Aviación Comercial y Operaciones Aéreas",
+"p": 60,
+"src": "no prioritaria extraord."
+},
+{
+"c": 10.77,
+"campus": null,
+"f": "",
+"name": "Psicología",
+"p": 200,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Química",
+"p": 100,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Relaciones Laborales y Recursos Humanos",
+"p": 90,
+"src": "no prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Relaciones Laborales y Rec. Hum. (EU de Relaciones Laborales Zamora)",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Seguridad",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Sociología",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Sociología-Ciencia Política y Administración Pública",
+"p": 15,
+"src": "no prioritaria extraord."
+},
+{
+"c": 7.461,
+"campus": null,
+"f": "",
+"name": "Terapia Ocupacional",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Trabajo Social",
+"p": 100,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Traducción e Interpretación Alemán",
+"p": 7,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Traducción e Interpretación Francés",
+"p": 18,
+"src": "no prioritaria extraord."
+},
+{
+"c": 8.018,
+"campus": null,
+"f": "E",
+"name": "Traducción e Interpretación Inglés",
+"p": 40,
+"src": "prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Traducción e Interpretación-Derecho",
+"p": 10,
+"src": "no prioritaria extr."
+}
+],
+"2025": [
+{
+"c": 8.601,
+"campus": null,
+"f": "",
+"name": "Administración y Dirección de Empresas",
+"p": 150,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 10.194,
+"campus": null,
+"f": "",
+"name": "Administración y Dirección de Empresas- Derecho",
+"p": 30,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.775,
+"campus": null,
+"f": "",
+"name": "Administración y Dirección de Empresas-Ing. Informática",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 10.584,
+"campus": null,
+"f": "E",
+"name": "Administración y Dirección de Empresas-Traduc. e Interpret.",
+"p": 10,
+"src": "prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Antropología",
+"p": 55,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Antropología-Filosofía",
+"p": 10,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Arquitectura Técnica (EPZ de Zamora)",
+"p": 125,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Audiología",
+"p": 40,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Bellas Artes",
+"p": 150,
+"src": "no prioritaria extraord."
+},
+{
+"c": 9.188,
+"campus": null,
+"f": "",
+"name": "Biología",
+"p": 180,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.468,
+"campus": null,
+"f": "",
+"name": "Biotecnología",
+"p": 35,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 13.326,
+"campus": null,
+"f": "",
+"name": "Biotecnología-Farmacia",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ciencia Política y Administración Pública",
+"p": 60,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ciencias Ambientales",
+"p": 100,
+"src": "no prioritaria extraord."
+},
+{
+"c": 9.025,
+"campus": null,
+"f": "",
+"name": "Comunicación y Creación Audiovisual",
+"p": 60,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Criminología",
+"p": 145,
+"src": "no prioritaria extraord."
+},
+{
+"c": 12.123,
+"campus": null,
+"f": "",
+"name": "Criminología-Derecho",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.103,
+"campus": null,
+"f": "",
+"name": "Derecho",
+"p": 205,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.542,
+"campus": null,
+"f": "",
+"name": "Derecho- Ciencia Política y Administración Pública",
+"p": 20,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 6.302,
+"campus": null,
+"f": "",
+"name": "Desarrollo de Aplicaciones 3D Int. y Videojuegos (EPS Zamora)",
+"p": 30,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.04,
+"campus": null,
+"f": "",
+"name": "Economía",
+"p": 80,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Educación Social",
+"p": 75,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Educación Social-Información y Documentación",
+"p": 10,
+"src": "no prioritaria extraord."
+},
+{
+"c": 10.776,
+"campus": null,
+"f": "",
+"name": "Enfermería (EU de Enfermería de Ávila)",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.06,
+"campus": null,
+"f": "",
+"name": "Enfermería (EU de Enfermeria de Zamora)",
+"p": 60,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.04,
+"campus": null,
+"f": "",
+"name": "Enfermería",
+"p": 90,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 6.506,
+"campus": null,
+"f": "",
+"name": "Estadística",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.31,
+"campus": null,
+"f": "",
+"name": "Estadística-Ingeniería Informática",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Alemanes",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Árabes e Islámicos",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios de Asia Oriental Chino",
+"p": 25,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios de Asia Oriental Coreanos",
+"p": 25,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios de Asia Oriental Japoneses",
+"p": 25,
+"src": "no prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Franceses",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": 9.607,
+"campus": null,
+"f": "",
+"name": "Estudios Globales/Global Studies",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Hebreos y Arameos",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Ingleses",
+"p": 160,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Italianos",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Portugueses y Brasileños",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": 10.852,
+"campus": null,
+"f": "",
+"name": "Farmacia",
+"p": 190,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 10.701,
+"campus": null,
+"f": "",
+"name": "Farmacia-Gestión de PYMES",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Filología Clásica",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Filología Hispánica",
+"p": 150,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Filosofía",
+"p": 40,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Filosofía- Ciencia Política y Administración Pública",
+"p": 10,
+"src": "no prioritaria extraord."
+},
+{
+"c": 11.99,
+"campus": null,
+"f": "",
+"name": "Física",
+"p": 55,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.334,
+"campus": null,
+"f": "",
+"name": "Física-Matemáticas",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.591,
+"campus": null,
+"f": "",
+"name": "Fisioterapia",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Geografía",
+"p": 25,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Geología",
+"p": 45,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Gestión de Pequeñas y Medianas Empresas",
+"p": 115,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Gestión de PYMES-Relaciones Laborales y Recursos Humanos",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Gestión del Turismo (Facultad de Educación y Turismo de Ávila)",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Gestión del Turismo-Gestión de PYMES (Facultad de Educación y Turismo de Ávila)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Historia",
+"p": 110,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Historia del Arte",
+"p": 70,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Historia y Ciencias de la Música",
+"p": 45,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Humanidades",
+"p": 30,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Información y Documentación",
+"p": 37,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Información y Documentación-Ciencia Política y Admón. P.",
+"p": 15,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Información y Documentación-Historia",
+"p": 15,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Agroalimentaria (EPS de Zamora)",
+"p": 30,
+"src": "no prioritaria extraord."
+},
+{
+"c": 6.611,
+"campus": null,
+"f": "",
+"name": "Ingeniería Agrícola",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Civil (EPS de Ávila)",
+"p": 43,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Civil (EPS de Zamora)",
+"p": 80,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Civil-Ing. de la Energía y Recursos Min. (EPS de Ávila)",
+"p": 15,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería de la Energía y Recursos Minerales (EPS de Ávila)",
+"p": 42,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Eléctrica (ETSII de Béjar)",
+"p": 30,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Electrónica Industrial y Automática (ETSII de Béjar)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Eléctrica-Ing. Electrónica Ind.y Aut. (ETSII de Béjar)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Eléctrica-Ingeniería Mecánica (ETSII de Béjar)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Geológica",
+"p": 45,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería en Geoinformación y Geomática (EPS de Ávila)",
+"p": 40,
+"src": "no prioritaria extraord."
+},
+{
+"c": 8.846,
+"campus": null,
+"f": "",
+"name": "Ingeniería Informática",
+"p": 120,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 6.863,
+"campus": null,
+"f": "",
+"name": "Ingeniería Informática en Sist. de Información (EPS de Zamora)",
+"p": 42,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Informática en Sist. de Inf.-Información y Documentación (EPS de Zamora)",
+"p": 16,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Mecánica (EPS de Zamora)",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Mecánica (ETSII de Béjar)",
+"p": 25,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Mecánica-Ing. Electrón. Ind. y Aut.(ETSII de Béjar)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Mecatrónica y Robótica (ETSII de Béjar)",
+"p": 30,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Química",
+"p": 100,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería de Materiales (EPS de Zamora)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería de Materiales-Ingeniería Mecánica (EPS de Zamora)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Lenguas, Literaturas y Culturas Románicas",
+"p": 25,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Maestro en Educación Infantil (Facultad de Educación y Turismo de Ávila)",
+"p": 70,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Maestro en Educación Infantil (Facultad de CC. de la Educación de Zamora)",
+"p": 65,
+"src": "no prioritaria extraord."
+},
+{
+"c": 9.305,
+"campus": null,
+"f": "",
+"name": "Maestro en Educación Infantil",
+"p": 75,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Maestro en Educación Primaria (Facultad de Educación y Turismo de Ávila)",
+"p": 70,
+"src": "no prioritaria extraord."
+},
+{
+"c": 9.759,
+"campus": null,
+"f": "",
+"name": "Maestro en Ed. Primaria-Maestro en Ed. Infantil (Facultad de Educación y Turismo de Ávila)",
+"p": 20,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 10.059,
+"campus": null,
+"f": "E",
+"name": "Maestro en Educación Primaria (Facultad de CC. de la Educación de Zamora)",
+"p": 75,
+"src": "prioritaria extraord."
+},
+{
+"c": 10.284,
+"campus": null,
+"f": "",
+"name": "Maestro en Ed. Primaria-Maestro en Ed. Infantil (Facultad de CC. de la Educación de Zamora)",
+"p": 20,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.196,
+"campus": null,
+"f": "",
+"name": "Maestro en Educación Primaria",
+"p": 115,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.886,
+"campus": null,
+"f": "",
+"name": "Maestro en Educación Primaria-Maestro en Ed. Infantil",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.666,
+"campus": null,
+"f": "",
+"name": "Matemáticas",
+"p": 35,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.787,
+"campus": null,
+"f": "",
+"name": "Medicina",
+"p": 207,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.836,
+"campus": null,
+"f": "",
+"name": "Odontología",
+"p": 30,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 7.463,
+"campus": null,
+"f": "",
+"name": "Pedagogía",
+"p": 75,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Pedagogía-Información y Documentación",
+"p": 10,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Piloto de Aviación Comercial y Operaciones Aéreas",
+"p": 60,
+"src": "no prioritaria extraord."
+},
+{
+"c": 10.674,
+"campus": null,
+"f": "",
+"name": "Psicología",
+"p": 200,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Química",
+"p": 100,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Relaciones Laborales y Recursos Humanos",
+"p": 90,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Relaciones Laborales y Rec. Hum. (EU de Relaciones Laborales Zamora)",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Seguridad",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Sociología",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": 7.961,
+"campus": null,
+"f": "",
+"name": "Sociología-Ciencia Política y Administración Pública",
+"p": 15,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 7.811,
+"campus": null,
+"f": "",
+"name": "Terapia Ocupacional",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 7.564,
+"campus": null,
+"f": "E",
+"name": "Trabajo Social",
+"p": 100,
+"src": "prioritaria extraord."
+},
+{
+"c": 10.379,
+"campus": null,
+"f": "",
+"name": "Traducción e Interpretación",
+"p": 65,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.06,
+"campus": null,
+"f": "",
+"name": "Traducción e Interpretación-Derecho",
+"p": 10,
+"src": "prioritaria ordinaria"
+}
+],
+"2026": [
+{
+"c": 8.414,
+"campus": null,
+"f": "",
+"name": "Administración y Dirección de Empresas",
+"p": 150,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.311,
+"campus": null,
+"f": "",
+"name": "Administración y Dirección de Empresas- Derecho",
+"p": 30,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.306,
+"campus": null,
+"f": "",
+"name": "Administración y Dirección de Empresas-Ing. Informática",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Administración y Dirección de Empresas-Traduc. e Interpret.",
+"p": 10,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Antropología",
+"p": 55,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Antropología-Filosofía",
+"p": 10,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Arquitectura Técnica (EPZ de Zamora)",
+"p": 125,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Audiología",
+"p": 40,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Bellas Artes",
+"p": 150,
+"src": "no prioritaria extraord."
+},
+{
+"c": 9.499,
+"campus": null,
+"f": "",
+"name": "Biología",
+"p": 180,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.231,
+"campus": null,
+"f": "",
+"name": "Biotecnología",
+"p": 35,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 13.35,
+"campus": null,
+"f": "",
+"name": "Biotecnología-Farmacia",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 8.009,
+"campus": null,
+"f": "E",
+"name": "Ciencia Política y Administración Pública",
+"p": 60,
+"src": "prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ciencias Ambientales",
+"p": 100,
+"src": "no prioritaria extraord."
+},
+{
+"c": 9.075,
+"campus": null,
+"f": "",
+"name": "Comunicación y Creación Audiovisual",
+"p": 60,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 8.289,
+"campus": null,
+"f": "",
+"name": "Criminología",
+"p": 145,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.191,
+"campus": null,
+"f": "",
+"name": "Derecho",
+"p": 205,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.25,
+"campus": null,
+"f": "",
+"name": "Derecho- Ciencia Política y Administración Pública",
+"p": 20,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 5.886,
+"campus": null,
+"f": "E",
+"name": "Desarrollo de Aplicaciones 3D Int. y Videojuegos (EPS Zamora)",
+"p": 30,
+"src": "prioritaria extraord."
+},
+{
+"c": 11.657,
+"campus": null,
+"f": "",
+"name": "Derecho-Criminología",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.378,
+"campus": null,
+"f": "",
+"name": "Economía",
+"p": 80,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Educación Social",
+"p": 75,
+"src": "no prioritaria extraord."
+},
+{
+"c": 10.73,
+"campus": null,
+"f": "",
+"name": "Enfermería (EU de Enfermería de Ávila)",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 10.864,
+"campus": null,
+"f": "",
+"name": "Enfermería (EU de Enfermeria de Zamora)",
+"p": 60,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.814,
+"campus": null,
+"f": "",
+"name": "Enfermería",
+"p": 90,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 7.273,
+"campus": null,
+"f": "",
+"name": "Estadística",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.518,
+"campus": null,
+"f": "",
+"name": "Estadística-Ingeniería Informática",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Alemanes",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Árabes e Islámicos",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios de Asia Oriental Chino",
+"p": 25,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios de Asia Oriental Coreanos",
+"p": 25,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios de Asia Oriental Japoneses",
+"p": 25,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Franceses",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": 9.901,
+"campus": null,
+"f": "",
+"name": "Estudios Globales/Global Studies",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Hebreos y Arameos",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Ingleses",
+"p": 160,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Italianos",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Estudios Portugueses y Brasileños",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": 11.014,
+"campus": null,
+"f": "",
+"name": "Farmacia",
+"p": 190,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.227,
+"campus": null,
+"f": "",
+"name": "Farmacia-Gestión de PYMES",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Filología Clásica",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Filología Hispánica",
+"p": 150,
+"src": "no prioritaria extraord."
+},
+{
+"c": 9.198,
+"campus": null,
+"f": "E",
+"name": "Filosofía",
+"p": 40,
+"src": "prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Filosofía- Ciencia Política y Administración Pública",
+"p": 10,
+"src": "no prioritaria ordinaria"
+},
+{
+"c": 11.116,
+"campus": null,
+"f": "",
+"name": "Física",
+"p": 55,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.855,
+"campus": null,
+"f": "",
+"name": "Física-Matemáticas",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.639,
+"campus": null,
+"f": "",
+"name": "Fisioterapia",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Geografía",
+"p": 25,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Geología",
+"p": 45,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Gestión de Pequeñas y Medianas Empresas",
+"p": 115,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Gestión de PYMES-Relaciones Laborales y Recursos Humanos",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Gestión del Turismo (Facultad de Educación y Turismo de Ávila)",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Gestión del Turismo-Gestión de PYMES (Facultad de Educación y Turismo de Ávila)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Historia",
+"p": 110,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Historia del Arte",
+"p": 70,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Historia y Ciencias de la Música",
+"p": 45,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Humanidades",
+"p": 30,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Información y Documentación",
+"p": 37,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Información y Documentación-Ciencia Política y Admón. P.",
+"p": 15,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Información y Documentación-Historia",
+"p": 15,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Agroalimentaria (EPS de Zamora)",
+"p": 30,
+"src": "no prioritaria extraord."
+},
+{
+"c": 6.1,
+"campus": null,
+"f": "",
+"name": "Ingeniería Agrícola",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Civil (EPS de Ávila)",
+"p": 43,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Civil (EPS de Zamora)",
+"p": 80,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Civil-Ing. de la Energía y Recursos Min. (EPS de Ávila)",
+"p": 15,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería de la Energía y Recursos Minerales (EPS de Ávila)",
+"p": 42,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Eléctrica (ETSII de Béjar)",
+"p": 30,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Electrónica Industrial y Automática (ETSII de Béjar)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Eléctrica-Ing. Electrónica Ind.y Aut. (ETSII de Béjar)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Eléctrica-Ingeniería Mecánica (ETSII de Béjar)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Geológica",
+"p": 45,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería en Geoinformación y Geomática (EPS de Ávila)",
+"p": 40,
+"src": "no prioritaria extraord."
+},
+{
+"c": 8.556,
+"campus": null,
+"f": "",
+"name": "Ingeniería Informática",
+"p": 120,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Informática en Sist. de Información (EPS de Zamora)",
+"p": 42,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Mecánica (EPS de Zamora)",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Mecánica (ETSII de Béjar)",
+"p": 25,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Mecatrónica y Robótica (ETSII de Béjar)",
+"p": 30,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería Química",
+"p": 100,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Ingeniería de Materiales (EPS de Zamora)",
+"p": 20,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Lenguas, Literaturas y Culturas Románicas",
+"p": 25,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Maestro en Educación Infantil (Facultad de Educación y Turismo de Ávila)",
+"p": 70,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Maestro en Educación Infantil (Facultad de CC. de la Educación de Zamora)",
+"p": 65,
+"src": "no prioritaria extraord."
+},
+{
+"c": 8.911,
+"campus": null,
+"f": "",
+"name": "Maestro en Educación Infantil",
+"p": 75,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Maestro en Educación Primaria (Facultad de Educación y Turismo de Ávila)",
+"p": 70,
+"src": "no prioritaria extraord."
+},
+{
+"c": 9.269,
+"campus": null,
+"f": "",
+"name": "Maestro en Ed. Primaria-Maestro en Ed. Infantil (Facultad de Educación y Turismo de Ávila)",
+"p": 20,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 6.301,
+"campus": null,
+"f": "E",
+"name": "Maestro en Educación Primaria (Facultad de CC. de la Educación de Zamora)",
+"p": 75,
+"src": "prioritaria extraord."
+},
+{
+"c": 9.242,
+"campus": null,
+"f": "",
+"name": "Maestro en Ed. Primaria-Maestro en Ed. Infantil (Facultad de CC. de la Educación de Zamora)",
+"p": 20,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 9.926,
+"campus": null,
+"f": "",
+"name": "Maestro en Educación Primaria",
+"p": 115,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.014,
+"campus": null,
+"f": "",
+"name": "Maestro en Educación Primaria-Maestro en Ed. Infantil",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 10.699,
+"campus": null,
+"f": "",
+"name": "Matemáticas",
+"p": 35,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.589,
+"campus": null,
+"f": "",
+"name": "Medicina",
+"p": 207,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 12.836,
+"campus": null,
+"f": "",
+"name": "Odontología",
+"p": 30,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 5.753,
+"campus": null,
+"f": "",
+"name": "Pedagogía",
+"p": 75,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Piloto de Aviación Comercial y Operaciones Aéreas",
+"p": 60,
+"src": "no prioritaria extraord."
+},
+{
+"c": 10.658,
+"campus": null,
+"f": "",
+"name": "Psicología",
+"p": 200,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Química",
+"p": 100,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Relaciones Laborales y Recursos Humanos",
+"p": 90,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Relaciones Laborales y Rec. Hum. (EU de Relaciones Laborales Zamora)",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Seguridad",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Sociología",
+"p": 50,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Sociología-Ciencia Política y Administración Pública",
+"p": 15,
+"src": "no prioritaria extraord."
+},
+{
+"c": 8.954,
+"campus": null,
+"f": "",
+"name": "Terapia Ocupacional",
+"p": 50,
+"src": "prioritaria ordinaria"
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Trabajo Social",
+"p": 100,
+"src": "no prioritaria extraord."
+},
+{
+"c": null,
+"campus": null,
+"f": "*",
+"name": "Traducción e Interpretación",
+"p": 65,
+"src": "no prioritaria extraord."
+},
+{
+"c": 12.34,
+"campus": null,
+"f": "",
+"name": "Traducción e Interpretación-Derecho",
+"p": 10,
+"src": "prioritaria ordinaria"
+},
+{
+"c": 11.04,
+"campus": null,
+"f": "",
+"name": "Veterinaria",
+"p": 90,
+"src": "prioritaria ordinaria"
+}
+]
+},
+"uva": {
+"2024": [
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "Grado en Ciencias Gastronómicas (Palencia)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "Grado en Enología (Palencia)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "Grado en Ingeniería Agrícola y del Medio Rural (Palencia)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": 5.78,
+"campus": "Palencia",
+"f": "",
+"name": "Grado en Ingeniería Agrícola y del Medio Rural y Grado en Ingeniería de las Industrias Agrarias y Alimentarias (Palencia)",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": 5.929,
+"campus": "Palencia",
+"f": "",
+"name": "Grado en Ingeniería Agrícola y del Medio Rural y Grado en Ingeniería Forestal y del Medio Natural (Palencia)",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "Grado en Ingeniería de las Industrias Agrarias y Alimentarias (Palencia)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "Grado en Ingeniería de las Industrias Agrarias y Alimentarias y Grado en Enología (Palencia)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "Grado en Ingeniería Forestal y del Medio Natural (Palencia)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": 11.036,
+"campus": "Palencia",
+"f": "",
+"name": "Grado en Enfermería (Palencia) (Ca)",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "Grado en Antropología Social y Cultural (Palencia)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "Grado en Educación Infantil (Palencia)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "Grado en Educación Primaria (Palencia)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": 10.011,
+"campus": "Palencia",
+"f": "",
+"name": "Grado en Educación Primaria y Grado en Educación Infantil (Palencia)",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "Grado en Educación Social (Palencia)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "Grado en Ingeniería Informática de Servicios y Aplicaciones (Segovia)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": 10.881,
+"campus": "Segovia",
+"f": "",
+"name": "Grado en Matemáticas y Grado en Ingeniería Informática de Servicios y Aplicaciones (Segovia)",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "Grado en Administración y Dirección de Empresas (Segovia)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "Grado en Comunicación Digital (Segovia)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "Grado en Derecho (Segovia)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "Grado en Publicidad y Relaciones Públicas (Segovia)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "Grado en Publicidad y Relaciones Públicas y Grado en Turismo (Segovia)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "Grado en Relaciones Laborales y Recursos Humanos (Segovia)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "Grado en Turismo (Segovia)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": 8.116,
+"campus": "Segovia",
+"f": "E",
+"name": "Grado en Educación Infantil (Segovia)",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Extraordinaria."
+},
+{
+"c": 5.808,
+"campus": "Segovia",
+"f": "",
+"name": "Grado en Educación Primaria (Segovia)",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": 7.5,
+"campus": "Segovia",
+"f": "",
+"name": "Grado en Educación Primaria y Grado en Educación Infantil (Segovia)",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": 10.887,
+"campus": "Segovia",
+"f": "",
+"name": "Grado en Enfermería (Segovia)",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "Grado en Ingeniería Agrária y Energética (Soria)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "Grado en Ingeniería Forestal: Industrias Forestales (Soria)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": 11.029,
+"campus": "Soria",
+"f": "",
+"name": "Grado en Enfermería (Soria)",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": 10.305,
+"campus": "Soria",
+"f": "",
+"name": "Grado en Fisioterapia (Soria)",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "Grado en Administración y Dirección de Empresas (Soria)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "Grado en Relaciones Laborales y Recursos Humanos (Soria)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "Grado en Relaciones Laborales y Recursos Humanos y Grado en Administración y Dirección de Empresas (Soria)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": 10.141,
+"campus": "Soria",
+"f": "",
+"name": "Grado en Ciencias de la Actividad Física y del Deporte (Soria)",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "Grado en Educación Infantil (Soria)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "Grado en Educación Primaria (Soria)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "Grado en Traducción e Interpretación (Soria)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": 9.004,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Ingeniería Informática",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": 12.26,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Ingeniería Informática y Grado en Estadística",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": 8.464,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Ingeniería de Organización Industrial",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Ingeniería de Tecnologías Industriales",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Ingeniería Eléctrica",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Ingeniería Electrónica Industrial y Automática",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": 10.601,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Ingeniería en Diseño Industrial y Desarrollo de Producto",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Ingeniería Energética",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Ingeniería Mecánica",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Ingeniería Química",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": 8.97,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Fundamentos de Arquitectura",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Ingeniería de Tecnologías de Telecomunicación",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": 9.553,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Ingeniería de Tecnologías de Telecomunicación y Grado en Administración y Dirección de Empresas",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": 9.75,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Estadística",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": 11.198,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Física",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": 13.338,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Física y Grado en Matemáticas",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": 12.024,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Matemáticas",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": 12.799,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Matemáticas y Grado en Ingeniería Informática de Servicios y Aplicaciones (Valladolid)",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Óptica y Optometría",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": 6.18,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Química",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Administración y Dirección de Empresas",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Economía",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Finanzas, Banca y Seguros",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": 8.188,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Marketing e Investigación de Mercados",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Comercio",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": 6.766,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Comercio y Grado en Relaciones Laborales y Recursos Humanos",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": 9.551,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Relaciones Internacionales",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Relaciones Laborales y Recursos Humanos (Palencia)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": 9.017,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Criminología",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": 7.48,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Derecho",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": 10.22,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Derecho y Grado en Administración y Dirección de Empresas",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": 6.298,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Educación Infantil",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": 7.95,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Educación Primaria",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": 8.128,
+"campus": "Valladolid",
+"f": "E",
+"name": "Grado en Educación Social",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Extraordinaria."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Trabajo Social",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": 11.56,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Enfermería",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Español: Lengua y Literatura",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Estudios Clásicos",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Estudios Ingleses",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Filosofía",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Geografía y Planificación Territorial",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Historia",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Historia del Arte",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Historia y Ciencias de la Música",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Lenguas Modernas y sus Literaturas",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "Grado en Periodismo",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos."
+},
+{
+"c": 12.874,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Biomedicina y Terapias Avanzadas",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": 12.29,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Ingeniería Biomédica",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": 8.082,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Logopedia",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": 12.888,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Medicina",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+},
+{
+"c": 9.669,
+"campus": "Valladolid",
+"f": "",
+"name": "Grado en Nutrición Humana y Dietética",
+"p": null,
+"src": "General. Bachillerato con PAEU/Formación Profesional. Prioritaria. Ordinaria."
+}
+],
+"2025": [
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "GRADO EN INGENIERÍA AGRÍCOLA Y DEL MEDIO RURAL",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "GRADO EN INGENIERÍA FORESTAL Y DEL MEDIO NATURAL",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "GRADO EN INGENIERÍA DE LAS INDUSTRIAS AGRA. Y ALIMENTARIAS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "GRADO EN ENOLOGÍA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "GRADO EN INGENIERÍA DE LAS INDUSTRIAS AGRARIAS Y ALIMENTARIAS Y GRADO EN ENOLOGÍA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 8.13,
+"campus": "Palencia",
+"f": "",
+"name": "GRADO EN INGENIERÍA AGRÍCOLA Y DEL MEDIO RURAL Y GRADO EN INGENIERÍA FORESTAL Y DEL MEDIO NATURAL",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 7.384,
+"campus": "Palencia",
+"f": "E",
+"name": "GRADO EN INGENIERÍA AGRÍCOLA Y DEL MEDIO RURAL Y GRADO EN INGENIERÍA DE LAS INDUSTRIAS AGRARIAS Y ALIMENTARIAS",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Extraordinaria"
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "GRADO EN CIENCIAS GASTRONÓMICAS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 10.824,
+"campus": "Palencia",
+"f": "",
+"name": "GRADO EN ENFERMERÍA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 7.46,
+"campus": "Palencia",
+"f": "",
+"name": "GRADO EN EDUCACIÓN INFANTIL",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 9.462,
+"campus": "Palencia",
+"f": "E",
+"name": "GRADO EN EDUCACIÓN PRIMARIA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Extraordinaria"
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "GRADO EN EDUCACIÓN SOCIAL",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 8.659,
+"campus": "Palencia",
+"f": "",
+"name": "GRADO EN EDUCACIÓN PRIMARIA Y GRADO EN EDUCACIÓN INFANTIL",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "GRADO EN ANTROPOLOGÍA SOCIAL Y CULTURAL",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "GRADO EN INGENIERÍA INFORMÁTICA DE SERVICIOS Y APLICACIONES",
+"p": null,
+"src": "General Bach. sin PAU No prioritaria Ordinaria"
+},
+{
+"c": 10.952,
+"campus": "Segovia",
+"f": "",
+"name": "GRADO EN MATEMÁTICAS Y GRADO EN INGENIERÍA INFORMÁTICA DE SERVICIOS Y APLICACIONES",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "GRADO EN TURISMO",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "GRADO EN RELACIONES LABORALES Y RECURSOS HUMANOS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "GRADO EN DERECHO",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "GRADO EN ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "GRADO EN PUBLICIDAD Y RELACIONES PÚBLICAS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "GRADO EN PUBLICIDAD Y RELACIONES PÚBLICAS Y GRADO EN TURISMO",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "GRADO EN COMUNICACIÓN DIGITAL",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 6.857,
+"campus": "Segovia",
+"f": "",
+"name": "GRADO EN EDUCACIÓN INFANTIL",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 7.983,
+"campus": "Segovia",
+"f": "",
+"name": "GRADO EN EDUCACIÓN PRIMARIA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 9.0,
+"campus": "Segovia",
+"f": "",
+"name": "GRADO EN EDUCACIÓN PRIMARIA Y GRADO EN EDUCACIÓN INFANTIL",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 10.806,
+"campus": "Segovia",
+"f": "",
+"name": "GRADO EN ENFERMERÍA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "GRADO EN INGENIERÍA FORESTAL: INDUSTRIAS FORESTALES",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "GRADO EN INGENIERÍA AGRARIA Y ENERGÉTICA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 10.303,
+"campus": "Soria",
+"f": "",
+"name": "GRADO EN FISIOTERAPIA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 10.812,
+"campus": "Soria",
+"f": "",
+"name": "GRADO EN ENFERMERÍA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "GRADO EN ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "GRADO EN RELACIONES LABORALES Y RECURSOS HUMANOS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "GRADO EN RELACIONES LABORALES Y RECURSOS HUMANOS Y GRADO EN ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "GRADO EN EDUCACIÓN INFANTIL",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "GRADO EN EDUCACIÓN PRIMARIA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 10.253,
+"campus": "Soria",
+"f": "",
+"name": "GRADO EN CIENCIAS DE LA ACTIVIDAD FÍSICA Y DEL DEPORTE",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "GRADO EN TRADUCCIÓN E INTERPRETACIÓN",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN INGENIERÍA QUÍMICA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN INGENIERÍA DE TECNOLOGÍAS INDUSTRIALES",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN INGENIERÍA MECÁNICA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN INGENIERÍA ELÉCTRICA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN INGENIERÍA ELECTRÓNICA INDUSTRIAL Y AUTOMÁTICA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 9.708,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN INGENIERÍA EN DISEÑO INDUSTRIAL Y DESARROLLO DE PRODUCTO",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 9.453,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN INGENIERÍA DE ORGANIZACIÓN INDUSTRIAL",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN INGENIERÍA ENERGÉTICA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 8.232,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN INGENIERÍA INFORMÁTICA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 11.046,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN INGENIERÍA INFORMÁTICA Y GRADO EN ESTADÍSTICA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 8.949,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN FUNDAMENTOS DE ARQUITECTURA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN INGENIERÍA DE TECNOLOGÍAS DE TELECOMUNICACIÓN",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN INGENIERÍA DE TECNOLOGÍAS DE TELECOMUNICACIÓN Y GRADO EN ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 5.854,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN QUÍMICA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 11.265,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN FÍSICA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 11.988,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN MATEMÁTICAS",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 9.238,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN ESTADÍSTICA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 8.09,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN ÓPTICA Y OPTOMETRÍA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 13.092,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN MATEMÁTICAS Y GRADO EN INGENIERÍA EN INFORMÁTICA DE SERVICIOS Y APLICACIONES",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 13.35,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN FÍSICA Y GRADO EN MATEMÁTICAS",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 11.753,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN FÍSICA Y GRADO EN QUÍMICA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN ECONOMÍA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN FINANZAS, BANCA Y SEGUROS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 8.549,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN MARKETING E INVESTIGACIÓN DE MERCADOS",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN COMERCIO",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN RELACIONES LABORALES Y RRHH (PALENCIA)(PRESENCIAL/SEMIPRESE.)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 8.595,
+"campus": "Valladolid",
+"f": "E",
+"name": "GRADO EN COMERCIO Y GRADO EN RELACIONES LABORALES Y RECURSOS HUMANOS",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Extraordinaria"
+},
+{
+"c": 9.248,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN RELACIONES INTERNACIONALES",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 6.875,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN DERECHO",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 10.276,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN DERECHO Y GRADO EN ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 8.872,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN CRIMINOLOGÍA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 7.19,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN EDUCACIÓN INFANTIL",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 8.846,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN EDUCACIÓN PRIMARIA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN EDUCACIÓN SOCIAL",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN TRABAJO SOCIAL",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 11.392,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN ENFERMERÍA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN GEOGRAFÍA Y PLANIFICACIÓN TERRITORIAL",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN HISTORIA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN HISTORIA DEL ARTE",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN ESPAÑOL: LENGUA Y LITERATURA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN LENGUAS MODERNAS Y SUS LITERATURAS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN ESTUDIOS INGLESES",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN ESTUDIOS CLÁSICOS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN FILOSOFÍA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN PERIODISMO",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN HISTORIA Y CIENCIAS DE LA MUSICA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 12.72,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN MEDICINA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 6.78,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN LOGOPEDIA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 9.86,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN NUTRICIÓN HUMANA Y DIETÉTICA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 12.062,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN INGENIERÍA BIOMÉDICA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 12.769,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN BIOMEDICINA Y TERAPIAS AVANZADAS",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+}
+],
+"2026": [
+{
+"c": 9.789,
+"campus": "Palencia",
+"f": "",
+"name": "GRADO EN BIOTECNOLOGÍA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "GRADO EN INGENIERÍA AGRÍCOLA Y DEL MEDIO RURAL",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "GRADO EN INGENIERÍA FORESTAL Y DEL MEDIO NATURAL",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "GRADO EN INGENIERÍA DE LAS INDUSTRIAS AGRA. Y ALIMENTARIAS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "GRADO EN ENOLOGÍA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "GRADO EN INGENIERÍA DE LAS INDUSTRIAS AGRARIAS Y ALIMENTARIAS Y GRADO EN ENOLOGÍA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "GRADO EN INGENIERÍA AGRÍCOLA Y DEL MEDIO RURAL Y GRADO EN INGENIERÍA FORESTAL Y DEL MEDIO NATURAL",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "GRADO EN INGENIERÍA AGRÍCOLA Y DEL MEDIO RURAL Y GRADO EN INGENIERÍA DE LAS INDUSTRIAS AGRARIAS Y ALIMENTARIAS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "GRADO EN CIENCIAS GASTRONÓMICAS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 10.943,
+"campus": "Palencia",
+"f": "",
+"name": "GRADO EN ENFERMERÍA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 6.8,
+"campus": "Palencia",
+"f": "",
+"name": "GRADO EN EDUCACIÓN INFANTIL",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 8.908,
+"campus": "Palencia",
+"f": "E",
+"name": "GRADO EN EDUCACIÓN PRIMARIA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Extraordinaria"
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "GRADO EN EDUCACIÓN SOCIAL",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 10.394,
+"campus": "Palencia",
+"f": "E",
+"name": "GRADO EN EDUCACIÓN PRIMARIA Y GRADO EN EDUCACIÓN INFANTIL",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Extraordinaria"
+},
+{
+"c": null,
+"campus": "Palencia",
+"f": "*",
+"name": "GRADO EN ANTROPOLOGÍA SOCIAL Y CULTURAL",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "GRADO EN INGENIERÍA INFORMÁTICA DE SERVICIOS Y APLICACIONES",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "GRADO EN MATEMÁTICAS Y GRADO EN INGENIERÍA INFORMÁTICA DE SERVICIOS Y APLICACIONES",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "GRADO EN TURISMO",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "GRADO EN RELACIONES LABORALES Y RECURSOS HUMANOS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 5.8,
+"campus": "Segovia",
+"f": "E",
+"name": "GRADO EN DERECHO",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Extraordinaria"
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "GRADO EN ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "GRADO EN PUBLICIDAD Y RELACIONES PÚBLICAS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "GRADO EN PUBLICIDAD Y RELACIONES PÚBLICAS Y GRADO EN TURISMO",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "GRADO EN COMUNICACIÓN DIGITAL",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 8.33,
+"campus": "Segovia",
+"f": "E",
+"name": "GRADO EN EDUCACIÓN INFANTIL",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Extraordinaria"
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "GRADO EN EDUCACIÓN PRIMARIA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Segovia",
+"f": "*",
+"name": "GRADO EN EDUCACIÓN PRIMARIA Y GRADO EN EDUCACIÓN INFANTIL",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 10.8,
+"campus": "Segovia",
+"f": "",
+"name": "GRADO EN ENFERMERÍA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "GRADO EN INGENIERÍA FORESTAL: INDUSTRIAS FORESTALES",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "GRADO EN INGENIERÍA AGRARIA Y ENERGÉTICA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 10.339,
+"campus": "Soria",
+"f": "",
+"name": "GRADO EN FISIOTERAPIA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 10.867,
+"campus": "Soria",
+"f": "",
+"name": "GRADO EN ENFERMERÍA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "GRADO EN ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "GRADO EN RELACIONES LABORALES Y RECURSOS HUMANOS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "GRADO EN RELACIONES LABORALES Y RECURSOS HUMANOS Y GRADO EN ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "GRADO EN EDUCACIÓN INFANTIL",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 5.349,
+"campus": "Soria",
+"f": "",
+"name": "GRADO EN EDUCACIÓN PRIMARIA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 9.294,
+"campus": "Soria",
+"f": "",
+"name": "GRADO EN CIENCIAS DE LA ACTIVIDAD FÍSICA Y DEL DEPORTE",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Soria",
+"f": "*",
+"name": "GRADO EN TRADUCCIÓN E INTERPRETACIÓN",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN INGENIERÍA QUÍMICA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 7.58,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN INGENIERÍA DE TECNOLOGÍAS INDUSTRIALES",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN INGENIERÍA MECÁNICA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN INGENIERÍA ELÉCTRICA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN INGENIERÍA ELECTRÓNICA INDUSTRIAL Y AUTOMÁTICA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 10.628,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN INGENIERÍA EN DISEÑO INDUSTRIAL Y DESARROLLO DE PRODUCTO",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 10.153,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN INGENIERÍA DE ORGANIZACIÓN INDUSTRIAL",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN INGENIERÍA ENERGÉTICA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 8.039,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN INGENIERÍA INFORMÁTICA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 11.918,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN INGENIERÍA INFORMÁTICA Y GRADO EN ESTADÍSTICA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 9.075,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN FUNDAMENTOS DE ARQUITECTURA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN INGENIERÍA DE TECNOLOGÍAS DE TELECOMUNICACIÓN",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN INGENIERÍA DE TECNOLOGÍAS DE TELECOMUNICACIÓN Y GRADO EN ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN QUÍMICA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 10.511,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN FÍSICA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN MATEMÁTICAS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 8.96,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN ESTADÍSTICA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 5.728,
+"campus": "Valladolid",
+"f": "E",
+"name": "GRADO EN ÓPTICA Y OPTOMETRÍA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Extraordinaria"
+},
+{
+"c": 11.918,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN MATEMÁTICAS Y GRADO EN INGENIERÍA EN INFORMÁTICA DE SERVICIOS Y APLICACIONES",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 12.825,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN FÍSICA Y GRADO EN MATEMÁTICAS",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 11.902,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN FÍSICA Y GRADO EN QUÍMICA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN ECONOMÍA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN FINANZAS, BANCA Y SEGUROS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 9.056,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN MARKETING E INVESTIGACIÓN DE MERCADOS",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN COMERCIO",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN RELACIONES LABORALES Y RRHH (PALENCIA)(PRESENCIAL/SEMIPRESE.)",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN COMERCIO Y GRADO EN RELACIONES LABORALES Y RECURSOS HUMANOS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 9.769,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN RELACIONES INTERNACIONALES",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 6.75,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN DERECHO",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 10.299,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN DERECHO Y GRADO EN ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 8.532,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN CRIMINOLOGÍA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 8.44,
+"campus": "Valladolid",
+"f": "E",
+"name": "GRADO EN EDUCACIÓN INFANTIL",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Extraordinaria"
+},
+{
+"c": 8.372,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN EDUCACIÓN PRIMARIA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN EDUCACIÓN SOCIAL",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN TRABAJO SOCIAL",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 11.44,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN ENFERMERÍA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN GEOGRAFÍA Y PLANIFICACIÓN TERRITORIAL",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN HISTORIA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN HISTORIA DEL ARTE",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN ESPAÑOL: LENGUA Y LITERATURA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN LENGUAS MODERNAS Y SUS LITERATURAS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN ESTUDIOS INGLESES",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN ESTUDIOS CLÁSICOS",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN FILOSOFÍA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN PERIODISMO",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": null,
+"campus": "Valladolid",
+"f": "*",
+"name": "GRADO EN HISTORIA Y CIENCIAS DE LA MUSICA",
+"p": null,
+"src": "Accedieron todos los solicitantes que reunían requisitos"
+},
+{
+"c": 12.8,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN BIOMEDICINA Y TERAPIAS AVANZADAS",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 11.489,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN FARMACIA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 11.955,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN INGENIERÍA BIOMÉDICA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 7.876,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN LOGOPEDIA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 12.602,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN MEDICINA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+},
+{
+"c": 10.014,
+"campus": "Valladolid",
+"f": "",
+"name": "GRADO EN NUTRICIÓN HUMANA Y DIETÉTICA",
+"p": null,
+"src": "General PAU/Form.Prof. Prioritaria Ordinaria"
+}
+]
+}
+}
