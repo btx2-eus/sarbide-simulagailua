@@ -1,0 +1,7992 @@
+{
+"weights": {
+"41041": {
+"name": "d'Empreses i Gestió de la Innovació / Màrqueting i Comunitats \"Tecnocampus\" (Simultaneïtat)",
+"uni": "UPF",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"41035": {
+"name": "d'Empreses i Gestió de la Innovació / Turisme i Gestió del \"Tecnocampus\" (Simultaneïtat)",
+"uni": "UPF",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.1,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"11033": {
+"name": "i Direcció d'Empreses",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"21014": {
+"name": "i Direcció d'Empreses",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"21099": {
+"name": "i Direcció d'Empreses (Docència en Anglès)",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"61077": {
+"name": "i Direcció d'Empreses i Transformació de Negocis \"Centre EAE\"",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"41008": {
+"name": "i Direcció d'Empreses",
+"uni": "UPF",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"61003": {
+"name": "i Direcció d'Empreses",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"61069": {
+"name": "i Direcció d'Empreses (Igualada)",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"81095": {
+"name": "i Direcció d'Empreses",
+"uni": "UdG",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"71002": {
+"name": "i Direcció d'Empreses (Reus)",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"71004": {
+"name": "i Direcció d'Empreses (Tortosa)",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"71063": {
+"name": "i Direcció d'Empreses \"IGEMA\"",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"91003": {
+"name": "i Direcció d'Empreses",
+"uni": "UVic-UCC",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"91042": {
+"name": "i Direcció d'Empreses (Campus Manresa)",
+"uni": "UVic-UCC",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"11064": {
+"name": "i Direcció d'Empreses / Dret (Simultaneïtat)",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"21098": {
+"name": "i Direcció d'Empreses / Dret (Simultaneïtat)",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"61035": {
+"name": "i Direcció d'Empreses / Dret (Simultaneïtat)",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"81090": {
+"name": "i Direcció d'Empreses / Dret (Simultaneïtat)",
+"uni": "UdG",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"71055": {
+"name": "i Direcció d'Empreses / Dret (Simultaneïtat)",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"81096": {
+"name": "i Direcció d'Empreses / Economia (Simultaneïtat)",
+"uni": "UdG",
+"w": {
+"kimika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"geografia": 0.2,
+"enpresa": 0.2,
+"fisika": 0.2,
+"biologia": 0.2
+}
+},
+"41036": {
+"name": "d'Empreses i Gestió de la Innovació \"Tecnocampus\" en Anglès)",
+"uni": "UPF",
+"w": {
+"kimika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"geografia": 0.2,
+"enpresa": 0.2,
+"fisika": 0.2,
+"biologia": 0.2
+}
+},
+"41029": {
+"name": "d'Empreses i Gestió de la Innovació \"Tecnocampus\"",
+"uni": "UPF",
+"w": {
+"kimika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"geografia": 0.2,
+"enpresa": 0.2,
+"fisika": 0.2,
+"biologia": 0.2
+}
+},
+"81091": {
+"name": "i Direcció d'Empreses / Enginyeria en Tecnologies Industrials",
+"uni": "UdG",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2,
+"biologia": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2
+}
+},
+"61070": {
+"name": "i Direcció d'Empreses / Enginyeria en Organització Industrial i (simultaneïtat)",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2,
+"teknika_grafikoak": 0.1,
+"teknologia": 0.2
+}
+},
+"41034": {
+"name": "i Direcció d'Empreses - Economia / Dret (Agrupació de",
+"uni": "UPF",
+"w": {
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2,
+"geografia": 0.2,
+"enpresa": 0.2,
+"fisika": 0.2,
+"biologia": 0.2
+}
+},
+"61036": {
+"name": "i Direcció d'Empreses / Enginyeria Informàtica (Simultaneïtat)",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2,
+"geografia": 0.2
+}
+},
+"71053": {
+"name": "i Direcció d'Empreses / Finances i Comptabilitat",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"71079": {
+"name": "i Direcció d'Empreses / Màrqueting \"ESIC\" (simultaneïtat) / Barcelona",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"71080": {
+"name": "i Direcció d'Empreses / Màrqueting \"ESIC\" (simultaneïtat) / Barcelona",
+"uni": "URV",
+"w": {
+"matematika": 0.2,
+"mate_gz": 0.2,
+"fisika": 0.2,
+"biologia": 0.2,
+"geografia": 0.2,
+"enpresa": 0.2,
+"kimika": 0.2
+}
+},
+"11095": {
+"name": "i Direcció d'Empreses / Química (Simultaneïtat)",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2
+}
+},
+"11090": {
+"name": "i Direcció d'Empreses / Sociologia (Simultaneïtat)",
+"uni": "UB",
+"w": {
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1,
+"kimika": 0.2,
+"artearen_historia": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"enpresa": 0.2,
+"fisika": 0.2,
+"biologia": 0.2
+}
+},
+"61053": {
+"name": "i Direcció d'Empreses / Turisme (Simultaneïtat)",
+"uni": "UdL",
+"w": {
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2,
+"artearen_historia": 0.2,
+"geografia": 0.2,
+"enpresa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"11125": {
+"name": "i Direcció Pública",
+"uni": "UB",
+"w": {
+"fisika": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"artearen_historia": 0.1,
+"biologia": 0.1,
+"greziera": 0.1,
+"latina": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1,
+"kimika": 0.1,
+"teknologia": 0.2
+}
+},
+"71003": {
+"name": "",
+"uni": "URV",
+"w": {
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"71049": {
+"name": "i Evolució Humana (Virtual o Semipresencial)",
+"uni": "URV/UOC",
+"w": {
+"geografia": 0.2,
+"musika_historia": 0.1,
+"greziera": 0.2,
+"latina": 0.2,
+"mate_gz": 0.2
+}
+},
+"11001": {
+"name": "Social i Cultural",
+"uni": "UB",
+"w": {
+"geografia": 0.2,
+"musika_historia": 0.1,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"21152": {
+"name": "Social i Cultural",
+"uni": "UAB",
+"w": {
+"geografia": 0.2,
+"musika_historia": 0.1,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"11029": {
+"name": "",
+"uni": "UB",
+"w": {
+"oinarri_artistikoak": 0.2,
+"geologia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"21146": {
+"name": "",
+"uni": "UAB",
+"w": {
+"oinarri_artistikoak": 0.2,
+"geologia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"11096": {
+"name": "/ Història (Simultaneïtat)",
+"uni": "UB",
+"w": {
+"oinarri_artistikoak": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2
+}
+},
+"71087": {
+"name": "Estudis d'",
+"uni": "URV",
+"w": {
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.1,
+"geografia": 0.1,
+"geologia": 0.1,
+"artearen_historia": 0.2,
+"matematika": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.1
+}
+},
+"31078": {
+"name": "Estudis d' (Barcelona)",
+"uni": "UPC",
+"w": {
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.1,
+"geografia": 0.1,
+"geologia": 0.1,
+"artearen_historia": 0.2,
+"matematika": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.1
+}
+},
+"31079": {
+"name": "Estudis d' (Sant Cugat del Vallès)",
+"uni": "UPC",
+"w": {
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.1,
+"geografia": 0.1,
+"geologia": 0.1,
+"artearen_historia": 0.2,
+"matematika": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.1
+}
+},
+"81057": {
+"name": "Estudis d'",
+"uni": "UdG",
+"w": {
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.1,
+"geografia": 0.1,
+"geologia": 0.1,
+"artearen_historia": 0.2,
+"matematika": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.1
+}
+},
+"31016": {
+"name": "Tècnica i Edificació",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1,
+"geologia": 0.2,
+"artearen_historia": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknika_grafikoak": 0.1,
+"teknologia": 0.2,
+"biologia": 0.1
+}
+},
+"81045": {
+"name": "Escèniques \"ERAM\"",
+"uni": "UdG",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"oinarri_artistikoak": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2
+}
+},
+"21020": {
+"name": "i Disseny \"Massana\"",
+"uni": "UAB",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.1,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"oinarri_artistikoak": 0.2,
+"artearen_historia": 0.2,
+"latina": 0.2,
+"matematika": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.2
+}
+},
+"91063": {
+"name": "General",
+"uni": "UVic-UCC",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2
+}
+},
+"11099": {
+"name": "Arts",
+"uni": "UB",
+"w": {
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"oinarri_artistikoak": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"91059": {
+"name": "Arts \"BAU\"",
+"uni": "UVic-UCC",
+"w": {
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"oinarri_artistikoak": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"91917": {
+"name": "(Docència en Anglès)",
+"uni": "UPC/UB/ UAB/UPF",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"11002": {
+"name": "",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"21009": {
+"name": "",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"81065": {
+"name": "Tècnica i Edificació (Semipresencial)",
+"uni": "UdG",
+"w": {
+"biologia": 0.1,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1,
+"geologia": 0.2,
+"artearen_historia": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknika_grafikoak": 0.1,
+"teknologia": 0.2
+}
+},
+"81020": {
+"name": "Tècnica i Edificació",
+"uni": "UdG",
+"w": {
+"teknologia": 0.2,
+"kimika": 0.2,
+"teknika_grafikoak": 0.1,
+"matematika": 0.2,
+"artearen_historia": 0.1,
+"geologia": 0.2,
+"enpresa": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"marrazketa_teknikoa": 0.2,
+"biologia": 0.1
+}
+},
+"61016": {
+"name": "Tècnica i Edificació",
+"uni": "UdL",
+"w": {
+"teknologia": 0.2,
+"kimika": 0.2,
+"teknika_grafikoak": 0.1,
+"matematika": 0.2,
+"artearen_historia": 0.1,
+"geologia": 0.2,
+"enpresa": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"marrazketa_teknikoa": 0.2,
+"biologia": 0.1
+}
+},
+"81006": {
+"name": "",
+"uni": "UdG",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"91018": {
+"name": "",
+"uni": "UVic-UCC",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"21008": {
+"name": "Ambiental",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"81047": {
+"name": "/ Biotecnologia (Simultaneïtat)",
+"uni": "UdG",
+"w": {
+"matematika": 0.2,
+"kimika": 0.2,
+"geologia": 0.2,
+"fisika": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1
+}
+},
+"81048": {
+"name": "/ Ciències Ambientals (Simultaneïtat)",
+"uni": "UdG",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"91058": {
+"name": "",
+"uni": "UVic-UCC",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"11003": {
+"name": "",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"21011": {
+"name": "",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"71005": {
+"name": "i Biologia Molecular",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"71054": {
+"name": "i Biologia Molecular / Biotecnologia (Simultaneïtat)",
+"uni": "URV",
+"w": {
+"matematika": 0.2,
+"kimika": 0.2,
+"fisika": 0.2,
+"biologia": 0.2
+}
+},
+"11004": {
+"name": "",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"21012": {
+"name": "",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"61005": {
+"name": "",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"81007": {
+"name": "",
+"uni": "UdG",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"71006": {
+"name": "",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"31089": {
+"name": "i Enginyeria de Dades",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.1,
+"enpresa": 0.1,
+"teknologia": 0.1
+}
+},
+"61040": {
+"name": "i Producció Animal / Veterinària (Simultaneïtat)",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"11054": {
+"name": "i Tecnologia dels Aliments",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.1
+}
+},
+"21021": {
+"name": "i Tecnologia dels Aliments",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.1
+}
+},
+"61008": {
+"name": "i Tecnologia dels Aliments",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.1
+}
+},
+"11121": {
+"name": "Política i de l'Administració",
+"uni": "UB",
+"w": {
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"11120": {
+"name": "Política i de l'Administració / Dret (Simultaneïtat)",
+"uni": "UB",
+"w": {
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"21013": {
+"name": "Política i Gestió Pública",
+"uni": "UAB",
+"w": {
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"21104": {
+"name": "Política i Gestió Pública / Dret (Simultaneïtat)",
+"uni": "UAB",
+"w": {
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"21125": {
+"name": "Política i Gestió Pública / Sociologia (Simultaneïtat)",
+"uni": "UAB",
+"w": {
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1,
+"kimika": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.1,
+"biologia": 0.2
+}
+},
+"21137": {
+"name": "Tecnologia i Humanitats",
+"uni": "UAB/UAM/ UC3M",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.1,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.1,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"21131": {
+"name": "",
+"uni": "UAB/UAM/ UC3M",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.1,
+"kimika": 0.2
+}
+},
+"11005": {
+"name": "Ambientals",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"21147": {
+"name": "Ambientals",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"81008": {
+"name": "Ambientals",
+"uni": "UdG",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"11109": {
+"name": "- ENTI",
+"uni": "UB",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"teknologia": 0.2
+}
+},
+"71056": {
+"name": "/ Enginyeria Informàtica (Simultaneïtat)",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"enpresa": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"91004": {
+"name": "",
+"uni": "UVic-UCC",
+"w": {
+"matematika": 0.2,
+"kimika": 0.2,
+"fisika": 0.2,
+"biologia": 0.2
+}
+},
+"21151": {
+"name": "Ambientals / Geologia (Simultaneïtat)",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"11006": {
+"name": "Biomèdiques",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"21010": {
+"name": "Biomèdiques",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"41071": {
+"name": "Biomèdiques",
+"uni": "UPF",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"61004": {
+"name": "Biomèdiques",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"11007": {
+"name": "de l'Activitat Física i de l'Esport",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"musika_historia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.1,
+"kimika": 0.2
+}
+},
+"41038": {
+"name": "de l'Activitat Física i de l'Esport \"Tecnocampus\"",
+"uni": "UPF",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"musika_historia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.1,
+"kimika": 0.2
+}
+},
+"61007": {
+"name": "de l'Activitat Física i de l'Esport",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"musika_historia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.1,
+"kimika": 0.2
+}
+},
+"61071": {
+"name": "de l'Activitat Física i de l'Esport (La Seu d'Urgell)",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"musika_historia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.1,
+"kimika": 0.2
+}
+},
+"81082": {
+"name": "de l'Activitat Física i de l'Esport \"EUSES\"",
+"uni": "UdG",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"musika_historia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.1,
+"kimika": 0.2
+}
+},
+"71086": {
+"name": "de l'Activitat Física i de l'Esport \"EUSES\"",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"musika_historia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.1,
+"kimika": 0.2
+}
+},
+"91001": {
+"name": "de l'Activitat Física i de l'Esport",
+"uni": "UVic-UCC",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"musika_historia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.1,
+"kimika": 0.2
+}
+},
+"61038": {
+"name": "de l'Activitat Física i de l'Esport / Educació Primària (Simultaneïtat)",
+"uni": "UdL",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"61039": {
+"name": "de l'Activitat Física i de l'Esport / Fisioteràpia (Simultaneïtat)",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"musika_historia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"81086": {
+"name": "de l'Activitat Física i de l'Esport / Fisioteràpia \"EUSES\"",
+"uni": "UdG",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"musika_historia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"71088": {
+"name": "de l'Activitat Física i de l'Esport / Fisioteràpia \"EUSES\"",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"musika_historia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"11077": {
+"name": "del Mar",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"geologia": 0.2
+}
+},
+"41009": {
+"name": "Empresarials - Management",
+"uni": "UPF",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2,
+"geografia": 0.2,
+"enpresa": 0.2
+}
+},
+"31096": {
+"name": "i Tecnologies del Mar",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"31138": {
+"name": "i Tecnologies del Mar / Enginyeria Ambiental (simultaneïtat)",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"41010": {
+"name": "Polítiques i de l'Administració",
+"uni": "UPF",
+"w": {
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"81010": {
+"name": "Polítiques i de l'Administració",
+"uni": "UdG",
+"w": {
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"81054": {
+"name": "Polítiques i de l'Administració / Dret (Simultaneïtat)",
+"uni": "UdG",
+"w": {
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"11105": {
+"name": "\"ESCAC\"",
+"uni": "UB",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"81092": {
+"name": "polítiques i de l'Administració / Comunicació Cultural",
+"uni": "UdG",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2
+}
+},
+"41037": {
+"name": "de l'Activitat Física i de l'Esport / Fisioteràpia \"Tecnocampus\"",
+"uni": "UPF",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"musika_historia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"21117": {
+"name": "de l'Antiguitat",
+"uni": "UAB",
+"w": {
+"oinarri_artistikoak": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2
+}
+},
+"11113": {
+"name": "Culinàries i Gastronòmiques \"CETT\"",
+"uni": "UB",
+"w": {
+"kimika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"enpresa": 0.2,
+"fisika": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"91055": {
+"name": "de l'Activitat Física i de l'Esport / Educació Primària (Menció en Física) (Simultaneïtat)",
+"uni": "UVic-UCC",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"21085": {
+"name": "Audiovisual",
+"uni": "UAB",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"41002": {
+"name": "Audiovisual",
+"uni": "UPF",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"71007": {
+"name": "Audiovisual",
+"uni": "URV",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"91006": {
+"name": "Audiovisual",
+"uni": "UVic-UCC",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"81005": {
+"name": "Audiovisual i Multimèdia \"ERAM\"",
+"uni": "UdG",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.1,
+"artearen_historia": 0.2
+}
+},
+"11098": {
+"name": "Audiovisual / Gestió d'Informació i Documentació Digital",
+"uni": "UB",
+"w": {
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"fisika": 0.1,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.1,
+"teknika_grafikoak": 0.2,
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.1
+}
+},
+"81068": {
+"name": "Cultural",
+"uni": "UdG",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2
+}
+},
+"21121": {
+"name": "de les Organitzacions",
+"uni": "UAB",
+"w": {
+"zientzia_orokorrak": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"teknika_grafikoak": 0.2,
+"mate_gz": 0.2,
+"enpresa": 0.2
+}
+},
+"21126": {
+"name": "Interactiva",
+"uni": "UAB",
+"w": {
+"zientzia_orokorrak": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2,
+"artearen_historia": 0.2,
+"teknologia": 0.2
+}
+},
+"11117": {
+"name": "i Indústries Culturals",
+"uni": "UB",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"korua": 0.1,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"61009": {
+"name": "i Periodisme Audiovisuals",
+"uni": "UdL",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"zientzia_orokorrak": 0.1,
+"korua": 0.1,
+"marrazketa_artistikoa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"61042": {
+"name": "de la Natura / Enginyeria Forestal (Simultaneïtat)",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"11100": {
+"name": "- Restauració de Béns Culturals",
+"uni": "UB",
+"w": {
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"diseinua": 0.2,
+"oinarri_artistikoak": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"11010": {
+"name": "",
+"uni": "UB",
+"w": {
+"zientzia_orokorrak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"21068": {
+"name": "",
+"uni": "UAB",
+"w": {
+"zientzia_orokorrak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"81013": {
+"name": "",
+"uni": "UdG",
+"w": {
+"zientzia_orokorrak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"91050": {
+"name": "\"ESERP\"",
+"uni": "UVic-UCC",
+"w": {
+"zientzia_orokorrak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"21108": {
+"name": "/ Dret (Simultaneïtat)",
+"uni": "UAB",
+"w": {
+"zientzia_orokorrak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"81056": {
+"name": "/ Dret (Simultaneïtat)",
+"uni": "UdG",
+"w": {
+"zientzia_orokorrak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"21171": {
+"name": "/ Psicologia (simultaneïtat)",
+"uni": "UAB",
+"w": {
+"kimika": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"fisika": 0.1,
+"geografia": 0.2,
+"enpresa": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"41011": {
+"name": "i Polítiques Públiques de Prevenció",
+"uni": "UPF",
+"w": {
+"zientzia_orokorrak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"11097": {
+"name": "Audiovisual",
+"uni": "UB",
+"w": {
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2
+}
+},
+"81097": {
+"name": "i Finances",
+"uni": "UdG",
+"w": {
+"kimika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"geografia": 0.2,
+"enpresa": 0.2,
+"fisika": 0.2,
+"biologia": 0.2
+}
+},
+"21084": {
+"name": "i Finances",
+"uni": "UAB",
+"w": {
+"kimika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"geografia": 0.2,
+"enpresa": 0.2,
+"fisika": 0.2,
+"biologia": 0.2
+}
+},
+"41043": {
+"name": "i Polítiques Públiques de Prevenció / Dret (Simultaneïtat)",
+"uni": "UPF",
+"w": {
+"zientzia_orokorrak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"81083": {
+"name": "d'Empreses Hoteleres i Gastronòmiques",
+"uni": "UdG",
+"w": {
+"biologia": 0.1,
+"geografia": 0.2,
+"enpresa": 0.2,
+"diseinua": 0.1,
+"fisika": 0.1,
+"marrazketa_teknikoa_ap": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.1,
+"teknika_grafikoak": 0.1
+}
+},
+"21107": {
+"name": "Hotelera",
+"uni": "UAB",
+"w": {
+"biologia": 0.1,
+"zientzia_orokorrak": 0.2,
+"latina": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.1,
+"artearen_historia": 0.1,
+"geografia": 0.2,
+"enpresa": 0.2,
+"diseinua": 0.1,
+"fisika": 0.1,
+"oinarri_artistikoak": 0.1
+}
+},
+"11114": {
+"name": "Hotelera Internacional \"CETT\"",
+"uni": "UB",
+"w": {
+"biologia": 0.1,
+"zientzia_orokorrak": 0.2,
+"latina": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.1,
+"artearen_historia": 0.1,
+"diseinua": 0.1,
+"fisika": 0.1,
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2
+}
+},
+"71085": {
+"name": "i Gestió d'Empreses en l'Àmbit Digital \"ESIC\"",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"oinarri_artistikoak": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2
+}
+},
+"11110": {
+"name": "i Gestió Gastronòmica \"Barcelona Culinary Hub\"",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.1,
+"geologia": 0.1,
+"matematika": 0.1,
+"mate_gz": 0.1,
+"kimika": 0.2,
+"teknologia": 0.1
+}
+},
+"81093": {
+"name": "de Negocis Internacionals",
+"uni": "UdG",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"11101": {
+"name": "",
+"uni": "UB",
+"w": {
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.1,
+"artearen_historia": 0.2,
+"latina": 0.2,
+"matematika": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.1
+}
+},
+"21015": {
+"name": "\"EINA\"",
+"uni": "UAB",
+"w": {
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.1,
+"artearen_historia": 0.2,
+"latina": 0.2,
+"matematika": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.1
+}
+},
+"91056": {
+"name": "i Innovació \"Elisava\"",
+"uni": "UVic-UCC",
+"w": {
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.1,
+"artearen_historia": 0.2,
+"latina": 0.2,
+"matematika": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.1
+}
+},
+"91007": {
+"name": "\"BAU\"",
+"uni": "UVic-UCC",
+"w": {
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.1,
+"artearen_historia": 0.2,
+"latina": 0.2,
+"matematika": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.1
+}
+},
+"11107": {
+"name": "Animació i Art Digital per a Videojocs i Jocs Aplicats \"ENTI\"",
+"uni": "UB",
+"w": {
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"artearen_historia": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2,
+"oinarri_artistikoak": 0.2
+}
+},
+"31122": {
+"name": "Animació i Art Digital",
+"uni": "UPC",
+"w": {
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.1,
+"artearen_historia": 0.2,
+"matematika": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.1,
+"arte_eszenikoak": 0.1
+}
+},
+"31121": {
+"name": "Digital i Tecnologies Multimèdia",
+"uni": "UPC",
+"w": {
+"zientzia_orokorrak": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.1,
+"artearen_historia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2
+}
+},
+"61064": {
+"name": "Digital i Tecnologies Creatives",
+"uni": "UdL",
+"w": {
+"zientzia_orokorrak": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.1,
+"artearen_historia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2
+}
+},
+"41074": {
+"name": "i Producció de Videojocs \"Tecnocampus\"",
+"uni": "UPF",
+"w": {
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.1,
+"artearen_historia": 0.2,
+"matematika": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.1
+}
+},
+"41073": {
+"name": "i Producció de Videojocs / Enginyeria Informàtica de Gestió i d'Informació \"Tecnocampus\" (Simultaneïtat)",
+"uni": "UPF",
+"w": {
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"diseinua": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.1,
+"mugimenduak": 0.2,
+"kimika": 0.1,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"artearen_historia": 0.2
+}
+},
+"11106": {
+"name": "i Desenvolupament de Videojocs i Jocs Aplicats \"ENTI\"",
+"uni": "UB",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"teknologia": 0.2
+}
+},
+"31074": {
+"name": "i Desenvolupament de Videojocs (Campus Terrassa)",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"teknologia": 0.2
+}
+},
+"31083": {
+"name": "i Desenvolupament de Videojocs (Docència en Anglès) (Campus",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"teknologia": 0.2
+}
+},
+"81059": {
+"name": "i Desenvolupament de Videojocs",
+"uni": "UdG",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"teknologia": 0.2
+}
+},
+"11012": {
+"name": "",
+"uni": "UB",
+"w": {
+"enpresa": 0.2,
+"geografia": 0.1,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"21086": {
+"name": "",
+"uni": "UAB",
+"w": {
+"enpresa": 0.2,
+"geografia": 0.1,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"41013": {
+"name": "",
+"uni": "UPF",
+"w": {
+"enpresa": 0.2,
+"geografia": 0.1,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"61010": {
+"name": "",
+"uni": "UdL",
+"w": {
+"enpresa": 0.2,
+"geografia": 0.1,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"91053": {
+"name": "\"ESERP\"",
+"uni": "UVic-UCC",
+"w": {
+"enpresa": 0.2,
+"geografia": 0.1,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"21145": {
+"name": "/ Relacions Internacionals (Simultaneïtat)",
+"uni": "UAB",
+"w": {
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"21109": {
+"name": "/ Relacions Laborals (Simultaneïtat)",
+"uni": "UAB",
+"w": {
+"biologia": 0.1,
+"zientzia_orokorrak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"artearen_historia": 0.1,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1
+}
+},
+"71083": {
+"name": "/ Relacions Laborals i Recursos Humans (Simultaneïtat)",
+"uni": "URV",
+"w": {
+"biologia": 0.1,
+"zientzia_orokorrak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"artearen_historia": 0.1,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1
+}
+},
+"11103": {
+"name": "",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"21070": {
+"name": "",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"21110": {
+"name": "(Docència en Anglès)",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"41014": {
+"name": "",
+"uni": "UPF",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"81098": {
+"name": "",
+"uni": "UdG",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"71009": {
+"name": "",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"91066": {
+"name": "(Campus Manresa)",
+"uni": "UVic-UCC",
+"w": {
+"geografia": 0.1,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"enpresa": 0.2
+}
+},
+"91065": {
+"name": "(Campus Vic)",
+"uni": "UVic-UCC",
+"w": {
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"geografia": 0.1,
+"enpresa": 0.2
+}
+},
+"71008": {
+"name": "",
+"uni": "URV",
+"w": {
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"geografia": 0.1,
+"enpresa": 0.2
+}
+},
+"81015": {
+"name": "",
+"uni": "UdG",
+"w": {
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"geografia": 0.1,
+"enpresa": 0.2
+}
+},
+"91922": {
+"name": "/ Estadística (Simultaneïtat)",
+"uni": "UB/UPC",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"81089": {
+"name": "/ Filosofia (Simultaneïtat)",
+"uni": "UdG",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"korua": 0.1,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"21167": {
+"name": "/ Matemàtica Computacional i Analítica de Dades (simultaneïtat)",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2,
+"teknologia": 0.1
+}
+},
+"11013": {
+"name": "Infantil",
+"uni": "UB",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"21016": {
+"name": "Infantil",
+"uni": "UAB",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"61011": {
+"name": "Infantil",
+"uni": "UdL",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"81017": {
+"name": "Infantil",
+"uni": "UdG",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"71010": {
+"name": "Infantil",
+"uni": "URV",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"71029": {
+"name": "Infantil (Tortosa)",
+"uni": "URV",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"71034": {
+"name": "Infantil (El Vendrell)",
+"uni": "URV",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"91008": {
+"name": "Infantil",
+"uni": "UVic-UCC",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"91038": {
+"name": "Infantil (Campus Manresa)",
+"uni": "UVic-UCC",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"11072": {
+"name": "Infantil / Educació Primària (5 anys) (Simultaneïtat)",
+"uni": "UB",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"21111": {
+"name": "Infantil / Educació Primària (5 anys) (Simultaneïtat)",
+"uni": "UAB",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"61037": {
+"name": "Infantil / Educació Primària (5 anys) (Simultaneïtat)",
+"uni": "UdL",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"81049": {
+"name": "Infantil / Educació Primària (5 anys) (Simultaneïtat)",
+"uni": "UdG",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"71050": {
+"name": "Infantil / Educació Primària (5 anys) (Simultaneïtat)",
+"uni": "URV",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"71076": {
+"name": "Infantil / Educació Primària (5 anys) (Simultaneïtat)",
+"uni": "URV",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"91030": {
+"name": "Infantil / Educació Primària (Menció en Llengua Anglesa) (5 anys)",
+"uni": "UVic-UCC",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"11014": {
+"name": "Primària",
+"uni": "UB",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"21018": {
+"name": "Primària",
+"uni": "UAB",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"61072": {
+"name": "Primària (modalitat bilingüe)",
+"uni": "UdL",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"61073": {
+"name": "Primària (modalitat dual)",
+"uni": "UdL",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"81018": {
+"name": "Primària",
+"uni": "UdG",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"71011": {
+"name": "Primària",
+"uni": "URV",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"71033": {
+"name": "Primària",
+"uni": "URV",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"91009": {
+"name": "Primària",
+"uni": "UVic-UCC",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2
+}
+},
+"11015": {
+"name": "Social",
+"uni": "UB",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"musika_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"21019": {
+"name": "Social",
+"uni": "UAB",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"musika_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"61013": {
+"name": "Social",
+"uni": "UdL",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"musika_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"81019": {
+"name": "Social",
+"uni": "UdG",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"musika_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"71089": {
+"name": "Social",
+"uni": "URV",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"musika_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"91010": {
+"name": "Social",
+"uni": "UVic-UCC",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"musika_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"11073": {
+"name": "Internacional (Docència en Anglès)",
+"uni": "UB",
+"w": {
+"biologia": 0.1,
+"fisika": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.1
+}
+},
+"21087": {
+"name": "i Tecnologia",
+"uni": "UAB",
+"w": {
+"biologia": 0.1,
+"zientzia_orokorrak": 0.1,
+"fisika": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.1,
+"teknologia": 0.2
+}
+},
+"31125": {
+"name": "Innovació i Tecnologia \"EUNCET\" (Campus 22@)",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31126": {
+"name": "Innovació i Tecnologia \"EUNCET\" (Campus 22@)",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31127": {
+"name": "Innovació i Tecnologia \"EUNCET\" (Campus Terrassa)",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31130": {
+"name": "Innovació i Tecnologia / Màrqueting, Innovació i Tecnologia (Campus Terrassa) (presencial) (simultaneïtat)",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31136": {
+"name": "Innovació i Tecnologia / Gestió i Digitalització en l'Esport (Campus Can Dragó + Campus 22@) (presencial)",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"marrazketa_teknikoa": 0.1,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2,
+"teknika_grafikoak": 0.1,
+"teknologia": 0.2
+}
+},
+"31128": {
+"name": "Innovació i Tecnologia \"EUNCET\" (Campus Terrassa)",
+"uni": "UPC",
+"w": {
+"teknologia": 0.2,
+"kimika": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"geografia": 0.1,
+"enpresa": 0.2,
+"fisika": 0.2
+}
+},
+"31129": {
+"name": "Innovació i Tecnologia / Màrqueting, Innovació i Tecnologia (Campus 22@) (presencial) (simultaneïtat)",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"61006": {
+"name": "Agrària i Alimentària",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"81032": {
+"name": "Agroalimentària",
+"uni": "UdG",
+"w": {
+"biologia": 0.2,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31004": {
+"name": "Alimentària",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31100": {
+"name": "Ambiental",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"41072": {
+"name": "Audiovisual Computacional",
+"uni": "UPF",
+"w": {
+"fisika": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"11059": {
+"name": "Biomèdica",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31051": {
+"name": "Biomèdica",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"41067": {
+"name": "Biomèdica",
+"uni": "UPF",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"81063": {
+"name": "Biomèdica",
+"uni": "UdG",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"71064": {
+"name": "Biomèdica",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"71070": {
+"name": "Biomèdica / Enginyeria de Sistemes i Serveis de (Simultaneïtat)",
+"uni": "URV",
+"w": {
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2,
+"biologia": 0.2,
+"marrazketa_teknikoa": 0.1
+}
+},
+"31103": {
+"name": "Civil",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"geologia": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31113": {
+"name": "Civil, Grau en + Màster Universitari en Enginyeria de Camins, i Ports (PARS: Enginyer/a de Camins, Canals i Ports)",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"geologia": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31091": {
+"name": "d'Automoció (Campus Manresa)",
+"uni": "UPC",
+"w": {
+"biologia": 0.1,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1,
+"geologia": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"21132": {
+"name": "d'Automoció \"EU Salesiana de Sarrià\"",
+"uni": "UAB",
+"w": {
+"biologia": 0.1,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1,
+"geologia": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"71061": {
+"name": "de Bioprocessos Alimentaris",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31097": {
+"name": "de Ciències Agronòmiques",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2,
+"enpresa": 0.1
+}
+},
+"21118": {
+"name": "de Dades",
+"uni": "UAB",
+"w": {
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"matematika": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"enpresa": 0.1,
+"fisika": 0.2,
+"teknologia": 0.2
+}
+},
+"91057": {
+"name": "de Disseny Industrial \"Elisava\"",
+"uni": "UVic-UCC",
+"w": {
+"matematika": 0.2,
+"mate_gz": 0.1,
+"enpresa": 0.1,
+"diseinua": 0.2,
+"fisika": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2
+}
+},
+"31006": {
+"name": "de Disseny Industrial i Desenvolupament del Producte (Vilanova Geltrú)",
+"uni": "UPC",
+"w": {
+"diseinua": 0.2,
+"fisika": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2
+}
+},
+"31022": {
+"name": "de Disseny Industrial i Desenvolupament del Producte",
+"uni": "UPC",
+"w": {
+"diseinua": 0.2,
+"fisika": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2
+}
+},
+"91051": {
+"name": "de l'Automoció",
+"uni": "UVic-UCC",
+"w": {
+"geologia": 0.1,
+"enpresa": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"marrazketa_teknikoa": 0.2,
+"biologia": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31052": {
+"name": "de l'Energia",
+"uni": "UPC",
+"w": {
+"fisika": 0.2,
+"marrazketa_teknikoa": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"61065": {
+"name": "de l'Energia i Sostenibilitat / Enginyeria Mecànica (Simultaneïtat)",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknika_grafikoak": 0.1,
+"teknologia": 0.2
+}
+},
+"11060": {
+"name": "de Materials",
+"uni": "UB",
+"w": {
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"61061": {
+"name": "de l'Energia i Sostenibilitat / Enginyeria en Electrònica Industrial i / Enginyeria Mecànica (Agrupació)",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknika_grafikoak": 0.1,
+"teknologia": 0.2
+}
+},
+"31025": {
+"name": "de Materials",
+"uni": "UPC",
+"w": {
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31104": {
+"name": "de Recursos Minerals i el seu Reciclatge / Eng. Electrònica, Industrial i / Eng. Mecànica / Eng. Química (Agrupació)",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31123": {
+"name": "de Satèl·lits",
+"uni": "UPC",
+"w": {
+"matematika": 0.2,
+"kimika": 0.1,
+"teknologia": 0.2,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2
+}
+},
+"31084": {
+"name": "de Sistemes Aeroespacials",
+"uni": "UPC",
+"w": {
+"biologia": 0.1,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1,
+"geologia": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31085": {
+"name": "de Sistemes Aeroespacials / Eng. de Sistemes de Telecomunicació - Telemàtica (Agrupació de Simultaneïtat)",
+"uni": "UPC",
+"w": {
+"biologia": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1,
+"geologia": 0.1
+}
+},
+"31010": {
+"name": "de Sistemes Audiovisuals",
+"uni": "UPC",
+"w": {
+"matematika": 0.2,
+"kimika": 0.1,
+"teknologia": 0.2,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2
+}
+},
+"31011": {
+"name": "de Sistemes Biològics",
+"uni": "UPC",
+"w": {
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2,
+"biologia": 0.2,
+"fisika": 0.2,
+"geologia": 0.2
+}
+},
+"61075": {
+"name": "de l'Energia i Sostenibilitat / Enginyeria en Electrònica Industrial i / Enginyeria Mecànica (agrupació) Grau en + Màster Universitari Enginyeria Industrial (PARS: Enginyer/a Industrial)",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknika_grafikoak": 0.1,
+"teknologia": 0.2
+}
+},
+"21115": {
+"name": "de Sistemes de Telecomunicació / Enginyeria Electrònica de (Agrupació)",
+"uni": "UAB",
+"w": {
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.1,
+"teknologia": 0.2
+}
+},
+"21172": {
+"name": "de Sistemes de Telecomunicació / Enginyeria Electrònica de (Agrupació) + Màster Universitari en Enginyeria de",
+"uni": "UAB",
+"w": {
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.1,
+"teknologia": 0.2
+}
+},
+"31076": {
+"name": "Telemàtica / Enginyeria de Sistemes de Telecomunicació (inclou i Internet) (agrupació)",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.1,
+"teknologia": 0.2
+}
+},
+"31077": {
+"name": "de Sistemes de Telecomunicació / Enginyeria Telemàtica (Inclou i Internet) (Febrer) (Agrupació)",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.1,
+"teknologia": 0.2
+}
+},
+"21105": {
+"name": "de Sistemes de Telecomunicació / Enginyeria Informàtica",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"enpresa": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"71042": {
+"name": "de Sistemes i Serveis de Telecomunicacions",
+"uni": "URV",
+"w": {
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.1,
+"teknologia": 0.2
+}
+},
+"31065": {
+"name": "de Sistemes TIC (Àmbit d'Informàtica i Comunicacions)",
+"uni": "UPC",
+"w": {
+"geologia": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknika_grafikoak": 0.1,
+"teknologia": 0.2,
+"biologia": 0.1,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1
+}
+},
+"31015": {
+"name": "de Tecnologia i Disseny Tèxtil / Eng. Elèctrica / Eng. Electrònica i Automàtica / Eng. Mecànica / Eng. Química (Agrupació)",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31086": {
+"name": "de Tecnologies i Serveis de Telecomunicació (especialitats en Audiovisuals, i Telemàtica, que inclou xarxes i internet)",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.1,
+"teknologia": 0.2
+}
+},
+"31111": {
+"name": "Audiovisuals, i Telemàtica, que inclou xarxes i internet). en + Màster Universitari en Enginyeria de Telecomunicació (PARS:",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.1,
+"teknologia": 0.2
+}
+},
+"41068": {
+"name": "de Xarxes de Telecomunicació",
+"uni": "UPF",
+"w": {
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.1,
+"teknologia": 0.2
+}
+},
+"41057": {
+"name": "d'Organització Industrial / Eng. Electrònica Industrial i Automàtica / Mecànica \"Tecnocampus\" (Agrupació)",
+"uni": "UPF",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31053": {
+"name": "Elèctrica",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"81040": {
+"name": "Elèctrica",
+"uni": "UdG",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"71037": {
+"name": "Elèctrica",
+"uni": "URV",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"81050": {
+"name": "Elèctrica / Eng. Electrònica, Industrial i Automàtica (Simultaneïtat)",
+"uni": "UdG",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"71058": {
+"name": "Elèctrica / Eng. Electrònica, Industrial i Automàtica (Simultaneïtat)",
+"uni": "URV",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31124": {
+"name": "Elèctrica i Sistemes Ferroviaris / Eng. Electrònica, Industrial i / Eng. Mecànica (Agrupació)",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"11017": {
+"name": "Electrònica de Telecomunicació",
+"uni": "UB",
+"w": {
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.1,
+"teknologia": 0.2
+}
+},
+"31099": {
+"name": "Electrònica de Telecomunicació",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.1,
+"teknologia": 0.2
+}
+},
+"21106": {
+"name": "Electrònica de Telecomunicació / Enginyeria Informàtica",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"enpresa": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"21025": {
+"name": "Electrònica Industrial i Automàtica \"EU Salesiana de Sarrià\"",
+"uni": "UAB",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31054": {
+"name": "Electrònica Industrial i Automàtica",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"81021": {
+"name": "Electrònica Industrial i Automàtica",
+"uni": "UdG",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"71038": {
+"name": "Electrònica Industrial i Automàtica",
+"uni": "URV",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"21112": {
+"name": "Electrònica Industrial i Automàtica / Enginyeria Mecànica \"EU de Sarrià\" (simultaneïtat)",
+"uni": "UAB",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"21127": {
+"name": "en Energies Renovables i Eficiència Energètica \"EU Salesiana Sarrià\"",
+"uni": "UAB",
+"w": {
+"biologia": 0.1,
+"marrazketa_teknikoa": 0.2,
+"diseinua": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1,
+"geologia": 0.1,
+"matematika": 0.2,
+"kimika": 0.1,
+"teknologia": 0.2
+}
+},
+"31087": {
+"name": "en Geoinformació i Geomàtica",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"geografia": 0.1,
+"geologia": 0.2,
+"matematika": 0.2
+}
+},
+"21022": {
+"name": "en Organització Industrial \"EU Salesiana de Sarrià\"",
+"uni": "UAB",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2
+}
+},
+"61060": {
+"name": "en Organització Industrial i Logística / Enginyeria Química",
+"uni": "UdL",
+"w": {
+"geologia": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknika_grafikoak": 0.1,
+"teknologia": 0.2,
+"biologia": 0.1,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1
+}
+},
+"31049": {
+"name": "en Sistemes i Tecnologia Naval",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"geologia": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31112": {
+"name": "en Tecnologies Aeroespacials, Grau en + Màster Universitari en Aeronàutica (PARS: Enginyer/a Aeronàutic/a)",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31114": {
+"name": "en Tecnologies Industrials, Grau en + Màster Universitari en Industrial (PARS: Enginyer/a Industrial)) (Terrassa)",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31115": {
+"name": "en Tecnologies Industrials, Grau en + Màster Universitari en Industrial (PARS: Enginyer/a Industrial) (Barcelona)",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"81088": {
+"name": "en Tecnologies Industrials, Grau en + Màster Universitari en Industrial (PARS: Enginyer/a Industrial)",
+"uni": "UdG",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31031": {
+"name": "en Vehicles Aeroespacials",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31067": {
+"name": "Física",
+"uni": "UPC",
+"w": {
+"matematika": 0.2,
+"kimika": 0.2,
+"fisika": 0.2
+}
+},
+"61014": {
+"name": "Forestal",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"11122": {
+"name": "Informàtica",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"enpresa": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"21071": {
+"name": "Informàtica",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"enpresa": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31037": {
+"name": "Informàtica (Vilanova i la Geltrú)",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"enpresa": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31059": {
+"name": "Informàtica (Barcelona)",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"enpresa": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"41069": {
+"name": "en Informàtica",
+"uni": "UPF",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"enpresa": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"61015": {
+"name": "Informàtica",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"enpresa": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"61074": {
+"name": "Informàtica",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"enpresa": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"81042": {
+"name": "Informàtica",
+"uni": "UdG",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"enpresa": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"71039": {
+"name": "Informàtica",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"enpresa": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31116": {
+"name": "Informàtica, Grau en + Màster Universitari en Enginyeria (PARS: Enginyer/a Informàtic/a)",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"enpresa": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"61076": {
+"name": "Informàtica, Grau en + Màster Universitari en Enginyeria (PARS: Enginyer/a Informàtic/a)",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"enpresa": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"41047": {
+"name": "Informàtica de Gestió i Sistemes d'Informació \"Tecnocampus\"",
+"uni": "UPF",
+"w": {
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1,
+"matematika": 0.2,
+"kimika": 0.1,
+"teknologia": 0.2
+}
+},
+"11124": {
+"name": "Informàtica / Matemàtiques (Simultaneïtat)",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"geologia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2,
+"enpresa": 0.1
+}
+},
+"41070": {
+"name": "Matemàtica en Ciència de Dades",
+"uni": "UPF",
+"w": {
+"zientzia_orokorrak": 0.1,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1,
+"matematika": 0.2,
+"kimika": 0.1,
+"teknologia": 0.2
+}
+},
+"71081": {
+"name": "Matemàtica i Física",
+"uni": "URV",
+"w": {
+"biologia": 0.1,
+"zientzia_orokorrak": 0.1,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2,
+"teknologia": 0.1,
+"geologia": 0.1
+}
+},
+"21026": {
+"name": "Mecànica \"EU Salesiana de Sarrià\"",
+"uni": "UAB",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31027": {
+"name": "Mecànica",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"81022": {
+"name": "Mecànica",
+"uni": "UdG",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"71040": {
+"name": "Mecànica",
+"uni": "URV",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"91011": {
+"name": "Mecatrònica",
+"uni": "UVic-UCC",
+"w": {
+"biologia": 0.1,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1,
+"geologia": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknika_grafikoak": 0.1,
+"teknologia": 0.2
+}
+},
+"11019": {
+"name": "Química",
+"uni": "UB",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"21090": {
+"name": "Química",
+"uni": "UAB",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31055": {
+"name": "Química",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"81023": {
+"name": "Química",
+"uni": "UdG",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"71041": {
+"name": "Química",
+"uni": "URV",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"71013": {
+"name": "",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.1,
+"fisika": 0.2,
+"kimika": 0.2
+}
+},
+"91920": {
+"name": "",
+"uni": "UB/UPC",
+"w": {
+"biologia": 0.2,
+"enpresa": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"21128": {
+"name": "Aplicada",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"enpresa": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"21129": {
+"name": "Aplicada / Sociologia (Simultaneïtat)",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"artearen_historia": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1,
+"kimika": 0.2
+}
+},
+"11021": {
+"name": "Anglesos (Docència en Anglès)",
+"uni": "UB",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"21135": {
+"name": "Anglesos",
+"uni": "UAB",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"61054": {
+"name": "Anglesos",
+"uni": "UdL",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"61051": {
+"name": "Anglesos / Llengües Aplicades i Traducció (Simultaneïtat)",
+"uni": "UdL",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mate_gz": 0.2
+}
+},
+"11094": {
+"name": "Àrabs i Hebreus",
+"uni": "UB",
+"w": {
+"literatura_dramatikoa": 0.1,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"21140": {
+"name": "d'Anglès i Català",
+"uni": "UAB",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"21141": {
+"name": "d'Anglès i de Clàssiques",
+"uni": "UAB",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"21142": {
+"name": "d'Anglès i Espanyol",
+"uni": "UAB",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"21143": {
+"name": "d'Anglès i Francès",
+"uni": "UAB",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"21173": {
+"name": "d'Àsia Oriental -Coreà-",
+"uni": "UAB",
+"w": {
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.1,
+"greziera": 0.2,
+"latina": 0.2,
+"mate_gz": 0.1,
+"mugimenduak": 0.1
+}
+},
+"21030": {
+"name": "d'Àsia Oriental -Japonès-",
+"uni": "UAB",
+"w": {
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.1,
+"greziera": 0.2,
+"latina": 0.2,
+"mate_gz": 0.1,
+"mugimenduak": 0.1
+}
+},
+"21067": {
+"name": "d'Àsia Oriental -Xinès-",
+"uni": "UAB",
+"w": {
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.1,
+"greziera": 0.2,
+"latina": 0.2,
+"mate_gz": 0.1,
+"mugimenduak": 0.1
+}
+},
+"21144": {
+"name": "de Català i Espanyol",
+"uni": "UAB",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"41065": {
+"name": "Globals",
+"uni": "UPF",
+"w": {
+"biologia": 0.1,
+"marrazketa_artistikoa": 0.1,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.1,
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"artearen_historia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.1,
+"teknika_grafikoak": 0.1
+}
+},
+"81084": {
+"name": "Globals / Global Studies (docència en Anglès)",
+"uni": "UdG",
+"w": {
+"biologia": 0.1,
+"marrazketa_artistikoa": 0.1,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.1,
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"artearen_historia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.1,
+"teknika_grafikoak": 0.1
+}
+},
+"91062": {
+"name": "Globals / Global Studies (docència en Anglès)",
+"uni": "UVic-UCC",
+"w": {
+"biologia": 0.1,
+"marrazketa_artistikoa": 0.1,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.1,
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"artearen_historia": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.1,
+"teknika_grafikoak": 0.1
+}
+},
+"81085": {
+"name": "Globals / Global Studies (docència en Anglès) / Turisme",
+"uni": "UdG",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"biologia": 0.1,
+"zientzia_orokorrak": 0.2,
+"marrazketa_artistikoa": 0.1,
+"diseinua": 0.1,
+"fisika": 0.1,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.1,
+"teknika_grafikoak": 0.1,
+"marrazketa_teknikoa_ap": 0.1
+}
+},
+"41022": {
+"name": "Internacionals d'Economia i Empresa - International Business (docència en Anglès)",
+"uni": "UPF",
+"w": {
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"11023": {
+"name": "Literaris",
+"uni": "UB",
+"w": {
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"21148": {
+"name": "Socioculturals de Gènere",
+"uni": "UAB",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"artearen_historia": 0.1,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.1,
+"latina": 0.1,
+"mate_gz": 0.2,
+"mugimenduak": 0.1,
+"teknika_grafikoak": 0.2
+}
+},
+"11024": {
+"name": "",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"11075": {
+"name": "/ Nutrició Humana i Dietètica (Simultaneïtat)",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"11025": {
+"name": "Catalana",
+"uni": "UB",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"81070": {
+"name": "Catalana",
+"uni": "UdG",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"21134": {
+"name": "Catalana: Estudis de Literatura i Lingüística",
+"uni": "UAB",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"81080": {
+"name": "Catalana / Filologia Hispànica (simultaneïtat)",
+"uni": "UdG",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"61055": {
+"name": "Catalana i Estudis Occitans",
+"uni": "UdL",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"61058": {
+"name": "Catalana i Estudis Occitans / Llengües Aplicades i Traducció",
+"uni": "UdL",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mate_gz": 0.2
+}
+},
+"11026": {
+"name": "Clàssica",
+"uni": "UB",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"11027": {
+"name": "Hispànica",
+"uni": "UB",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"61079": {
+"name": "Hispànica",
+"uni": "UdL",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"81071": {
+"name": "Hispànica",
+"uni": "UdG",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"61080": {
+"name": "Hispànica / Llengües Aplicades i Traducció (Simultaneïtat)",
+"uni": "UdL",
+"w": {
+"mate_gz": 0.2,
+"greziera": 0.2,
+"mugimenduak": 0.2,
+"latina": 0.2,
+"literatura_dramatikoa": 0.2
+}
+},
+"11061": {
+"name": "",
+"uni": "UB",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"zientzia_orokorrak": 0.1,
+"korua": 0.1,
+"oinarri_artistikoak": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2
+}
+},
+"21032": {
+"name": "",
+"uni": "UAB",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"zientzia_orokorrak": 0.1,
+"korua": 0.1,
+"oinarri_artistikoak": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2
+}
+},
+"81072": {
+"name": "",
+"uni": "UdG",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"zientzia_orokorrak": 0.1,
+"korua": 0.1,
+"oinarri_artistikoak": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2
+}
+},
+"41042": {
+"name": "Política i Economia",
+"uni": "UPF/UAB/ UAM/UC3M",
+"w": {
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"71014": {
+"name": "i Comptabilitat",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"11030": {
+"name": "",
+"uni": "UB",
+"w": {
+"biologia": 0.1,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.1
+}
+},
+"21168": {
+"name": "",
+"uni": "UAB",
+"w": {
+"biologia": 0.1,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.1
+}
+},
+"11119": {
+"name": "/ Matemàtiques (Simultaneïtat)",
+"uni": "UB",
+"w": {
+"biologia": 0.1,
+"zientzia_orokorrak": 0.1,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2,
+"teknologia": 0.1
+}
+},
+"21169": {
+"name": "/ Matemàtiques (Simultaneïtat)",
+"uni": "UAB",
+"w": {
+"biologia": 0.1,
+"zientzia_orokorrak": 0.1,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2,
+"teknologia": 0.1
+}
+},
+"21170": {
+"name": "/ Química (Simultaneïtat)",
+"uni": "UAB",
+"w": {
+"biologia": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.1,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"geologia": 0.1
+}
+},
+"21095": {
+"name": "",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"21033": {
+"name": "\"Gimbernat\"",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"41055": {
+"name": "\"Tecnocampus\"",
+"uni": "UPF",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"61019": {
+"name": "",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"81087": {
+"name": "\"EUSES\"",
+"uni": "UdG",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"71043": {
+"name": "(Reus)",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"71048": {
+"name": "(Tortosa)",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"91012": {
+"name": "",
+"uni": "UVic-UCC",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"91041": {
+"name": "(Campus Manresa)",
+"uni": "UVic-UCC",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"91924": {
+"name": "(docència en Anglès)",
+"uni": "UdG/UB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"61044": {
+"name": "/ Infermeria (Simultaneïtat)",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2,
+"fisika": 0.2
+}
+},
+"61057": {
+"name": "/ Nutrició Humana i Dietètica (Simultaneïtat)",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"21035": {
+"name": "",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"fisika": 0.2
+}
+},
+"11108": {
+"name": "i Canvi Global",
+"uni": "UB",
+"w": {
+"biologia": 0.1,
+"marrazketa_artistikoa": 0.1,
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.1,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.1,
+"artearen_historia": 0.1,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1
+}
+},
+"61083": {
+"name": "i Reptes Globals",
+"uni": "UdL",
+"w": {
+"biologia": 0.1,
+"marrazketa_artistikoa": 0.1,
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.1,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.1,
+"artearen_historia": 0.1,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1
+}
+},
+"71015": {
+"name": "Anàlisi Territorial i Sostenibilitat",
+"uni": "URV",
+"w": {
+"biologia": 0.1,
+"marrazketa_artistikoa": 0.1,
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.1,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.1,
+"artearen_historia": 0.1,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1
+}
+},
+"21124": {
+"name": "Medi Ambient i Planificació Territorial",
+"uni": "UAB",
+"w": {
+"biologia": 0.1,
+"marrazketa_artistikoa": 0.1,
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.1,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.1,
+"artearen_historia": 0.1,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1
+}
+},
+"81073": {
+"name": "Territori i Medi Ambient",
+"uni": "UdG",
+"w": {
+"biologia": 0.1,
+"marrazketa_artistikoa": 0.1,
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.1,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.1,
+"artearen_historia": 0.1,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1
+}
+},
+"81076": {
+"name": "Territori i Medi Ambient / Turisme (simultaneïtat)",
+"uni": "UdG",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"biologia": 0.1,
+"zientzia_orokorrak": 0.2,
+"marrazketa_artistikoa": 0.1,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.1,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"11032": {
+"name": "",
+"uni": "UB",
+"w": {
+"biologia": 0.1,
+"zientzia_orokorrak": 0.1,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"21037": {
+"name": "",
+"uni": "UAB",
+"w": {
+"biologia": 0.1,
+"zientzia_orokorrak": 0.1,
+"fisika": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"21038": {
+"name": "Aeronàutica",
+"uni": "UAB",
+"w": {
+"biologia": 0.1,
+"zientzia_orokorrak": 0.1,
+"marrazketa_artistikoa": 0.1,
+"marrazketa_teknikoa": 0.1,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.1,
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"artearen_historia": 0.1,
+"greziera": 0.1,
+"latina": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1,
+"kimika": 0.1,
+"teknika_grafikoak": 0.1
+}
+},
+"71068": {
+"name": "en Turisme i Hoteleria",
+"uni": "URV",
+"w": {
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"zientzia_orokorrak": 0.2
+}
+},
+"31135": {
+"name": "i Digitalització en l'Esport \"EUNCET\"",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"marrazketa_teknikoa": 0.1,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"geografia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.1,
+"kimika": 0.2,
+"teknika_grafikoak": 0.1,
+"teknologia": 0.1
+}
+},
+"31137": {
+"name": "i Digitalització en l'Esport / Màrqueting, Innovació i Tecnologia (Campus Can Dragó + Campus 22@) (simultaneïtat)",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2,
+"teknika_grafikoak": 0.1,
+"teknologia": 0.2,
+"marrazketa_teknikoa": 0.1
+}
+},
+"41050": {
+"name": "Obert, Programa de (Agrupació)",
+"uni": "UPF",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2
+}
+},
+"11091": {
+"name": "d'Informació i Documentació Digital",
+"uni": "UB",
+"w": {
+"artearen_historia": 0.1,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.1,
+"mate_gz": 0.1,
+"mugimenduak": 0.1,
+"kimika": 0.1,
+"teknika_grafikoak": 0.1,
+"geografia": 0.1,
+"geologia": 0.1,
+"enpresa": 0.2,
+"biologia": 0.1,
+"diseinua": 0.1,
+"fisika": 0.1,
+"oinarri_artistikoak": 0.1,
+"marrazketa_teknikoa_ap": 0.1,
+"marrazketa_artistikoa": 0.1,
+"marrazketa_teknikoa": 0.1
+}
+},
+"91060": {
+"name": "de la Societat Digital (Campus Manresa)",
+"uni": "UVic-UCC",
+"w": {
+"teknologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1,
+"kimika": 0.2,
+"teknika_grafikoak": 0.1,
+"artearen_historia": 0.1,
+"biologia": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"enpresa": 0.2,
+"diseinua": 0.1,
+"fisika": 0.2,
+"marrazketa_teknikoa_ap": 0.1
+}
+},
+"21149": {
+"name": "de Ciutats Intel·ligents i Sostenibles",
+"uni": "UAB",
+"w": {
+"matematika": 0.2,
+"mate_gz": 0.2,
+"teknologia": 0.2,
+"kimika": 0.2,
+"teknika_grafikoak": 0.1,
+"biologia": 0.1,
+"geografia": 0.2,
+"geologia": 0.2,
+"enpresa": 0.2,
+"diseinua": 0.1,
+"fisika": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"marrazketa_teknikoa": 0.1
+}
+},
+"11035": {
+"name": "",
+"uni": "UB",
+"w": {
+"oinarri_artistikoak": 0.2,
+"geografia": 0.1,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2
+}
+},
+"21174": {
+"name": "",
+"uni": "UAB",
+"w": {
+"oinarri_artistikoak": 0.2,
+"geografia": 0.1,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2
+}
+},
+"61028": {
+"name": "",
+"uni": "UdL",
+"w": {
+"oinarri_artistikoak": 0.2,
+"geografia": 0.1,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2
+}
+},
+"71077": {
+"name": "",
+"uni": "URV",
+"w": {
+"oinarri_artistikoak": 0.2,
+"geografia": 0.1,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2
+}
+},
+"81074": {
+"name": "",
+"uni": "UdG",
+"w": {
+"oinarri_artistikoak": 0.2,
+"geografia": 0.1,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2
+}
+},
+"11104": {
+"name": "/ Història de l'Art (Simultaneïtat)",
+"uni": "UB",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"korua": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.1,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2
+}
+},
+"81078": {
+"name": "/ Història de l'Art (simultaneïtat)",
+"uni": "UdG",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"korua": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.1,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2
+}
+},
+"11034": {
+"name": "de l'Art",
+"uni": "UB",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"korua": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.1,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2
+}
+},
+"21039": {
+"name": "de l'Art",
+"uni": "UAB",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"korua": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.1,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2
+}
+},
+"81075": {
+"name": "de l'Art",
+"uni": "UdG",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"korua": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.1,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2
+}
+},
+"11118": {
+"name": "obert en Turisme, Negoci Digital i Innovació en Turisme, Direcció Internacional i Màrqueting, Esdeveniments i Entreteniment d’estudis)",
+"uni": "UB",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.1,
+"oinarri_artistikoak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"71078": {
+"name": "de l'Art i Arqueologia",
+"uni": "URV",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"korua": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.1,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2
+}
+},
+"61081": {
+"name": "de l'Art i Gestió del Patrimoni Artístic",
+"uni": "UdL",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"korua": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.1,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2
+}
+},
+"21138": {
+"name": "Política i Economia Contemporànies",
+"uni": "UAB",
+"w": {
+"geografia": 0.2,
+"artearen_historia": 0.1,
+"greziera": 0.1,
+"latina": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1,
+"enpresa": 0.2
+}
+},
+"41003": {
+"name": "",
+"uni": "UPF",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.1,
+"geografia": 0.2,
+"musika_historia": 0.1,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.1
+}
+},
+"21175": {
+"name": "i Gestió de la Cultura",
+"uni": "UAB",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.1,
+"geografia": 0.2,
+"musika_historia": 0.1,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.1
+}
+},
+"11037": {
+"name": "(Campus Bellvitge)",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"11081": {
+"name": "(Campus Clínic)",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"21044": {
+"name": "",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"21041": {
+"name": "EUIT de Terrassa",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"21042": {
+"name": "\"Gimbernat\"",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"21043": {
+"name": "\"Sant Pau\"",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"41021": {
+"name": "\"Escola Superior d'Infermeria del Mar\"",
+"uni": "UPF",
+"w": {
+"kimika": 0.2,
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"41031": {
+"name": "\"Tecnocampus\"",
+"uni": "UPF",
+"w": {
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"61029": {
+"name": "",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"61046": {
+"name": "(Igualada)",
+"uni": "UdL",
+"w": {
+"kimika": 0.2,
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"61082": {
+"name": "(Tremp)",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"81066": {
+"name": "",
+"uni": "UdG",
+"w": {
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"71016": {
+"name": "",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"71028": {
+"name": "(Tortosa)",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"71032": {
+"name": "(El Vendrell)",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"71084": {
+"name": "(Vilafranca del Penedès)",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"91013": {
+"name": "",
+"uni": "UVic-UCC",
+"w": {
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"91043": {
+"name": "(Campus Manresa)",
+"uni": "UVic-UCC",
+"w": {
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"91064": {
+"name": "\"Sant Joan de Déu\"",
+"uni": "UVic-UCC",
+"w": {
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"21046": {
+"name": "i Serveis",
+"uni": "UAB",
+"w": {
+"biologia": 0.1,
+"matematika": 0.2,
+"kimika": 0.1,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"enpresa": 0.2,
+"teknologia": 0.2
+}
+},
+"81058": {
+"name": "i Seguretat Alimentària",
+"uni": "UdG",
+"w": {
+"fisika": 0.2,
+"biologia": 0.2,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2,
+"geologia": 0.2
+}
+},
+"31106": {
+"name": "Artificial",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1,
+"matematika": 0.2,
+"kimika": 0.1,
+"teknologia": 0.2
+}
+},
+"21139": {
+"name": "Artificial / Artificial Intelligence (docència en anglès)",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1,
+"matematika": 0.2,
+"kimika": 0.1,
+"teknologia": 0.2
+}
+},
+"41076": {
+"name": "Artificial i Robòtica Aplicades \"Tecnocampus\"",
+"uni": "UPF",
+"w": {
+"biologia": 0.2,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"enpresa": 0.1,
+"matematika": 0.2,
+"kimika": 0.1,
+"teknologia": 0.2
+}
+},
+"10120": {
+"name": "Privada (Títol propi, no oficial)",
+"uni": "UB",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"biologia": 0.2,
+"korua": 0.1,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.1,
+"marrazketa_teknikoa_ap": 0.1,
+"geografia": 0.2,
+"geologia": 0.1,
+"artearen_historia": 0.2,
+"greziera": 0.1,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"kimika": 0.2,
+"teknika_grafikoak": 0.1,
+"teknologia": 0.1
+}
+},
+"11039": {
+"name": "",
+"uni": "UB",
+"w": {
+"literatura_dramatikoa": 0.1,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"71072": {
+"name": "i Literatura Catalanes",
+"uni": "URV",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"21136": {
+"name": "i Literatura Espanyoles",
+"uni": "UAB",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"71073": {
+"name": "i Literatura Hispàniques",
+"uni": "URV",
+"w": {
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"41023": {
+"name": "Aplicades",
+"uni": "UPF",
+"w": {
+"greziera": 0.2,
+"latina": 0.2,
+"mate_gz": 0.2
+}
+},
+"41054": {
+"name": "Aplicades / Traducció i Interpretació - Anglès - (Simultaneïtat)",
+"uni": "UPF",
+"w": {
+"literatura_dramatikoa": 0.1,
+"greziera": 0.2,
+"latina": 0.2,
+"mate_gz": 0.2
+}
+},
+"11040": {
+"name": "i Literatures Modernes",
+"uni": "UB",
+"w": {
+"literatura_dramatikoa": 0.1,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"11082": {
+"name": "Romàniques i les seves Literatures",
+"uni": "UB",
+"w": {
+"literatura_dramatikoa": 0.1,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"81064": {
+"name": "Empresarial \"Mediterrani\"",
+"uni": "UdG",
+"w": {
+"enpresa": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"41048": {
+"name": "i Negocis Marítims \"Tecnocampus\"",
+"uni": "UPF",
+"w": {
+"enpresa": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"21048": {
+"name": "",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"81051": {
+"name": "\"Mediterrani\"",
+"uni": "UdG",
+"w": {
+"enpresa": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"71062": {
+"name": "\"ESIC\"",
+"uni": "URV",
+"w": {
+"enpresa": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"71074": {
+"name": "\"ESIC\" (Docència en Anglès)",
+"uni": "URV",
+"w": {
+"enpresa": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"81062": {
+"name": "/ Turisme \"Mediterrani\" (Simultaneïtat)",
+"uni": "UdG",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"zientzia_orokorrak": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"31133": {
+"name": "Innovació i Tecnologia \"EUNCET\" (Campus Terrassa)",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa_ap": 0.1,
+"diseinua": 0.1,
+"enpresa": 0.2,
+"geografia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknologia": 0.2
+}
+},
+"61078": {
+"name": "i Comunicació Digital \"Centre Universitari EAE\"",
+"uni": "UdL",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"korua": 0.2,
+"enpresa": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"91032": {
+"name": "i Comunicació Empresarial",
+"uni": "UVic-UCC",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"korua": 0.2,
+"enpresa": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"41039": {
+"name": "i Comunitats Digitals \"Tecnocampus\"",
+"uni": "UPF",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.1,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"31134": {
+"name": "Innovació i Tecnologia \"EUNCET\" (Campus Terrassa)",
+"uni": "UPC",
+"w": {
+"geografia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknologia": 0.2,
+"enpresa": 0.2,
+"diseinua": 0.1,
+"marrazketa_teknikoa_ap": 0.1
+}
+},
+"31131": {
+"name": "Innovació i Tecnologia \"EUNCET\" (Campus 22@)",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa_ap": 0.1,
+"teknologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"geografia": 0.1,
+"enpresa": 0.2,
+"diseinua": 0.1
+}
+},
+"31132": {
+"name": "Innovació i Tecnologia \"EUNCET\" (Campus 22@)",
+"uni": "UPC",
+"w": {
+"diseinua": 0.1,
+"marrazketa_teknikoa_ap": 0.1,
+"teknologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"geografia": 0.1,
+"enpresa": 0.2
+}
+},
+"11115": {
+"name": "Esdeveniments i Entreteniment \"CETT\"",
+"uni": "UB",
+"w": {
+"artearen_historia": 0.2,
+"oinarri_artistikoak": 0.2,
+"zientzia_orokorrak": 0.2,
+"geografia": 0.2,
+"enpresa": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"41062": {
+"name": "i Comunitats Digitals / Turisme i Gestió del Lleure (simultaneïtat)",
+"uni": "UPF",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"zientzia_orokorrak": 0.2,
+"korua": 0.2,
+"marrazketa_artistikoa": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"21122": {
+"name": "Computacional i Analítica de Dades",
+"uni": "UAB",
+"w": {
+"biologia": 0.1,
+"zientzia_orokorrak": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.1,
+"teknologia": 0.1
+}
+},
+"11123": {
+"name": "",
+"uni": "UB",
+"w": {
+"biologia": 0.1,
+"zientzia_orokorrak": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.1,
+"teknologia": 0.1
+}
+},
+"21003": {
+"name": "",
+"uni": "UAB",
+"w": {
+"biologia": 0.1,
+"zientzia_orokorrak": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.1,
+"teknologia": 0.1
+}
+},
+"31040": {
+"name": "",
+"uni": "UPC",
+"w": {
+"biologia": 0.1,
+"zientzia_orokorrak": 0.1,
+"fisika": 0.2,
+"geologia": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.1,
+"teknologia": 0.1
+}
+},
+"11083": {
+"name": "(Campus Bellvitge)",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2
+}
+},
+"11043": {
+"name": "(Campus Clínic)",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2
+}
+},
+"21079": {
+"name": "",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2
+}
+},
+"41058": {
+"name": "",
+"uni": "UPF",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2
+}
+},
+"61030": {
+"name": "",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2
+}
+},
+"61084": {
+"name": "",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2
+}
+},
+"81001": {
+"name": "",
+"uni": "UdG",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2
+}
+},
+"71019": {
+"name": "",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2
+}
+},
+"91054": {
+"name": "",
+"uni": "UVic-UCC",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2
+}
+},
+"21050": {
+"name": "",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"41075": {
+"name": "Audiovisuals \"Tecnocampus\"",
+"uni": "UPF",
+"w": {
+"teknologia": 0.1,
+"teknika_grafikoak": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.1,
+"artearen_historia": 0.2
+}
+},
+"81079": {
+"name": "\"ERAM\"",
+"uni": "UdG",
+"w": {
+"teknika_grafikoak": 0.2,
+"mugimenduak": 0.2,
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"korua": 0.1,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.1,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"artearen_historia": 0.2,
+"latina": 0.2
+}
+},
+"91029": {
+"name": "Aplicacions i Videojocs",
+"uni": "UVic-UCC",
+"w": {
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.1,
+"artearen_historia": 0.2,
+"teknologia": 0.2
+}
+},
+"21051": {
+"name": "",
+"uni": "UAB",
+"w": {
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"korua": 0.2,
+"oinarri_artistikoak": 0.2,
+"musika_historia": 0.2,
+"artearen_historia": 0.2,
+"literatura_dramatikoa": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"mugimenduak": 0.2
+}
+},
+"21150": {
+"name": "i Nanotecnologia",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"31045": {
+"name": "i Transport Marítim",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"geologia": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"11102": {
+"name": "Digital i Innovació en Turisme \"CETT\"",
+"uni": "UB",
+"w": {
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2
+}
+},
+"11112": {
+"name": "Digital i Innovació en Turisme / Turisme \"CETT\" (simultaneïtat)",
+"uni": "UB",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"zientzia_orokorrak": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2,
+"teknologia": 0.2
+}
+},
+"41024": {
+"name": "i Màrqueting Internacionals - Bachelor in International Business and \"ESCI\"",
+"uni": "UPF",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"41063": {
+"name": "i Màrqueting Internacionals - Bachelor in International Business and \"ESCI\" (docència en anglès)",
+"uni": "UPF",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.2
+}
+},
+"11062": {
+"name": "Humana i Dietètica",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.1,
+"kimika": 0.2
+}
+},
+"41061": {
+"name": "Humana i Dietètica \"Tecnocampus\"",
+"uni": "UPF",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.1,
+"kimika": 0.2
+}
+},
+"61031": {
+"name": "Humana i Dietètica",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.1,
+"kimika": 0.2
+}
+},
+"81081": {
+"name": "Humana i Dietètica \"EUSES\"",
+"uni": "UdG",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.1,
+"kimika": 0.2
+}
+},
+"71044": {
+"name": "Humana i Dietètica",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.1,
+"kimika": 0.2
+}
+},
+"91021": {
+"name": "Humana i Dietètica",
+"uni": "UVic-UCC",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.1,
+"kimika": 0.2
+}
+},
+"11044": {
+"name": "",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2
+}
+},
+"91061": {
+"name": "(Campus Medicina, Vic)",
+"uni": "UVic-UCC",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2
+}
+},
+"31105": {
+"name": "i Optometria",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"31098": {
+"name": "",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"geologia": 0.2,
+"artearen_historia": 0.2,
+"matematika": 0.2,
+"mugimenduak": 0.2
+}
+},
+"11045": {
+"name": "",
+"uni": "UB",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"zientzia_orokorrak": 0.2,
+"korua": 0.1,
+"enpresa": 0.1,
+"geografia": 0.2,
+"musika_historia": 0.1,
+"literatura_dramatikoa": 0.1,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"21052": {
+"name": "",
+"uni": "UAB",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"zientzia_orokorrak": 0.2,
+"korua": 0.1,
+"enpresa": 0.1,
+"geografia": 0.2,
+"musika_historia": 0.1,
+"literatura_dramatikoa": 0.1,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"81043": {
+"name": "",
+"uni": "UdG",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"zientzia_orokorrak": 0.2,
+"korua": 0.1,
+"enpresa": 0.1,
+"geografia": 0.2,
+"musika_historia": 0.1,
+"literatura_dramatikoa": 0.1,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"71090": {
+"name": "",
+"uni": "URV",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"zientzia_orokorrak": 0.2,
+"korua": 0.1,
+"enpresa": 0.1,
+"geografia": 0.2,
+"musika_historia": 0.1,
+"literatura_dramatikoa": 0.1,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"21096": {
+"name": "",
+"uni": "UAB",
+"w": {
+"zientzia_orokorrak": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknologia": 0.2
+}
+},
+"41025": {
+"name": "",
+"uni": "UPF",
+"w": {
+"zientzia_orokorrak": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknologia": 0.2
+}
+},
+"71021": {
+"name": "",
+"uni": "URV",
+"w": {
+"zientzia_orokorrak": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknologia": 0.2
+}
+},
+"91014": {
+"name": "",
+"uni": "UVic-UCC",
+"w": {
+"zientzia_orokorrak": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknologia": 0.2
+}
+},
+"71045": {
+"name": "d'Aviació Comercial i Operacions Aèries",
+"uni": "URV",
+"w": {
+"biologia": 0.1,
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"matematika": 0.2,
+"teknologia": 0.2,
+"kimika": 0.1
+}
+},
+"11046": {
+"name": "",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"kimika": 0.2
+}
+},
+"91045": {
+"name": "(Campus Manresa)",
+"uni": "UVic-UCC",
+"w": {
+"biologia": 0.2,
+"kimika": 0.2,
+"fisika": 0.2
+}
+},
+"21054": {
+"name": "i Seguretat Integral",
+"uni": "UAB",
+"w": {
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"teknologia": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"21113": {
+"name": "i Seguretat Integral (En Xarxa)",
+"uni": "UAB",
+"w": {
+"zientzia_orokorrak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"teknologia": 0.2
+}
+},
+"11111": {
+"name": "de Música i So per a la Indústria de l'Entreteniment",
+"uni": "UB",
+"w": {
+"korua": 0.2,
+"artearen_historia": 0.1,
+"diseinua": 0.1,
+"fisika": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"marrazketa_teknikoa_ap": 0.1,
+"musika_analisia": 0.2,
+"arte_eszenikoak": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1,
+"teknika_grafikoak": 0.1,
+"teknologia": 0.1
+}
+},
+"11047": {
+"name": "",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.1,
+"enpresa": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.1
+}
+},
+"21081": {
+"name": "",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.1,
+"enpresa": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.1
+}
+},
+"61020": {
+"name": "",
+"uni": "UdL",
+"w": {
+"biologia": 0.2,
+"fisika": 0.1,
+"enpresa": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.1
+}
+},
+"81033": {
+"name": "",
+"uni": "UdG",
+"w": {
+"biologia": 0.2,
+"fisika": 0.1,
+"enpresa": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.1
+}
+},
+"71022": {
+"name": "",
+"uni": "URV",
+"w": {
+"biologia": 0.2,
+"fisika": 0.1,
+"enpresa": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.1
+}
+},
+"91022": {
+"name": "",
+"uni": "UVic-UCC",
+"w": {
+"biologia": 0.2,
+"fisika": 0.1,
+"enpresa": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"kimika": 0.1
+}
+},
+"41004": {
+"name": "i Relacions Públiques",
+"uni": "UPF",
+"w": {
+"zientzia_orokorrak": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"81002": {
+"name": "i Relacions Públiques",
+"uni": "UdG",
+"w": {
+"zientzia_orokorrak": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"71023": {
+"name": "i Relacions Públiques",
+"uni": "URV",
+"w": {
+"zientzia_orokorrak": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"91015": {
+"name": "i Relacions Públiques",
+"uni": "UVic-UCC",
+"w": {
+"zientzia_orokorrak": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"81077": {
+"name": "i Relacions Públiques / Turisme (simultaneïtat)",
+"uni": "UdG",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"zientzia_orokorrak": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"11049": {
+"name": "",
+"uni": "UB",
+"w": {
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"21082": {
+"name": "",
+"uni": "UAB",
+"w": {
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"81034": {
+"name": "",
+"uni": "UdG",
+"w": {
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"71024": {
+"name": "i Direcció d'Empreses Agroalimentàries",
+"uni": "URV",
+"w": {
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"71066": {
+"name": "(Docència en Anglès)",
+"uni": "URV",
+"w": {
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"21123": {
+"name": "Internacionals",
+"uni": "UAB",
+"w": {
+"oinarri_artistikoak": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2
+}
+},
+"21055": {
+"name": "Laborals",
+"uni": "UAB",
+"w": {
+"biologia": 0.1,
+"zientzia_orokorrak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"artearen_historia": 0.1,
+"greziera": 0.1,
+"latina": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1
+}
+},
+"41026": {
+"name": "Laborals",
+"uni": "UPF",
+"w": {
+"biologia": 0.1,
+"zientzia_orokorrak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"artearen_historia": 0.1,
+"greziera": 0.1,
+"latina": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1
+}
+},
+"11116": {
+"name": "Laborals i Recursos Humans",
+"uni": "UB",
+"w": {
+"biologia": 0.1,
+"zientzia_orokorrak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"artearen_historia": 0.1,
+"greziera": 0.1,
+"latina": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1
+}
+},
+"71082": {
+"name": "Laborals i Recursos Humans",
+"uni": "URV",
+"w": {
+"biologia": 0.1,
+"zientzia_orokorrak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"artearen_historia": 0.1,
+"greziera": 0.1,
+"latina": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1
+}
+},
+"61033": {
+"name": "Laborals i Recursos Humans",
+"uni": "UdL",
+"w": {
+"biologia": 0.1,
+"zientzia_orokorrak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"artearen_historia": 0.1,
+"greziera": 0.1,
+"latina": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1
+}
+},
+"11076": {
+"name": "",
+"uni": "UB",
+"w": {
+"teknologia": 0.2,
+"biologia": 0.1,
+"fisika": 0.1,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.1,
+"artearen_historia": 0.1,
+"greziera": 0.1,
+"latina": 0.1,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1,
+"kimika": 0.1
+}
+},
+"11063": {
+"name": "",
+"uni": "UB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"artearen_historia": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1,
+"kimika": 0.2
+}
+},
+"21097": {
+"name": "i Relacions Públiques",
+"uni": "UAB",
+"w": {
+"zientzia_orokorrak": 0.2,
+"marrazketa_artistikoa": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"diseinua": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"teknika_grafikoak": 0.2
+}
+},
+"11093": {
+"name": "Relacions Públiques i Màrqueting \"ESRP\"",
+"uni": "UB",
+"w": {
+"teknika_grafikoak": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"artearen_historia": 0.2,
+"geografia": 0.2,
+"enpresa": 0.2,
+"oinarri_artistikoak": 0.2,
+"diseinua": 0.2,
+"marrazketa_teknikoa_ap": 0.2,
+"marrazketa_artistikoa": 0.2,
+"zientzia_orokorrak": 0.2
+}
+},
+"91915": {
+"name": "Industrials amb Anàlisi Econòmica, Grau en + Màster en Enginyeria Industrial (PARS: Enginyer/a Industrial amb",
+"uni": "UPC / UPF",
+"w": {
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"91923": {
+"name": "i Direcció d'Empreses Agroalimentàries",
+"uni": "UPC",
+"w": {
+"biologia": 0.2,
+"marrazketa_teknikoa": 0.1,
+"fisika": 0.2,
+"enpresa": 0.2,
+"geologia": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"31038": {
+"name": "Marines",
+"uni": "UPC",
+"w": {
+"marrazketa_teknikoa": 0.2,
+"fisika": 0.2,
+"geologia": 0.1,
+"matematika": 0.2,
+"kimika": 0.2,
+"teknologia": 0.2
+}
+},
+"21057": {
+"name": "Ocupacional EUIT de Terrassa",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"teknologia": 0.2
+}
+},
+"91016": {
+"name": "Ocupacional (presencial / semipresencial)",
+"uni": "UVic-UCC",
+"w": {
+"biologia": 0.2,
+"zientzia_orokorrak": 0.2,
+"oinarri_artistikoak": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"teknologia": 0.2
+}
+},
+"41040": {
+"name": "i Interpretació - Alemany / Francès / Llengua de Signes Catalana",
+"uni": "- UPF",
+"w": {
+"literatura_dramatikoa": 0.1,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"21064": {
+"name": "i Interpretació - Anglès",
+"uni": "UAB",
+"w": {
+"literatura_dramatikoa": 0.1,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"41006": {
+"name": "i Interpretació - Anglès",
+"uni": "UPF",
+"w": {
+"literatura_dramatikoa": 0.1,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"21065": {
+"name": "i Interpretació - Francès",
+"uni": "UAB",
+"w": {
+"literatura_dramatikoa": 0.1,
+"greziera": 0.2,
+"latina": 0.2
+}
+},
+"11051": {
+"name": "Social",
+"uni": "UB",
+"w": {
+"zientzia_orokorrak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"61034": {
+"name": "Social",
+"uni": "UdL",
+"w": {
+"zientzia_orokorrak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"81044": {
+"name": "Social",
+"uni": "UdG",
+"w": {
+"zientzia_orokorrak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"71026": {
+"name": "Social",
+"uni": "URV",
+"w": {
+"zientzia_orokorrak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"11011": {
+"name": "\"CETT\"",
+"uni": "UB",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"zientzia_orokorrak": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"11086": {
+"name": "\"CETT\" (Docència en Anglès)",
+"uni": "UB",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"zientzia_orokorrak": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"21059": {
+"name": "",
+"uni": "UAB",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"zientzia_orokorrak": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"21114": {
+"name": "(Docència en Anglès)",
+"uni": "UAB",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"zientzia_orokorrak": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"61021": {
+"name": "",
+"uni": "UdL",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"zientzia_orokorrak": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"81039": {
+"name": "",
+"uni": "UdG",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"zientzia_orokorrak": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"81036": {
+"name": "\"Euroaula\"",
+"uni": "UdG",
+"w": {
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1,
+"zientzia_orokorrak": 0.2,
+"oinarri_artistikoak": 0.2,
+"enpresa": 0.2,
+"geografia": 0.2,
+"artearen_historia": 0.2,
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2
+}
+},
+"21056": {
+"name": "",
+"uni": "UAB",
+"w": {
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.1,
+"kimika": 0.2,
+"artearen_historia": 0.2,
+"geografia": 0.2,
+"geologia": 0.2,
+"enpresa": 0.2,
+"fisika": 0.2,
+"biologia": 0.2
+}
+},
+"21083": {
+"name": "",
+"uni": "UAB",
+"w": {
+"biologia": 0.2,
+"fisika": 0.2,
+"matematika": 0.2,
+"kimika": 0.2
+}
+},
+"81038": {
+"name": "\"Mediterrani\"",
+"uni": "UdG",
+"w": {
+"greziera": 0.2,
+"latina": 0.2,
+"matematika": 0.2,
+"mate_gz": 0.2,
+"mugimenduak": 0.2,
+"artearen_historia": 0.2,
+"geografia": 0.2,
+"enpresa": 0.2,
+"oinarri_artistikoak": 0.2,
+"zientzia_orokorrak": 0.2,
+"musika_analisia": 0.1,
+"arte_eszenikoak": 0.1
+}
+}
+},
+"conflicts": {
+"61080": {
+"mugimenduak": [
+0.2,
+null
+]
+}
+}
+}

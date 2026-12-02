@@ -5,3 +5,4 @@ iturriak/crop/
 tresnak/ocr
 tresnak/sample
 .DS_Store
+__pycache__/

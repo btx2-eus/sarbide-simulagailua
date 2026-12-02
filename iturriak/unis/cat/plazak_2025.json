@@ -1,0 +1,3332 @@
+{
+"41029": {
+"name": "Administració d'Empreses i Gestió de la Innovació \"Tecnocampus\"",
+"pob": "Estudis Mataró",
+"uni": "de grau i títols UPF",
+"p": null
+},
+"41036": {
+"name": "Administració d'Empreses i Gestió de la Innovació \"Tecnocampus\" (docència en Anglès)",
+"pob": "Mataró",
+"uni": "UPF",
+"p": 35
+},
+"41041": {
+"name": "Administració d'Empreses i Gestió de la Innovació / Màrqueting i Comunitats Digitals \"Tecnocampus\" (simultaneïtat)",
+"pob": "Mataró",
+"uni": "UPF",
+"p": 60
+},
+"41035": {
+"name": "Administració d'Empreses i Gestió de la Innovació / Turisme i Gestió del Lleure \"Tecnocampus\" (simultaneïtat)",
+"pob": "Mataró",
+"uni": "UPF",
+"p": 40
+},
+"11033": {
+"name": "Administració i Direcció d'Empreses",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 780
+},
+"41008": {
+"name": "Administració i Direcció d'Empreses",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 170
+},
+"71063": {
+"name": "Administració i Direcció d'Empreses \"IGEMA\"",
+"pob": "Barcelona",
+"uni": "URV",
+"p": 80
+},
+"21014": {
+"name": "Administració i Direcció d'Empreses",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 160
+},
+"21099": {
+"name": "Administració i Direcció d'Empreses (docència en Anglès)",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 70
+},
+"81003": {
+"name": "Administració i Direcció d'Empreses",
+"pob": "Girona",
+"uni": "UdG",
+"p": 100
+},
+"61069": {
+"name": "Administració i Direcció d'Empreses",
+"pob": "Igualada",
+"uni": "UdL",
+"p": 40
+},
+"61003": {
+"name": "Administració i Direcció d'Empreses",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 120
+},
+"91042": {
+"name": "Administració i Direcció d'Empreses (Campus Manresa)",
+"pob": "Manresa UVic-UCC",
+"uni": "",
+"p": 50
+},
+"71002": {
+"name": "Administració i Direcció d'Empreses",
+"pob": "Reus",
+"uni": "URV",
+"p": 140
+},
+"71004": {
+"name": "Administració i Direcció d'Empreses",
+"pob": "Tortosa",
+"uni": "URV",
+"p": 45
+},
+"91003": {
+"name": "Administració i Direcció d'Empreses",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 65
+},
+"11064": {
+"name": "Administració i Direcció d'Empreses / Dret (simultaneïtat)",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 60
+},
+"21098": {
+"name": "Administració i Direcció d'Empreses / Dret (simultaneïtat)",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 80
+},
+"81053": {
+"name": "Administració i Direcció d'Empreses / Dret (simultaneïtat)",
+"pob": "Girona",
+"uni": "UdG",
+"p": 10
+},
+"61035": {
+"name": "Administració i Direcció d'Empreses / Dret (simultaneïtat)",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 30
+},
+"71055": {
+"name": "Administració i Direcció d'Empreses / Dret (simultaneïtat)",
+"pob": "Tarragona, Reus",
+"uni": "URV",
+"p": 25
+},
+"81052": {
+"name": "Administració i Direcció d'Empreses / Economia (simultaneïtat)",
+"pob": "Girona",
+"uni": "UdG",
+"p": 30
+},
+"61070": {
+"name": "Administració i Direcció d'Empreses / Enginyeria en Organització Industrial i Logística (simultaneïtat)",
+"pob": "Igualada",
+"uni": "UdL",
+"p": 10
+},
+"81046": {
+"name": "Administració i Direcció d'Empreses / Enginyeria en Tecnologies Industrials (simultaneïtat)",
+"pob": "Girona",
+"uni": "UdG",
+"p": 15
+},
+"61036": {
+"name": "Administració i Direcció d'Empreses / Enginyeria Informàtica (simultaneïtat)",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 10
+},
+"71053": {
+"name": "Administració i Direcció d'Empreses / Finances i Comptabilitat (simultaneïtat)",
+"pob": "Reus",
+"uni": "URV",
+"p": 30
+},
+"71079": {
+"name": "Administració i Direcció d'Empreses / Màrqueting \"ESIC\" (simultaneïtat)",
+"pob": "Reus, Barcelona",
+"uni": "URV",
+"p": 10
+},
+"71080": {
+"name": "Administració i Direcció d'Empreses / Màrqueting \"ESIC\" (simultaneïtat)",
+"pob": "Tortosa, Barcelona",
+"uni": "URV",
+"p": 10
+},
+"11066": {
+"name": "Administració i Direcció d'Empreses / Matemàtiques (simultaneïtat)",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 20
+},
+"11095": {
+"name": "Administració i Direcció d'Empreses / Química (simultaneïtat)",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 20
+},
+"11090": {
+"name": "Administració i Direcció d'Empreses / Sociologia (simultaneïtat)",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 20
+},
+"61053": {
+"name": "Administració i Direcció d'Empreses / Turisme (simultaneïtat)",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 20
+},
+"61077": {
+"name": "Administració i Direcció d'Empreses i Transformació de Negocis \"Centre Universitari EAE\"",
+"pob": "Barcelona",
+"uni": "UdL",
+"p": 150
+},
+"71003": {
+"name": "Anglès",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 55
+},
+"71049": {
+"name": "Antropologia i Evolució Humana (virtual o semipresencial)",
+"pob": "Tarragona URV",
+"uni": "/ UOC",
+"p": 120
+},
+"11001": {
+"name": "Antropologia Social i Cultural",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 100
+},
+"21152": {
+"name": "Antropologia Social i Cultural",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 70
+},
+"11029": {
+"name": "Arqueologia",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 75
+},
+"21146": {
+"name": "Arqueologia",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 60
+},
+"11096": {
+"name": "Arqueologia / Història (simultaneïtat)",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 20
+},
+"31016": {
+"name": "Arquitectura Tècnica i Edificació",
+"pob": "Barcelona",
+"uni": "UPC 1",
+"p": 160
+},
+"81020": {
+"name": "Arquitectura Tècnica i Edificació",
+"pob": "Girona",
+"uni": "UdG",
+"p": 25
+},
+"81065": {
+"name": "Arquitectura Tècnica i Edificació (semipresencial)",
+"pob": "Girona",
+"uni": "UdG",
+"p": 15
+},
+"61016": {
+"name": "Arquitectura Tècnica i Edificació",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 30
+},
+"31078": {
+"name": "Arquitectura, Estudis d'",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 342
+},
+"81057": {
+"name": "Arquitectura, Estudis d'",
+"pob": "Girona",
+"uni": "UdG",
+"p": 40
+},
+"71087": {
+"name": "Arquitectura, Estudis d'",
+"pob": "Reus",
+"uni": "URV",
+"p": 60
+},
+"31079": {
+"name": "Arquitectura, Estudis d'",
+"pob": "Sant Cugat del Vallès",
+"uni": "UPC",
+"p": 110
+},
+"81045": {
+"name": "Arts Escèniques \"ERAM\"",
+"pob": "Salt",
+"uni": "UdG",
+"p": 30
+},
+"21020": {
+"name": "Arts i Disseny \"Massana\"",
+"pob": "Barcelona",
+"uni": "UAB",
+"p": 95
+},
+"91063": {
+"name": "Audiologia General",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 40
+},
+"11099": {
+"name": "Belles Arts",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 300
+},
+"91059": {
+"name": "Belles Arts \"BAU\"",
+"pob": "Barcelona UVic-UCC",
+"uni": "",
+"p": 80
+},
+"91917": {
+"name": "Bioinformàtica (docència en Anglès)",
+"pob": "UPC Barcelona, Cerdanyola del Vallès UAB",
+"uni": "/ UB / / UPF",
+"p": 50
+},
+"11002": {
+"name": "Biologia",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 144
+},
+"21009": {
+"name": "Biologia",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 80
+},
+"81006": {
+"name": "Biologia",
+"pob": "Girona",
+"uni": "UdG",
+"p": 90
+},
+"91018": {
+"name": "Biologia",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 50
+},
+"81047": {
+"name": "Biologia / Biotecnologia (simultaneïtat)",
+"pob": "Girona",
+"uni": "UdG",
+"p": 10
+},
+"81048": {
+"name": "Biologia / Ciències Ambientals (simultaneïtat)",
+"pob": "Girona",
+"uni": "UdG",
+"p": 20
+},
+"21008": {
+"name": "Biologia Ambiental",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 60
+},
+"91058": {
+"name": "Biomedicina",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 50
+},
+"11003": {
+"name": "Bioquímica",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 60
+},
+"21011": {
+"name": "Bioquímica",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 60
+},
+"71005": {
+"name": "Bioquímica i Biologia Molecular",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 45
+},
+"71054": {
+"name": "Bioquímica i Biologia Molecular / Biotecnologia (simultaneïtat)",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 15
+},
+"11004": {
+"name": "Biotecnologia",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 80
+},
+"21012": {
+"name": "Biotecnologia",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 80
+},
+"81007": {
+"name": "Biotecnologia",
+"pob": "Girona",
+"uni": "UdG",
+"p": 60
+},
+"61005": {
+"name": "Biotecnologia",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 50
+},
+"71006": {
+"name": "Biotecnologia",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 40
+},
+"91004": {
+"name": "Biotecnologia",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 50
+},
+"71056": {
+"name": "Biotecnologia / Enginyeria Informàtica (simultaneïtat)",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 10
+},
+"11109": {
+"name": "Ciberseguretat \"ENTI\"",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 40
+},
+"31089": {
+"name": "Ciència i Enginyeria de Dades",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 50
+},
+"21021": {
+"name": "Ciència i Tecnologia dels Aliments",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 70
+},
+"61008": {
+"name": "Ciència i Tecnologia dels Aliments",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 40
+},
+"11054": {
+"name": "Ciència i Tecnologia dels Aliments",
+"pob": "Santa Coloma de Gramenet",
+"uni": "UB",
+"p": 80
+},
+"21013": {
+"name": "Ciència Política i Gestió Pública",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 80
+},
+"21104": {
+"name": "Ciència Política i Gestió Pública / Dret (simultaneïtat)",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 20
+},
+"21125": {
+"name": "Ciència Política i Gestió Pública / Sociologia (simultaneïtat)",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 20
+},
+"21137": {
+"name": "Ciència, Tecnologia i Humanitats",
+"pob": "UAB Cerdanyola del Vallès",
+"uni": "/ UAM / UC3M",
+"p": 15
+},
+"21131": {
+"name": "Ciències",
+"pob": "UAB Cerdanyola del Vallès",
+"uni": "/ UAM / UC3M",
+"p": 15
+},
+"11005": {
+"name": "Ciències Ambientals",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 60
+},
+"21147": {
+"name": "Ciències Ambientals",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 60
+},
+"81008": {
+"name": "Ciències Ambientals",
+"pob": "Girona",
+"uni": "UdG",
+"p": 60
+},
+"21151": {
+"name": "Ciències Ambientals / Geologia (simultaneïtat)",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 30
+},
+"41071": {
+"name": "Ciències Biomèdiques",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 65
+},
+"11006": {
+"name": "Ciències Biomèdiques",
+"pob": "Barcelona, L'Hospitalet de Llobregat",
+"uni": "UB",
+"p": 165
+},
+"21010": {
+"name": "Ciències Biomèdiques",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 60
+},
+"61004": {
+"name": "Ciències Biomèdiques",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 45
+},
+"11113": {
+"name": "Ciències Culinàries i Gastronòmiques \"CETT\"",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 80
+},
+"71086": {
+"name": "Ciències de l'Activitat Física i de l'Esport \"EUSES\"",
+"pob": "Amposta",
+"uni": "URV",
+"p": 50
+},
+"11007": {
+"name": "Ciències de l'Activitat Física i de l'Esport",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 150
+},
+"61071": {
+"name": "Ciències de l'Activitat Física i de l'Esport",
+"pob": "La Seu d'Urgell",
+"uni": "UdL",
+"p": 40
+},
+"61007": {
+"name": "Ciències de l'Activitat Física i de l'Esport",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 95
+},
+"41038": {
+"name": "Ciències de l'Activitat Física i de l'Esport \"Tecnocampus\"",
+"pob": "Mataró",
+"uni": "UPF",
+"p": 60
+},
+"81082": {
+"name": "Ciències de l'Activitat Física i de l'Esport \"EUSES\"",
+"pob": "Salt",
+"uni": "UdG",
+"p": 90
+},
+"91001": {
+"name": "Ciències de l'Activitat Física i de l'Esport",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 100
+},
+"61038": {
+"name": "Ciències de l'Activitat Física i de l'Esport / Educació Primària (simultaneïtat)",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 30
+},
+"91055": {
+"name": "Ciències de l'Activitat Física i de l'Esport / Educació Primària (menció en Educació Física) (simultaneïtat)",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 40
+},
+"61039": {
+"name": "Ciències de l'Activitat Física i de l'Esport / Fisioteràpia (simultaneïtat)",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 25
+},
+"41037": {
+"name": "Ciències de l'Activitat Física i de l'Esport / Fisioteràpia \"Tecnocampus\" (simultaneïtat)",
+"pob": "Mataró",
+"uni": "UPF",
+"p": 40
+},
+"81086": {
+"name": "Ciències de l'Activitat Física i de l'Esport / Fisioteràpia \"EUSES\" (simultaneïtat)",
+"pob": "Salt",
+"uni": "UdG",
+"p": 10
+},
+"71088": {
+"name": "Ciències de l'Activitat Física i de l'Esport / Fisioteràpia \"EUSES\" (simultaneïtat)",
+"pob": "Tortosa, Amposta",
+"uni": "URV",
+"p": 10
+},
+"21117": {
+"name": "Ciències de l'Antiguitat",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 60
+},
+"11077": {
+"name": "Ciències del Mar",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 60
+},
+"41009": {
+"name": "Ciències Empresarials - Management",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 110
+},
+"31096": {
+"name": "Ciències i Tecnologies del Mar",
+"pob": "Castelldefels, Barcelona, Vilanova i la Geltrú",
+"uni": "UPC",
+"p": 60
+},
+"11008": {
+"name": "Ciències Polítiques i de l'Administració",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 100
+},
+"41010": {
+"name": "Ciències Polítiques i de l'Administració",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 140
+},
+"81010": {
+"name": "Ciències Polítiques i de l'Administració",
+"pob": "Girona",
+"uni": "UdG",
+"p": 55
+},
+"11065": {
+"name": "Ciències Polítiques i de l'Administració / Dret (simultaneïtat)",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 20
+},
+"81054": {
+"name": "Ciències Polítiques i de l'Administració / Dret (simultaneïtat)",
+"pob": "Girona",
+"uni": "UdG",
+"p": 15
+},
+"11105": {
+"name": "Cinematografia \"ESCAC\"",
+"pob": "Terrassa",
+"uni": "UB",
+"p": 110
+},
+"81011": {
+"name": "Comptabilitat i Finances",
+"pob": "Girona",
+"uni": "UdG",
+"p": 140
+},
+"21084": {
+"name": "Comptabilitat i Finances",
+"pob": "Sabadell",
+"uni": "UAB",
+"p": 150
+},
+"11097": {
+"name": "Comunicació Audiovisual",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 45
+},
+"41002": {
+"name": "Comunicació Audiovisual",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 80
+},
+"21085": {
+"name": "Comunicació Audiovisual",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 80
+},
+"71007": {
+"name": "Comunicació Audiovisual",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 45
+},
+"91006": {
+"name": "Comunicació Audiovisual",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 40
+},
+"11098": {
+"name": "Comunicació Audiovisual / Gestió d'Informació i Documentació Digital (simultaneïtat)",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 20
+},
+"81005": {
+"name": "Comunicació Audiovisual i Multimèdia \"ERAM\"",
+"pob": "Salt",
+"uni": "UdG",
+"p": 50
+},
+"81067": {
+"name": "Comunicació Audiovisual i Multimèdia \"ERAM\" (docència en Anglès)",
+"pob": "Salt",
+"uni": "UdG",
+"p": 20
+},
+"81068": {
+"name": "Comunicació Cultural",
+"pob": "Girona",
+"uni": "UdG",
+"p": 50
+},
+"21121": {
+"name": "Comunicació de les Organitzacions",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 60
+},
+"11117": {
+"name": "Comunicació i Indústries Culturals",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 100
+},
+"61009": {
+"name": "Comunicació i Periodisme Audiovisuals",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 90
+},
+"21126": {
+"name": "Comunicació Interactiva",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 60
+},
+"11100": {
+"name": "Conservació - Restauració de Béns Culturals",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 50
+},
+"61042": {
+"name": "Conservació de la Natura / Enginyeria Forestal (simultaneïtat)",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 25
+},
+"11010": {
+"name": "Criminologia",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 70
+},
+"91050": {
+"name": "Criminologia \"ESERP\"",
+"pob": "Barcelona UVic-UCC",
+"uni": "",
+"p": 40
+},
+"21068": {
+"name": "Criminologia",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 65
+},
+"81013": {
+"name": "Criminologia",
+"pob": "Girona",
+"uni": "UdG",
+"p": 55
+},
+"21108": {
+"name": "Criminologia / Dret (simultaneïtat)",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 25
+},
+"81056": {
+"name": "Criminologia / Dret (simultaneïtat)",
+"pob": "Girona",
+"uni": "UdG",
+"p": 15
+},
+"41011": {
+"name": "Criminologia i Polítiques Públiques de Prevenció",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 60
+},
+"41043": {
+"name": "Criminologia i Polítiques Públiques de Prevenció / Dret (simultaneïtat)",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 20
+},
+"81083": {
+"name": "Direcció d'Empreses Hoteleres i Gastronòmiques",
+"pob": "Sant Pol de Mar",
+"uni": "UdG",
+"p": 40
+},
+"21107": {
+"name": "Direcció Hotelera",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 90
+},
+"11114": {
+"name": "Direcció Hotelera Internacional \"CETT\"",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 70
+},
+"71085": {
+"name": "Direcció i Gestió d'Empreses en l'Àmbit Digital \"ESIC\"",
+"pob": "Barcelona",
+"uni": "URV",
+"p": 80
+},
+"11110": {
+"name": "Direcció i Gestió Gastronòmica \"Barcelona Culinary Hub\"",
+"pob": "L'Hospitalet de Llobregat",
+"uni": "UB",
+"p": 40
+},
+"11101": {
+"name": "Disseny",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 60
+},
+"91007": {
+"name": "Disseny \"BAU\"",
+"pob": "Barcelona UVic-UCC",
+"uni": "",
+"p": 160
+},
+"21015": {
+"name": "Disseny \"Eina\"",
+"pob": "Barcelona",
+"uni": "UAB",
+"p": 120
+},
+"61064": {
+"name": "Disseny Digital i Tecnologies Creatives",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 40
+},
+"31121": {
+"name": "Disseny Digital i Tecnologies Multimèdia",
+"pob": "Terrassa",
+"uni": "UPC",
+"p": 40
+},
+"31074": {
+"name": "Disseny i Desenvolupament de Videojocs (Campus Terrassa)",
+"pob": "Barcelona, Terrassa",
+"uni": "UPC",
+"p": 40
+},
+"31083": {
+"name": "Disseny i Desenvolupament de Videojocs (docència en Anglès) (Campus Barcelona)",
+"pob": "Barcelona, Terrassa",
+"uni": "UPC",
+"p": 30
+},
+"81059": {
+"name": "Disseny i Desenvolupament de Videojocs",
+"pob": "Girona",
+"uni": "UdG",
+"p": 40
+},
+"11106": {
+"name": "Disseny i Desenvolupament de Videojocs i Jocs Aplicats \"ENTI\"",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 40
+},
+"91056": {
+"name": "Disseny i Innovació \"ELISAVA\"",
+"pob": "Barcelona UVic-UCC",
+"uni": "",
+"p": 175
+},
+"41045": {
+"name": "Disseny i Producció de Videojocs \"Tecnocampus\"",
+"pob": "Mataró",
+"uni": "UPF",
+"p": 55
+},
+"41052": {
+"name": "Disseny i Producció de Videojocs / Enginyeria Informàtica de Gestió i Sistemes d'Informació \"Tecnocampus\" (simultaneïtat)",
+"pob": "Mataró",
+"uni": "UPF",
+"p": 30
+},
+"31122": {
+"name": "Disseny, Animació i Art Digital",
+"pob": "Terrassa",
+"uni": "UPC",
+"p": 40
+},
+"11107": {
+"name": "Disseny, Animació i Art Digital per a Videojocs i Jocs Aplicats \"ENTI\"",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 40
+},
+"11012": {
+"name": "Dret",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 430
+},
+"41013": {
+"name": "Dret",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 260
+},
+"91053": {
+"name": "Dret \"ESERP\"",
+"pob": "Barcelona UVic-UCC",
+"uni": "",
+"p": 90
+},
+"21086": {
+"name": "Dret",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 200
+},
+"81015": {
+"name": "Dret",
+"pob": "Girona",
+"uni": "UdG",
+"p": 155
+},
+"61010": {
+"name": "Dret",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 115
+},
+"71008": {
+"name": "Dret",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 135
+},
+"41034": {
+"name": "Dret / Administració i Direcció d'Empreses - Economia (agrupació de simultaneïtat)",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 90
+},
+"21145": {
+"name": "Dret / Relacions Internacionals (simultaneïtat)",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 20
+},
+"21109": {
+"name": "Dret / Relacions Laborals (simultaneïtat)",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 20
+},
+"71083": {
+"name": "Dret / Relacions Laborals i Recursos Humans (simultaneïtat)",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 25
+},
+"11103": {
+"name": "Economia",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 300
+},
+"41014": {
+"name": "Economia",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 170
+},
+"21070": {
+"name": "Economia",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 115
+},
+"21110": {
+"name": "Economia (docència en Anglès)",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 40
+},
+"81016": {
+"name": "Economia",
+"pob": "Girona",
+"uni": "UdG",
+"p": 50
+},
+"71009": {
+"name": "Economia",
+"pob": "Reus",
+"uni": "URV",
+"p": 50
+},
+"91922": {
+"name": "Economia / Estadística (simultaneïtat)",
+"pob": "Barcelona UB",
+"uni": "/ UPC",
+"p": 20
+},
+"81069": {
+"name": "Economia / Filosofia (simultaneïtat)",
+"pob": "Girona",
+"uni": "UdG",
+"p": 10
+},
+"21167": {
+"name": "Economia / Matemàtica Computacional i Analítica de Dades (simultaneïtat)",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 20
+},
+"11013": {
+"name": "Educació Infantil",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 180
+},
+"21016": {
+"name": "Educació Infantil",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 130
+},
+"71034": {
+"name": "Educació Infantil",
+"pob": "el Vendrell",
+"uni": "URV",
+"p": 40
+},
+"81017": {
+"name": "Educació Infantil",
+"pob": "Girona",
+"uni": "UdG",
+"p": 80
+},
+"61011": {
+"name": "Educació Infantil",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 90
+},
+"91038": {
+"name": "Educació Infantil (Campus Manresa)",
+"pob": "Manresa UVic-UCC",
+"uni": "",
+"p": 50
+},
+"71010": {
+"name": "Educació Infantil",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 80
+},
+"71029": {
+"name": "Educació Infantil",
+"pob": "Tortosa",
+"uni": "URV",
+"p": 40
+},
+"91008": {
+"name": "Educació Infantil",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 70
+},
+"11072": {
+"name": "Educació Infantil / Educació Primària (pla de millora de la formació inicial de Mestre - 5 anys) (simultaneïtat)",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 40
+},
+"21111": {
+"name": "Educació Infantil / Educació Primària (pla de millora de la formació inicial de Mestre - 5 anys) (simultaneïtat)",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 20
+},
+"81049": {
+"name": "Educació Infantil / Educació Primària (pla de millora de la formació inicial de Mestre - 5 anys) (simultaneïtat)",
+"pob": "Girona",
+"uni": "UdG",
+"p": 50
+},
+"61037": {
+"name": "Educació Infantil / Educació Primària (pla de millora de la formació inicial de Mestre - 5 anys) (simultaneïtat)",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 35
+},
+"71050": {
+"name": "Educació Infantil / Educació Primària (pla de millora de la formació inicial de Mestre - 5 anys) (simultaneïtat)",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 30
+},
+"71076": {
+"name": "Educació Infantil / Educació Primària (pla de millora de la formació inicial de Mestre - 5 anys) (simultaneïtat)",
+"pob": "Tortosa",
+"uni": "URV",
+"p": 10
+},
+"91030": {
+"name": "Educació Infantil / Educació Primària (pla de millora de la formació inicial de Mestre - 5 anys) (menció en Llengua Anglesa) (simultaneïtat)",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 40
+},
+"11014": {
+"name": "Educació Primària",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 375
+},
+"21018": {
+"name": "Educació Primària",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 180
+},
+"21102": {
+"name": "Educació Primària (docència en Anglès)",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 75
+},
+"81018": {
+"name": "Educació Primària",
+"pob": "Girona",
+"uni": "UdG",
+"p": 80
+},
+"61072": {
+"name": "Educació Primària (modalitat bilingüe)",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 30
+},
+"61073": {
+"name": "Educació Primària (modalitat dual)",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 95
+},
+"71011": {
+"name": "Educació Primària",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 80
+},
+"71033": {
+"name": "Educació Primària",
+"pob": "Tortosa",
+"uni": "URV",
+"p": 40
+},
+"91009": {
+"name": "Educació Primària",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 70
+},
+"11015": {
+"name": "Educació Social",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 180
+},
+"21019": {
+"name": "Educació Social",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 80
+},
+"81019": {
+"name": "Educació Social",
+"pob": "Girona",
+"uni": "UdG",
+"p": 60
+},
+"61013": {
+"name": "Educació Social",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 80
+},
+"71012": {
+"name": "Educació Social",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 55
+},
+"91010": {
+"name": "Educació Social",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 45
+},
+"21087": {
+"name": "Empresa i Tecnologia",
+"pob": "Sabadell",
+"uni": "UAB",
+"p": 80
+},
+"31126": {
+"name": "Empresa, Innovació i Tecnologia \"EUNCET\" (Campus 22@) (presencial)",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 70
+},
+"31125": {
+"name": "Empresa, Innovació i Tecnologia \"EUNCET\" (Campus 22@) (semipresencial)",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 35
+},
+"31128": {
+"name": "Empresa, Innovació i Tecnologia \"EUNCET\" (Campus Terrassa) (presencial)",
+"pob": "Terrassa",
+"uni": "UPC",
+"p": 70
+},
+"31136": {
+"name": "Empresa, Innovació i Tecnologia / Gestió i Digitalització en l'Esport \"EUNCET\" (Campus Can Dragó + Campus 22@) (presencial) (simultaneïtat)",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 35
+},
+"31129": {
+"name": "Empresa, Innovació i Tecnologia / Màrqueting, Innovació i Tecnologia \"EUNCET\" (Campus 22@) (presencial) (simultaneïtat)",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 35
+},
+"31130": {
+"name": "Empresa, Innovació i Tecnologia / Màrqueting, Innovació i Tecnologia \"EUNCET\" (Campus Terrassa) (presencial) (simultaneïtat)",
+"pob": "Terrassa",
+"uni": "UPC",
+"p": 35
+},
+"11073": {
+"name": "Empresa Internacional (docència en Anglès)",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 80
+},
+"61006": {
+"name": "Enginyeria Agrària i Alimentària",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 60
+},
+"81032": {
+"name": "Enginyeria Agroalimentària",
+"pob": "Girona",
+"uni": "UdG",
+"p": 40
+},
+"31004": {
+"name": "Enginyeria Alimentària",
+"pob": "Castelldefels",
+"uni": "UPC",
+"p": 55
+},
+"31100": {
+"name": "Enginyeria Ambiental",
+"pob": "Castelldefels, Barcelona",
+"uni": "UPC",
+"p": 60
+},
+"41072": {
+"name": "Enginyeria Audiovisual Computacional",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 55
+},
+"11059": {
+"name": "Enginyeria Biomèdica",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 40
+},
+"41067": {
+"name": "Enginyeria Biomèdica",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 40
+},
+"31051": {
+"name": "Enginyeria Biomèdica",
+"pob": "Barcelona, Sant Adrià de Besòs",
+"uni": "UPC",
+"p": 55
+},
+"81063": {
+"name": "Enginyeria Biomèdica",
+"pob": "Girona",
+"uni": "UdG",
+"p": 40
+},
+"71064": {
+"name": "Enginyeria Biomèdica",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 40
+},
+"71070": {
+"name": "Enginyeria Biomèdica / Enginyeria de Sistemes i Serveis de Telecomunicacions (simultaneïtat)",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 10
+},
+"31103": {
+"name": "Enginyeria Civil",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 120
+},
+"31113": {
+"name": "Enginyeria Civil, Grau en + Màster Universitari en Enginyeria de Camins, Canals i Ports (PARS: Enginyer/a de Camins, Canals i Ports)",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 40
+},
+"21132": {
+"name": "Enginyeria d'Automoció \"EU Salesiana de Sarrià\"",
+"pob": "Barcelona",
+"uni": "UAB",
+"p": 55
+},
+"31091": {
+"name": "Enginyeria d'Automoció (Campus Manresa)",
+"pob": "Manresa, Barcelona",
+"uni": "UPC",
+"p": 50
+},
+"71061": {
+"name": "Enginyeria de Bioprocessos Alimentaris",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 40
+},
+"31097": {
+"name": "Enginyeria de Ciències Agronòmiques",
+"pob": "Castelldefels",
+"uni": "UPC",
+"p": 55
+},
+"21118": {
+"name": "Enginyeria de Dades",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 60
+},
+"91057": {
+"name": "Enginyeria de Disseny Industrial \"ELISAVA\"",
+"pob": "Barcelona UVic-UCC",
+"uni": "",
+"p": 90
+},
+"31022": {
+"name": "Enginyeria de Disseny Industrial i Desenvolupament del Producte",
+"pob": "Terrassa",
+"uni": "UPC",
+"p": 60
+},
+"31006": {
+"name": "Enginyeria de Disseny Industrial i Desenvolupament del Producte",
+"pob": "Vilanova i la Geltrú",
+"uni": "UPC",
+"p": 100
+},
+"91051": {
+"name": "Enginyeria de l'Automoció",
+"pob": "Granollers UVic-UCC",
+"uni": "",
+"p": 45
+},
+"31052": {
+"name": "Enginyeria de l'Energia",
+"pob": "Barcelona, Sant Adrià de Besòs",
+"uni": "UPC",
+"p": 70
+},
+"61061": {
+"name": "Enginyeria de l'Energia i Sostenibilitat / Enginyeria en Electrònica Industrial i Automàtica / Enginyeria Mecànica (agrupació)",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 110
+},
+"61075": {
+"name": "Enginyeria de l'Energia i Sostenibilitat / Enginyeria en Electrònica Industrial i Automàtica / Enginyeria Mecànica (agrupació) Grau en + Màster Universitari en Enginyeria Industrial (PARS: Enginyer/a Industrial)",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 10
+},
+"61065": {
+"name": "Enginyeria de l'Energia i Sostenibilitat / Enginyeria Mecànica (simultaneïtat)",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 10
+},
+"11060": {
+"name": "Enginyeria de Materials",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 40
+},
+"31025": {
+"name": "Enginyeria de Materials",
+"pob": "Barcelona, Sant Adrià de Besòs",
+"uni": "UPC",
+"p": 40
+},
+"31123": {
+"name": "Enginyeria de Satèl·lits",
+"pob": "Castelldefels",
+"uni": "UPC",
+"p": 50
+},
+"31084": {
+"name": "Enginyeria de Sistemes Aeroespacials",
+"pob": "Castelldefels",
+"uni": "UPC",
+"p": 120
+},
+"31085": {
+"name": "Enginyeria de Sistemes Aeroespacials / Enginyeria de Sistemes de Telecomunicació - Enginyeria Telemàtica (agrupació de simultaneïtat)",
+"pob": "Castelldefels",
+"uni": "UPC",
+"p": 40
+},
+"31010": {
+"name": "Enginyeria de Sistemes Audiovisuals",
+"pob": "Terrassa",
+"uni": "UPC",
+"p": 60
+},
+"31011": {
+"name": "Enginyeria de Sistemes Biològics",
+"pob": "Castelldefels",
+"uni": "UPC",
+"p": 55
+},
+"31127": {
+"name": "Empresa, Innovació i Tecnologia \"EUNCET\" (Campus Terrassa) (semipresencial)",
+"pob": "Terrassa",
+"uni": "UPC",
+"p": 35
+},
+"21105": {
+"name": "Enginyeria de Sistemes de Telecomunicació / Enginyeria Informàtica (simultaneïtat)",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 20
+},
+"31076": {
+"name": "Enginyeria de Sistemes de Telecomunicació / Enginyeria Telemàtica (inclou xarxes i Internet) (agrupació)",
+"pob": "Castelldefels",
+"uni": "UPC",
+"p": 80
+},
+"31077": {
+"name": "Enginyeria de Sistemes de Telecomunicació / Enginyeria Telemàtica (inclou xarxes i Internet) (febrer) (agrupació)",
+"pob": "Castelldefels",
+"uni": "UPC",
+"p": 20
+},
+"71042": {
+"name": "Enginyeria de Sistemes i Serveis de Telecomunicacions",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 40
+},
+"31065": {
+"name": "Enginyeria de Sistemes TIC (àmbit d'Informàtica i Comunicacions)",
+"pob": "Manresa",
+"uni": "UPC",
+"p": 44
+},
+"31015": {
+"name": "Enginyeria de Tecnologia i Disseny Tèxtil / Enginyeria Elèctrica / Enginyeria Electrònica Industrial i Automàtica / Enginyeria Mecànica / Enginyeria Química (agrupació)",
+"pob": "Terrassa",
+"uni": "UPC",
+"p": 270
+},
+"31086": {
+"name": "Enginyeria de Tecnologies i Serveis de Telecomunicació (especialitats en Telecomunicació, Audiovisuals i Telemàtica, que inclou xarxes i internet)",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 180
+},
+"31111": {
+"name": "Enginyeria de Tecnologies i Serveis de Telecomunicació (Telecomunicació, Audiovisuals i Telemàtica, xarxes i internet), Grau en + Màster Universitari Enginyeria de Telecomunicació (PARS: Enginyer/a de",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 40
+},
+"41068": {
+"name": "Telecomunicació) Enginyeria de Xarxes de Telecomunicació",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 40
+},
+"41057": {
+"name": "Enginyeria d'Organització Industrial / Enginyeria Electrònica Industrial i Automàtica / Enginyeria Mecànica \"Tecnocampus\" (agrupació)",
+"pob": "Mataró",
+"uni": "UPF",
+"p": 80
+},
+"31053": {
+"name": "Enginyeria Elèctrica",
+"pob": "Barcelona, Sant Adrià de Besòs",
+"uni": "UPC",
+"p": 80
+},
+"81040": {
+"name": "Enginyeria Elèctrica",
+"pob": "Girona",
+"uni": "UdG",
+"p": 40
+},
+"71037": {
+"name": "Enginyeria Elèctrica",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 50
+},
+"81050": {
+"name": "Enginyeria Elèctrica / Enginyeria Electrònica Industrial i Automàtica (simultaneïtat)",
+"pob": "Girona",
+"uni": "UdG",
+"p": 15
+},
+"71058": {
+"name": "Enginyeria Elèctrica / Enginyeria Electrònica Industrial i Automàtica (simultaneïtat)",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 10
+},
+"31124": {
+"name": "Enginyeria Elèctrica i Sistemes Ferroviaris / Enginyeria Electrònica Industrial i Automàtica / Enginyeria Mecànica (agrupació)",
+"pob": "Vilanova i la Geltrú",
+"uni": "UPC",
+"p": 200
+},
+"11017": {
+"name": "Enginyeria Electrònica de Telecomunicació",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 40
+},
+"31099": {
+"name": "Enginyeria Electrònica de Telecomunicació",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 50
+},
+"21106": {
+"name": "Enginyeria Electrònica de Telecomunicació / Enginyeria Informàtica (simultaneïtat)",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 20
+},
+"21025": {
+"name": "Enginyeria Electrònica Industrial i Automàtica \"EU Salesiana de Sarrià\"",
+"pob": "Barcelona",
+"uni": "UAB",
+"p": 30
+},
+"31054": {
+"name": "Enginyeria Electrònica Industrial i Automàtica",
+"pob": "Barcelona, Sant Adrià de Besòs",
+"uni": "UPC",
+"p": 135
+},
+"81021": {
+"name": "Enginyeria Electrònica Industrial i Automàtica",
+"pob": "Girona",
+"uni": "UdG",
+"p": 50
+},
+"71038": {
+"name": "Enginyeria Electrònica Industrial i Automàtica",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 80
+},
+"21112": {
+"name": "Enginyeria Electrònica Industrial i Automàtica / Enginyeria Mecànica \"EU Salesiana de Sarrià\" (simultaneïtat)",
+"pob": "Barcelona",
+"uni": "UAB",
+"p": 15
+},
+"31104": {
+"name": "Enginyeria Electrònica Industrial i Automàtica / Enginyeria Mecànica / Enginyeria Química / Enginyeria de Recursos Minerals i el seu Reciclatge (agrupació)",
+"pob": "Manresa",
+"uni": "UPC",
+"p": 180
+},
+"21127": {
+"name": "Enginyeria en Energies Renovables i Eficiència Energètica \"EU Salesiana de Sarrià\"",
+"pob": "Barcelona",
+"uni": "UAB",
+"p": 30
+},
+"31087": {
+"name": "Enginyeria en Geoinformació i Geomàtica",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 50
+},
+"41069": {
+"name": "Enginyeria en Informàtica",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 55
+},
+"21022": {
+"name": "Enginyeria en Organització Industrial \"EU Salesiana de Sarrià\"",
+"pob": "Barcelona",
+"uni": "UAB",
+"p": 45
+},
+"21115": {
+"name": "Enginyeria de Sistemes de Telecomunicació / Enginyeria Electrònica de Telecomunicació (agrupació)",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 140
+},
+"31049": {
+"name": "Enginyeria en Sistemes i Tecnologia Naval",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 65
+},
+"31112": {
+"name": "Enginyeria en Tecnologies Aeroespacials, Grau en + Màster Universitari en Enginyeria Aeronàutica (PARS: Enginyer/a Aeronàutic/a)",
+"pob": "Terrassa",
+"uni": "UPC",
+"p": 60
+},
+"81088": {
+"name": "Enginyeria en Tecnologies Industrials, Grau en + Màster Universitari en Enginyeria Industrial (PARS: Enginyer/a en Tecnologies Industrials)",
+"pob": "Girona",
+"uni": "UdG",
+"p": 70
+},
+"31115": {
+"name": "Enginyeria en Tecnologies Industrials, Grau en + Màster Universitari en Enginyeria Industrial (PARS: Enginyer/a Industrial)",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 400
+},
+"31114": {
+"name": "Enginyeria en Tecnologies Industrials, Grau en + Màster Universitari en Enginyeria Industrial (PARS: Enginyer/a Industrial)",
+"pob": "Terrassa",
+"uni": "UPC",
+"p": 180
+},
+"31031": {
+"name": "Enginyeria en Vehicles Aeroespacials",
+"pob": "Terrassa",
+"uni": "UPC",
+"p": 60
+},
+"31067": {
+"name": "Enginyeria Física",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 44
+},
+"61014": {
+"name": "Enginyeria Forestal",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 40
+},
+"11018": {
+"name": "Enginyeria Informàtica",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 70
+},
+"31059": {
+"name": "Enginyeria Informàtica",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 360
+},
+"21071": {
+"name": "Enginyeria Informàtica",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 190
+},
+"81042": {
+"name": "Enginyeria Informàtica",
+"pob": "Girona",
+"uni": "UdG",
+"p": 100
+},
+"61074": {
+"name": "Enginyeria Informàtica",
+"pob": "Igualada",
+"uni": "UdL",
+"p": 35
+},
+"61015": {
+"name": "Enginyeria Informàtica",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 60
+},
+"71039": {
+"name": "Enginyeria Informàtica",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 110
+},
+"31037": {
+"name": "Enginyeria Informàtica",
+"pob": "Vilanova i la Geltrú",
+"uni": "UPC",
+"p": 55
+},
+"31116": {
+"name": "Enginyeria Informàtica, Grau en + Màster Universitari en Enginyeria Informàtica (PARS: Enginyer/a Informàtic/a)",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 40
+},
+"61076": {
+"name": "Enginyeria Informàtica, Grau en + Màster Universitari en Enginyeria Informàtica (PARS: Enginyer/a Informàtic/a)",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 10
+},
+"11016": {
+"name": "Enginyeria Informàtica / Matemàtiques (simultaneïtat)",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 20
+},
+"41047": {
+"name": "Enginyeria Informàtica de Gestió i Sistemes d'Informació \"Tecnocampus\"",
+"pob": "Mataró",
+"uni": "UPF",
+"p": 50
+},
+"41070": {
+"name": "Enginyeria Matemàtica en Ciència de Dades",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 40
+},
+"71081": {
+"name": "Enginyeria Matemàtica i Física",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 20
+},
+"21026": {
+"name": "Enginyeria Mecànica \"EU Salesiana de Sarrià\"",
+"pob": "Barcelona",
+"uni": "UAB",
+"p": 40
+},
+"31027": {
+"name": "Enginyeria Mecànica",
+"pob": "Barcelona, Sant Adrià de Besòs",
+"uni": "UPC",
+"p": 235
+},
+"81022": {
+"name": "Enginyeria Mecànica",
+"pob": "Girona",
+"uni": "UdG",
+"p": 90
+},
+"71040": {
+"name": "Enginyeria Mecànica",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 65
+},
+"91011": {
+"name": "Enginyeria Mecatrònica",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 45
+},
+"11019": {
+"name": "Enginyeria Química",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 70
+},
+"31055": {
+"name": "Enginyeria Química",
+"pob": "Barcelona, Sant Adrià de Besòs",
+"uni": "UPC",
+"p": 100
+},
+"21090": {
+"name": "Enginyeria Química",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 80
+},
+"81023": {
+"name": "Enginyeria Química",
+"pob": "Girona",
+"uni": "UdG",
+"p": 40
+},
+"71041": {
+"name": "Enginyeria Química",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 80
+},
+"71013": {
+"name": "Enologia",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 35
+},
+"91920": {
+"name": "Estadística",
+"pob": "Barcelona UB",
+"uni": "/ UPC",
+"p": 50
+},
+"21128": {
+"name": "Estadística Aplicada",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 40
+},
+"21129": {
+"name": "Estadística Aplicada / Sociologia (simultaneïtat)",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 20
+},
+"11021": {
+"name": "Estudis Anglesos (docència en Anglès)",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 160
+},
+"21135": {
+"name": "Estudis Anglesos",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 80
+},
+"61054": {
+"name": "Estudis Anglesos",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 40
+},
+"61051": {
+"name": "Estudis Anglesos / Llengües Aplicades i Traducció (simultaneïtat)",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 10
+},
+"11094": {
+"name": "Estudis Àrabs i Hebreus",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 40
+},
+"61060": {
+"name": "Enginyeria en Organització Industrial i Logística / Enginyeria Química (agrupació)",
+"pob": "Igualada",
+"uni": "UdL",
+"p": 50
+},
+"21140": {
+"name": "Estudis d'Anglès i Català",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 30
+},
+"21141": {
+"name": "Estudis d'Anglès i de Clàssiques",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 30
+},
+"21142": {
+"name": "Estudis d'Anglès i Espanyol",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 30
+},
+"21143": {
+"name": "Estudis d'Anglès i Francès",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 30
+},
+"21030": {
+"name": "Estudis d'Àsia Oriental -Japonès-",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 40
+},
+"21067": {
+"name": "Estudis d'Àsia Oriental -Xinès-",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 40
+},
+"21133": {
+"name": "Estudis d'Espanyol i Xinès: Llengua, Literatura i Cultura",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 40
+},
+"21144": {
+"name": "Estudis de Català i Espanyol",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 30
+},
+"41065": {
+"name": "Estudis Globals",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 40
+},
+"41066": {
+"name": "Estudis Globals (Només per a estudiants amb uns estudis de batxillerat o equivalent que NO pertanyin a sistemes educatius de la Unió Europea ni d'altres estats amb acords de reciprocitats)",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 30
+},
+"81084": {
+"name": "Estudis Globals / Global Studies (docència en Anglès)",
+"pob": "Girona",
+"uni": "UdG",
+"p": 40
+},
+"91062": {
+"name": "Estudis Globals / Global Studies (docència en Anglès)",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 40
+},
+"81085": {
+"name": "Estudis Globals / Global Studies (docència en Anglès) / Turisme (simultaneïtat)",
+"pob": "Girona",
+"uni": "UdG",
+"p": 20
+},
+"41022": {
+"name": "Estudis Internacionals d'Economia i Empresa - International Business Economics (docència en Anglès)",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 90
+},
+"11023": {
+"name": "Estudis Literaris",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 100
+},
+"21148": {
+"name": "Estudis Socioculturals de Gènere",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 60
+},
+"11024": {
+"name": "Farmàcia",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 340
+},
+"11075": {
+"name": "Farmàcia / Nutrició Humana i Dietètica (simultaneïtat)",
+"pob": "Barcelona, Santa Coloma de Gramenet",
+"uni": "UB",
+"p": 20
+},
+"11025": {
+"name": "Filologia Catalana",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 70
+},
+"81070": {
+"name": "Filologia Catalana",
+"pob": "Girona",
+"uni": "UdG",
+"p": 40
+},
+"21134": {
+"name": "Filologia Catalana: Estudis de Literatura i Lingüística",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 40
+},
+"61055": {
+"name": "Filologia Catalana i Estudis Occitans",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 20
+},
+"61058": {
+"name": "Filologia Catalana i Estudis Occitans / Llengües Aplicades i Traducció (simultaneïtat)",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 10
+},
+"81080": {
+"name": "Filologia Catalana / Filologia Hispànica (simultaneïtat)",
+"pob": "Girona",
+"uni": "UdG",
+"p": 10
+},
+"11026": {
+"name": "Filologia Clàssica",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 60
+},
+"11027": {
+"name": "Filologia Hispànica",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 120
+},
+"81071": {
+"name": "Filologia Hispànica",
+"pob": "Girona",
+"uni": "UdG",
+"p": 40
+},
+"61079": {
+"name": "Filologia Hispànica",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 20
+},
+"61080": {
+"name": "Filologia Hispànica / Llengües Aplicades i Traducció (simultaneïtat)",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 10
+},
+"11061": {
+"name": "Filosofia",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 200
+},
+"21032": {
+"name": "Filosofia",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 70
+},
+"81072": {
+"name": "Filosofia",
+"pob": "Girona",
+"uni": "UdG",
+"p": 35
+},
+"41042": {
+"name": "Filosofia, Política i Economia",
+"pob": "UPF Cerdanyola del Vallès, Barcelona UAM",
+"uni": "/ UAB / / UC3M",
+"p": 30
+},
+"71014": {
+"name": "Finances i Comptabilitat",
+"pob": "Reus",
+"uni": "URV",
+"p": 115
+},
+"11030": {
+"name": "Física",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 162
+},
+"21168": {
+"name": "Física",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 70
+},
+"11020": {
+"name": "Física / Matemàtiques (simultaneïtat)",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 20
+},
+"21169": {
+"name": "Física / Matemàtiques (simultaneïtat)",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 20
+},
+"21170": {
+"name": "Física / Química (simultaneïtat)",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 20
+},
+"21095": {
+"name": "Fisioteràpia",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 80
+},
+"91918": {
+"name": "Fisioteràpia (docència en Anglès) (només per a estudiants espanyols o estrangers amb residència)",
+"pob": "L'Hospitalet de Llobregat UdG",
+"uni": "/ UB",
+"p": 18
+},
+"61019": {
+"name": "Fisioteràpia",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 25
+},
+"91041": {
+"name": "Fisioteràpia (Campus Manresa)",
+"pob": "Manresa UVic-UCC",
+"uni": "",
+"p": 160
+},
+"41055": {
+"name": "Fisioteràpia \"Tecnocampus\"",
+"pob": "Mataró",
+"uni": "UPF",
+"p": 40
+},
+"71043": {
+"name": "Fisioteràpia",
+"pob": "Reus",
+"uni": "URV",
+"p": 80
+},
+"81087": {
+"name": "Fisioteràpia \"EUSES\"",
+"pob": "Salt",
+"uni": "UdG",
+"p": 165
+},
+"21033": {
+"name": "Fisioteràpia \"Gimbernat\"",
+"pob": "Sant Cugat del Vallès",
+"uni": "UAB",
+"p": 240
+},
+"71048": {
+"name": "Fisioteràpia \"EUSES\"",
+"pob": "Tortosa",
+"uni": "URV",
+"p": 60
+},
+"91012": {
+"name": "Fisioteràpia",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 160
+},
+"61044": {
+"name": "Fisioteràpia / Infermeria (simultaneïtat)",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 25
+},
+"61057": {
+"name": "Fisioteràpia / Nutrició Humana i Dietètica (simultaneïtat)",
+"pob": "Igualada",
+"uni": "UdL",
+"p": 20
+},
+"21035": {
+"name": "Genètica",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 60
+},
+"61026": {
+"name": "Geografia",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 20
+},
+"11108": {
+"name": "Geografia i Canvi Global",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 50
+},
+"71015": {
+"name": "Geografia, Anàlisi Territorial i Sostenibilitat",
+"pob": "Vila-Seca",
+"uni": "URV",
+"p": 35
+},
+"21124": {
+"name": "Geografia, Medi Ambient i Planificació Territorial",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 60
+},
+"81073": {
+"name": "Geografia, Territori i Medi Ambient",
+"pob": "Girona",
+"uni": "UdG",
+"p": 35
+},
+"11032": {
+"name": "Geologia",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 60
+},
+"21037": {
+"name": "Geologia",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 40
+},
+"21038": {
+"name": "Gestió Aeronàutica",
+"pob": "Sabadell",
+"uni": "UAB",
+"p": 65
+},
+"21149": {
+"name": "Gestió de Ciutats Intel·ligents i Sostenibles",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 60
+},
+"11091": {
+"name": "Gestió d'Informació i Documentació Digital",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 60
+},
+"91060": {
+"name": "Gestió de la Societat Digital (Campus Manresa)",
+"pob": "Manresa UVic-UCC",
+"uni": "",
+"p": 40
+},
+"71068": {
+"name": "Gestió en Turisme i Hoteleria",
+"pob": "Vila-Seca",
+"uni": "URV",
+"p": 75
+},
+"11052": {
+"name": "Gestió i Administració Pública",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 80
+},
+"31135": {
+"name": "Gestió i Digitalització en l'Esport \"EUNCET\" (Campus Can Dragó)",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 35
+},
+"31137": {
+"name": "Gestió i Digitalització en l'Esport / Màrqueting, Innovació i Tecnologia \"EUNCET\" (Campus Can Dragó + Campus 22@) (presencial) (simultaneïtat)",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 35
+},
+"41050": {
+"name": "Grau Obert, Programa de (agrupació)",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 30
+},
+"11118": {
+"name": "Grau obert \"CETT\" (Direcció Hotelera Internacional / Màrqueting, Esdeveniments i Entreteniment / Negoci Digital i Innovació en Turisme / Turisme) (agrupació)",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 38
+},
+"11035": {
+"name": "Història",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 255
+},
+"21040": {
+"name": "Història",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 140
+},
+"81074": {
+"name": "Història",
+"pob": "Girona",
+"uni": "UdG",
+"p": 55
+},
+"61028": {
+"name": "Història",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 40
+},
+"71077": {
+"name": "Història",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 45
+},
+"11104": {
+"name": "Història / Història de l'Art (simultaneïtat)",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 20
+},
+"81078": {
+"name": "Història / Història de l'Art (simultaneïtat)",
+"pob": "Girona",
+"uni": "UdG",
+"p": 10
+},
+"11034": {
+"name": "Història de l'Art",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 170
+},
+"21039": {
+"name": "Història de l'Art",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 80
+},
+"81075": {
+"name": "Història de l'Art",
+"pob": "Girona",
+"uni": "UdG",
+"p": 45
+},
+"71078": {
+"name": "Història de l'Art i Arqueologia",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 30
+},
+"61081": {
+"name": "Història de l'Art i Gestió del Patrimoni Artístic",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 40
+},
+"21138": {
+"name": "Història, Política i Economia Contemporànies",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 60
+},
+"41003": {
+"name": "Humanitats",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 170
+},
+"21101": {
+"name": "Humanitats",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 70
+},
+"91919": {
+"name": "Fisioteràpia (docència en Anglès) (només per a estudiants sense nacionalitat espanyola ni residència a l'Estat Espanyol)",
+"pob": "L'Hospitalet de Llobregat UdG",
+"uni": "/ UB",
+"p": 42
+},
+"11081": {
+"name": "Infermeria (Campus Clínic)",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 135
+},
+"41021": {
+"name": "Infermeria \"Escola Superior d'Infermeria del Mar\"",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 85
+},
+"21043": {
+"name": "Infermeria \"Sant Pau\"",
+"pob": "Barcelona",
+"uni": "UAB",
+"p": 93
+},
+"21044": {
+"name": "Infermeria",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 240
+},
+"71032": {
+"name": "Infermeria",
+"pob": "el Vendrell",
+"uni": "URV",
+"p": 40
+},
+"81066": {
+"name": "Infermeria",
+"pob": "Girona",
+"uni": "UdG",
+"p": 190
+},
+"61046": {
+"name": "Infermeria",
+"pob": "Igualada",
+"uni": "UdL",
+"p": 85
+},
+"11037": {
+"name": "Infermeria (Campus Bellvitge)",
+"pob": "L'Hospitalet de Llobregat",
+"uni": "UB",
+"p": 395
+},
+"61029": {
+"name": "Infermeria",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 105
+},
+"91043": {
+"name": "Infermeria (Campus Manresa)",
+"pob": "Manresa UVic-UCC",
+"uni": "",
+"p": 150
+},
+"41031": {
+"name": "Infermeria \"Tecnocampus\"",
+"pob": "Mataró",
+"uni": "UPF",
+"p": 90
+},
+"91064": {
+"name": "Infermeria \"Sant Joan de Déu\"",
+"pob": "Sant Boi de Llobregat UVic-UCC",
+"uni": "",
+"p": 220
+},
+"21042": {
+"name": "Infermeria \"Gimbernat\"",
+"pob": "Sant Cugat del Vallès",
+"uni": "UAB",
+"p": 200
+},
+"71016": {
+"name": "Infermeria",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 93
+},
+"21041": {
+"name": "Infermeria EUIT de Terrassa",
+"pob": "Terrassa",
+"uni": "UAB",
+"p": 165
+},
+"71028": {
+"name": "Infermeria",
+"pob": "Tortosa",
+"uni": "URV",
+"p": 82
+},
+"61082": {
+"name": "Infermeria",
+"pob": "Tremp",
+"uni": "UdL",
+"p": 20
+},
+"91013": {
+"name": "Infermeria",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 150
+},
+"71084": {
+"name": "Infermeria",
+"pob": "Vilafranca del Penedès, el Vendrell",
+"uni": "URV",
+"p": 40
+},
+"21046": {
+"name": "Informàtica i Serveis",
+"pob": "Sant Cugat del Vallès",
+"uni": "UAB",
+"p": 50
+},
+"81058": {
+"name": "Innovació i Seguretat Alimentària",
+"pob": "Girona",
+"uni": "UdG",
+"p": 40
+},
+"31106": {
+"name": "Intel·ligència Artificial",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 50
+},
+"21139": {
+"name": "Intel·ligència Artificial / Artificial Intelligence (docència en Anglès)",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 40
+},
+"10120": {
+"name": "Investigació Privada (Títol propi, no oficial)",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 120
+},
+"11039": {
+"name": "Lingüística",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 60
+},
+"71072": {
+"name": "Llengua i Literatura Catalanes",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 40
+},
+"21136": {
+"name": "Llengua i Literatura Espanyoles",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 60
+},
+"71073": {
+"name": "Llengua i Literatura Hispàniques",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 40
+},
+"41023": {
+"name": "Llengües Aplicades",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 60
+},
+"41054": {
+"name": "Llengües Aplicades / Traducció i Interpretació -Anglès- (simultaneïtat)",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 15
+},
+"11040": {
+"name": "Llengües i Literatures Modernes",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 100
+},
+"11082": {
+"name": "Llengües Romàniques i les seves Literatures",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 40
+},
+"81064": {
+"name": "Logística Empresarial \"Mediterrani\"",
+"pob": "Barcelona",
+"uni": "UdG",
+"p": 50
+},
+"41048": {
+"name": "Logística i Negocis Marítims \"Tecnocampus\"",
+"pob": "Mataró",
+"uni": "UPF",
+"p": 45
+},
+"21048": {
+"name": "Logopèdia",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 80
+},
+"71062": {
+"name": "Màrqueting \"ESIC\"",
+"pob": "Barcelona",
+"uni": "URV",
+"p": 105
+},
+"71074": {
+"name": "Màrqueting \"ESIC\" (docència en Anglès)",
+"pob": "Barcelona",
+"uni": "URV",
+"p": 35
+},
+"81051": {
+"name": "Màrqueting \"Mediterrani\"",
+"pob": "Barcelona",
+"uni": "UdG",
+"p": 70
+},
+"61078": {
+"name": "Màrqueting i Comunicació Digital \"Centre Universitari EAE\"",
+"pob": "Barcelona",
+"uni": "UdL",
+"p": 90
+},
+"91032": {
+"name": "Màrqueting i Comunicació Empresarial",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 40
+},
+"41039": {
+"name": "Màrqueting i Comunitats Digitals \"Tecnocampus\"",
+"pob": "Mataró",
+"uni": "UPF",
+"p": 70
+},
+"41062": {
+"name": "Màrqueting i Comunitats Digitals / Turisme i Gestió del Lleure \"Tecnocampus\" (simultaneïtat)",
+"pob": "Mataró",
+"uni": "UPF",
+"p": 30
+},
+"11115": {
+"name": "Màrqueting, Esdeveniments i Entreteniment \"CETT\"",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 60
+},
+"31132": {
+"name": "Màrqueting, Innovació i Tecnologia \"EUNCET\" (Campus 22@) (presencial)",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 35
+},
+"31131": {
+"name": "Màrqueting, Innovació i Tecnologia \"EUNCET\" (Campus 22@) (semipresencial)",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 35
+},
+"31133": {
+"name": "Màrqueting, Innovació i Tecnologia \"EUNCET\" (Campus Terrassa) (semipresencial)",
+"pob": "Terrassa",
+"uni": "UPC",
+"p": 35
+},
+"21122": {
+"name": "Matemàtica Computacional i Analítica de Dades",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 40
+},
+"11041": {
+"name": "Matemàtiques",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 70
+},
+"31040": {
+"name": "Matemàtiques",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 75
+},
+"21003": {
+"name": "Matemàtiques",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 60
+},
+"11043": {
+"name": "Medicina (Campus Clínic)",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 200
+},
+"41058": {
+"name": "Medicina",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 64
+},
+"21079": {
+"name": "Medicina",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 385
+},
+"81001": {
+"name": "Medicina",
+"pob": "Girona",
+"uni": "UdG",
+"p": 92
+},
+"11083": {
+"name": "Medicina (Campus Bellvitge)",
+"pob": "L'Hospitalet de Llobregat",
+"uni": "UB",
+"p": 100
+},
+"61030": {
+"name": "Medicina",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 132
+},
+"71019": {
+"name": "Medicina",
+"pob": "Reus",
+"uni": "URV",
+"p": 130
+},
+"91054": {
+"name": "Medicina",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 115
+},
+"21050": {
+"name": "Microbiologia",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 60
+},
+"41049": {
+"name": "Mitjans Audiovisuals \"Tecnocampus\"",
+"pob": "Mataró",
+"uni": "UPF",
+"p": 85
+},
+"81079": {
+"name": "Moda \"ERAM\"",
+"pob": "Girona, Salt",
+"uni": "UdG",
+"p": 30
+},
+"91029": {
+"name": "Multimèdia. Aplicacions i Videojocs",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 40
+},
+"21051": {
+"name": "Musicologia",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 60
+},
+"21150": {
+"name": "Nanociència i Nanotecnologia",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 65
+},
+"31045": {
+"name": "Nàutica i Transport Marítim",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 50
+},
+"11102": {
+"name": "Negoci Digital i Innovació en Turisme \"CETT\"",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 70
+},
+"11112": {
+"name": "Negoci Digital i Innovació en Turisme / Turisme \"CETT\" (simultaneïtat)",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 10
+},
+"41024": {
+"name": "Negocis i Màrqueting Internacionals - Bachelor in International Business and Marketing \"ESCI\"",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 100
+},
+"41063": {
+"name": "Negocis i Màrqueting Internacionals - Bachelor in International Business and Marketing \"ESCI\" (docència en anglès)",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 60
+},
+"61031": {
+"name": "Nutrició Humana i Dietètica",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 45
+},
+"41061": {
+"name": "Nutrició Humana i Dietètica \"Tecnocampus\"",
+"pob": "Mataró",
+"uni": "UPF",
+"p": 60
+},
+"71044": {
+"name": "Nutrició Humana i Dietètica",
+"pob": "Reus",
+"uni": "URV",
+"p": 85
+},
+"81081": {
+"name": "Nutrició Humana i Dietètica \"EUSES\"",
+"pob": "Salt",
+"uni": "UdG",
+"p": 40
+},
+"11062": {
+"name": "Nutrició Humana i Dietètica",
+"pob": "Santa Coloma de Gramenet",
+"uni": "UB",
+"p": 60
+},
+"91021": {
+"name": "Nutrició Humana i Dietètica",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 65
+},
+"11044": {
+"name": "Odontologia",
+"pob": "L'Hospitalet de Llobregat",
+"uni": "UB",
+"p": 120
+},
+"91061": {
+"name": "Odontologia",
+"pob": "Manresa, Vic UVic-UCC",
+"uni": "",
+"p": 60
+},
+"31105": {
+"name": "Òptica i Optometria",
+"pob": "Terrassa",
+"uni": "UPC",
+"p": 90
+},
+"31098": {
+"name": "Paisatgisme",
+"pob": "Barcelona, Castelldefels",
+"uni": "UPC",
+"p": 50
+},
+"11045": {
+"name": "Pedagogia",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 216
+},
+"21052": {
+"name": "Pedagogia",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 75
+},
+"81043": {
+"name": "Pedagogia",
+"pob": "Girona",
+"uni": "UdG",
+"p": 60
+},
+"71020": {
+"name": "Pedagogia",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 45
+},
+"41025": {
+"name": "Periodisme",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 80
+},
+"21096": {
+"name": "Periodisme",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 160
+},
+"71021": {
+"name": "Periodisme",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 45
+},
+"91014": {
+"name": "Periodisme",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 40
+},
+"71045": {
+"name": "Pilot d'Aviació Comercial i Operacions Aèries",
+"pob": "Reus",
+"uni": "URV",
+"p": 38
+},
+"31134": {
+"name": "Màrqueting, Innovació i Tecnologia \"EUNCET\" (Campus Terrassa) (presencial)",
+"pob": "Terrassa",
+"uni": "UPC",
+"p": 35
+},
+"11046": {
+"name": "Podologia",
+"pob": "L'Hospitalet de Llobregat",
+"uni": "UB",
+"p": 80
+},
+"91045": {
+"name": "Podologia (Campus Manresa)",
+"pob": "Manresa UVic-UCC",
+"uni": "",
+"p": 80
+},
+"21054": {
+"name": "Prevenció i Seguretat Integral",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 88
+},
+"21113": {
+"name": "Prevenció i Seguretat Integral (en xarxa)",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 33
+},
+"11111": {
+"name": "Producció de Música i So per a la Indústria de l'Entreteniment \"ENTI\"",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 60
+},
+"11047": {
+"name": "Psicologia",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 432
+},
+"21081": {
+"name": "Psicologia",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 360
+},
+"81033": {
+"name": "Psicologia",
+"pob": "Girona",
+"uni": "UdG",
+"p": 80
+},
+"61020": {
+"name": "Psicologia",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 60
+},
+"71022": {
+"name": "Psicologia",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 125
+},
+"91022": {
+"name": "Psicologia",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 120
+},
+"41004": {
+"name": "Publicitat i Relacions Públiques",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 80
+},
+"21097": {
+"name": "Publicitat i Relacions Públiques",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 80
+},
+"81002": {
+"name": "Publicitat i Relacions Públiques",
+"pob": "Girona",
+"uni": "UdG",
+"p": 70
+},
+"71023": {
+"name": "Publicitat i Relacions Públiques",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 45
+},
+"91015": {
+"name": "Publicitat i Relacions Públiques",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 60
+},
+"11093": {
+"name": "Publicitat, Relacions Públiques i Màrqueting \"ESRP\"",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 150
+},
+"11049": {
+"name": "Química",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 180
+},
+"21082": {
+"name": "Química",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 120
+},
+"81034": {
+"name": "Química",
+"pob": "Girona",
+"uni": "UdG",
+"p": 60
+},
+"71024": {
+"name": "Química",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 60
+},
+"71066": {
+"name": "Química (docència en Anglès)",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 30
+},
+"21123": {
+"name": "Relacions Internacionals",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 50
+},
+"41026": {
+"name": "Relacions Laborals",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 180
+},
+"21055": {
+"name": "Relacions Laborals",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 120
+},
+"11116": {
+"name": "Relacions Laborals i Recursos Humans",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 180
+},
+"61033": {
+"name": "Relacions Laborals i Recursos Humans",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 30
+},
+"71082": {
+"name": "Relacions Laborals i Recursos Humans",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 65
+},
+"11076": {
+"name": "Seguretat",
+"pob": "Mollet del Vallès",
+"uni": "UB",
+"p": 60
+},
+"11063": {
+"name": "Sociologia",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 130
+},
+"21056": {
+"name": "Sociologia",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 110
+},
+"91915": {
+"name": "Tecnologies Industrials i Anàlisi Econòmica, Grau en + Màster Universitari en Enginyeria Industrial (PARS: Enginyer/a Industrial i Anàlisi Econòmica) (docència en Anglès)",
+"pob": "Barcelona UPC",
+"uni": "/ UPF",
+"p": 50
+},
+"31038": {
+"name": "Tecnologies Marines",
+"pob": "Barcelona",
+"uni": "UPC",
+"p": 44
+},
+"21057": {
+"name": "Teràpia Ocupacional EUIT de Terrassa",
+"pob": "Terrassa",
+"uni": "UAB",
+"p": 60
+},
+"91016": {
+"name": "Teràpia Ocupacional (presencial / semipresencial)",
+"pob": "Vic UVic-UCC",
+"uni": "",
+"p": 45
+},
+"21058": {
+"name": "Traducció i Interpretació -Alemany-",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 40
+},
+"41040": {
+"name": "Traducció i Interpretació -Alemany / Francès / Llengua de Signes Catalana-",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 70
+},
+"41006": {
+"name": "Traducció i Interpretació -Anglès-",
+"pob": "Barcelona",
+"uni": "UPF",
+"p": 85
+},
+"21064": {
+"name": "Traducció i Interpretació -Anglès-",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 140
+},
+"21065": {
+"name": "Traducció i Interpretació -Francès-",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 50
+},
+"11051": {
+"name": "Treball Social",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 240
+},
+"81044": {
+"name": "Treball Social",
+"pob": "Girona",
+"uni": "UdG",
+"p": 60
+},
+"61034": {
+"name": "Treball Social",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 80
+},
+"71026": {
+"name": "Treball Social",
+"pob": "Tarragona",
+"uni": "URV",
+"p": 85
+},
+"11011": {
+"name": "Turisme \"CETT\"",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 120
+},
+"11086": {
+"name": "Turisme \"CETT\" (docència en Anglès)",
+"pob": "Barcelona",
+"uni": "UB",
+"p": 65
+},
+"81036": {
+"name": "Turisme \"Euroaula\"",
+"pob": "Barcelona",
+"uni": "UdG",
+"p": 100
+},
+"81038": {
+"name": "Turisme \"Mediterrani\"",
+"pob": "Barcelona",
+"uni": "UdG",
+"p": 100
+},
+"21059": {
+"name": "Turisme",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 100
+},
+"21114": {
+"name": "Turisme (docència en Anglès)",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 60
+},
+"81039": {
+"name": "Turisme",
+"pob": "Girona",
+"uni": "UdG",
+"p": 70
+},
+"61021": {
+"name": "Turisme",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 35
+},
+"81076": {
+"name": "Turisme / Geografia, Territori i Medi Ambient (simultaneïtat)",
+"pob": "Girona",
+"uni": "UdG",
+"p": 10
+},
+"81062": {
+"name": "Turisme / Màrqueting \"Mediterrani\" (simultaneïtat)",
+"pob": "Barcelona",
+"uni": "UdG",
+"p": 25
+},
+"81077": {
+"name": "Turisme / Publicitat i Relacions Públiques (simultaneïtat)",
+"pob": "Girona",
+"uni": "UdG",
+"p": 15
+},
+"21083": {
+"name": "Veterinària",
+"pob": "Cerdanyola del Vallès",
+"uni": "UAB",
+"p": 115
+},
+"61040": {
+"name": "Veterinària / Ciència i Producció Animal (simultaneïtat)",
+"pob": "Lleida",
+"uni": "UdL",
+"p": 60
+}
+}

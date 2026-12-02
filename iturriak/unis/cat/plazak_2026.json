@@ -1,0 +1,5042 @@
+{
+"81095": {
+"name": "Administració i Direcció d'Empreses",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 100,
+"preu": "",
+"obs": "16"
+},
+"61069": {
+"name": "Administració i Direcció d'Empreses",
+"uni": "UdL",
+"pob": "Igualada",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"61003": {
+"name": "Administració i Direcció d'Empreses",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 120,
+"preu": "",
+"obs": "16"
+},
+"71002": {
+"name": "Administració i Direcció d'Empreses",
+"uni": "URV",
+"pob": "Reus",
+"tipus": "U. Pública",
+"p": 140,
+"preu": "",
+"obs": "16"
+},
+"71004": {
+"name": "Administració i Direcció d'Empreses",
+"uni": "URV",
+"pob": "Tortosa",
+"tipus": "U. Pública",
+"p": 45,
+"preu": "",
+"obs": "16"
+},
+"91003": {
+"name": "Administració i Direcció d'Empreses",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 70,
+"preu": "5.758 €",
+"obs": ""
+},
+"71063": {
+"name": "Administració i Direcció d'Empreses \"IGEMA\"",
+"uni": "URV",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 90,
+"preu": "7.800 €",
+"obs": "17"
+},
+"91042": {
+"name": "Administració i Direcció d'Empreses (Campus Manresa)",
+"uni": "UVic-UCC",
+"pob": "Manresa",
+"tipus": "U. Privada",
+"p": 60,
+"preu": "5.500 €",
+"obs": ""
+},
+"21099": {
+"name": "Administració i Direcció d'Empreses (docència en Anglès)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 70,
+"preu": "",
+"obs": "16"
+},
+"11064": {
+"name": "Dret / Administració i Direcció d'Empreses (simultaneïtat)",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "04-16"
+},
+"21098": {
+"name": "Dret / Administració i Direcció d'Empreses (simultaneïtat)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "04-16"
+},
+"81090": {
+"name": "Dret / Administració i Direcció d'Empreses (simultaneïtat)",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 10,
+"preu": "",
+"obs": "04-16"
+},
+"61035": {
+"name": "Dret / Administració i Direcció d'Empreses (simultaneïtat)",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "04-16"
+},
+"71055": {
+"name": "Dret / Administració i Direcció d'Empreses (simultaneïtat)",
+"uni": "URV",
+"pob": "Reus, Tarragona",
+"tipus": "U. Pública",
+"p": 25,
+"preu": "",
+"obs": "04-16"
+},
+"81096": {
+"name": "Economia / Administració i Direcció d'Empreses (simultaneïtat)",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "04-16"
+},
+"61036": {
+"name": "Enginyeria Informàtica / Administració i Direcció d'Empreses (simultaneïtat)",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 10,
+"preu": "",
+"obs": "04-16"
+},
+"71053": {
+"name": "Finances i Comptabilitat / Administració i Direcció d'Empreses (simultaneïtat)",
+"uni": "URV",
+"pob": "Reus",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "04-16"
+},
+"71079": {
+"name": "Màrqueting / Administració i Direcció d'Empreses \"ESIC\" (simultaneïtat)",
+"uni": "URV",
+"pob": "Barcelona, Reus",
+"tipus": "U. Pública CA",
+"p": 10,
+"preu": "4.824 €",
+"obs": "04-20"
+},
+"71080": {
+"name": "Màrqueting / Administració i Direcció d'Empreses \"ESIC\" (simultaneïtat)",
+"uni": "URV",
+"pob": "Barcelona, Tortosa",
+"tipus": "U. Pública CA",
+"p": 10,
+"preu": "4.824 €",
+"obs": "04-20"
+},
+"11095": {
+"name": "Química / Administració i Direcció d'Empreses (simultaneïtat)",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"11090": {
+"name": "Sociologia / Administració i Direcció d'Empreses (simultaneïtat)",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"61053": {
+"name": "Turisme / Administració i Direcció d'Empreses (simultaneïtat)",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"11125": {
+"name": "Administració i Direcció Pública",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"71003": {
+"name": "Anglès",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 55,
+"preu": "",
+"obs": "16"
+},
+"71049": {
+"name": "Antropologia i Evolució Humana (virtual o semipresencial)",
+"uni": "URV / UOC",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 120,
+"preu": "",
+"obs": "14-16"
+},
+"11001": {
+"name": "Antropologia Social i Cultural",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 100,
+"preu": "",
+"obs": "16"
+},
+"21152": {
+"name": "Antropologia Social i Cultural",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 70,
+"preu": "",
+"obs": "16"
+},
+"11029": {
+"name": "Arqueologia",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 75,
+"preu": "",
+"obs": "16"
+},
+"21146": {
+"name": "Arqueologia",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"11096": {
+"name": "Història /Arqueologia (simultaneïtat)",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"31016": {
+"name": "Arquitectura Tècnica i Edificació",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 160,
+"preu": "",
+"obs": "21"
+},
+"81020": {
+"name": "Arquitectura Tècnica i Edificació",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 25,
+"preu": "",
+"obs": "16"
+},
+"61016": {
+"name": "Arquitectura Tècnica i Edificació",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "16"
+},
+"81065": {
+"name": "Arquitectura Tècnica i Edificació (semipresencial)",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 15,
+"preu": "",
+"obs": "16"
+},
+"31078": {
+"name": "Arquitectura, Estudis d'",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 342,
+"preu": "",
+"obs": "21"
+},
+"81057": {
+"name": "Arquitectura, Estudis d'",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"71087": {
+"name": "Arquitectura, Estudis d'",
+"uni": "URV",
+"pob": "Reus",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"31079": {
+"name": "Arquitectura, Estudis d'",
+"uni": "UPC",
+"pob": "Sant Cugat del Vallès",
+"tipus": "U. Pública",
+"p": 110,
+"preu": "",
+"obs": "21"
+},
+"81045": {
+"name": "Arts Escèniques \"ERAM\"",
+"uni": "UdG",
+"pob": "Salt",
+"tipus": "U. Pública CA",
+"p": 30,
+"preu": "6.840 €",
+"obs": "17"
+},
+"21020": {
+"name": "Arts i Disseny \"Massana\"",
+"uni": "UAB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 66,
+"preu": "6.572 €",
+"obs": "17"
+},
+"91063": {
+"name": "Audiologia General",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 40,
+"preu": "6.901 €",
+"obs": ""
+},
+"11099": {
+"name": "Belles Arts",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 300,
+"preu": "",
+"obs": "16"
+},
+"91059": {
+"name": "Belles Arts \"BAU\"",
+"uni": "UVic-UCC",
+"pob": "Barcelona",
+"tipus": "U. Privada CA",
+"p": 80,
+"preu": "9.320 €",
+"obs": ""
+},
+"11002": {
+"name": "Biologia",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 144,
+"preu": "",
+"obs": "16"
+},
+"91917": {
+"name": "Bioinformàtica (docència en Anglès)",
+"uni": "UPC / UB / UAB / UPF",
+"pob": "Barcelona, Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "21"
+},
+"21009": {
+"name": "Biologia",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"81006": {
+"name": "Biologia",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 90,
+"preu": "",
+"obs": "16"
+},
+"91018": {
+"name": "Biologia",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 50,
+"preu": "6.058 €",
+"obs": ""
+},
+"81047": {
+"name": "Biotecnologia / Biologia (simultaneïtat)",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 10,
+"preu": "",
+"obs": "04-16"
+},
+"81048": {
+"name": "Ciències Ambientals / Biologia (simultaneïtat)",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"21008": {
+"name": "Biologia Ambiental",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"91058": {
+"name": "Biomedicina",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 50,
+"preu": "6.058 €",
+"obs": ""
+},
+"11003": {
+"name": "Bioquímica",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"21011": {
+"name": "Bioquímica",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"71005": {
+"name": "Bioquímica i Biologia Molecular",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 45,
+"preu": "",
+"obs": "16"
+},
+"71054": {
+"name": "Biotecnologia / Bioquímica i Biologia Molecular (simultaneïtat)",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 15,
+"preu": "",
+"obs": "04-16"
+},
+"11004": {
+"name": "Biotecnologia",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"21012": {
+"name": "Biotecnologia",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"81007": {
+"name": "Biotecnologia",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"61005": {
+"name": "Biotecnologia",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "16"
+},
+"41029": {
+"name": "Administració d'Empreses i Gestió de la Innovació \"Tecnocampus\"",
+"uni": "UPF",
+"pob": "Mataró",
+"tipus": "U. Pública CA",
+"p": 70,
+"preu": "6.350 €",
+"obs": "17"
+},
+"11033": {
+"name": "Administració i Direcció d'Empreses",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 780,
+"preu": "",
+"obs": "16"
+},
+"41008": {
+"name": "Administració i Direcció d'Empreses",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 170,
+"preu": "",
+"obs": "21"
+},
+"21014": {
+"name": "Administració i Direcció d'Empreses",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 160,
+"preu": "",
+"obs": "16"
+},
+"41036": {
+"name": "Administració d'Empreses i Gestió de la Innovació \"Tecnocampus\" (docència en Anglès)",
+"uni": "UPF",
+"pob": "Mataró",
+"tipus": "U. Pública CA",
+"p": 35,
+"preu": "6.795 €",
+"obs": "17"
+},
+"41041": {
+"name": "Màrqueting i Comunitats Digitals / Administració d'Empreses i Gestió de la Innovació \"Tecnocampus\" (simultaneïtat)",
+"uni": "UPF",
+"pob": "Mataró",
+"tipus": "U. Pública CA",
+"p": 60,
+"preu": "6.585 €",
+"obs": "04-17"
+},
+"41035": {
+"name": "Turisme i Gestió del Lleure / Administració d'Empreses i Gestió de la Innovació \"Tecnocampus\" (simultaneïtat)",
+"uni": "UPF",
+"pob": "Mataró",
+"tipus": "U. Pública CA",
+"p": 40,
+"preu": "6.570 €",
+"obs": "04-17"
+},
+"41034": {
+"name": "Economia - Administració i Direcció d'Empreses / Dret (agrupació de simultaneïtat)",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 90,
+"preu": "",
+"obs": "12-21"
+},
+"61070": {
+"name": "Enginyeria en Organització Industrial i Logística / Administració i Direcció d'Empreses (simultaneïtat)",
+"uni": "UdL",
+"pob": "Igualada",
+"tipus": "U. Pública",
+"p": 10,
+"preu": "",
+"obs": "04-16"
+},
+"81091": {
+"name": "Enginyeria en Tecnologies Industrials / Administració i Direcció d'Empreses (simultaneïtat)",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 15,
+"preu": "",
+"obs": "04-16"
+},
+"61077": {
+"name": "Administració i Direcció d'Empreses i Transformació de Negocis \"Centre Universitari EAE\"",
+"uni": "UdL",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 150,
+"preu": "11.500 €",
+"obs": "17"
+},
+"71006": {
+"name": "Biotecnologia",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"91004": {
+"name": "Biotecnologia",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 50,
+"preu": "6.058 €",
+"obs": ""
+},
+"71056": {
+"name": "Enginyeria Informàtica / Biotecnologia (simultaneïtat)",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 10,
+"preu": "",
+"obs": "04-16"
+},
+"11109": {
+"name": "Ciberseguretat \"ENTI\"",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 50,
+"preu": "8.580 €",
+"obs": "17"
+},
+"31089": {
+"name": "Ciència i Enginyeria de Dades",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "21"
+},
+"61040": {
+"name": "Veterinària / Ciència i Producció Animal (simultaneïtat) Total",
+"uni": "UdL centres d'estudi:",
+"pob": "Lleida 560",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "15-16"
+},
+"21021": {
+"name": "Ciència i Tecnologia dels Aliments",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 70,
+"preu": "",
+"obs": "16"
+},
+"61008": {
+"name": "Ciència i Tecnologia dels Aliments",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"11054": {
+"name": "Ciència i Tecnologia dels Aliments",
+"uni": "UB",
+"pob": "Santa Coloma de Gramenet",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"11121": {
+"name": "Ciència Política i de l'Administració",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 100,
+"preu": "",
+"obs": "16"
+},
+"11120": {
+"name": "Dret / Ciència Política i de l'Administració (simultaneïtat)",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"21013": {
+"name": "Ciència Política i Gestió Pública",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"21104": {
+"name": "Dret / Ciència Política i Gestió Pública (simultaneïtat)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"21125": {
+"name": "Sociologia / Ciència Política i Gestió Pública (simultaneïtat)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"21137": {
+"name": "Ciència, Tecnologia i Humanitats",
+"uni": "UAB / UAM / UC3M",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 15,
+"preu": "",
+"obs": "16-25"
+},
+"21131": {
+"name": "Ciències",
+"uni": "UAB / UAM / UC3M",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 15,
+"preu": "",
+"obs": "09"
+},
+"11005": {
+"name": "Ciències Ambientals",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"21147": {
+"name": "Ciències Ambientals",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"81008": {
+"name": "Ciències Ambientals",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"21151": {
+"name": "Geologia / Ciències Ambientals (simultaneïtat)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "04-16"
+},
+"41071": {
+"name": "Ciències Biomèdiques",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 65,
+"preu": "",
+"obs": "21"
+},
+"21010": {
+"name": "Ciències Biomèdiques",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"11006": {
+"name": "Ciències Biomèdiques",
+"uni": "UB",
+"pob": "L'Hospitalet de Llobregat, Barcelona",
+"tipus": "U. Pública",
+"p": 165,
+"preu": "",
+"obs": "16"
+},
+"61004": {
+"name": "Ciències Biomèdiques",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 45,
+"preu": "",
+"obs": "16"
+},
+"11113": {
+"name": "Ciències Culinàries i Gastronòmiques \"CETT\"",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 80,
+"preu": "9.133 €",
+"obs": "17"
+},
+"11007": {
+"name": "Ciències de l'Activitat Física i de l'Esport",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 150,
+"preu": "",
+"obs": "16"
+},
+"61071": {
+"name": "Ciències de l'Activitat Física i de l'Esport",
+"uni": "UdL",
+"pob": "La Seu d'Urgell",
+"tipus": "U. Pública CA",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"61007": {
+"name": "Ciències de l'Activitat Física i de l'Esport",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública CA",
+"p": 95,
+"preu": "",
+"obs": "16"
+},
+"91001": {
+"name": "Ciències de l'Activitat Física i de l'Esport",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 100,
+"preu": "6.058 €",
+"obs": ""
+},
+"71086": {
+"name": "Ciències de l'Activitat Física i de l'Esport \"EUSES\"",
+"uni": "URV",
+"pob": "Amposta",
+"tipus": "U. Pública CA",
+"p": 50,
+"preu": "7.888 €",
+"obs": "17"
+},
+"81082": {
+"name": "Ciències de l'Activitat Física i de l'Esport \"EUSES\"",
+"uni": "UdG",
+"pob": "Salt",
+"tipus": "U. Pública CA",
+"p": 90,
+"preu": "7.738 €",
+"obs": "17"
+},
+"41038": {
+"name": "Ciències de l'Activitat Física i de l'Esport \"Tecnocampus\"",
+"uni": "UPF",
+"pob": "Mataró",
+"tipus": "U. Pública CA",
+"p": 60,
+"preu": "7.215 €",
+"obs": "17"
+},
+"61039": {
+"name": "Fisioteràpia / Ciències de l'Activitat Física i de l'Esport (simultaneïtat)",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 25,
+"preu": "",
+"obs": "04-16"
+},
+"21117": {
+"name": "Ciències de l'Antiguitat",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"11077": {
+"name": "Ciències del Mar",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"41009": {
+"name": "Ciències Empresarials - Management",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 110,
+"preu": "",
+"obs": "21"
+},
+"31096": {
+"name": "Ciències i Tecnologies del Mar",
+"uni": "UPC",
+"pob": "Barcelona, Vilanova i la Geltrú, Castelldefels",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "21"
+},
+"31138": {
+"name": "Enginyeria Ambiental / Ciències i Tecnologies del Mar (simultaneïtat)",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-21"
+},
+"41010": {
+"name": "Ciències Polítiques i de l'Administració",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 140,
+"preu": "",
+"obs": "21"
+},
+"81010": {
+"name": "Ciències Polítiques i de l'Administració",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "16"
+},
+"81092": {
+"name": "Comunicació Cultural / Ciències Polítiques i de l'Administració (simultaneïtat)",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 10,
+"preu": "",
+"obs": "04-16"
+},
+"81054": {
+"name": "Dret / Ciències Polítiques i de l'Administració (simultaneïtat)",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 15,
+"preu": "",
+"obs": "04-16"
+},
+"11105": {
+"name": "Cinematografia \"ESCAC\"",
+"uni": "UB",
+"pob": "Terrassa",
+"tipus": "U. Pública CA",
+"p": 110,
+"preu": "13.500 €",
+"obs": "01-17"
+},
+"81097": {
+"name": "Comptabilitat i Finances",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 140,
+"preu": "",
+"obs": "16"
+},
+"21084": {
+"name": "Comptabilitat i Finances",
+"uni": "UAB",
+"pob": "Sabadell",
+"tipus": "U. Pública",
+"p": 150,
+"preu": "",
+"obs": "16"
+},
+"11097": {
+"name": "Comunicació Audiovisual",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 45,
+"preu": "",
+"obs": "16"
+},
+"41002": {
+"name": "Comunicació Audiovisual",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "21"
+},
+"21085": {
+"name": "Comunicació Audiovisual",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"71007": {
+"name": "Comunicació Audiovisual",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 45,
+"preu": "",
+"obs": "16"
+},
+"91006": {
+"name": "Comunicació Audiovisual",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 40,
+"preu": "6.058 €",
+"obs": ""
+},
+"81005": {
+"name": "Comunicació Audiovisual i Multimèdia \"ERAM\"",
+"uni": "UdG",
+"pob": "Salt",
+"tipus": "U. Pública CA",
+"p": 50,
+"preu": "7.515 €",
+"obs": "17"
+},
+"81068": {
+"name": "Comunicació Cultural",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 45,
+"preu": "",
+"obs": "16"
+},
+"21121": {
+"name": "Comunicació de les Organitzacions",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"11117": {
+"name": "Comunicació i Indústries Culturals",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 100,
+"preu": "",
+"obs": "16"
+},
+"61009": {
+"name": "Comunicació i Periodisme Audiovisuals",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 90,
+"preu": "",
+"obs": "16"
+},
+"21126": {
+"name": "Comunicació Interactiva",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"11100": {
+"name": "Conservació - Restauració de Béns Culturals",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "16"
+},
+"61042": {
+"name": "Enginyeria Forestal / Conservació de la Natura (simultaneïtat)",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 25,
+"preu": "",
+"obs": "04-16"
+},
+"11010": {
+"name": "Criminologia",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 70,
+"preu": "",
+"obs": "16"
+},
+"21068": {
+"name": "Criminologia",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 55,
+"preu": "",
+"obs": "16"
+},
+"81013": {
+"name": "Criminologia",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 55,
+"preu": "",
+"obs": "16"
+},
+"91050": {
+"name": "Criminologia \"ESERP\"",
+"uni": "UVic-UCC",
+"pob": "Barcelona",
+"tipus": "U. Privada CA",
+"p": 40,
+"preu": "7.970 €",
+"obs": ""
+},
+"21108": {
+"name": "Dret / Criminologia (simultaneïtat)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 25,
+"preu": "",
+"obs": "04-16"
+},
+"81056": {
+"name": "Dret / Criminologia (simultaneïtat)",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 15,
+"preu": "",
+"obs": "04-16"
+},
+"21171": {
+"name": "Psicologia / Criminologia (simultaneïtat)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"41011": {
+"name": "Criminologia i Polítiques Públiques de Prevenció",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "21"
+},
+"41043": {
+"name": "Dret / Criminologia i Polítiques Públiques de Prevenció (simultaneïtat)",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-21"
+},
+"91055": {
+"name": "Educació Primària (menció en Educació Física) / Ciències de l'Activitat Física i de l'Esport (simultaneïtat)",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 40,
+"preu": "7.353 €",
+"obs": "04-29"
+},
+"61038": {
+"name": "Educació Primària / Ciències de l'Activitat Física i de l'Esport (simultaneïtat)",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "04-16-19"
+},
+"81086": {
+"name": "Fisioteràpia / Ciències de l'Activitat Física i de l'Esport \"EUSES\" (simultaneïtat)",
+"uni": "UdG",
+"pob": "Salt",
+"tipus": "U. Pública CA",
+"p": 10,
+"preu": "10.530 €",
+"obs": "04-17"
+},
+"71088": {
+"name": "Fisioteràpia / Ciències de l'Activitat Física i de l'Esport \"EUSES\" (simultaneïtat)",
+"uni": "URV",
+"pob": "Tortosa, Amposta",
+"tipus": "U. Pública CA",
+"p": 10,
+"preu": "10.680 €",
+"obs": "04-17"
+},
+"41037": {
+"name": "Fisioteràpia / Ciències de l'Activitat Física i de l'Esport \"Tecnocampus\" (simultaneïtat)",
+"uni": "UPF",
+"pob": "Mataró",
+"tipus": "U. Pública CA",
+"p": 40,
+"preu": "9.290 €",
+"obs": "04-17"
+},
+"11098": {
+"name": "Gestió d'Informació i Documentació Digital / Comunicació Audiovisual (simultaneïtat)",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"81083": {
+"name": "Direcció d'Empreses Hoteleres i Gastronòmiques",
+"uni": "UdG",
+"pob": "Sant Pol de Mar",
+"tipus": "U. Pública CA",
+"p": 40,
+"preu": "11.234 €",
+"obs": "17"
+},
+"21107": {
+"name": "Direcció Hotelera",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública CA",
+"p": 90,
+"preu": "6.360 €",
+"obs": "17"
+},
+"11114": {
+"name": "Direcció Hotelera Internacional \"CETT\"",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 70,
+"preu": "8.734 €",
+"obs": "17"
+},
+"71085": {
+"name": "Direcció i Gestió d'Empreses en l'Àmbit Digital \"ESIC\"",
+"uni": "URV",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 80,
+"preu": "9.525 €",
+"obs": "17"
+},
+"11110": {
+"name": "Direcció i Gestió Gastronòmica \"Barcelona Culinary Hub\"",
+"uni": "UB",
+"pob": "L'Hospitalet de Llobregat",
+"tipus": "U. Pública CA",
+"p": 40,
+"preu": "11.200 €",
+"obs": "17"
+},
+"11101": {
+"name": "Disseny",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"91007": {
+"name": "Disseny \"BAU\"",
+"uni": "UVic-UCC",
+"pob": "Barcelona",
+"tipus": "U. Privada CA",
+"p": 160,
+"preu": "9.320 €",
+"obs": ""
+},
+"21015": {
+"name": "Disseny \"Eina\"",
+"uni": "UAB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 110,
+"preu": "9.720 €",
+"obs": "17"
+},
+"61064": {
+"name": "Disseny Digital i Tecnologies Creatives",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"31121": {
+"name": "Disseny Digital i Tecnologies Multimèdia",
+"uni": "UPC",
+"pob": "Terrassa",
+"tipus": "U. Pública CA",
+"p": 40,
+"preu": "6.900 €",
+"obs": "17"
+},
+"81059": {
+"name": "Disseny i Desenvolupament de Videojocs",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"31074": {
+"name": "Disseny i Desenvolupament de Videojocs (Campus Terrassa)",
+"uni": "UPC",
+"pob": "Terrassa, Barcelona",
+"tipus": "U. Pública CA",
+"p": 40,
+"preu": "6.900 €",
+"obs": "17"
+},
+"11106": {
+"name": "Disseny i Desenvolupament de Videojocs i Jocs Aplicats \"ENTI\"",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 40,
+"preu": "8.580 €",
+"obs": "17"
+},
+"91056": {
+"name": "Disseny i Innovació \"ELISAVA\"",
+"uni": "UVic-UCC",
+"pob": "Barcelona",
+"tipus": "U. Privada",
+"p": 175,
+"preu": "10.740 €",
+"obs": ""
+},
+"41074": {
+"name": "Disseny i Producció de Videojocs \"Tecnocampus\"",
+"uni": "UPF",
+"pob": "Mataró",
+"tipus": "U. Pública CA",
+"p": 55,
+"preu": "6.800 €",
+"obs": "17"
+},
+"31122": {
+"name": "Disseny, Animació i Art Digital",
+"uni": "UPC",
+"pob": "Terrassa",
+"tipus": "U. Pública CA",
+"p": 40,
+"preu": "6.900 €",
+"obs": "17"
+},
+"11107": {
+"name": "Disseny, Animació i Art Digital per a Videojocs i Jocs Aplicats \"ENTI\"",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 40,
+"preu": "8.580 €",
+"obs": "17"
+},
+"11012": {
+"name": "Dret",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 430,
+"preu": "",
+"obs": "16"
+},
+"41013": {
+"name": "Dret",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 260,
+"preu": "",
+"obs": "21"
+},
+"21086": {
+"name": "Dret",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 200,
+"preu": "",
+"obs": "16"
+},
+"81015": {
+"name": "Dret",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 155,
+"preu": "",
+"obs": "16"
+},
+"61010": {
+"name": "Dret",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 115,
+"preu": "",
+"obs": "16"
+},
+"81093": {
+"name": "Direcció de Negocis Internacionals / International Business Management (docència en Anglès)",
+"uni": "UdG",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 70,
+"preu": "7.215 €",
+"obs": "17"
+},
+"31083": {
+"name": "Disseny i Desenvolupament de Videojocs (docència en Anglès) (Campus Barcelona)",
+"uni": "UPC",
+"pob": "Terrassa, Barcelona",
+"tipus": "U. Pública CA",
+"p": 30,
+"preu": "6.900 €",
+"obs": "17"
+},
+"71008": {
+"name": "Dret",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 135,
+"preu": "",
+"obs": "16"
+},
+"91065": {
+"name": "Dret",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 40,
+"preu": "5.758 €",
+"obs": ""
+},
+"91053": {
+"name": "Dret \"ESERP\"",
+"uni": "UVic-UCC",
+"pob": "Barcelona",
+"tipus": "U. Privada CA",
+"p": 90,
+"preu": "8.880 €",
+"obs": ""
+},
+"91066": {
+"name": "Dret (Campus Manresa)",
+"uni": "UVic-UCC",
+"pob": "Manresa",
+"tipus": "U. Privada",
+"p": 40,
+"preu": "5.500 €",
+"obs": ""
+},
+"21145": {
+"name": "Relacions Internacionals / Dret (simultaneïtat)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"21109": {
+"name": "Relacions Laborals / Dret (simultaneïtat)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"71083": {
+"name": "Relacions Laborals i Recursos Humans / Dret (simultaneïtat)",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 25,
+"preu": "",
+"obs": "04-16"
+},
+"11103": {
+"name": "Economia",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 300,
+"preu": "",
+"obs": "16"
+},
+"41014": {
+"name": "Economia",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 170,
+"preu": "",
+"obs": "21"
+},
+"21070": {
+"name": "Economia",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 115,
+"preu": "",
+"obs": "16"
+},
+"81098": {
+"name": "Economia",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "16"
+},
+"71009": {
+"name": "Economia",
+"uni": "URV",
+"pob": "Reus",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "16"
+},
+"21110": {
+"name": "Economia (docència en Anglès)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"91922": {
+"name": "Estadística / Economia (simultaneïtat)",
+"uni": "UB / UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16-23"
+},
+"81089": {
+"name": "Filosofia / Economia (simultaneïtat)",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 10,
+"preu": "",
+"obs": "04-16"
+},
+"21167": {
+"name": "Matemàtica Computacional i Analítica de Dades / Economia (simultaneïtat)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"11013": {
+"name": "Educació Infantil",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 180,
+"preu": "",
+"obs": "16-19"
+},
+"21016": {
+"name": "Educació Infantil",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 130,
+"preu": "",
+"obs": "16-19"
+},
+"71034": {
+"name": "Educació Infantil",
+"uni": "URV",
+"pob": "el Vendrell",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16-19"
+},
+"81017": {
+"name": "Educació Infantil",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16-19"
+},
+"61011": {
+"name": "Educació Infantil",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 90,
+"preu": "",
+"obs": "16-19"
+},
+"71010": {
+"name": "Educació Infantil",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16-19"
+},
+"71029": {
+"name": "Educació Infantil",
+"uni": "URV",
+"pob": "Tortosa",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16-19"
+},
+"91008": {
+"name": "Educació Infantil",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 70,
+"preu": "5.473 €",
+"obs": "29"
+},
+"91038": {
+"name": "Educació Infantil (Campus Manresa)",
+"uni": "UVic-UCC",
+"pob": "Manresa",
+"tipus": "U. Privada",
+"p": 60,
+"preu": "5.463 €",
+"obs": "29"
+},
+"11014": {
+"name": "Educació Primària",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 375,
+"preu": "",
+"obs": "16-19"
+},
+"21018": {
+"name": "Educació Primària",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 255,
+"preu": "",
+"obs": "16-19"
+},
+"81018": {
+"name": "Educació Primària",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16-19"
+},
+"71011": {
+"name": "Educació Primària",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16-19"
+},
+"71033": {
+"name": "Educació Primària",
+"uni": "URV",
+"pob": "Tortosa",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16-19"
+},
+"91009": {
+"name": "Educació Primària",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 70,
+"preu": "5.473 €",
+"obs": "29"
+},
+"41073": {
+"name": "Enginyeria Informàtica de Gestió i Sistemes d'Informació / Disseny i Producció de Videojocs \"Tecnocampus\" (simultaneïtat)",
+"uni": "UPF",
+"pob": "Mataró",
+"tipus": "U. Pública CA",
+"p": 30,
+"preu": "8.145 €",
+"obs": "04-17"
+},
+"91030": {
+"name": "Educació Primària / Educació Infantil (pla de millora de la formació inicial de Mestre - 5 anys) (menció en Llengua Anglesa) (simultaneïtat)",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 40,
+"preu": "5.473 €",
+"obs": "04-29"
+},
+"11072": {
+"name": "Educació Primària / Educació Infantil (pla de millora de la formació inicial de Mestre - 5 anys) (simultaneïtat)",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "04-16-19"
+},
+"21111": {
+"name": "Educació Primària / Educació Infantil (pla de millora de la formació inicial de Mestre - 5 anys) (simultaneïtat)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16-19"
+},
+"81049": {
+"name": "Educació Primària / Educació Infantil (pla de millora de la formació inicial de Mestre - 5 anys) (simultaneïtat)",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "04-16-19"
+},
+"61037": {
+"name": "Educació Primària / Educació Infantil (pla de millora de la formació inicial de Mestre - 5 anys) (simultaneïtat)",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 35,
+"preu": "",
+"obs": "04-16-19"
+},
+"71050": {
+"name": "Educació Primària / Educació Infantil (pla de millora de la formació inicial de Mestre - 5 anys) (simultaneïtat)",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "04-16-19"
+},
+"71076": {
+"name": "Educació Primària / Educació Infantil (pla de millora de la formació inicial de Mestre - 5 anys) (simultaneïtat)",
+"uni": "URV",
+"pob": "Tortosa",
+"tipus": "U. Pública",
+"p": 10,
+"preu": "",
+"obs": "04-16-19"
+},
+"61072": {
+"name": "Educació Primària (modalitat bilingüe)",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "16-19"
+},
+"61073": {
+"name": "Educació Primària (modalitat dual)",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 95,
+"preu": "",
+"obs": "16-19"
+},
+"11015": {
+"name": "Educació Social",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 180,
+"preu": "",
+"obs": "16"
+},
+"21019": {
+"name": "Educació Social",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"81019": {
+"name": "Educació Social",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"61013": {
+"name": "Educació Social",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"71089": {
+"name": "Educació Social",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 55,
+"preu": "",
+"obs": "16"
+},
+"91010": {
+"name": "Educació Social",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 45,
+"preu": "5.473 €",
+"obs": ""
+},
+"21087": {
+"name": "Empresa i Tecnologia",
+"uni": "UAB",
+"pob": "Sabadell",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"11073": {
+"name": "Empresa Internacional (docència en Anglès)",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"31126": {
+"name": "Empresa, Innovació i Tecnologia \"EUNCET\" (Campus 22@) (presencial)",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 70,
+"preu": "8.040 €",
+"obs": "17"
+},
+"31125": {
+"name": "Empresa, Innovació i Tecnologia \"EUNCET\" (Campus 22@) (semipresencial)",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 35,
+"preu": "7.080 €",
+"obs": "17"
+},
+"31128": {
+"name": "Empresa, Innovació i Tecnologia \"EUNCET\" (Campus Terrassa) (presencial)",
+"uni": "UPC",
+"pob": "Terrassa",
+"tipus": "U. Pública CA",
+"p": 70,
+"preu": "8.040 €",
+"obs": "17"
+},
+"61006": {
+"name": "Enginyeria Agrària i Alimentària",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"81032": {
+"name": "Enginyeria Agroalimentària",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"31004": {
+"name": "Enginyeria Alimentària",
+"uni": "UPC",
+"pob": "Castelldefels",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "21"
+},
+"31100": {
+"name": "Enginyeria Ambiental",
+"uni": "UPC",
+"pob": "Barcelona, Castelldefels",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "21"
+},
+"41072": {
+"name": "Enginyeria Audiovisual Computacional",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 55,
+"preu": "",
+"obs": "21"
+},
+"11059": {
+"name": "Enginyeria Biomèdica",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"41067": {
+"name": "Enginyeria Biomèdica",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "21"
+},
+"31051": {
+"name": "Enginyeria Biomèdica",
+"uni": "UPC",
+"pob": "Barcelona, Sant Adrià de Besòs",
+"tipus": "U. Pública",
+"p": 55,
+"preu": "",
+"obs": "21"
+},
+"81063": {
+"name": "Enginyeria Biomèdica",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"71064": {
+"name": "Enginyeria Biomèdica",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"21132": {
+"name": "Enginyeria d'Automoció \"EU Salesiana de Sarrià\"",
+"uni": "UAB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 55,
+"preu": "8.579 €",
+"obs": "17"
+},
+"31091": {
+"name": "Enginyeria d'Automoció (Campus Manresa)",
+"uni": "UPC",
+"pob": "Barcelona, Manresa",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "21"
+},
+"71061": {
+"name": "Enginyeria de Bioprocessos Alimentaris",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"31097": {
+"name": "Enginyeria de Ciències Agronòmiques",
+"uni": "UPC",
+"pob": "Castelldefels",
+"tipus": "U. Pública",
+"p": 55,
+"preu": "",
+"obs": "21"
+},
+"21118": {
+"name": "Enginyeria de Dades",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"91057": {
+"name": "Enginyeria de Disseny Industrial \"ELISAVA\"",
+"uni": "UVic-UCC",
+"pob": "Barcelona",
+"tipus": "U. Privada",
+"p": 90,
+"preu": "10.740 €",
+"obs": ""
+},
+"31022": {
+"name": "Enginyeria de Disseny Industrial i Desenvolupament del Producte",
+"uni": "UPC",
+"pob": "Terrassa",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "21"
+},
+"31006": {
+"name": "Enginyeria de Disseny Industrial i Desenvolupament del Producte",
+"uni": "UPC",
+"pob": "Vilanova i la Geltrú",
+"tipus": "U. Pública",
+"p": 100,
+"preu": "",
+"obs": "21"
+},
+"91051": {
+"name": "Enginyeria de l'Automoció",
+"uni": "UVic-UCC",
+"pob": "Granollers",
+"tipus": "U. Privada",
+"p": 40,
+"preu": "6.058 €",
+"obs": ""
+},
+"31052": {
+"name": "Enginyeria de l'Energia",
+"uni": "UPC",
+"pob": "Barcelona, Sant Adrià de Besòs",
+"tipus": "U. Pública",
+"p": 70,
+"preu": "",
+"obs": "21"
+},
+"31127": {
+"name": "Empresa, Innovació i Tecnologia \"EUNCET\" (Campus Terrassa) (semipresencial)",
+"uni": "UPC",
+"pob": "Terrassa",
+"tipus": "U. Pública CA",
+"p": 35,
+"preu": "7.080 €",
+"obs": "17"
+},
+"31136": {
+"name": "Gestió i Digitalització en l'Esport / Empresa, Innovació i Tecnologia \"EUNCET\" (Campus Can Dragó + Campus 22@) (presencial) (simultaneïtat)",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 35,
+"preu": "8.040 €",
+"obs": "04-17"
+},
+"31129": {
+"name": "Màrqueting, Innovació i Tecnologia / Empresa, Innovació i Tecnologia \"EUNCET\" (Campus 22@) (presencial) (simultaneïtat)",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 35,
+"preu": "8.040 €",
+"obs": "04-17"
+},
+"31130": {
+"name": "Màrqueting, Innovació i Tecnologia / Empresa, Innovació i Tecnologia \"EUNCET\" (Campus Terrassa) (presencial) (simultaneïtat)",
+"uni": "UPC",
+"pob": "Terrassa",
+"tipus": "U. Pública CA",
+"p": 35,
+"preu": "8.040 €",
+"obs": "04-17"
+},
+"71070": {
+"name": "Enginyeria de Sistemes i Serveis de Telecomunicacions / Enginyeria Biomèdica (simultaneïtat)",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 10,
+"preu": "",
+"obs": "04-16"
+},
+"31103": {
+"name": "Enginyeria Civil",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 120,
+"preu": "",
+"obs": "21"
+},
+"31113": {
+"name": "Enginyeria Civil, Grau en + Màster Universitari en Enginyeria de Camins, Canals i Ports (PARS: Enginyer/a de Camins, Canals i Ports)",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "21-28"
+},
+"31025": {
+"name": "Enginyeria de Materials",
+"uni": "UPC",
+"pob": "Barcelona, Sant Adrià de Besòs",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "21"
+},
+"31084": {
+"name": "Enginyeria de Sistemes Aeroespacials",
+"uni": "UPC",
+"pob": "Castelldefels",
+"tipus": "U. Pública",
+"p": 120,
+"preu": "",
+"obs": "21"
+},
+"31085": {
+"name": "Enginyeria Telemàtica - Enginyeria de Sistemes de Telecomunicació / Enginyeria de Sistemes Aeroespacials (agrupació de simultaneïtat)",
+"uni": "UPC",
+"pob": "Castelldefels",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "12-21"
+},
+"31010": {
+"name": "Enginyeria de Sistemes Audiovisuals",
+"uni": "UPC",
+"pob": "Terrassa",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "21"
+},
+"31011": {
+"name": "Enginyeria de Sistemes Biològics",
+"uni": "UPC",
+"pob": "Castelldefels",
+"tipus": "U. Pública",
+"p": 55,
+"preu": "",
+"obs": "21"
+},
+"21115": {
+"name": "Enginyeria Electrònica de Telecomunicació / Enginyeria de Sistemes de Telecomunicació (agrupació)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 130,
+"preu": "",
+"obs": "13-16"
+},
+"21172": {
+"name": "Enginyeria Electrònica de Telecomunicació / Enginyeria de Sistemes de Telecomunicació (agrupació) + Màster Universitari en Enginyeria de Telecomunicació (PARS)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 10,
+"preu": "",
+"obs": "21-28"
+},
+"21105": {
+"name": "Enginyeria Informàtica / Enginyeria de Sistemes de Telecomunicació (simultaneïtat)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"31123": {
+"name": "Enginyeria de Satèl·lits",
+"uni": "UPC",
+"pob": "Castelldefels",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "21"
+},
+"11060": {
+"name": "Enginyeria de Materials",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"31104": {
+"name": "Enginyeria Química / Enginyeria de Recursos Minerals i el seu Reciclatge / Enginyeria Electrònica Industrial i Automàtica / Enginyeria Mecànica (agrupació)",
+"uni": "UPC",
+"pob": "Manresa",
+"tipus": "U. Pública",
+"p": 180,
+"preu": "",
+"obs": "08-21"
+},
+"61065": {
+"name": "Enginyeria Mecànica / Enginyeria de l'Energia i Sostenibilitat (simultaneïtat)",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 10,
+"preu": "",
+"obs": "04-16"
+},
+"61075": {
+"name": "Enginyeria Mecànica / Enginyeria de l'Energia i Sostenibilitat / Enginyeria en Electrònica Industrial i Automàtica (agrupació) Grau en + Màster Universitari en Enginyeria Industrial (PARS: Enginyer/a Industrial)",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 10,
+"preu": "",
+"obs": "13-16-28"
+},
+"61061": {
+"name": "Enginyeria Mecànica / Enginyeria de l'Energia i Sostenibilitat / Enginyeria en Electrònica Industrial i Automàtica (agrupació)",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 110,
+"preu": "",
+"obs": "13-16"
+},
+"31076": {
+"name": "Enginyeria Telemàtica / Enginyeria de Sistemes de Telecomunicació (inclou xarxes i Internet) (agrupació)",
+"uni": "UPC",
+"pob": "Castelldefels",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "08-21"
+},
+"31077": {
+"name": "Enginyeria Telemàtica / Enginyeria de Sistemes de Telecomunicació (inclou xarxes i Internet) (febrer) (agrupació)",
+"uni": "UPC",
+"pob": "Castelldefels",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "06-08-21"
+},
+"71042": {
+"name": "Enginyeria de Sistemes i Serveis de Telecomunicacions",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"31065": {
+"name": "Enginyeria de Sistemes TIC (àmbit d'Informàtica i Comunicacions)",
+"uni": "UPC",
+"pob": "Manresa",
+"tipus": "U. Pública",
+"p": 44,
+"preu": "",
+"obs": "21"
+},
+"31015": {
+"name": "Enginyeria Química / Enginyeria de Tecnologia i Disseny Tèxtil / Enginyeria Elèctrica / Enginyeria Electrònica Industrial i Automàtica / Enginyeria Mecànica (agrupació)",
+"uni": "UPC",
+"pob": "Terrassa",
+"tipus": "U. Pública",
+"p": 270,
+"preu": "",
+"obs": "08-21"
+},
+"31111": {
+"name": "Enginyeria de Tecnologies i Serveis de Telecomunicació (esp. Telecomunicació, Audiovisuals i Telemàtica, inclou xarxes i internet), Grau en + Màster Universitari Enginyeria de Telecomunicació (PARS: Enginyer/a de",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "21-28"
+},
+"31086": {
+"name": "Telecomunicació) Enginyeria de Tecnologies i Serveis de Telecomunicació (especialitats en Telecomunicació, Audiovisuals i Telemàtica, que inclou xarxes i internet)",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 180,
+"preu": "",
+"obs": "21"
+},
+"41068": {
+"name": "Enginyeria de Xarxes de Telecomunicació",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "21"
+},
+"41057": {
+"name": "Enginyeria Mecànica / Enginyeria d'Organització Industrial / Enginyeria Electrònica Industrial i Automàtica \"Tecnocampus\" (agrupació)",
+"uni": "UPF",
+"pob": "Mataró",
+"tipus": "U. Pública CA",
+"p": 80,
+"preu": "6.240 €",
+"obs": "08-17"
+},
+"31053": {
+"name": "Enginyeria Elèctrica",
+"uni": "UPC",
+"pob": "Barcelona, Sant Adrià de Besòs",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "21"
+},
+"81040": {
+"name": "Enginyeria Elèctrica",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"71037": {
+"name": "Enginyeria Elèctrica",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "16"
+},
+"31054": {
+"name": "Enginyeria Electrònica Industrial i Automàtica",
+"uni": "UPC",
+"pob": "Barcelona, Sant Adrià de Besòs",
+"tipus": "U. Pública",
+"p": 135,
+"preu": "",
+"obs": "21"
+},
+"81021": {
+"name": "Enginyeria Electrònica Industrial i Automàtica",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "16"
+},
+"71038": {
+"name": "Enginyeria Electrònica Industrial i Automàtica",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"21025": {
+"name": "Enginyeria Electrònica Industrial i Automàtica \"EU Salesiana de Sarrià\"",
+"uni": "UAB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 30,
+"preu": "8.579 €",
+"obs": "17"
+},
+"31087": {
+"name": "Enginyeria en Geoinformació i Geomàtica",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "21"
+},
+"41069": {
+"name": "Enginyeria en Informàtica",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 55,
+"preu": "",
+"obs": "21"
+},
+"21022": {
+"name": "Enginyeria en Organització Industrial \"EU Salesiana de Sarrià\"",
+"uni": "UAB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 45,
+"preu": "8.579 €",
+"obs": "17"
+},
+"31031": {
+"name": "Enginyeria en Vehicles Aeroespacials",
+"uni": "UPC",
+"pob": "Terrassa",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "21"
+},
+"31067": {
+"name": "Enginyeria Física",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 44,
+"preu": "",
+"obs": "21"
+},
+"61014": {
+"name": "Enginyeria Forestal",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"11122": {
+"name": "Enginyeria Informàtica",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 70,
+"preu": "",
+"obs": "16"
+},
+"31059": {
+"name": "Enginyeria Informàtica",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 360,
+"preu": "",
+"obs": "21"
+},
+"21071": {
+"name": "Enginyeria Informàtica",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 190,
+"preu": "",
+"obs": "16"
+},
+"81042": {
+"name": "Enginyeria Informàtica",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 100,
+"preu": "",
+"obs": "16"
+},
+"81050": {
+"name": "Enginyeria Electrònica Industrial i Automàtica / Enginyeria Elèctrica (simultaneïtat)",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 15,
+"preu": "",
+"obs": "04-16"
+},
+"71058": {
+"name": "Enginyeria Electrònica Industrial i Automàtica / Enginyeria Elèctrica (simultaneïtat)",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 10,
+"preu": "",
+"obs": "04-16"
+},
+"31124": {
+"name": "Enginyeria Mecànica / Enginyeria Elèctrica i Sistemes Ferroviaris / Enginyeria Electrònica Industrial i Automàtica (agrupació)",
+"uni": "UPC",
+"pob": "Vilanova i la Geltrú",
+"tipus": "U. Pública",
+"p": 200,
+"preu": "",
+"obs": "08-21"
+},
+"11017": {
+"name": "Enginyeria Electrònica de Telecomunicació",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"31099": {
+"name": "Enginyeria Electrònica de Telecomunicació",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "21"
+},
+"21106": {
+"name": "Enginyeria Informàtica / Enginyeria Electrònica de Telecomunicació (simultaneïtat)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"21112": {
+"name": "Enginyeria Mecànica / Enginyeria Electrònica Industrial i Automàtica \"EU Salesiana de Sarrià\" (simultaneïtat)",
+"uni": "UAB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 15,
+"preu": "8.579 €",
+"obs": "04-17"
+},
+"21127": {
+"name": "Enginyeria en Energies Renovables i Eficiència Energètica \"EU Salesiana de Sarrià\"",
+"uni": "UAB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 30,
+"preu": "8.579 €",
+"obs": "17"
+},
+"61060": {
+"name": "Enginyeria Química / Enginyeria en Organització Industrial i Logística (agrupació)",
+"uni": "UdL",
+"pob": "Igualada",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "13-16"
+},
+"31049": {
+"name": "Enginyeria en Sistemes i Tecnologia Naval",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 70,
+"preu": "",
+"obs": "21"
+},
+"31112": {
+"name": "Enginyeria en Tecnologies Aeroespacials, Grau en + Màster Universitari en Enginyeria Aeronàutica (PARS: Enginyer/a Aeronàutic/a)",
+"uni": "UPC",
+"pob": "Terrassa",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "21-28"
+},
+"31115": {
+"name": "Enginyeria en Tecnologies Industrials, Grau en + Màster Universitari en Enginyeria Industrial (PARS: Enginyer/a Industrial)",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 400,
+"preu": "",
+"obs": "21-28"
+},
+"81088": {
+"name": "Enginyeria en Tecnologies Industrials, Grau en + Màster Universitari en Enginyeria Industrial (PARS: Enginyer/a Industrial)",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 70,
+"preu": "",
+"obs": "16-28"
+},
+"31114": {
+"name": "Enginyeria en Tecnologies Industrials, Grau en + Màster Universitari en Enginyeria Industrial (PARS: Enginyer/a Industrial)",
+"uni": "UPC",
+"pob": "Terrassa",
+"tipus": "U. Pública",
+"p": 180,
+"preu": "",
+"obs": "21-28"
+},
+"61074": {
+"name": "Enginyeria Informàtica",
+"uni": "UdL",
+"pob": "Igualada",
+"tipus": "U. Pública",
+"p": 35,
+"preu": "",
+"obs": "16"
+},
+"61015": {
+"name": "Enginyeria Informàtica",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"71039": {
+"name": "Enginyeria Informàtica",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 110,
+"preu": "",
+"obs": "16"
+},
+"31037": {
+"name": "Enginyeria Informàtica",
+"uni": "UPC",
+"pob": "Vilanova i la Geltrú",
+"tipus": "U. Pública",
+"p": 55,
+"preu": "",
+"obs": "21"
+},
+"41070": {
+"name": "Enginyeria Matemàtica en Ciència de Dades",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "21"
+},
+"71081": {
+"name": "Enginyeria Matemàtica i Física",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "16"
+},
+"31027": {
+"name": "Enginyeria Mecànica",
+"uni": "UPC",
+"pob": "Barcelona, Sant Adrià de Besòs",
+"tipus": "U. Pública",
+"p": 235,
+"preu": "",
+"obs": "21"
+},
+"81022": {
+"name": "Enginyeria Mecànica",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 90,
+"preu": "",
+"obs": "16"
+},
+"71040": {
+"name": "Enginyeria Mecànica",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 65,
+"preu": "",
+"obs": "16"
+},
+"21026": {
+"name": "Enginyeria Mecànica \"EU Salesiana de Sarrià\"",
+"uni": "UAB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 40,
+"preu": "8.579 €",
+"obs": "17"
+},
+"91011": {
+"name": "Enginyeria Mecatrònica",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 50,
+"preu": "6.058 €",
+"obs": ""
+},
+"11019": {
+"name": "Enginyeria Química",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 70,
+"preu": "",
+"obs": "16"
+},
+"31055": {
+"name": "Enginyeria Química",
+"uni": "UPC",
+"pob": "Barcelona, Sant Adrià de Besòs",
+"tipus": "U. Pública",
+"p": 100,
+"preu": "",
+"obs": "21"
+},
+"21090": {
+"name": "Enginyeria Química",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"81023": {
+"name": "Enginyeria Química",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"71041": {
+"name": "Enginyeria Química",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"71013": {
+"name": "Enologia",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 35,
+"preu": "",
+"obs": "16"
+},
+"91920": {
+"name": "Estadística",
+"uni": "UB / UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "16-23"
+},
+"21128": {
+"name": "Estadística Aplicada",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"21129": {
+"name": "Sociologia / Estadística Aplicada (simultaneïtat)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"21135": {
+"name": "Estudis Anglesos",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"61054": {
+"name": "Estudis Anglesos",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"11021": {
+"name": "Estudis Anglesos (docència en Anglès)",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 160,
+"preu": "",
+"obs": "16"
+},
+"61051": {
+"name": "Llengües Aplicades i Traducció / Estudis Anglesos (simultaneïtat)",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 10,
+"preu": "",
+"obs": "04-16"
+},
+"11094": {
+"name": "Estudis Àrabs i Hebreus",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"21140": {
+"name": "Estudis d'Anglès i Català",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "16"
+},
+"21141": {
+"name": "Estudis d'Anglès i de Clàssiques",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "16"
+},
+"21142": {
+"name": "Estudis d'Anglès i Espanyol",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "16"
+},
+"21143": {
+"name": "Estudis d'Anglès i Francès",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "16"
+},
+"21173": {
+"name": "Estudis d'Àsia Oriental - Coreà",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "16"
+},
+"21030": {
+"name": "Estudis d'Àsia Oriental -Japonès-",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "16"
+},
+"21067": {
+"name": "Estudis d'Àsia Oriental -Xinès-",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "16"
+},
+"21144": {
+"name": "Estudis de Català i Espanyol",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "16"
+},
+"41065": {
+"name": "Estudis Globals",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "21"
+},
+"11124": {
+"name": "Matemàtiques / Enginyeria Informàtica (simultaneïtat)",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"41047": {
+"name": "Enginyeria Informàtica de Gestió i Sistemes d'Informació \"Tecnocampus\"",
+"uni": "UPF",
+"pob": "Mataró",
+"tipus": "U. Pública CA",
+"p": 50,
+"preu": "6.240 €",
+"obs": "17"
+},
+"31116": {
+"name": "Enginyeria Informàtica, Grau en + Màster Universitari en Enginyeria Informàtica (PARS: Enginyer/a Informàtic/a)",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "21-28"
+},
+"61076": {
+"name": "Enginyeria Informàtica, Grau en + Màster Universitari en Enginyeria Informàtica (PARS: Enginyer/a Informàtic/a)",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 10,
+"preu": "",
+"obs": "16-28"
+},
+"41066": {
+"name": "Estudis Globals (Només per a estudiants amb uns estudis de batxillerat o equivalent que NO pertanyin a sistemes educatius de la Unió Europea ni d'altres estats amb acords de reciprocitats)",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "21-24"
+},
+"81084": {
+"name": "Estudis Globals / Global Studies (docència en Anglès)",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"91062": {
+"name": "Estudis Globals / Global Studies (docència en Anglès)",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 40,
+"preu": "6.058 €",
+"obs": ""
+},
+"81085": {
+"name": "Turisme / Estudis Globals / Global Studies (docència en Anglès) (simultaneïtat)",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"41022": {
+"name": "Estudis Internacionals d'Economia i Empresa - International Business Economics (docència en Anglès)",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 90,
+"preu": "",
+"obs": "21"
+},
+"11023": {
+"name": "Estudis Literaris",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 100,
+"preu": "",
+"obs": "16"
+},
+"21148": {
+"name": "Estudis Socioculturals de Gènere",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"11024": {
+"name": "Farmàcia",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 340,
+"preu": "",
+"obs": "16"
+},
+"11075": {
+"name": "Nutrició Humana i Dietètica / Farmàcia (simultaneïtat)",
+"uni": "UB",
+"pob": "Barcelona, Santa Coloma de Gramenet",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"11025": {
+"name": "Filologia Catalana",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 70,
+"preu": "",
+"obs": "16"
+},
+"81070": {
+"name": "Filologia Catalana",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"81080": {
+"name": "Filologia Hispànica / Filologia Catalana (simultaneïtat)",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 10,
+"preu": "",
+"obs": "04-16"
+},
+"61055": {
+"name": "Filologia Catalana i Estudis Occitans",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "16"
+},
+"21134": {
+"name": "Filologia Catalana: Estudis de Literatura i Lingüística",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"11026": {
+"name": "Filologia Clàssica",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"11027": {
+"name": "Filologia Hispànica",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 120,
+"preu": "",
+"obs": "16"
+},
+"81071": {
+"name": "Filologia Hispànica",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"61079": {
+"name": "Filologia Hispànica",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "16"
+},
+"61080": {
+"name": "Llengües Aplicades i Traducció / Filologia Hispànica (simultaneïtat)",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 10,
+"preu": "",
+"obs": "04-16"
+},
+"11061": {
+"name": "Filosofia",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 200,
+"preu": "",
+"obs": "16"
+},
+"21032": {
+"name": "Filosofia",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"81072": {
+"name": "Filosofia",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 35,
+"preu": "",
+"obs": "16"
+},
+"41042": {
+"name": "Filosofia, Política i Economia",
+"uni": "UPF / UAB / UAM / UC3M",
+"pob": "Barcelona, Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "10-21"
+},
+"71014": {
+"name": "Finances i Comptabilitat",
+"uni": "URV",
+"pob": "Reus",
+"tipus": "U. Pública",
+"p": 115,
+"preu": "",
+"obs": "16"
+},
+"11030": {
+"name": "Física",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 162,
+"preu": "",
+"obs": "16"
+},
+"21168": {
+"name": "Física",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 70,
+"preu": "",
+"obs": "16"
+},
+"11119": {
+"name": "Matemàtiques / Física (simultaneïtat)",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"21169": {
+"name": "Matemàtiques / Física (simultaneïtat)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"21170": {
+"name": "Química / Física (simultaneïtat)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"21095": {
+"name": "Fisioteràpia",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"61019": {
+"name": "Fisioteràpia",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 25,
+"preu": "",
+"obs": "16"
+},
+"71043": {
+"name": "Fisioteràpia",
+"uni": "URV",
+"pob": "Reus",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"91012": {
+"name": "Fisioteràpia",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 160,
+"preu": "6.380 €",
+"obs": ""
+},
+"81087": {
+"name": "Fisioteràpia \"EUSES\"",
+"uni": "UdG",
+"pob": "Salt",
+"tipus": "U. Pública CA",
+"p": 165,
+"preu": "7.738 €",
+"obs": "17"
+},
+"71048": {
+"name": "Fisioteràpia \"EUSES\"",
+"uni": "URV",
+"pob": "Tortosa",
+"tipus": "U. Pública CA",
+"p": 60,
+"preu": "7.888 €",
+"obs": "17"
+},
+"21033": {
+"name": "Fisioteràpia \"Gimbernat\"",
+"uni": "UAB",
+"pob": "Sant Cugat del Vallès",
+"tipus": "U. Pública CA",
+"p": 240,
+"preu": "7.710 €",
+"obs": "17"
+},
+"41055": {
+"name": "Fisioteràpia \"Tecnocampus\"",
+"uni": "UPF",
+"pob": "Mataró",
+"tipus": "U. Pública CA",
+"p": 40,
+"preu": "7.190 €",
+"obs": "17"
+},
+"91041": {
+"name": "Fisioteràpia (Campus Manresa)",
+"uni": "UVic-UCC",
+"pob": "Manresa",
+"tipus": "U. Privada",
+"p": 160,
+"preu": "6.177 €",
+"obs": ""
+},
+"91924": {
+"name": "Fisioteràpia (docència en Anglès)",
+"uni": "UdG / UB",
+"pob": "L'Hospitalet de Llobregat",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "8.248 €",
+"obs": "16-27"
+},
+"61044": {
+"name": "Infermeria / Fisioteràpia (simultaneïtat)",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 25,
+"preu": "",
+"obs": "04-16"
+},
+"61057": {
+"name": "Nutrició Humana i Dietètica / Fisioteràpia (simultaneïtat)",
+"uni": "UdL",
+"pob": "Igualada",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"21035": {
+"name": "Genètica",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"11108": {
+"name": "Geografia i Canvi Global",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "16"
+},
+"61083": {
+"name": "Geografia i Reptes Globals",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "16"
+},
+"71015": {
+"name": "Geografia, Anàlisi Territorial i Sostenibilitat",
+"uni": "URV",
+"pob": "Vila-Seca",
+"tipus": "U. Pública",
+"p": 35,
+"preu": "",
+"obs": "16"
+},
+"21124": {
+"name": "Geografia, Medi Ambient i Planificació Territorial",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"81073": {
+"name": "Geografia, Territori i Medi Ambient",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 35,
+"preu": "",
+"obs": "16"
+},
+"81076": {
+"name": "Turisme / Geografia, Territori i Medi Ambient (simultaneïtat)",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 10,
+"preu": "",
+"obs": "04-16"
+},
+"11032": {
+"name": "Geologia",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"21037": {
+"name": "Geologia",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"21038": {
+"name": "Gestió Aeronàutica",
+"uni": "UAB",
+"pob": "Sabadell",
+"tipus": "U. Pública",
+"p": 65,
+"preu": "",
+"obs": "16"
+},
+"21149": {
+"name": "Gestió de Ciutats Intel·ligents i Sostenibles",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"91060": {
+"name": "Gestió de la Societat Digital (Campus Manresa)",
+"uni": "UVic-UCC",
+"pob": "Manresa",
+"tipus": "U. Privada",
+"p": 40,
+"preu": "5.500 €",
+"obs": ""
+},
+"11091": {
+"name": "Gestió d'Informació i Documentació Digital",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"61058": {
+"name": "Llengües Aplicades i Traducció / Filologia Catalana i Estudis Occitans (simultaneïtat)",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 10,
+"preu": "",
+"obs": "04-16"
+},
+"71068": {
+"name": "Gestió en Turisme i Hoteleria",
+"uni": "URV",
+"pob": "Vila-Seca",
+"tipus": "U. Pública",
+"p": 75,
+"preu": "",
+"obs": "16"
+},
+"41050": {
+"name": "Grau Obert, Programa de (agrupació)",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "07-21"
+},
+"11035": {
+"name": "Història",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 255,
+"preu": "",
+"obs": "16"
+},
+"21174": {
+"name": "Història",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 140,
+"preu": "",
+"obs": "16"
+},
+"81074": {
+"name": "Història",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 55,
+"preu": "",
+"obs": "16"
+},
+"61028": {
+"name": "Història",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"71077": {
+"name": "Història",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 45,
+"preu": "",
+"obs": "16"
+},
+"11104": {
+"name": "Història de l'Art / Història (simultaneïtat)",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "04-16"
+},
+"81078": {
+"name": "Història de l'Art / Història (simultaneïtat)",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 10,
+"preu": "",
+"obs": "04-16"
+},
+"11034": {
+"name": "Història de l'Art",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 170,
+"preu": "",
+"obs": "16"
+},
+"21039": {
+"name": "Història de l'Art",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"81075": {
+"name": "Història de l'Art",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 45,
+"preu": "",
+"obs": "16"
+},
+"31135": {
+"name": "Gestió i Digitalització en l'Esport \"EUNCET\" (Campus Can Dragó)",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 35,
+"preu": "8.040 €",
+"obs": "17"
+},
+"31137": {
+"name": "Màrqueting, Innovació i Tecnologia / Gestió i Digitalització en l'Esport \"EUNCET\" (Campus Can Dragó + Campus 22@) (presencial) (simultaneïtat)",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 35,
+"preu": "8.040 €",
+"obs": "04-17"
+},
+"11118": {
+"name": "Grau obert \"CETT\" (Direcció Hotelera Internacional / Màrqueting, Esdeveniments i Entreteniment / Negoci Digital i Innovació en Turisme / Turisme) (agrupació)",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 38,
+"preu": "8.848 €",
+"obs": "17-31"
+},
+"71078": {
+"name": "Història de l'Art i Arqueologia",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "16"
+},
+"61081": {
+"name": "Història de l'Art i Gestió del Patrimoni Artístic",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"21138": {
+"name": "Història, Política i Economia Contemporànies",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"41003": {
+"name": "Humanitats",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 170,
+"preu": "",
+"obs": "21"
+},
+"21175": {
+"name": "Humanitats i Gestió de la Cultura",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 70,
+"preu": "",
+"obs": "16"
+},
+"21044": {
+"name": "Infermeria",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 240,
+"preu": "",
+"obs": "16"
+},
+"71032": {
+"name": "Infermeria",
+"uni": "URV",
+"pob": "el Vendrell",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"81066": {
+"name": "Infermeria",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 190,
+"preu": "",
+"obs": "16"
+},
+"61046": {
+"name": "Infermeria",
+"uni": "UdL",
+"pob": "Igualada",
+"tipus": "U. Pública",
+"p": 85,
+"preu": "",
+"obs": "16"
+},
+"61029": {
+"name": "Infermeria",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 105,
+"preu": "",
+"obs": "16"
+},
+"71016": {
+"name": "Infermeria",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 93,
+"preu": "",
+"obs": "16"
+},
+"71028": {
+"name": "Infermeria",
+"uni": "URV",
+"pob": "Tortosa",
+"tipus": "U. Pública",
+"p": 82,
+"preu": "",
+"obs": "16"
+},
+"61082": {
+"name": "Infermeria",
+"uni": "UdL",
+"pob": "Tremp",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "16"
+},
+"91013": {
+"name": "Infermeria",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 150,
+"preu": "6.380 €",
+"obs": ""
+},
+"71084": {
+"name": "Infermeria",
+"uni": "URV",
+"pob": "Vilafranca del Penedès",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"41021": {
+"name": "Infermeria \"Escola Superior d'Infermeria del Mar\"",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 85,
+"preu": "6.790 €",
+"obs": "17"
+},
+"21042": {
+"name": "Infermeria \"Gimbernat\"",
+"uni": "UAB",
+"pob": "Sant Cugat del Vallès",
+"tipus": "U. Pública CA",
+"p": 200,
+"preu": "7.710 €",
+"obs": "17"
+},
+"91064": {
+"name": "Infermeria \"Sant Joan de Déu\"",
+"uni": "UVic-UCC",
+"pob": "Sant Boi de Llobregat",
+"tipus": "U. Privada CA",
+"p": 220,
+"preu": "7.075 €",
+"obs": ""
+},
+"21043": {
+"name": "Infermeria \"Sant Pau\"",
+"uni": "UAB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 100,
+"preu": "6.508 €",
+"obs": "17"
+},
+"41031": {
+"name": "Infermeria \"Tecnocampus\"",
+"uni": "UPF",
+"pob": "Mataró",
+"tipus": "U. Pública CA",
+"p": 90,
+"preu": "6.870 €",
+"obs": "17"
+},
+"11037": {
+"name": "Infermeria (Campus Bellvitge)",
+"uni": "UB",
+"pob": "L'Hospitalet de Llobregat",
+"tipus": "U. Pública",
+"p": 395,
+"preu": "",
+"obs": "16"
+},
+"11081": {
+"name": "Infermeria (Campus Clínic)",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 135,
+"preu": "",
+"obs": "16"
+},
+"91043": {
+"name": "Infermeria (Campus Manresa)",
+"uni": "UVic-UCC",
+"pob": "Manresa",
+"tipus": "U. Privada",
+"p": 150,
+"preu": "6.177 €",
+"obs": ""
+},
+"21041": {
+"name": "Infermeria EUIT de Terrassa",
+"uni": "UAB",
+"pob": "Terrassa",
+"tipus": "U. Pública CA",
+"p": 165,
+"preu": "7.246 €",
+"obs": "17"
+},
+"21046": {
+"name": "Informàtica i Serveis",
+"uni": "UAB",
+"pob": "Sant Cugat del Vallès",
+"tipus": "U. Pública CA",
+"p": 50,
+"preu": "5.115 €",
+"obs": "17"
+},
+"81058": {
+"name": "Innovació i Seguretat Alimentària",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"31106": {
+"name": "Intel·ligència Artificial",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "21"
+},
+"21139": {
+"name": "Intel·ligència Artificial / Artificial Intelligence (docència en Anglès)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"41076": {
+"name": "Intel·ligència Artificial i Robòtica Aplicades \"Tecnocampus\"",
+"uni": "UPF",
+"pob": "Mataró",
+"tipus": "U. Pública CA",
+"p": 60,
+"preu": "7.195 €",
+"obs": "17"
+},
+"10120": {
+"name": "Investigació Privada (Títol propi, no oficial)",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 70,
+"preu": "1.380 €",
+"obs": "17-22"
+},
+"11039": {
+"name": "Lingüística",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"71072": {
+"name": "Llengua i Literatura Catalanes",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"21136": {
+"name": "Llengua i Literatura Espanyoles",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"71073": {
+"name": "Llengua i Literatura Hispàniques",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"41023": {
+"name": "Llengües Aplicades",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "21"
+},
+"41054": {
+"name": "Traducció i Interpretació -Anglès- / Llengües Aplicades (simultaneïtat)",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 15,
+"preu": "",
+"obs": "04-21"
+},
+"11040": {
+"name": "Llengües i Literatures Modernes",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 100,
+"preu": "",
+"obs": "16"
+},
+"11082": {
+"name": "Llengües Romàniques i les seves Literatures",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"81064": {
+"name": "Logística Empresarial \"Mediterrani\"",
+"uni": "UdG",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 50,
+"preu": "7.215 €",
+"obs": "17"
+},
+"41048": {
+"name": "Logística i Negocis Marítims \"Tecnocampus\"",
+"uni": "UPF",
+"pob": "Mataró",
+"tipus": "U. Pública CA",
+"p": 45,
+"preu": "6.350 €",
+"obs": "17"
+},
+"21048": {
+"name": "Logopèdia",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"71062": {
+"name": "Màrqueting \"ESIC\"",
+"uni": "URV",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 105,
+"preu": "9.215 €",
+"obs": "17"
+},
+"71074": {
+"name": "Màrqueting \"ESIC\" (docència en Anglès)",
+"uni": "URV",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 35,
+"preu": "10.142 €",
+"obs": "17-26"
+},
+"81051": {
+"name": "Màrqueting \"Mediterrani\"",
+"uni": "UdG",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 70,
+"preu": "6.615 €",
+"obs": "17"
+},
+"81062": {
+"name": "Turisme / Màrqueting \"Mediterrani\" (simultaneïtat)",
+"uni": "UdG",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 25,
+"preu": "6.700 €",
+"obs": "04-17"
+},
+"61078": {
+"name": "Màrqueting i Comunicació Digital \"Centre Universitari EAE\"",
+"uni": "UdL",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 90,
+"preu": "8.900 €",
+"obs": "17"
+},
+"91032": {
+"name": "Màrqueting i Comunicació Empresarial",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 50,
+"preu": "5.758 €",
+"obs": ""
+},
+"41039": {
+"name": "Màrqueting i Comunitats Digitals \"Tecnocampus\"",
+"uni": "UPF",
+"pob": "Mataró",
+"tipus": "U. Pública CA",
+"p": 70,
+"preu": "6.350 €",
+"obs": "17"
+},
+"41062": {
+"name": "Turisme i Gestió del Lleure / Màrqueting i Comunitats Digitals \"Tecnocampus\" (simultaneïtat)",
+"uni": "UPF",
+"pob": "Mataró",
+"tipus": "U. Pública CA",
+"p": 10,
+"preu": "7.195 €",
+"obs": "04-17"
+},
+"11115": {
+"name": "Màrqueting, Esdeveniments i Entreteniment \"CETT\"",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 60,
+"preu": "8.563 €",
+"obs": "17"
+},
+"31132": {
+"name": "Màrqueting, Innovació i Tecnologia \"EUNCET\" (Campus 22@) (presencial)",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 35,
+"preu": "8.040 €",
+"obs": "17"
+},
+"21122": {
+"name": "Matemàtica Computacional i Analítica de Dades",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 40,
+"preu": "",
+"obs": "16"
+},
+"11123": {
+"name": "Matemàtiques",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"31040": {
+"name": "Matemàtiques",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 75,
+"preu": "",
+"obs": "21"
+},
+"21003": {
+"name": "Matemàtiques",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"41058": {
+"name": "Medicina",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 64,
+"preu": "",
+"obs": "16"
+},
+"21079": {
+"name": "Medicina",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 385,
+"preu": "",
+"obs": "16"
+},
+"81001": {
+"name": "Medicina",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 92,
+"preu": "",
+"obs": "16"
+},
+"61030": {
+"name": "Medicina",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 100,
+"preu": "",
+"obs": "16"
+},
+"61084": {
+"name": "Medicina",
+"uni": "UdL",
+"pob": "Lleida, Igualada",
+"tipus": "U. Pública",
+"p": 20,
+"preu": "",
+"obs": "11-16"
+},
+"71019": {
+"name": "Medicina",
+"uni": "URV",
+"pob": "Reus",
+"tipus": "U. Pública",
+"p": 130,
+"preu": "",
+"obs": "16"
+},
+"31131": {
+"name": "Màrqueting, Innovació i Tecnologia \"EUNCET\" (Campus 22@) (semipresencial)",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 35,
+"preu": "7.080 €",
+"obs": "17"
+},
+"31134": {
+"name": "Màrqueting, Innovació i Tecnologia \"EUNCET\" (Campus Terrassa) (presencial)",
+"uni": "UPC",
+"pob": "Terrassa",
+"tipus": "U. Pública CA",
+"p": 35,
+"preu": "8.040 €",
+"obs": "17"
+},
+"31133": {
+"name": "Màrqueting, Innovació i Tecnologia \"EUNCET\" (Campus Terrassa) (semipresencial)",
+"uni": "UPC",
+"pob": "Terrassa",
+"tipus": "U. Pública CA",
+"p": 35,
+"preu": "7.080 €",
+"obs": "17"
+},
+"91054": {
+"name": "Medicina",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 115,
+"preu": "13.801 € / 7.560 € *",
+"obs": "18"
+},
+"11083": {
+"name": "Medicina (Campus Bellvitge)",
+"uni": "UB",
+"pob": "L'Hospitalet de Llobregat",
+"tipus": "U. Pública",
+"p": 100,
+"preu": "",
+"obs": "16"
+},
+"11043": {
+"name": "Medicina (Campus Clínic)",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 200,
+"preu": "",
+"obs": "16"
+},
+"21050": {
+"name": "Microbiologia",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"41075": {
+"name": "Mitjans Audiovisuals \"Tecnocampus\"",
+"uni": "UPF",
+"pob": "Mataró",
+"tipus": "U. Pública CA",
+"p": 85,
+"preu": "6.800 €",
+"obs": "17"
+},
+"81079": {
+"name": "Moda \"ERAM\"",
+"uni": "UdG",
+"pob": "Salt, Girona",
+"tipus": "U. Pública CA",
+"p": 30,
+"preu": "7.380 €",
+"obs": "17"
+},
+"91029": {
+"name": "Multimèdia. Aplicacions i Videojocs",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 40,
+"preu": "6.058 €",
+"obs": ""
+},
+"21051": {
+"name": "Musicologia",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"21150": {
+"name": "Nanociència i Nanotecnologia",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 65,
+"preu": "",
+"obs": "16"
+},
+"31045": {
+"name": "Nàutica i Transport Marítim",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "21"
+},
+"11102": {
+"name": "Negoci Digital i Innovació en Turisme \"CETT\"",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 70,
+"preu": "8.563 €",
+"obs": "17"
+},
+"11112": {
+"name": "Turisme / Negoci Digital i Innovació en Turisme \"CETT\" (simultaneïtat)",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 10,
+"preu": "8.221 €",
+"obs": "04-17"
+},
+"61031": {
+"name": "Nutrició Humana i Dietètica",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 45,
+"preu": "",
+"obs": "16"
+},
+"71044": {
+"name": "Nutrició Humana i Dietètica",
+"uni": "URV",
+"pob": "Reus",
+"tipus": "U. Pública",
+"p": 85,
+"preu": "",
+"obs": "16"
+},
+"11062": {
+"name": "Nutrició Humana i Dietètica",
+"uni": "UB",
+"pob": "Santa Coloma de Gramenet",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"91021": {
+"name": "Nutrició Humana i Dietètica",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 65,
+"preu": "5.758 €",
+"obs": ""
+},
+"81081": {
+"name": "Nutrició Humana i Dietètica \"EUSES\"",
+"uni": "UdG",
+"pob": "Salt",
+"tipus": "U. Pública CA",
+"p": 40,
+"preu": "6.658 €",
+"obs": "17"
+},
+"41061": {
+"name": "Nutrició Humana i Dietètica \"Tecnocampus\"",
+"uni": "UPF",
+"pob": "Mataró",
+"tipus": "U. Pública CA",
+"p": 60,
+"preu": "6.820 €",
+"obs": "17"
+},
+"11044": {
+"name": "Odontologia",
+"uni": "UB",
+"pob": "L'Hospitalet de Llobregat",
+"tipus": "U. Pública",
+"p": 120,
+"preu": "",
+"obs": "16"
+},
+"91061": {
+"name": "Odontologia (Campus Medicina, Vic)",
+"uni": "UVic-UCC",
+"pob": "Vic, Manresa",
+"tipus": "U. Privada",
+"p": 60,
+"preu": "13.801 €",
+"obs": "30"
+},
+"31105": {
+"name": "Òptica i Optometria",
+"uni": "UPC",
+"pob": "Terrassa",
+"tipus": "U. Pública",
+"p": 90,
+"preu": "",
+"obs": "21"
+},
+"31098": {
+"name": "Paisatgisme",
+"uni": "UPC",
+"pob": "Barcelona, Castelldefels",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "21"
+},
+"11045": {
+"name": "Pedagogia",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 216,
+"preu": "",
+"obs": "16"
+},
+"21052": {
+"name": "Pedagogia",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 75,
+"preu": "",
+"obs": "16"
+},
+"81043": {
+"name": "Pedagogia",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"71090": {
+"name": "Pedagogia",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 45,
+"preu": "",
+"obs": "16"
+},
+"41025": {
+"name": "Periodisme",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "21"
+},
+"21096": {
+"name": "Periodisme",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 160,
+"preu": "",
+"obs": "16"
+},
+"71021": {
+"name": "Periodisme",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 45,
+"preu": "",
+"obs": "16"
+},
+"91014": {
+"name": "Periodisme",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 40,
+"preu": "6.058 €",
+"obs": ""
+},
+"71045": {
+"name": "Pilot d'Aviació Comercial i Operacions Aèries",
+"uni": "URV",
+"pob": "Reus",
+"tipus": "U. Pública CA",
+"p": 38,
+"preu": "33.800 €",
+"obs": "17"
+},
+"11046": {
+"name": "Podologia",
+"uni": "UB",
+"pob": "L'Hospitalet de Llobregat",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"91045": {
+"name": "Podologia (Campus Manresa)",
+"uni": "UVic-UCC",
+"pob": "Manresa",
+"tipus": "U. Privada",
+"p": 80,
+"preu": "6.133 €",
+"obs": ""
+},
+"21054": {
+"name": "Prevenció i Seguretat Integral",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública CA",
+"p": 88,
+"preu": "6.360 €",
+"obs": "17"
+},
+"21113": {
+"name": "Prevenció i Seguretat Integral (en xarxa)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública CA",
+"p": 33,
+"preu": "6.360 €",
+"obs": "05-17"
+},
+"11111": {
+"name": "Producció de Música i So per a la Indústria de l'Entreteniment \"ENTI\"",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 60,
+"preu": "8.580 €",
+"obs": "01-17"
+},
+"11047": {
+"name": "Psicologia",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 432,
+"preu": "",
+"obs": "16"
+},
+"21081": {
+"name": "Psicologia",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 360,
+"preu": "",
+"obs": "16"
+},
+"81033": {
+"name": "Psicologia",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"61020": {
+"name": "Psicologia",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"71022": {
+"name": "Psicologia",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 125,
+"preu": "",
+"obs": "16"
+},
+"91022": {
+"name": "Psicologia",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 120,
+"preu": "6.058 €",
+"obs": ""
+},
+"41004": {
+"name": "Publicitat i Relacions Públiques",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "21"
+},
+"21097": {
+"name": "Publicitat i Relacions Públiques",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"81002": {
+"name": "Publicitat i Relacions Públiques",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 70,
+"preu": "",
+"obs": "16"
+},
+"71023": {
+"name": "Publicitat i Relacions Públiques",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 45,
+"preu": "",
+"obs": "16"
+},
+"91015": {
+"name": "Publicitat i Relacions Públiques",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 60,
+"preu": "6.058 €",
+"obs": ""
+},
+"81077": {
+"name": "Turisme / Publicitat i Relacions Públiques (simultaneïtat)",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 15,
+"preu": "",
+"obs": "04-16"
+},
+"11093": {
+"name": "Publicitat, Relacions Públiques i Màrqueting \"ESRP\"",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 150,
+"preu": "6.860 €",
+"obs": "17"
+},
+"11049": {
+"name": "Química",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 180,
+"preu": "",
+"obs": "16"
+},
+"21082": {
+"name": "Química",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 120,
+"preu": "",
+"obs": "16"
+},
+"81034": {
+"name": "Química",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"71024": {
+"name": "Química",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"71066": {
+"name": "Química (docència en Anglès)",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 30,
+"preu": "",
+"obs": "03-16"
+},
+"21123": {
+"name": "Relacions Internacionals",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "16"
+},
+"41026": {
+"name": "Relacions Laborals",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 180,
+"preu": "",
+"obs": "21"
+},
+"21055": {
+"name": "Relacions Laborals",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 125,
+"preu": "",
+"obs": "16"
+},
+"11116": {
+"name": "Relacions Laborals i Recursos Humans",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 180,
+"preu": "",
+"obs": "16"
+},
+"61033": {
+"name": "Relacions Laborals i Recursos Humans",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública CA",
+"p": 30,
+"preu": "3.900 €",
+"obs": "17"
+},
+"71082": {
+"name": "Relacions Laborals i Recursos Humans",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 65,
+"preu": "",
+"obs": "16"
+},
+"11076": {
+"name": "Seguretat",
+"uni": "UB",
+"pob": "Mollet del Vallès",
+"tipus": "U. Pública CA",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"11063": {
+"name": "Sociologia",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 130,
+"preu": "",
+"obs": "16"
+},
+"21056": {
+"name": "Sociologia",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 110,
+"preu": "",
+"obs": "16"
+},
+"91923": {
+"name": "Tecnologies i Direcció d'Empreses Agroalimentàries",
+"uni": "UPC / UB",
+"pob": "Barcelona, Castelldefels",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "21"
+},
+"31038": {
+"name": "Tecnologies Marines",
+"uni": "UPC",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 44,
+"preu": "",
+"obs": "21"
+},
+"91016": {
+"name": "Teràpia Ocupacional (presencial / semipresencial)",
+"uni": "UVic-UCC",
+"pob": "Vic",
+"tipus": "U. Privada",
+"p": 50,
+"preu": "5.758 €",
+"obs": ""
+},
+"21057": {
+"name": "Teràpia Ocupacional EUIT de Terrassa",
+"uni": "UAB",
+"pob": "Terrassa",
+"tipus": "U. Pública CA",
+"p": 60,
+"preu": "7.246 €",
+"obs": "17"
+},
+"41040": {
+"name": "Traducció i Interpretació -Alemany / Francès / Llengua de Signes Catalana-",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 70,
+"preu": "",
+"obs": "21"
+},
+"41006": {
+"name": "Traducció i Interpretació -Anglès-",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 85,
+"preu": "",
+"obs": "21"
+},
+"21064": {
+"name": "Traducció i Interpretació -Anglès-",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 150,
+"preu": "",
+"obs": "16"
+},
+"21065": {
+"name": "Traducció i Interpretació -Francès-",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "16"
+},
+"11051": {
+"name": "Treball Social",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 240,
+"preu": "",
+"obs": "16"
+},
+"81044": {
+"name": "Treball Social",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 60,
+"preu": "",
+"obs": "16"
+},
+"41024": {
+"name": "Negocis i Màrqueting Internacionals - Bachelor in International Business and Marketing \"ESCI\"",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 100,
+"preu": "8.280 €",
+"obs": "02-17"
+},
+"41063": {
+"name": "Negocis i Màrqueting Internacionals - Bachelor in International Business and Marketing \"ESCI\" (docència en anglès)",
+"uni": "UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 60,
+"preu": "8.280 €",
+"obs": "02-17"
+},
+"91915": {
+"name": "Tecnologies Industrials i Anàlisi Econòmica, Grau en + Màster Universitari en Enginyeria Industrial (PARS: Enginyer/a Industrial i Anàlisi Econòmica) (docència en Anglès)",
+"uni": "UPC / UPF",
+"pob": "Barcelona",
+"tipus": "U. Pública",
+"p": 50,
+"preu": "",
+"obs": "21-28"
+},
+"61034": {
+"name": "Treball Social",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 80,
+"preu": "",
+"obs": "16"
+},
+"71026": {
+"name": "Treball Social",
+"uni": "URV",
+"pob": "Tarragona",
+"tipus": "U. Pública",
+"p": 85,
+"preu": "",
+"obs": "16"
+},
+"21059": {
+"name": "Turisme",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública CA",
+"p": 100,
+"preu": "5.640 €",
+"obs": "17"
+},
+"81039": {
+"name": "Turisme",
+"uni": "UdG",
+"pob": "Girona",
+"tipus": "U. Pública",
+"p": 70,
+"preu": "",
+"obs": "16"
+},
+"61021": {
+"name": "Turisme",
+"uni": "UdL",
+"pob": "Lleida",
+"tipus": "U. Pública",
+"p": 35,
+"preu": "",
+"obs": "16"
+},
+"11011": {
+"name": "Turisme \"CETT\"",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 120,
+"preu": "7.309 €",
+"obs": "17"
+},
+"11086": {
+"name": "Turisme \"CETT\" (docència en Anglès)",
+"uni": "UB",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 65,
+"preu": "7.309 €",
+"obs": "17"
+},
+"81036": {
+"name": "Turisme \"Euroaula\"",
+"uni": "UdG",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 100,
+"preu": "4.450 €",
+"obs": "17"
+},
+"81038": {
+"name": "Turisme \"Mediterrani\"",
+"uni": "UdG",
+"pob": "Barcelona",
+"tipus": "U. Pública CA",
+"p": 50,
+"preu": "5.655 €",
+"obs": "17"
+},
+"21114": {
+"name": "Turisme (docència en Anglès)",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública CA",
+"p": 60,
+"preu": "5.640 €",
+"obs": "17"
+},
+"21083": {
+"name": "Veterinària",
+"uni": "UAB",
+"pob": "Cerdanyola del Vallès",
+"tipus": "U. Pública",
+"p": 115,
+"preu": "",
+"obs": "16"
+}
+}
