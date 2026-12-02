@@ -251,6 +251,7 @@ table.ovt td.res { white-space: nowrap; }
 table.mx { border-collapse: separate; border-spacing: 3px; font-size: .84rem; }
 table.mx th { font-size: .76rem; color: var(--muted); font-weight: 600; text-align: center; }
 table.mx th.sn { text-align: left; font-weight: 400; color: var(--ink); min-width: 150px; max-width: 240px; padding-right: 6px; line-height: 1.25; }
+table.mx th.ug { font-size: .66rem; font-weight: 600; color: var(--muted); border-bottom: 1.5px solid var(--line); padding: 0 1px 2px; line-height: 1.15; vertical-align: bottom; }
 table.mx thead th.sn { font-size: .78rem; color: var(--muted); font-weight: 600; }
 table.mx tr.pick th.sn span { font-weight: 700; }
 table.mx td.c { width: 34px; min-width: 34px; height: 26px; text-align: center; border-radius: 6px; font-size: .74rem; font-weight: 600; background: var(--surface); color: var(--muted); }
@@ -560,7 +561,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       subjNone: (k, n) => `Sarbide-faseko azterketekin dagoeneko lortzen duzu ahal den haztapenik onena (osoa ${k}/${n} gradutan).`,
       subjNow: (k, n) => `Orain aukeratuta dituzun ikasgaiekin: haztapen osoa ${k}/${n} gradutan.`,
       subjNote: 'Onarpen-fasean gehienez 3 ikasgai + bigarren atzerriko hizkuntza; 5 edo gehiago atera behar da kontatzeko, eta gradu bakoitzean bi haztapen onenak bakarrik kontatzen dira. Normalean hobe da batxilergoan landu dituzun ikasgaiak aukeratzea.',
-      subjCol: 'Ikasgaia', subjLegend: 'Zutabeak: zure zerrendako graduak (1–8). Iluna = 0,2 · argia = 0,1.',
+      subjCol: 'Ikasgaia', subjLegend: 'Zutabeak: zure zerrendako graduak, «Zure zerrenda»ko zenbaki berarekin (unibertsitate bakoitzeko lehentasuna). Iluna = 0,2 · argia = 0,1.',
       tagSF: 'SF', tagSFt: 'Sarbide-fasean dagoeneko', tagMine: '✓', tagMinet: 'Zuk aukeratua', tagBest: '★', tagBestt: 'Konbinazio onena',
       more: n => `Erakutsi denak (${n})`, less: 'Gutxiago erakutsi',
       needTitle: 'Zenbat behar duzu?',
@@ -716,7 +717,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       subjNone: (k, n) => `Con los exámenes de la fase de acceso ya consigues la mejor ponderación posible (completa en ${k}/${n} grados).`,
       subjNow: (k, n) => `Con las materias que has elegido: ponderación completa en ${k}/${n} grados.`,
       subjNote: 'En la fase de admisión, hasta 3 materias + segunda lengua extranjera; hay que sacar 5 o más para que cuenten, y en cada grado solo cuentan las dos mejores ponderaciones. Normalmente conviene elegir materias que hayas cursado.',
-      subjCol: 'Materia', subjLegend: 'Columnas: los grados de tu lista (1–8). Oscuro = 0,2 · claro = 0,1.',
+      subjCol: 'Materia', subjLegend: 'Columnas: los grados de tu lista, con el mismo número que en «Tu lista» (preferencia en cada universidad). Oscuro = 0,2 · claro = 0,1.',
       tagSF: 'FA', tagSFt: 'Ya en la fase de acceso', tagMine: '✓', tagMinet: 'Elegida por ti', tagBest: '★', tagBestt: 'Mejor combinación',
       more: n => `Mostrar todas (${n})`, less: 'Mostrar menos',
       needTitle: '¿Cuánto necesitas?',
@@ -888,6 +889,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
   let S;
   try { S = JSON.parse(localStorage.getItem(STORE) || 'null'); } catch (e) { S = null; }
   function normalize() {
+    if (!T[S.lang]) S.lang = 'eu';
     S.via = S.via === 'fp' ? 'fp' : 'btx';
     S.fp = S.fp && typeof S.fp === 'object' ? S.fp : { nmc: '' };
     fixMod();
@@ -1556,6 +1558,14 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     return best;
   }
   let showAllSubj = false;
+  // matrix header row naming each university over its columns (only when the list mixes universities)
+  function ugHead(degs) {
+    const L = t(), key = d => d.custom ? 'x' : uniOf(d), groups = [];
+    for (const d of degs) { const k = key(d); if (groups.length && groups[groups.length - 1].k === k) groups[groups.length - 1].n++; else groups.push({ k, n: 1 }); }
+    if (groups.length < 2) return '';
+    const lbl = k => k === 'x' ? L.tagManual : UNIS[k] ? uShort(k) : k;
+    return `<tr><td></td>${groups.map(g => `<th scope="colgroup" colspan="${g.n}" class="ug" title="${esc(lbl(g.k))}">${esc(lbl(g.k))}</th>`).join('')}</tr>`;
+  }
   function subjectsHTML() {
     const L = t();
     const degs = pickedDegs();
@@ -1589,7 +1599,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     const now = admIds.size && !WI ? `<p class="small">${L.subjNow(coverage(degs, acc.concat([...admIds].map(examOf))).full, degs.length)}</p>` : '';
     return `<section class="panel subj" aria-labelledby="sj-h"><h2 id="sj-h">${L.subjTitle}</h2>
       <p>${head}</p>${now}
-      <div class="tbl-wrap"><table class="mx"><thead><tr><th scope="col" class="sn">${L.subjCol}</th>${degs.map((d, i) => `<th scope="col" title="${esc(nm(d))}">${i + 1}</th>`).join('')}</tr></thead>
+      <div class="tbl-wrap"><table class="mx"><thead>${ugHead(degs)}<tr><th scope="col" class="sn">${L.subjCol}</th>${degs.map(d => `<th scope="col" title="${esc(nm(d))}">${rankOf(d)}</th>`).join('')}</tr></thead>
       <tbody>${shown.map(tr).join('')}</tbody></table></div>
       ${rows.length > LIMIT ? `<div><button type="button" class="btn quiet" data-act="moresubj">${showAllSubj ? L.less : L.more(rows.length)}</button></div>` : ''}
       <p class="small">${L.subjLegend} <span class="tag best">${L.tagBest}</span> ${L.tagBestt} · <span class="tag">${L.tagSF}</span> ${L.tagSFt} · <span class="tag mine">${L.tagMine}</span> ${L.tagMinet}</p>
