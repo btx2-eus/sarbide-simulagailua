@@ -1,0 +1,2652 @@
+{
+ "uni": {
+  "code": "ulpgc",
+  "short": {
+   "eus": "Kanariak (ULPGC)",
+   "cas": "Canarias (ULPGC)"
+  },
+  "pub": {
+   "eus": "ULPGCk",
+   "cas": "la ULPGC"
+  },
+  "name": {
+   "eus": "Las Palmas de Gran Canariako Unibertsitatea (ULPGC)",
+   "cas": "Universidad de Las Palmas de Gran Canaria (ULPGC)"
+  },
+  "comm": {
+   "eus": "Kanariak",
+   "cas": "Canarias"
+  },
+  "max": 6,
+  "src": {
+   "cuts": "https://www.ulpgc.es/acceso/ofertplazas",
+   "weights": "https://www.ulpgc.es/gestion-academica/materiasdeponderacion",
+   "prein": "https://www.ulpgc.es/acceso/preinscripcion"
+  },
+  "fpPrio": false,
+  "fpSrc": "https://www.ulpgc.es/sites/default/files/ArchivosULPGC/gestion-academica/instrucc_preinscripcion_y_matricula_2025_2026_0.pdf",
+  "checked": "2026-12-03"
+ },
+ "weights": {
+  "R1": {
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "filosofiaren_historia": 0.2,
+   "artearen_historia": 0.2,
+   "arte_eszenikoak": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.1,
+   "mugimenduak": 0.1,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.1
+  },
+  "R2": {
+   "geografia": 0.1,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "filosofiaren_historia": 0.2,
+   "artearen_historia": 0.2,
+   "arte_eszenikoak": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.2,
+   "mugimenduak": 0.1,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.1
+  },
+  "R3": {
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "filosofiaren_historia": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.1,
+   "arte_eszenikoak": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.1,
+   "mugimenduak": 0.1,
+   "gaztelania": 0.1,
+   "espainiako_historia": 0.2
+  },
+  "R4": {
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "filosofiaren_historia": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.2,
+   "mugimenduak": 0.1,
+   "gaztelania": 0.2
+  },
+  "R5": {
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "filosofiaren_historia": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.2,
+   "mugimenduak": 0.1,
+   "gaztelania": 0.2
+  },
+  "R6": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.1
+  },
+  "R7": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2
+  },
+  "R8": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.1,
+   "mate_gz": 0.1
+  },
+  "R9": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.1,
+   "mate_gz": 0.1
+  },
+  "R10": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.1,
+   "mate_gz": 0.1
+  },
+  "R11": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.1,
+   "mate_gz": 0.1
+  },
+  "R12": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.1,
+   "mate_gz": 0.1
+  },
+  "R13": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "filosofiaren_historia": 0.1,
+   "mate_gz": 0.2
+  },
+  "R14": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.1,
+   "mate_gz": 0.1
+  },
+  "R15": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "filosofiaren_historia": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.2,
+   "musika_analisia": 0.2,
+   "korua": 0.2,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "diseinua": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "teknika_grafikoak": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "mugimenduak": 0.2,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.2
+  },
+  "R16": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "filosofiaren_historia": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.2,
+   "musika_analisia": 0.2,
+   "korua": 0.2,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "diseinua": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "teknika_grafikoak": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "mugimenduak": 0.2,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.2
+  },
+  "R17": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "filosofiaren_historia": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.2,
+   "musika_analisia": 0.2,
+   "korua": 0.2,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "diseinua": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "teknika_grafikoak": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "mugimenduak": 0.2,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.2
+  },
+  "R18": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "filosofiaren_historia": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.2,
+   "musika_analisia": 0.2,
+   "korua": 0.2,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "diseinua": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "teknika_grafikoak": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "mugimenduak": 0.2,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.2
+  },
+  "R19": {
+   "biologia": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "latina": 0.2,
+   "filosofiaren_historia": 0.2,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "atzerri1": 0.1,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.1
+  },
+  "R20": {
+   "matematika": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "filosofiaren_historia": 0.2,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "atzerri1": 0.1,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.1
+  },
+  "R21": {
+   "matematika": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "filosofiaren_historia": 0.2,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "atzerri1": 0.1,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.1
+  },
+  "R22": {
+   "matematika": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.1,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "filosofiaren_historia": 0.2,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "atzerri1": 0.1,
+   "mugimenduak": 0.1
+  },
+  "R23": {
+   "matematika": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.1,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "filosofiaren_historia": 0.2,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "atzerri1": 0.1,
+   "mugimenduak": 0.1
+  },
+  "R24": {
+   "biologia": 0.1,
+   "fisika": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "filosofiaren_historia": 0.1,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "atzerri1": 0.1
+  },
+  "R25": {
+   "biologia": 0.1,
+   "fisika": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "filosofiaren_historia": 0.1,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "atzerri1": 0.1
+  },
+  "R26": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.1,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "filosofiaren_historia": 0.1,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.2,
+   "mugimenduak": 0.1
+  },
+  "R27": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.1,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "filosofiaren_historia": 0.1,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.2,
+   "mugimenduak": 0.1
+  },
+  "R28": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.2,
+   "matematika": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "filosofiaren_historia": 0.1,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "atzerri1": 0.1,
+   "mugimenduak": 0.1,
+   "gaztelania": 0.1,
+   "espainiako_historia": 0.1
+  },
+  "R29": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.1,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "filosofiaren_historia": 0.1,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.1,
+   "musika_analisia": 0.1,
+   "musika_historia": 0.1,
+   "atzerri1": 0.1,
+   "zientzia_orokorrak": 0.2
+  },
+  "R30": {
+   "biologia": 0.1,
+   "fisika": 0.1,
+   "geologia": 0.2,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "latina": 0.2,
+   "filosofiaren_historia": 0.2,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2
+  },
+  "R31": {
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "mate_gz": 0.1,
+   "diseinua": 0.1
+  },
+  "R32": {
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.1,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "diseinua": 0.1
+  },
+  "R33": {
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.1,
+   "mate_gz": 0.1,
+   "diseinua": 0.1
+  },
+  "R34": {
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.1,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.1
+  },
+  "R35": {
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "diseinua": 0.1
+  },
+  "R36": {
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "mate_gz": 0.1,
+   "diseinua": 0.1
+  },
+  "R37": {
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "mate_gz": 0.1,
+   "diseinua": 0.1
+  },
+  "R38": {
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "mate_gz": 0.1,
+   "diseinua": 0.1
+  },
+  "R39": {
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "diseinua": 0.1
+  },
+  "R40": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "diseinua": 0.1
+  },
+  "R41": {
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "diseinua": 0.1
+  },
+  "R42": {
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "diseinua": 0.1
+  },
+  "R43": {
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "diseinua": 0.1
+  },
+  "R44": {
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.1,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "diseinua": 0.1
+  },
+  "R45": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "diseinua": 0.1
+  },
+  "R46": {
+   "fisika": 0.2,
+   "teknologia": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.1
+  }
+ },
+ "degrees": [
+  {
+   "key": "historia",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Historia",
+   "cas": "Historia",
+   "w": [
+    "R3"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 100,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "geografia",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Geografía, Ciencias Territoriales y Medio Ambiente",
+   "cas": "Geografía, Ciencias Territoriales y Medio Ambiente",
+   "w": [
+    "R28"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "2025 arte: Geografía y Ordenación del Territorio.",
+    "cas": "Hasta 2025: Geografía y Ordenación del Territorio."
+   }
+  },
+  {
+   "key": "filologia_hispanica",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Filología Hispánica",
+   "cas": "Filología Hispánica",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 80,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "2025 arte: Lengua Española y Literaturas Hispánicas.",
+    "cas": "Hasta 2025: Lengua Española y Literaturas Hispánicas."
+   }
+  },
+  {
+   "key": "lenguas_modernas",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Lenguas Modernas",
+   "cas": "Lenguas Modernas",
+   "w": [
+    "R2"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 100,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ti_aleman",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Traducción e Interpretación: Inglés-Alemán",
+   "cas": "Traducción e Interpretación: Inglés-Alemán",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.868,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 8.5,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 40,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ti_frances",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Traducción e Interpretación: Inglés-Francés",
+   "cas": "Traducción e Interpretación: Inglés-Francés",
+   "w": [
+    "R5"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.222,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ciencias_mar",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Ciencias del Mar",
+   "cas": "Ciencias del Mar",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 100,
+     "c": 6.052,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "biotecnologia",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Biotecnología",
+   "cas": "Biotecnología",
+   "w": [
+    "R7"
+   ],
+   "h": {
+    "2025": {
+     "p": null,
+     "c": 10.873,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 10.88,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "enfermeria",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Enfermería",
+   "cas": "Enfermería",
+   "w": [
+    "R8"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.879,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.875,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.98,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.81,
+     "f": ""
+    },
+    "2026": {
+     "p": 150,
+     "c": 11.39,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "enfermeria_lanzarote",
+   "campus": {
+    "eus": "Lanzarote",
+    "cas": "Lanzarote"
+   },
+   "eus": "Enfermería (Lanzarote)",
+   "cas": "Enfermería (Lanzarote)",
+   "w": [
+    "R9"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.29,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.215,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.001,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.846,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 10.63,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "enfermeria_fuerteventura",
+   "campus": {
+    "eus": "Fuerteventura",
+    "cas": "Fuerteventura"
+   },
+   "eus": "Enfermería (Fuerteventura)",
+   "cas": "Enfermería (Fuerteventura)",
+   "w": [
+    "R10"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.306,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.17,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.063,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.986,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 10.53,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "fisioterapia",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Fisioterapia",
+   "cas": "Fisioterapia",
+   "w": [
+    "R11"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.169,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.154,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.993,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.942,
+     "f": ""
+    },
+    "2026": {
+     "p": 75,
+     "c": 10.921,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "medicina",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Medicina",
+   "cas": "Medicina",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.924,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.741,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.576,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.594,
+     "f": ""
+    },
+    "2026": {
+     "p": 150,
+     "c": 12.495,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "psicologia",
+   "campus": {
+    "eus": "Online",
+    "cas": "En línea"
+   },
+   "eus": "Psicología (no presencial)",
+   "cas": "Psicología (no presencial)",
+   "w": [
+    "R13"
+   ],
+   "h": {
+    "2026": {
+     "p": 80,
+     "c": 8.491,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Online (ez presentziala).",
+    "cas": "No presencial."
+   }
+  },
+  {
+   "key": "veterinaria",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Veterinaria",
+   "cas": "Veterinaria",
+   "w": [
+    "R14"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.209,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.382,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.34,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.174,
+     "f": ""
+    },
+    "2026": {
+     "p": 72,
+     "c": 11.04,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "educacion_social",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Educación Social",
+   "cas": "Educación Social",
+   "w": [
+    "R15"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.86,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.07,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.29,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 65,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "infantil",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Educación Infantil",
+   "cas": "Educación Infantil",
+   "w": [
+    "R16"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.916,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.356,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.173,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.826,
+     "f": ""
+    },
+    "2026": {
+     "p": 100,
+     "c": 9.504,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "primaria",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Educación Primaria",
+   "cas": "Educación Primaria",
+   "w": [
+    "R17"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.887,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.7,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.231,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.111,
+     "f": ""
+    },
+    "2026": {
+     "p": 190,
+     "c": 9.914,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "primaria_np",
+   "campus": {
+    "eus": "Online",
+    "cas": "En línea"
+   },
+   "eus": "Educación Primaria (no presencial)",
+   "cas": "Educación Primaria (no presencial)",
+   "w": [
+    "R18"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.919,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 6.801,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.58,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.77,
+     "f": ""
+    },
+    "2026": {
+     "p": 240,
+     "c": 7.156,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Online (ez presentziala).",
+    "cas": "No presencial."
+   }
+  },
+  {
+   "key": "derecho",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Derecho",
+   "cas": "Derecho",
+   "w": [
+    "R19"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 450,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "rrll",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Relaciones Laborales y Recursos Humanos",
+   "cas": "Relaciones Laborales y Recursos Humanos",
+   "w": [
+    "R20"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 125,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "rrll_np",
+   "campus": {
+    "eus": "Online",
+    "cas": "En línea"
+   },
+   "eus": "Relaciones Laborales y Recursos Humanos (no presencial)",
+   "cas": "Relaciones Laborales y Recursos Humanos (no presencial)",
+   "w": [
+    "R21"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 125,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Online (ez presentziala).",
+    "cas": "No presencial."
+   }
+  },
+  {
+   "key": "trabajo_social",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Trabajo Social",
+   "cas": "Trabajo Social",
+   "w": [
+    "R22"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.36,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.414,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 110,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "trabajo_social_np",
+   "campus": {
+    "eus": "Online",
+    "cas": "En línea"
+   },
+   "eus": "Trabajo Social (no presencial)",
+   "cas": "Trabajo Social (no presencial)",
+   "w": [
+    "R23"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 110,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Online (ez presentziala).",
+    "cas": "No presencial."
+   }
+  },
+  {
+   "key": "economia",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Economía",
+   "cas": "Economía",
+   "w": [
+    "R24"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 90,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ade",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Administración y Dirección de Empresas",
+   "cas": "Administración y Dirección de Empresas",
+   "w": [
+    "R25"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 280,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "turismo",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Turismo",
+   "cas": "Turismo",
+   "w": [
+    "R26"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 105,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "turismo_lanzarote",
+   "campus": {
+    "eus": "Lanzarote",
+    "cas": "Lanzarote"
+   },
+   "eus": "Turismo (Lanzarote)",
+   "cas": "Turismo (Lanzarote)",
+   "w": [
+    "R27"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Lanzaroteko Turismo Eskola (Tahiche), zentro atxikia.",
+    "cas": "Escuela de Turismo de Lanzarote (Tahíche), centro adscrito."
+   }
+  },
+  {
+   "key": "cafyd",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Ciencias de la Actividad Física y del Deporte",
+   "cas": "Ciencias de la Actividad Física y del Deporte",
+   "w": [
+    "R29"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.236,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.93,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.516,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.872,
+     "f": ""
+    },
+    "2026": {
+     "p": 100,
+     "c": 9.878,
+     "f": ""
+    }
+   },
+   "req": {
+    "eus": "Sarbide-proba espezifikoa gainditu behar da.",
+    "cas": "Hay que superar la prueba específica de acceso."
+   }
+  },
+  {
+   "key": "seguridad_np",
+   "campus": {
+    "eus": "Online",
+    "cas": "En línea"
+   },
+   "eus": "Seguridad y Control de Riesgos (no presencial)",
+   "cas": "Seguridad y Control de Riesgos (no presencial)",
+   "w": [
+    "R30"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 100,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Online (ez presentziala).",
+    "cas": "No presencial."
+   }
+  },
+  {
+   "key": "arquitectura",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Arquitectura",
+   "cas": "Arquitectura",
+   "w": [
+    "R31"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 150,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "informatica",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Ingeniería Informática",
+   "cas": "Ingeniería Informática",
+   "w": [
+    "R32"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.302,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 200,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "organizacion",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Ingeniería en Organización Industrial",
+   "cas": "Ingeniería en Organización Industrial",
+   "w": [
+    "R33"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "telecomunicacion",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Ingeniería de Tecnologías de Telecomunicación",
+   "cas": "Ingeniería de Tecnologías de Telecomunicación",
+   "w": [
+    "R34"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 75,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "quimica",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Ingeniería Química",
+   "cas": "Ingeniería Química",
+   "w": [
+    "R35"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 90,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "naval",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Ingeniería en Tecnología Naval",
+   "cas": "Ingeniería en Tecnología Naval",
+   "w": [
+    "R36"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "geomatica",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Ingeniería Geomática",
+   "cas": "Ingeniería Geomática",
+   "w": [
+    "R37"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "civil",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Ingeniería Civil",
+   "cas": "Ingeniería Civil",
+   "w": [
+    "R38"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 125,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "diseno_industrial",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Ingeniería en Diseño Industrial y Desarrollo de Productos",
+   "cas": "Ingeniería en Diseño Industrial y Desarrollo de Productos",
+   "w": [
+    "R39"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 100,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "quimica_industrial",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Ingeniería Química Industrial",
+   "cas": "Ingeniería Química Industrial",
+   "w": [
+    "R40"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "electrica",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Ingeniería Eléctrica",
+   "cas": "Ingeniería Eléctrica",
+   "w": [
+    "R41"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "electronica",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Ingeniería Electrónica Industrial y Automática",
+   "cas": "Ingeniería Electrónica Industrial y Automática",
+   "w": [
+    "R42"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "mecanica",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Ingeniería Mecánica",
+   "cas": "Ingeniería Mecánica",
+   "w": [
+    "R43"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.344,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 80,
+     "c": 7.93,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "datos",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Ciencia e Ingeniería de Datos",
+   "cas": "Ciencia e Ingeniería de Datos",
+   "w": [
+    "R44"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.737,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 75,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "biomedica",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Ingeniería Biomédica",
+   "cas": "Ingeniería Biomédica",
+   "w": [
+    "R45"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 11.002,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.776,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.666,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 9.93,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "fisica_matematica",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Ingeniería Física y Matemática",
+   "cas": "Ingeniería Física y Matemática",
+   "w": [
+    "R46"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 8.963,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.096,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.775,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 9.843,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "d_ade_derecho",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Doble Grado en Administración y Dirección de Empresas y Derecho",
+   "cas": "Doble Grado en Administración y Dirección de Empresas y Derecho",
+   "w": [
+    "R25",
+    "R19"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.331,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "d_ade_turismo",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Doble Grado en Administración y Dirección de Empresas y Turismo",
+   "cas": "Doble Grado en Administración y Dirección de Empresas y Turismo",
+   "w": [
+    "R25",
+    "R26"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.188,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 30,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "d_infantil_primaria",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Doble Grado en Educación Infantil y Educación Primaria",
+   "cas": "Doble Grado en Educación Infantil y Educación Primaria",
+   "w": [
+    "R16",
+    "R17"
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 12.504,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.524,
+     "f": ""
+    },
+    "2026": {
+     "p": 30,
+     "c": 10.603,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "d_organizacion_ade",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Doble Grado en Ingeniería en Organización Industrial y Administración y Dirección de Empresas",
+   "cas": "Doble Grado en Ingeniería en Organización Industrial y Administración y Dirección de Empresas",
+   "w": [
+    "R33",
+    "R25"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 20,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "d_ti_aleman_frances",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Doble Grado en Traducción e Interpretación Inglés-Alemán e Inglés-Francés",
+   "cas": "Doble Grado en Traducción e Interpretación Inglés-Alemán e Inglés-Francés",
+   "w": [
+    "R4",
+    "R5"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 13.308,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.949,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 13.248,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.606,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 7.34,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "d_ti_turismo",
+   "campus": {
+    "eus": "Gran Canaria",
+    "cas": "Gran Canaria"
+   },
+   "eus": "Doble Grado en Traducción e Interpretación Inglés-Alemán y Turismo",
+   "cas": "Doble Grado en Traducción e Interpretación Inglés-Alemán y Turismo",
+   "w": [
+    "R4",
+    "R26"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 10,
+     "c": null,
+     "f": "*"
+    }
+   }
+  }
+ ]
+}

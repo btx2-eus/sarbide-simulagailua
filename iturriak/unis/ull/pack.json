@@ -1,0 +1,2612 @@
+{
+ "uni": {
+  "code": "ull",
+  "short": {
+   "eus": "Kanariak (ULL)",
+   "cas": "Canarias (ULL)"
+  },
+  "pub": {
+   "eus": "ULLk",
+   "cas": "la ULL"
+  },
+  "name": {
+   "eus": "La Lagunako Unibertsitatea (ULL)",
+   "cas": "Universidad de La Laguna (ULL)"
+  },
+  "comm": {
+   "eus": "Kanariak",
+   "cas": "Canarias"
+  },
+  "max": 5,
+  "src": {
+   "cuts": "https://www.ull.es/admision-becas/pau/notas-de-corte/",
+   "weights": "https://www.ull.es/admision-becas/pau/ponderaciones-las-titulaciones-la-ull/",
+   "prein": "https://www.ull.es/admision-becas/admision-a-titulaciones-oficiales-de-grado/preinscripcion/"
+  },
+  "fpPrio": false,
+  "fpSrc": "https://www.ull.es/admision-becas/admision-a-titulaciones-oficiales-de-grado/preinscripcion/",
+  "checked": "2026-12-03"
+ },
+ "weights": {
+  "R1": {
+   "marrazketa_teknikoa": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "latina": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.1,
+   "arte_eszenikoak": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "diseinua": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "teknika_grafikoak": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.1,
+   "mugimenduak": 0.2,
+   "filosofiaren_historia": 0.2
+  },
+  "R2": {
+   "marrazketa_teknikoa": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "latina": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.1,
+   "arte_eszenikoak": 0.1,
+   "diseinua": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "teknika_grafikoak": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.1,
+   "mugimenduak": 0.1,
+   "filosofiaren_historia": 0.2
+  },
+  "R3": {
+   "marrazketa_teknikoa": 0.2,
+   "matematika": 0.1,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "latina": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.1,
+   "arte_eszenikoak": 0.2,
+   "diseinua": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "teknika_grafikoak": 0.1,
+   "marrazketa_teknikoa_ap": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.1,
+   "mugimenduak": 0.1,
+   "filosofiaren_historia": 0.2
+  },
+  "R4": {
+   "geografia": 0.2,
+   "latina": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "arte_eszenikoak": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.1,
+   "mugimenduak": 0.1,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.2
+  },
+  "R5": {
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "latina": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.1,
+   "arte_eszenikoak": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.2,
+   "mugimenduak": 0.1,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.2
+  },
+  "R6": {
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "latina": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.1,
+   "arte_eszenikoak": 0.2,
+   "literatura_dramatikoa": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.2,
+   "mugimenduak": 0.1,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.2
+  },
+  "R7": {
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "latina": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.1,
+   "arte_eszenikoak": 0.2,
+   "literatura_dramatikoa": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.2,
+   "mugimenduak": 0.1,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.2
+  },
+  "R8": {
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "latina": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.1,
+   "mugimenduak": 0.2,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.2
+  },
+  "R9": {
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "latina": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.1,
+   "arte_eszenikoak": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.1,
+   "mugimenduak": 0.1,
+   "gaztelania": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2
+  },
+  "R10": {
+   "marrazketa_teknikoa": 0.1,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "latina": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.1,
+   "arte_eszenikoak": 0.1,
+   "musika_historia": 0.2,
+   "diseinua": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.1,
+   "mugimenduak": 0.2,
+   "gaztelania": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2
+  },
+  "R11": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "zientzia_orokorrak": 0.1
+  },
+  "R12": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "zientzia_orokorrak": 0.2
+  },
+  "R13": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.1
+  },
+  "R14": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.1,
+   "zientzia_orokorrak": 0.1
+  },
+  "R15": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.1
+  },
+  "R16": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.1,
+   "mate_gz": 0.1
+  },
+  "R17": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2
+  },
+  "R18": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.1,
+   "mate_gz": 0.1
+  },
+  "R19": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.1
+  },
+  "R20": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.1,
+   "mate_gz": 0.1
+  },
+  "R21": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2
+  },
+  "R22": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "filosofiaren_historia": 0.1
+  },
+  "R23": {
+   "biologia": 0.1,
+   "fisika": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "latina": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "atzerri1": 0.1,
+   "filosofiaren_historia": 0.2
+  },
+  "R24": {
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "latina": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.1,
+   "musika_historia": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.1,
+   "mugimenduak": 0.2,
+   "gaztelania": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2
+  },
+  "R25": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.1,
+   "latina": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.1,
+   "musika_analisia": 0.1,
+   "musika_historia": 0.1,
+   "atzerri1": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "filosofiaren_historia": 0.1
+  },
+  "R26": {
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "latina": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "atzerri1": 0.1,
+   "filosofiaren_historia": 0.2
+  },
+  "R27": {
+   "biologia": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "latina": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "atzerri1": 0.1,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.2
+  },
+  "R28": {
+   "biologia": 0.1,
+   "fisika": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "latina": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "atzerri1": 0.1,
+   "filosofiaren_historia": 0.2
+  },
+  "R29": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.2,
+   "matematika": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "latina": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "atzerri1": 0.1,
+   "mugimenduak": 0.1,
+   "gaztelania": 0.1,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.1
+  },
+  "R30": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "latina": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.2,
+   "musika_analisia": 0.2,
+   "korua": 0.2,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "diseinua": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "teknika_grafikoak": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "mugimenduak": 0.2,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2
+  },
+  "R31": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "latina": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.2,
+   "musika_analisia": 0.2,
+   "korua": 0.2,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "diseinua": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "teknika_grafikoak": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "mugimenduak": 0.2,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2
+  },
+  "R32": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.1,
+   "matematika": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "latina": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.1,
+   "musika_historia": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "diseinua": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "mugimenduak": 0.2,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2
+  },
+  "R33": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.1,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "latina": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.1,
+   "diseinua": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "mugimenduak": 0.2,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2
+  },
+  "R34": {
+   "matematika": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "latina": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "atzerri1": 0.1,
+   "gaztelania": 0.1,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.2
+  },
+  "R35": {
+   "fisika": 0.1,
+   "matematika": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "latina": 0.1,
+   "greziera": 0.2,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.1,
+   "mugimenduak": 0.1,
+   "gaztelania": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2
+  },
+  "R36": {
+   "matematika": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.1,
+   "latina": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "atzerri1": 0.1,
+   "mugimenduak": 0.1,
+   "gaztelania": 0.1,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.2
+  },
+  "R37": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.1,
+   "geologia": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "latina": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.1,
+   "marrazketa_artistikoa": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.2,
+   "mugimenduak": 0.1,
+   "gaztelania": 0.1,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.2
+  },
+  "R38": {
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "diseinua": 0.1
+  },
+  "R39": {
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "diseinua": 0.1
+  },
+  "R40": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "mate_gz": 0.1,
+   "diseinua": 0.1
+  },
+  "R41": {
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "mate_gz": 0.1,
+   "diseinua": 0.1
+  },
+  "R42": {
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.1,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "diseinua": 0.1
+  },
+  "R43": {
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "diseinua": 0.1
+  },
+  "R44": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "diseinua": 0.1
+  },
+  "R45": {
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1
+  },
+  "R46": {
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1
+  },
+  "R47": {
+   "marrazketa_teknikoa": 0.2,
+   "matematika": 0.1,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "latina": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.1,
+   "arte_eszenikoak": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "diseinua": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "teknika_grafikoak": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.1,
+   "mugimenduak": 0.2,
+   "filosofiaren_historia": 0.2
+  },
+  "R48": {
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "latina": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.1,
+   "arte_eszenikoak": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.2,
+   "mugimenduak": 0.1,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.2
+  },
+  "R49": {
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "latina": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.1,
+   "arte_eszenikoak": 0.2,
+   "literatura_dramatikoa": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.2,
+   "mugimenduak": 0.1,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.2
+  },
+  "R50": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.2,
+   "matematika": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "latina": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.1,
+   "mugimenduak": 0.1,
+   "gaztelania": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2
+  },
+  "R51": {
+   "marrazketa_teknikoa": 0.1,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "latina": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.1,
+   "arte_eszenikoak": 0.1,
+   "musika_historia": 0.2,
+   "diseinua": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.1,
+   "mugimenduak": 0.2,
+   "gaztelania": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2
+  },
+  "R52": {
+   "biologia": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "latina": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "mate_gz": 0.2,
+   "atzerri1": 0.1,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.2
+  },
+  "R53": {
+   "fisika": 0.1,
+   "matematika": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "latina": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.2,
+   "arte_eszenikoak": 0.1,
+   "musika_historia": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "atzerri1": 0.1,
+   "mugimenduak": 0.2,
+   "gaztelania": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2
+  },
+  "R54": {
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "teknologia": 0.2,
+   "matematika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1
+  }
+ },
+ "degrees": [
+  {
+   "key": "bellas_artes",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Bellas Artes",
+   "cas": "Bellas Artes",
+   "w": [
+    "R1"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 5.325,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.233,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 9.528,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "conservacion",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Conservación y Restauración de Bienes Culturales",
+   "cas": "Conservación y Restauración de Bienes Culturales",
+   "w": [
+    "R2"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "diseno",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Diseño",
+   "cas": "Diseño",
+   "w": [
+    "R3"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 8.394,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.938,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 9.054,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "espanol",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Español: Lengua y Literatura",
+   "cas": "Español: Lengua y Literatura",
+   "w": [
+    "R4"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 8.654,
+     "f": "E"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "clasicos",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Estudios Clásicos",
+   "cas": "Estudios Clásicos",
+   "w": [
+    "R5"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "francofonos",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Estudios Francófonos Aplicados",
+   "cas": "Estudios Francófonos Aplicados",
+   "w": [
+    "R6"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ingleses",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Estudios Ingleses",
+   "cas": "Estudios Ingleses",
+   "w": [
+    "R7"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 6.683,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "filosofia",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Filosofía",
+   "cas": "Filosofía",
+   "w": [
+    "R8"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 8.064,
+     "f": "E"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "historia",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Historia",
+   "cas": "Historia",
+   "w": [
+    "R9"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.912,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "historia_arte",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Historia del Arte",
+   "cas": "Historia del Arte",
+   "w": [
+    "R10"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 7.18,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "biologia",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Biología",
+   "cas": "Biología",
+   "w": [
+    "R11"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 10.294,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.748,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 9.795,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "ambientales",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Ciencias Ambientales",
+   "cas": "Ciencias Ambientales",
+   "w": [
+    "R12"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 8.006,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.71,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 5.508,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "fisica",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Física",
+   "cas": "Física",
+   "w": [
+    "R13"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 10.418,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.665,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 9.059,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "matematicas",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Matemáticas",
+   "cas": "Matemáticas",
+   "w": [
+    "R14"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 10.98,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.691,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 7.026,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "quimica",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Química",
+   "cas": "Química",
+   "w": [
+    "R15"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 6.855,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.538,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 6.121,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "enfermeria",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Enfermería",
+   "cas": "Enfermería",
+   "w": [
+    "R16"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 12.117,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.84,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 11.77,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "enfermeria_candelaria",
+   "campus": {
+    "eus": "Santa Cruz de Tenerife",
+    "cas": "Santa Cruz de Tenerife"
+   },
+   "eus": "Enfermería (E. U. Nuestra Señora de Candelaria)",
+   "cas": "Enfermería (E. U. Nuestra Señora de Candelaria)",
+   "w": [
+    "R16"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 12.146,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.826,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 11.788,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia: Escuela Universitaria de Enfermería Nuestra Señora de Candelaria.",
+    "cas": "Centro adscrito: Escuela Universitaria de Enfermería Nuestra Señora de Candelaria."
+   }
+  },
+  {
+   "key": "enfermeria_lapalma",
+   "campus": {
+    "eus": "Santa Cruz de La Palma",
+    "cas": "Santa Cruz de La Palma"
+   },
+   "eus": "Enfermería (La Palma)",
+   "cas": "Enfermería (La Palma)",
+   "w": [
+    "R16"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 11.686,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.06,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 10.76,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "La Palma uhartean ematen da.",
+    "cas": "Se imparte en la isla de La Palma."
+   }
+  },
+  {
+   "key": "farmacia",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Farmacia",
+   "cas": "Farmacia",
+   "w": [
+    "R17"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 10.216,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.776,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 9.54,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "fisioterapia",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Fisioterapia",
+   "cas": "Fisioterapia",
+   "w": [
+    "R18"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 11.536,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.402,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 10.77,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "logopedia",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Logopedia",
+   "cas": "Logopedia",
+   "w": [
+    "R19"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 7.122,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.7,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 6.639,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "medicina",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Medicina",
+   "cas": "Medicina",
+   "w": [
+    "R20"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 12.833,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.573,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 12.318,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "nutricion",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Nutrición Humana y Dietética",
+   "cas": "Nutrición Humana y Dietética",
+   "w": [
+    "R21"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 9.559,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.203,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 8.605,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "psicologia",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Psicología",
+   "cas": "Psicología",
+   "w": [
+    "R22"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 9.555,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.762,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 9.21,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "ade",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Administración y Dirección de Empresas",
+   "cas": "Administración y Dirección de Empresas",
+   "w": [
+    "R23"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 8.14,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 8.45,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 5.527,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "antropologia",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Antropología Social y Cultural",
+   "cas": "Antropología Social y Cultural",
+   "w": [
+    "R24"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "cafyd",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Ciencias de la Actividad Física y del Deporte",
+   "cas": "Ciencias de la Actividad Física y del Deporte",
+   "w": [
+    "R25"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 10.327,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.023,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 10.794,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "contabilidad",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Contabilidad y Finanzas",
+   "cas": "Contabilidad y Finanzas",
+   "w": [
+    "R26"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "derecho",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Derecho",
+   "cas": "Derecho",
+   "w": [
+    "R27"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 6.766,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.975,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 7.813,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "economia",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Economía",
+   "cas": "Economía",
+   "w": [
+    "R28"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "geografia",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Geografía y Ordenación del Territorio",
+   "cas": "Geografía y Ordenación del Territorio",
+   "w": [
+    "R29"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "infantil",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Maestro en Educación Infantil",
+   "cas": "Maestro en Educación Infantil",
+   "w": [
+    "R30"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 9.29,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.43,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 9.335,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "primaria",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Maestro en Educación Primaria",
+   "cas": "Maestro en Educación Primaria",
+   "w": [
+    "R31"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 10.061,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.976,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 9.825,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "pedagogia",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Pedagogía",
+   "cas": "Pedagogía",
+   "w": [
+    "R32"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.891,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 7.46,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "periodismo",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Periodismo",
+   "cas": "Periodismo",
+   "w": [
+    "R33"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 8.17,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.528,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 7.538,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "rrll",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Relaciones Laborales",
+   "cas": "Relaciones Laborales",
+   "w": [
+    "R34"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.468,
+     "f": "E"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "sociologia",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Sociología",
+   "cas": "Sociología",
+   "w": [
+    "R35"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "trabajo_social",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Trabajo Social",
+   "cas": "Trabajo Social",
+   "w": [
+    "R36"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 7.25,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.53,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 7.48,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "turismo",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Turismo",
+   "cas": "Turismo",
+   "w": [
+    "R37"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "turismo_adeje",
+   "campus": {
+    "eus": "Adeje",
+    "cas": "Adeje"
+   },
+   "eus": "Turismo (Adeje)",
+   "cas": "Turismo (Adeje)",
+   "w": [
+    "R37"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Adejeko taldea (Tenerife hegoaldea).",
+    "cas": "Grupo de Adeje (sur de Tenerife)."
+   }
+  },
+  {
+   "key": "arq_tecnica",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Arquitectura Técnica",
+   "cas": "Arquitectura Técnica",
+   "w": [
+    "R38"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "electronica",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Ingeniería Electrónica Industrial y Automática",
+   "cas": "Ingeniería Electrónica Industrial y Automática",
+   "w": [
+    "R39"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 7.75,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.57,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 7.77,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "agricola",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Ingeniería Agrícola y del Medio Rural",
+   "cas": "Ingeniería Agrícola y del Medio Rural",
+   "w": [
+    "R40"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "civil",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Ingeniería Civil",
+   "cas": "Ingeniería Civil",
+   "w": [
+    "R41"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 8.675,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.333,
+     "f": "E"
+    },
+    "2026": {
+     "p": null,
+     "c": 6.67,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "informatica",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Ingeniería Informática",
+   "cas": "Ingeniería Informática",
+   "w": [
+    "R42"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 9.206,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.171,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 8.082,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "mecanica",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Ingeniería Mecánica",
+   "cas": "Ingeniería Mecánica",
+   "w": [
+    "R43"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 9.116,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.998,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 7.593,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "quimica_ind",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Ingeniería Química Industrial",
+   "cas": "Ingeniería Química Industrial",
+   "w": [
+    "R44"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 6.685,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.431,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 5.871,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "nautica",
+   "campus": {
+    "eus": "Santa Cruz de Tenerife",
+    "cas": "Santa Cruz de Tenerife"
+   },
+   "eus": "Náutica y Transporte Marítimo",
+   "cas": "Náutica y Transporte Marítimo",
+   "w": [
+    "R45"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 7.11,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "tec_marinas",
+   "campus": {
+    "eus": "Santa Cruz de Tenerife",
+    "cas": "Santa Cruz de Tenerife"
+   },
+   "eus": "Tecnologías Marinas",
+   "cas": "Tecnologías Marinas",
+   "w": [
+    "R46"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "d_bbaa_diseno",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Doble Grado en Bellas Artes (Mención Dibujo, Ilustración y Animación) y Diseño",
+   "cas": "Doble Grado en Bellas Artes (Mención Dibujo, Ilustración y Animación) y Diseño",
+   "w": [
+    "R47"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2025": {
+     "p": null,
+     "c": 11.45,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 11.807,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "d_espanol_clasicos",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Doble Grado en Español: Lengua y Literatura y Estudios Clásicos",
+   "cas": "Doble Grado en Español: Lengua y Literatura y Estudios Clásicos",
+   "w": [
+    "R48"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2025": {
+     "p": null,
+     "c": 7.104,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 11.013,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "d_ingleses_francofonos",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Doble Grado en Estudios Ingleses y Estudios Francófonos Aplicados",
+   "cas": "Doble Grado en Estudios Ingleses y Estudios Francófonos Aplicados",
+   "w": [
+    "R49"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2025": {
+     "p": null,
+     "c": 5.576,
+     "f": "E"
+    },
+    "2026": {
+     "p": null,
+     "c": 6.231,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "d_historia_geografia",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Doble Grado en Historia y Geografía y Ordenación del Territorio",
+   "cas": "Doble Grado en Historia y Geografía y Ordenación del Territorio",
+   "w": [
+    "R50"
+   ],
+   "rama": [
+    1,
+    4
+   ],
+   "h": {
+    "2025": {
+     "p": null,
+     "c": 6.312,
+     "f": "E"
+    },
+    "2026": {
+     "p": null,
+     "c": 7.828,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "d_historia_arte",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Doble Grado en Historia e Historia del Arte",
+   "cas": "Doble Grado en Historia e Historia del Arte",
+   "w": [
+    "R51"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2025": {
+     "p": null,
+     "c": 7.735,
+     "f": "E"
+    },
+    "2026": {
+     "p": null,
+     "c": 6.528,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "d_derecho_rrll",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Doble Grado en Derecho y Relaciones Laborales",
+   "cas": "Doble Grado en Derecho y Relaciones Laborales",
+   "w": [
+    "R52"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2025": {
+     "p": null,
+     "c": 11.113,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 8.078,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "d_sociologia_antropologia",
+   "campus": {
+    "eus": "La Laguna",
+    "cas": "La Laguna"
+   },
+   "eus": "Doble Grado en Sociología y Antropología Social y Cultural",
+   "cas": "Doble Grado en Sociología y Antropología Social y Cultural",
+   "w": [
+    "R53"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2025": {
+     "p": null,
+     "c": 5.787,
+     "f": "E"
+    },
+    "2026": {
+     "p": null,
+     "c": 5.896,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "d_nautica_marinas",
+   "campus": {
+    "eus": "Santa Cruz de Tenerife",
+    "cas": "Santa Cruz de Tenerife"
+   },
+   "eus": "Doble Grado en Náutica y Transporte Marítimo y en Tecnologías Marinas",
+   "cas": "Doble Grado en Náutica y Transporte Marítimo y en Tecnologías Marinas",
+   "w": [
+    "R54"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2026": {
+     "p": null,
+     "c": 5.335,
+     "f": "E"
+    }
+   }
+  }
+ ]
+}
