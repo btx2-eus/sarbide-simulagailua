@@ -26,6 +26,7 @@ Egiaztapenak (2026-12-02): lerro-kopuruak PDFetako testuarekin bat datoz (uva 89
 - 2026ko zerrenda guztiak: **288 gradu** (USAL 106, UVa 92, ULE 48, UBU 42). Aurreko urteak izenaren token-multzoarekin lotzen dira campus berean (`tokens()`, `ABBR`, `STOP`, `PREV_ALIAS`).
 - 2026 bakarrik (gradu berriak): Medicina UBU eta ULE, Veterinaria USAL, Biotecnología UVa (Palencia), Farmacia UVa. USALen Traducción e Interpretación 2025 arte hizkuntzaka banatuta zegoen → historiarik gabe.
 - Campusak: UVa (Palencia, Segovia, Soria, Valladolid) PDFko campus-lerrotik; USAL eta ULE parentesitik (Ávila, Zamora, Béjar, Ponferrada) edo `CAMPUS_FIX`; UBU beti Burgos.
+- Gakoak: aplikazioko id-a `cyl_<gakoa>` da, beraz gakoak bakarrak dira paketean. Gradu bera campus batean baino gehiagotan badago, azkenak gakoa gordetzen du eta besteei campusa eransten zaie (`usal_enfermeria_avila`, `uva_derecho_segovia`…). 2026-12-03 arte 29 gradu ezin ziren hautatu (id bikoiztua); `tresnak/check_pack.py`-k orain gako bikoiztuak baztertzen ditu.
 - Plazak 2026: UVa `uva_plazas_2026.pdf`-tik (`uva_places()`); besteak ebaki-noten PDFetatik.
 - Ciencias Gastronómicas: gradu bateratua (UBU, ULE, UVa) → oharra.
 - Zentro atxikiak, oharrarekin: ULE Trabajo Social (Escuela Universitaria de Trabajo Social) eta USAL Piloto de Aviación Comercial (Adventia). Ávila eta Zamorako erizaintza-eskolak (Diputazioak) ez dute oharrik.

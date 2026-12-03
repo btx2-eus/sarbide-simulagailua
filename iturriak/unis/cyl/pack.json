@@ -3359,7 +3359,7 @@
    }
   },
   {
-   "key": "ule_enfermeria",
+   "key": "ule_enfermeria_leon",
    "campus": {
     "eus": "ULE · León",
     "cas": "ULE · León"
@@ -4901,7 +4901,7 @@
    }
   },
   {
-   "key": "usal_enfermeria",
+   "key": "usal_enfermeria_avila",
    "campus": {
     "eus": "USAL · Ávila",
     "cas": "USAL · Ávila"
@@ -4944,7 +4944,7 @@
    }
   },
   {
-   "key": "usal_enfermeria",
+   "key": "usal_enfermeria_zamora",
    "campus": {
     "eus": "USAL · Zamora",
     "cas": "USAL · Zamora"
@@ -6622,7 +6622,7 @@
    }
   },
   {
-   "key": "usal_ingenieria_civil",
+   "key": "usal_ingenieria_civil_avila",
    "campus": {
     "eus": "USAL · Ávila",
     "cas": "USAL · Ávila"
@@ -7138,7 +7138,7 @@
    }
   },
   {
-   "key": "usal_ingenieria_mecanica",
+   "key": "usal_ingenieria_mecanica_zamora",
    "campus": {
     "eus": "USAL · Zamora",
     "cas": "USAL · Zamora"
@@ -7377,7 +7377,7 @@
    }
   },
   {
-   "key": "usal_maestro_educacion_infantil",
+   "key": "usal_maestro_educacion_infantil_avila",
    "campus": {
     "eus": "USAL · Ávila",
     "cas": "USAL · Ávila"
@@ -7420,7 +7420,7 @@
    }
   },
   {
-   "key": "usal_maestro_educacion_infantil",
+   "key": "usal_maestro_educacion_infantil_zamora",
    "campus": {
     "eus": "USAL · Zamora",
     "cas": "USAL · Zamora"
@@ -7506,7 +7506,7 @@
    }
   },
   {
-   "key": "usal_maestro_educacion_primaria",
+   "key": "usal_maestro_educacion_primaria_avila",
    "campus": {
     "eus": "USAL · Ávila",
     "cas": "USAL · Ávila"
@@ -7549,7 +7549,7 @@
    }
   },
   {
-   "key": "usal_educacion_primaria_educacion_infantil",
+   "key": "usal_educacion_primaria_educacion_infantil_avila",
    "campus": {
     "eus": "USAL · Ávila",
     "cas": "USAL · Ávila"
@@ -7592,7 +7592,7 @@
    }
   },
   {
-   "key": "usal_maestro_educacion_primaria",
+   "key": "usal_maestro_educacion_primaria_zamora",
    "campus": {
     "eus": "USAL · Zamora",
     "cas": "USAL · Zamora"
@@ -7635,7 +7635,7 @@
    }
   },
   {
-   "key": "usal_educacion_primaria_educacion_infantil",
+   "key": "usal_educacion_primaria_educacion_infantil_zamora",
    "campus": {
     "eus": "USAL · Zamora",
     "cas": "USAL · Zamora"
@@ -8065,7 +8065,7 @@
    }
   },
   {
-   "key": "usal_relaciones_laborales_y_recursos_humanos",
+   "key": "usal_relaciones_laborales_y_recursos_humanos_salamanca",
    "campus": {
     "eus": "USAL · Salamanca",
     "cas": "USAL · Salamanca"
@@ -8698,7 +8698,7 @@
    }
   },
   {
-   "key": "uva_enfermeria",
+   "key": "uva_enfermeria_palencia",
    "campus": {
     "eus": "UVa · Palencia",
     "cas": "UVa · Palencia"
@@ -8727,7 +8727,7 @@
    }
   },
   {
-   "key": "uva_educacion_infantil",
+   "key": "uva_educacion_infantil_palencia",
    "campus": {
     "eus": "UVa · Palencia",
     "cas": "UVa · Palencia"
@@ -8756,7 +8756,7 @@
    }
   },
   {
-   "key": "uva_educacion_primaria",
+   "key": "uva_educacion_primaria_palencia",
    "campus": {
     "eus": "UVa · Palencia",
     "cas": "UVa · Palencia"
@@ -8785,7 +8785,7 @@
    }
   },
   {
-   "key": "uva_educacion_social",
+   "key": "uva_educacion_social_palencia",
    "campus": {
     "eus": "UVa · Palencia",
     "cas": "UVa · Palencia"
@@ -8814,7 +8814,7 @@
    }
   },
   {
-   "key": "uva_educacion_infantil_educacion_primaria",
+   "key": "uva_educacion_infantil_educacion_primaria_palencia",
    "campus": {
     "eus": "UVa · Palencia",
     "cas": "UVa · Palencia"
@@ -8901,7 +8901,7 @@
    }
   },
   {
-   "key": "uva_matematicas_ingenieria_informatica_de_servicios_y_aplicacion",
+   "key": "uva_matematicas_ingenieria_informatica_de_servicios_y_aplicacion_segovia",
    "campus": {
     "eus": "UVa · Segovia",
     "cas": "UVa · Segovia"
@@ -8959,7 +8959,7 @@
    }
   },
   {
-   "key": "uva_relaciones_laborales_y_recursos_humanos",
+   "key": "uva_relaciones_laborales_y_recursos_humanos_segovia",
    "campus": {
     "eus": "UVa · Segovia",
     "cas": "UVa · Segovia"
@@ -8988,7 +8988,7 @@
    }
   },
   {
-   "key": "uva_derecho",
+   "key": "uva_derecho_segovia",
    "campus": {
     "eus": "UVa · Segovia",
     "cas": "UVa · Segovia"
@@ -9017,7 +9017,7 @@
    }
   },
   {
-   "key": "uva_administracion_y_direccion_de_empresas",
+   "key": "uva_administracion_y_direccion_de_empresas_segovia",
    "campus": {
     "eus": "UVa · Segovia",
     "cas": "UVa · Segovia"
@@ -9133,7 +9133,7 @@
    }
   },
   {
-   "key": "uva_educacion_infantil",
+   "key": "uva_educacion_infantil_segovia",
    "campus": {
     "eus": "UVa · Segovia",
     "cas": "UVa · Segovia"
@@ -9162,7 +9162,7 @@
    }
   },
   {
-   "key": "uva_educacion_primaria",
+   "key": "uva_educacion_primaria_segovia",
    "campus": {
     "eus": "UVa · Segovia",
     "cas": "UVa · Segovia"
@@ -9220,7 +9220,7 @@
    }
   },
   {
-   "key": "uva_enfermeria",
+   "key": "uva_enfermeria_segovia",
    "campus": {
     "eus": "UVa · Segovia",
     "cas": "UVa · Segovia"
@@ -9336,7 +9336,7 @@
    }
   },
   {
-   "key": "uva_enfermeria",
+   "key": "uva_enfermeria_soria",
    "campus": {
     "eus": "UVa · Soria",
     "cas": "UVa · Soria"
@@ -9365,7 +9365,7 @@
    }
   },
   {
-   "key": "uva_administracion_y_direccion_de_empresas",
+   "key": "uva_administracion_y_direccion_de_empresas_soria",
    "campus": {
     "eus": "UVa · Soria",
     "cas": "UVa · Soria"
@@ -9394,7 +9394,7 @@
    }
   },
   {
-   "key": "uva_relaciones_laborales_y_recursos_humanos",
+   "key": "uva_relaciones_laborales_y_recursos_humanos_soria",
    "campus": {
     "eus": "UVa · Soria",
     "cas": "UVa · Soria"
@@ -9452,7 +9452,7 @@
    }
   },
   {
-   "key": "uva_educacion_infantil",
+   "key": "uva_educacion_infantil_soria",
    "campus": {
     "eus": "UVa · Soria",
     "cas": "UVa · Soria"
@@ -9481,7 +9481,7 @@
    }
   },
   {
-   "key": "uva_educacion_primaria",
+   "key": "uva_educacion_primaria_soria",
    "campus": {
     "eus": "UVa · Soria",
     "cas": "UVa · Soria"

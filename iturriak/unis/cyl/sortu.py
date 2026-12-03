@@ -273,9 +273,17 @@ def main():
             if report:
                 print(f"{u} {camp:10} {disp[:60]:60} p={p} W={wname or 'PCEO'} | " + ' '.join(
                     f"{y}:{v['c'] if v['f'] != '*' else '*'}{v['f'] if v['f'] == 'E' else ''}" for y, v in sorted(h.items())))
+    # Gradu bera campus batean baino gehiagotan → gakoa bera; aplikazioan id = cyl_<gakoa>, beraz bakarra izan behar du.
+    # Azkenak gakoa gordetzen du (lehen aplikazioak hura erakusten zuen: gordetako hautaketek bera esan nahi dute);
+    # besteei campusa eransten zaie (adib. usal_enfermeria_avila).
+    seen = set()
+    for d in reversed(degrees):
+        if d['key'] in seen:
+            d['key'] = f"{d['key']}_{slug(d['campus']['cas'].split(' · ')[-1])}"
+        seen.add(d['key'])
     keys = defaultdict(list)
     for d in degrees:
-        keys[(d['key'], d['campus']['cas'])].append(d['cas'])
+        keys[d['key']].append(d['campus']['cas'])
     for kk, v in keys.items():
         if len(v) > 1:
             problems.append(f'gako bikoiztua {kk}: {v}')

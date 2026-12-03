@@ -44,8 +44,8 @@ def check(pack, subject_ids, years=YEARS):
         k = d.get('key', '')
         where = f'degrees[{i}] {k}'
         if not re.fullmatch(r'[a-z0-9_]+', k): err.append(f'{where}: key not valid')
-        if (k, json.dumps(d.get('campus'))) in keys: err.append(f'{where}: duplicate key+campus')
-        keys.add((k, json.dumps(d.get('campus'))))
+        if k in keys: err.append(f'{where}: duplicate key (the app id is <code>_<key>, so it must be unique in the pack)')
+        keys.add(k)
         if not d.get('eus') or not d.get('cas'): err.append(f'{where}: eus/cas name missing')
         if not all((d.get('campus') or {}).get(l) for l in ('eus', 'cas')): err.append(f'{where}: campus needs eus and cas')
         if not d.get('w') or any(r not in W for r in d['w']): err.append(f'{where}: weight rows missing or unknown')
