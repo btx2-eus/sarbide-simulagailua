@@ -1,0 +1,1540 @@
+{
+ "um": [
+  {
+   "name": "Bellas Artes",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "diseinua": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.1,
+    "mate_gz": 0.1,
+    "kimika": 0.1,
+    "marrazketa_teknikoa": 0.2,
+    "marrazketa_artistikoa": 0.2,
+    "marrazketa_teknikoa_ap": 0.2,
+    "teknika_grafikoak": 0.2,
+    "mugimenduak": 0.2
+   }
+  },
+  {
+   "name": "Hª del Arte",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "diseinua": 0.1,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.1,
+    "mate_gz": 0.1,
+    "kimika": 0.2,
+    "marrazketa_teknikoa": 0.1,
+    "marrazketa_artistikoa": 0.2,
+    "marrazketa_teknikoa_ap": 0.2,
+    "teknika_grafikoak": 0.2,
+    "musika_historia": 0.2,
+    "mugimenduak": 0.2
+   }
+  },
+  {
+   "name": "Filología Clásica",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.1,
+    "mate_gz": 0.1,
+    "literatura_dramatikoa": 0.2,
+    "mugimenduak": 0.1
+   }
+  },
+  {
+   "name": "Estudios Franceses",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.1,
+    "mate_gz": 0.1,
+    "literatura_dramatikoa": 0.1,
+    "mugimenduak": 0.1
+   }
+  },
+  {
+   "name": "Estudios Ingleses",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.1,
+    "mate_gz": 0.1,
+    "literatura_dramatikoa": 0.1,
+    "mugimenduak": 0.1
+   }
+  },
+  {
+   "name": "Lengua y Literatura Españolas",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.1,
+    "mate_gz": 0.1,
+    "literatura_dramatikoa": 0.2,
+    "mugimenduak": 0.1
+   }
+  },
+  {
+   "name": "Traducción e Interpretación",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "mugimenduak": 0.1
+   }
+  },
+  {
+   "name": "Ciencia y Tecnología Geográficas",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.1,
+    "oinarri_artistikoak": 0.1,
+    "diseinua": 0.1,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.1,
+    "marrazketa_teknikoa": 0.1,
+    "mugimenduak": 0.1
+   }
+  },
+  {
+   "name": "Historia",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.1,
+    "oinarri_artistikoak": 0.2,
+    "diseinua": 0.1,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.1,
+    "mate_gz": 0.1,
+    "mugimenduak": 0.1
+   }
+  },
+  {
+   "name": "Filosofía",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "diseinua": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "marrazketa_teknikoa": 0.2,
+    "zientzia_orokorrak": 0.2,
+    "teknologia": 0.2,
+    "marrazketa_artistikoa": 0.2,
+    "marrazketa_teknikoa_ap": 0.2,
+    "teknika_grafikoak": 0.2,
+    "korua": 0.2,
+    "musika_analisia": 0.2,
+    "musika_historia": 0.2,
+    "literatura_dramatikoa": 0.2,
+    "mugimenduak": 0.2
+   }
+  },
+  {
+   "name": "Pedagogía",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "diseinua": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "marrazketa_teknikoa": 0.2,
+    "zientzia_orokorrak": 0.2,
+    "teknologia": 0.2,
+    "marrazketa_artistikoa": 0.2,
+    "marrazketa_teknikoa_ap": 0.2,
+    "teknika_grafikoak": 0.2,
+    "korua": 0.2,
+    "musika_analisia": 0.2,
+    "musika_historia": 0.2,
+    "literatura_dramatikoa": 0.2,
+    "mugimenduak": 0.2
+   }
+  },
+  {
+   "name": "Educación Social",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "diseinua": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "marrazketa_teknikoa": 0.2,
+    "zientzia_orokorrak": 0.2,
+    "teknologia": 0.2,
+    "marrazketa_artistikoa": 0.2,
+    "marrazketa_teknikoa_ap": 0.2,
+    "teknika_grafikoak": 0.2,
+    "korua": 0.2,
+    "musika_analisia": 0.2,
+    "musika_historia": 0.2,
+    "literatura_dramatikoa": 0.2,
+    "mugimenduak": 0.2
+   }
+  },
+  {
+   "name": "Educación Infantil",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "diseinua": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "marrazketa_teknikoa": 0.2,
+    "zientzia_orokorrak": 0.2,
+    "teknologia": 0.2,
+    "marrazketa_artistikoa": 0.2,
+    "marrazketa_teknikoa_ap": 0.2,
+    "teknika_grafikoak": 0.2,
+    "korua": 0.2,
+    "musika_analisia": 0.2,
+    "musika_historia": 0.2,
+    "literatura_dramatikoa": 0.2,
+    "mugimenduak": 0.2
+   }
+  },
+  {
+   "name": "Educación Primaria",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "diseinua": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "marrazketa_teknikoa": 0.2,
+    "zientzia_orokorrak": 0.2,
+    "teknologia": 0.2,
+    "marrazketa_artistikoa": 0.2,
+    "marrazketa_teknikoa_ap": 0.2,
+    "teknika_grafikoak": 0.2,
+    "korua": 0.2,
+    "musika_analisia": 0.2,
+    "musika_historia": 0.2,
+    "literatura_dramatikoa": 0.2,
+    "mugimenduak": 0.2
+   }
+  },
+  {
+   "name": "DTIE Educación Infantil + Educación Primaria",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "diseinua": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "marrazketa_teknikoa": 0.2,
+    "zientzia_orokorrak": 0.2,
+    "teknologia": 0.2,
+    "marrazketa_artistikoa": 0.2,
+    "marrazketa_teknikoa_ap": 0.2,
+    "teknika_grafikoak": 0.2,
+    "korua": 0.2,
+    "musika_analisia": 0.2,
+    "musika_historia": 0.2,
+    "literatura_dramatikoa": 0.2,
+    "mugimenduak": 0.2
+   }
+  },
+  {
+   "name": "DTIE Educ. Primaria + CC. Actividad Física y del Deporte",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "diseinua": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "marrazketa_teknikoa": 0.2,
+    "zientzia_orokorrak": 0.2,
+    "teknologia": 0.2,
+    "marrazketa_artistikoa": 0.2,
+    "marrazketa_teknikoa_ap": 0.2,
+    "teknika_grafikoak": 0.2,
+    "korua": 0.2,
+    "musika_analisia": 0.2,
+    "musika_historia": 0.2,
+    "literatura_dramatikoa": 0.2,
+    "mugimenduak": 0.2
+   }
+  },
+  {
+   "name": "CC. de la Actividad Física y del Deporte",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "diseinua": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "marrazketa_teknikoa": 0.2,
+    "zientzia_orokorrak": 0.2,
+    "teknologia": 0.2,
+    "marrazketa_artistikoa": 0.2,
+    "marrazketa_teknikoa_ap": 0.2,
+    "teknika_grafikoak": 0.2,
+    "korua": 0.2,
+    "musika_analisia": 0.2,
+    "musika_historia": 0.2,
+    "literatura_dramatikoa": 0.2,
+    "mugimenduak": 0.2
+   }
+  },
+  {
+   "name": "DTIE CC. Act. Física y del Deporte + Nutr. Hum. y Dietética",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "diseinua": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "marrazketa_teknikoa": 0.2,
+    "zientzia_orokorrak": 0.2,
+    "teknologia": 0.2,
+    "marrazketa_artistikoa": 0.2,
+    "marrazketa_teknikoa_ap": 0.2,
+    "teknika_grafikoak": 0.2,
+    "korua": 0.2,
+    "musika_analisia": 0.2,
+    "musika_historia": 0.2,
+    "literatura_dramatikoa": 0.2,
+    "mugimenduak": 0.2
+   }
+  },
+  {
+   "name": "Periodismo",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.1,
+    "oinarri_artistikoak": 0.2,
+    "diseinua": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "fisika": 0.1,
+    "geologia": 0.1,
+    "biologia": 0.1,
+    "kimika": 0.1,
+    "zientzia_orokorrak": 0.2,
+    "marrazketa_teknikoa_ap": 0.1,
+    "mugimenduak": 0.2
+   }
+  },
+  {
+   "name": "Gestión de Información y Contenidos Digitales",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "diseinua": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "biologia": 0.1,
+    "kimika": 0.1,
+    "marrazketa_teknikoa": 0.2,
+    "marrazketa_teknikoa_ap": 0.2,
+    "teknika_grafikoak": 0.2
+   }
+  },
+  {
+   "name": "Comunicación Audiovisual",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "diseinua": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "fisika": 0.1,
+    "geologia": 0.1,
+    "biologia": 0.1,
+    "kimika": 0.1,
+    "marrazketa_teknikoa": 0.1,
+    "marrazketa_teknikoa_ap": 0.2,
+    "teknika_grafikoak": 0.2,
+    "mugimenduak": 0.1
+   }
+  },
+  {
+   "name": "Publicidad y Relaciones Públicas",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "diseinua": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "marrazketa_artistikoa": 0.2,
+    "marrazketa_teknikoa_ap": 0.2,
+    "teknika_grafikoak": 0.2
+   }
+  },
+  {
+   "name": "Estudios de Comunicación y Medios",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "diseinua": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "fisika": 0.1,
+    "geologia": 0.1,
+    "biologia": 0.1,
+    "kimika": 0.1,
+    "marrazketa_teknikoa": 0.1
+   }
+  },
+  {
+   "name": "Turismo",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.1,
+    "oinarri_artistikoak": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "geologia": 0.1,
+    "mugimenduak": 0.1
+   }
+  },
+  {
+   "name": "Relaciones Internacionales",
+   "w": {
+    "atzerri2": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "artearen_historia": 0.1,
+    "greziera": 0.1,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "mugimenduak": 0.2
+   }
+  },
+  {
+   "name": "Trabajo Social",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.1,
+    "oinarri_artistikoak": 0.1,
+    "artearen_historia": 0.1,
+    "greziera": 0.1,
+    "latina": 0.1,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "mugimenduak": 0.2
+   }
+  },
+  {
+   "name": "Relaciones Laborales y RRHH",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.2,
+    "oinarri_artistikoak": 0.2,
+    "artearen_historia": 0.2,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "marrazketa_teknikoa": 0.2,
+    "zientzia_orokorrak": 0.2,
+    "teknologia": 0.2,
+    "marrazketa_artistikoa": 0.2,
+    "marrazketa_teknikoa_ap": 0.2,
+    "teknika_grafikoak": 0.2,
+    "korua": 0.2,
+    "musika_analisia": 0.2,
+    "musika_historia": 0.2,
+    "literatura_dramatikoa": 0.2,
+    "mugimenduak": 0.2
+   }
+  },
+  {
+   "name": "Seguridad",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.1,
+    "oinarri_artistikoak": 0.1,
+    "diseinua": 0.1,
+    "artearen_historia": 0.1,
+    "greziera": 0.1,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2
+   }
+  },
+  {
+   "name": "Criminología",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.1,
+    "oinarri_artistikoak": 0.1,
+    "diseinua": 0.1,
+    "artearen_historia": 0.1,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "geologia": 0.1,
+    "biologia": 0.2,
+    "kimika": 0.1,
+    "zientzia_orokorrak": 0.1,
+    "mugimenduak": 0.2
+   }
+  },
+  {
+   "name": "Ciencia Política, Gobierno y Administración Pública",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.1,
+    "oinarri_artistikoak": 0.1,
+    "diseinua": 0.1,
+    "artearen_historia": 0.1,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "geologia": 0.1,
+    "zientzia_orokorrak": 0.1,
+    "mugimenduak": 0.2
+   }
+  },
+  {
+   "name": "Derecho",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.1,
+    "oinarri_artistikoak": 0.1,
+    "diseinua": 0.1,
+    "artearen_historia": 0.1,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "geologia": 0.1,
+    "zientzia_orokorrak": 0.1,
+    "mugimenduak": 0.2
+   }
+  },
+  {
+   "name": "DTIE Criminología + Seguridad",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.1,
+    "oinarri_artistikoak": 0.1,
+    "diseinua": 0.1,
+    "artearen_historia": 0.1,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "geologia": 0.1,
+    "zientzia_orokorrak": 0.1,
+    "mugimenduak": 0.2
+   }
+  },
+  {
+   "name": "DTIE ADE+Derecho",
+   "w": {
+    "atzerri2": 0.2,
+    "arte_eszenikoak": 0.1,
+    "oinarri_artistikoak": 0.1,
+    "diseinua": 0.1,
+    "artearen_historia": 0.1,
+    "greziera": 0.2,
+    "latina": 0.2,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "kimika": 0.2,
+    "zientzia_orokorrak": 0.1,
+    "mugimenduak": 0.2
+   }
+  },
+  {
+   "name": "Administración y Dirección de Empresas",
+   "w": {
+    "atzerri2": 0.2,
+    "artearen_historia": 0.1,
+    "greziera": 0.1,
+    "latina": 0.1,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "kimika": 0.2,
+    "zientzia_orokorrak": 0.1
+   }
+  },
+  {
+   "name": "Economía",
+   "w": {
+    "atzerri2": 0.2,
+    "artearen_historia": 0.1,
+    "greziera": 0.1,
+    "latina": 0.1,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "kimika": 0.2,
+    "zientzia_orokorrak": 0.1
+   }
+  },
+  {
+   "name": "Marketing",
+   "w": {
+    "atzerri2": 0.2,
+    "artearen_historia": 0.1,
+    "greziera": 0.1,
+    "latina": 0.1,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "kimika": 0.2,
+    "zientzia_orokorrak": 0.1
+   }
+  },
+  {
+   "name": "Sociología",
+   "w": {
+    "atzerri2": 0.2,
+    "artearen_historia": 0.1,
+    "greziera": 0.1,
+    "latina": 0.1,
+    "geografia": 0.2,
+    "enpresa": 0.2,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "kimika": 0.2,
+    "zientzia_orokorrak": 0.1,
+    "mugimenduak": 0.1
+   }
+  },
+  {
+   "name": "Psicología",
+   "w": {
+    "atzerri2": 0.1,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "zientzia_orokorrak": 0.1
+   }
+  },
+  {
+   "name": "Logopedia",
+   "w": {
+    "atzerri2": 0.1,
+    "mate_gz": 0.2,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "zientzia_orokorrak": 0.1
+   }
+  },
+  {
+   "name": "Nutrición Humana y Dietética",
+   "w": {
+    "atzerri2": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "biologia": 0.2,
+    "kimika": 0.2
+   }
+  },
+  {
+   "name": "Terapia ocupacional",
+   "w": {
+    "atzerri2": 0.1,
+    "mate_gz": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "biologia": 0.2,
+    "kimika": 0.2
+   }
+  },
+  {
+   "name": "Enfermería",
+   "w": {
+    "atzerri2": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "biologia": 0.2,
+    "kimika": 0.2
+   }
+  },
+  {
+   "name": "Fisioterapia",
+   "w": {
+    "atzerri2": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "biologia": 0.2,
+    "kimika": 0.2
+   }
+  },
+  {
+   "name": "Farmacia",
+   "w": {
+    "atzerri2": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "biologia": 0.2,
+    "kimika": 0.2
+   }
+  },
+  {
+   "name": "Odontología",
+   "w": {
+    "atzerri2": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "biologia": 0.2,
+    "kimika": 0.2
+   }
+  },
+  {
+   "name": "Medicina",
+   "w": {
+    "atzerri2": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "biologia": 0.2,
+    "kimika": 0.2
+   }
+  },
+  {
+   "name": "Veterinaria",
+   "w": {
+    "atzerri2": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "biologia": 0.2,
+    "kimika": 0.2
+   }
+  },
+  {
+   "name": "Óptica y Optometría",
+   "w": {
+    "atzerri2": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "marrazketa_teknikoa": 0.1
+   }
+  },
+  {
+   "name": "Ciencia y Tecnología de los Alimentos",
+   "w": {
+    "atzerri2": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "marrazketa_teknikoa": 0.1,
+    "zientzia_orokorrak": 0.1,
+    "teknologia": 0.1
+   }
+  },
+  {
+   "name": "Biología",
+   "w": {
+    "atzerri2": 0.1,
+    "mate_gz": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "zientzia_orokorrak": 0.1
+   }
+  },
+  {
+   "name": "Biotecnología",
+   "w": {
+    "atzerri2": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "teknologia": 0.1
+   }
+  },
+  {
+   "name": "Ciencias Ambientales",
+   "w": {
+    "atzerri2": 0.1,
+    "mate_gz": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "marrazketa_teknikoa": 0.1,
+    "zientzia_orokorrak": 0.2
+   }
+  },
+  {
+   "name": "Bioquímica",
+   "w": {
+    "atzerri2": 0.1,
+    "enpresa": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "marrazketa_teknikoa": 0.1,
+    "teknologia": 0.1
+   }
+  },
+  {
+   "name": "Química",
+   "w": {
+    "atzerri2": 0.1,
+    "enpresa": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "marrazketa_teknikoa": 0.1,
+    "teknologia": 0.1
+   }
+  },
+  {
+   "name": "Física",
+   "w": {
+    "atzerri2": 0.1,
+    "enpresa": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "marrazketa_teknikoa": 0.2,
+    "teknologia": 0.2
+   }
+  },
+  {
+   "name": "Matemáticas",
+   "w": {
+    "atzerri2": 0.1,
+    "mate_gz": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "biologia": 0.1,
+    "kimika": 0.1,
+    "marrazketa_teknikoa": 0.2,
+    "teknologia": 0.1
+   }
+  },
+  {
+   "name": "DTIE Matemáticas + Física",
+   "w": {
+    "atzerri2": 0.1,
+    "enpresa": 0.1,
+    "mate_gz": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "marrazketa_teknikoa": 0.2,
+    "teknologia": 0.1
+   }
+  },
+  {
+   "name": "DTIE Matemáticas + Ingeniería Informática",
+   "w": {
+    "atzerri2": 0.1,
+    "enpresa": 0.1,
+    "mate_gz": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "biologia": 0.1,
+    "kimika": 0.1,
+    "marrazketa_teknikoa": 0.2,
+    "teknologia": 0.1
+   }
+  },
+  {
+   "name": "Ingeniería Informática",
+   "w": {
+    "atzerri2": 0.1,
+    "diseinua": 0.1,
+    "enpresa": 0.1,
+    "mate_gz": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "biologia": 0.1,
+    "kimika": 0.1,
+    "marrazketa_teknikoa": 0.2,
+    "teknologia": 0.2
+   }
+  },
+  {
+   "name": "Ciencias e Ingeniería de Datos",
+   "w": {
+    "atzerri2": 0.1,
+    "diseinua": 0.1,
+    "enpresa": 0.1,
+    "mate_gz": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "marrazketa_teknikoa": 0.2,
+    "zientzia_orokorrak": 0.2,
+    "teknologia": 0.2,
+    "marrazketa_teknikoa_ap": 0.1,
+    "teknika_grafikoak": 0.1
+   }
+  },
+  {
+   "name": "Ingeniería Química",
+   "w": {
+    "atzerri2": 0.1,
+    "diseinua": 0.1,
+    "enpresa": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "marrazketa_teknikoa": 0.2,
+    "teknologia": 0.2
+   }
+  },
+  {
+   "name": "DTIE Ingeniería Química + Química",
+   "w": {
+    "atzerri2": 0.1,
+    "diseinua": 0.1,
+    "enpresa": 0.1,
+    "matematika": 0.2,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "biologia": 0.2,
+    "kimika": 0.2,
+    "marrazketa_teknikoa": 0.2,
+    "teknologia": 0.2
+   }
+  }
+ ],
+ "upct": [
+  {
+   "name": "Administración y Dirección de Empresas",
+   "w": {
+    "arte_eszenikoak": 0.1,
+    "biologia": 0.1,
+    "marrazketa_teknikoa": 0.1,
+    "diseinua": 0.1,
+    "enpresa": 0.2,
+    "fisika": 0.1,
+    "oinarri_artistikoak": 0.1,
+    "geografia": 0.1,
+    "geologia": 0.1,
+    "greziera": 0.1,
+    "artearen_historia": 0.1,
+    "latina": 0.1,
+    "matematika": 0.2,
+    "mate_gz": 0.2,
+    "kimika": 0.1,
+    "atzerri2": 0.1,
+    "teknologia": 0.1,
+    "marrazketa_artistikoa": 0.1,
+    "marrazketa_teknikoa_ap": 0.1,
+    "teknika_grafikoak": 0.1,
+    "zientzia_orokorrak": 0.1,
+    "korua": 0.1,
+    "musika_analisia": 0.1,
+    "musika_historia": 0.1,
+    "literatura_dramatikoa": 0.1,
+    "mugimenduak": 0.1
+   }
+  },
+  {
+   "name": "Turismo",
+   "w": {
+    "arte_eszenikoak": 0.1,
+    "biologia": 0.1,
+    "marrazketa_teknikoa": 0.1,
+    "diseinua": 0.2,
+    "enpresa": 0.2,
+    "fisika": 0.1,
+    "oinarri_artistikoak": 0.2,
+    "geografia": 0.2,
+    "geologia": 0.1,
+    "greziera": 0.2,
+    "artearen_historia": 0.2,
+    "latina": 0.2,
+    "matematika": 0.2,
+    "mate_gz": 0.2,
+    "kimika": 0.1,
+    "atzerri2": 0.2,
+    "teknologia": 0.1,
+    "marrazketa_artistikoa": 0.2,
+    "marrazketa_teknikoa_ap": 0.2,
+    "teknika_grafikoak": 0.2,
+    "zientzia_orokorrak": 0.1,
+    "korua": 0.1,
+    "musika_analisia": 0.2,
+    "musika_historia": 0.2,
+    "literatura_dramatikoa": 0.2,
+    "mugimenduak": 0.2
+   }
+  },
+  {
+   "name": "DTIE Administración y Dirección de Empresas y Turismo",
+   "w": {
+    "arte_eszenikoak": 0.1,
+    "biologia": 0.1,
+    "marrazketa_teknikoa": 0.1,
+    "diseinua": 0.1,
+    "enpresa": 0.2,
+    "fisika": 0.1,
+    "oinarri_artistikoak": 0.1,
+    "geografia": 0.1,
+    "geologia": 0.1,
+    "greziera": 0.1,
+    "artearen_historia": 0.1,
+    "latina": 0.1,
+    "matematika": 0.2,
+    "mate_gz": 0.2,
+    "kimika": 0.1,
+    "atzerri2": 0.1,
+    "teknologia": 0.1,
+    "marrazketa_artistikoa": 0.1,
+    "marrazketa_teknikoa_ap": 0.1,
+    "teknika_grafikoak": 0.1,
+    "zientzia_orokorrak": 0.1,
+    "korua": 0.1,
+    "musika_analisia": 0.1,
+    "musika_historia": 0.1,
+    "literatura_dramatikoa": 0.1,
+    "mugimenduak": 0.1
+   }
+  },
+  {
+   "name": "Arquitectura Naval e Ingeniería de Sistemas Marinos",
+   "w": {
+    "biologia": 0.1,
+    "marrazketa_teknikoa": 0.2,
+    "diseinua": 0.1,
+    "enpresa": 0.1,
+    "fisika": 0.2,
+    "matematika": 0.2,
+    "kimika": 0.2,
+    "atzerri2": 0.1,
+    "teknologia": 0.2,
+    "marrazketa_teknikoa_ap": 0.1,
+    "teknika_grafikoak": 0.1,
+    "zientzia_orokorrak": 0.1
+   }
+  },
+  {
+   "name": "Ciencia e Ingeniería de Datos",
+   "w": {
+    "biologia": 0.2,
+    "marrazketa_teknikoa": 0.2,
+    "enpresa": 0.1,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "matematika": 0.2,
+    "kimika": 0.2,
+    "atzerri2": 0.1,
+    "teknologia": 0.2,
+    "marrazketa_teknikoa_ap": 0.1,
+    "teknika_grafikoak": 0.1,
+    "zientzia_orokorrak": 0.2
+   }
+  },
+  {
+   "name": "Diseño industrial y Desarrollo de Producto",
+   "w": {
+    "biologia": 0.1,
+    "marrazketa_teknikoa": 0.2,
+    "diseinua": 0.2,
+    "enpresa": 0.1,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "matematika": 0.2,
+    "kimika": 0.2,
+    "atzerri2": 0.1,
+    "teknologia": 0.2,
+    "marrazketa_artistikoa": 0.2,
+    "marrazketa_teknikoa_ap": 0.2,
+    "teknika_grafikoak": 0.2,
+    "zientzia_orokorrak": 0.1
+   }
+  },
+  {
+   "name": "DTIE Ing. Electrónica Industrial y Automática -Ing. Biomédica",
+   "w": {
+    "biologia": 0.2,
+    "marrazketa_teknikoa": 0.2,
+    "diseinua": 0.1,
+    "enpresa": 0.1,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "matematika": 0.2,
+    "kimika": 0.2,
+    "atzerri2": 0.1,
+    "teknologia": 0.2,
+    "marrazketa_teknikoa_ap": 0.1,
+    "teknika_grafikoak": 0.1,
+    "zientzia_orokorrak": 0.2
+   }
+  },
+  {
+   "name": "DTIE Ing. Mecánica -Diseño industrial y Desarr. de Producto",
+   "w": {
+    "biologia": 0.1,
+    "marrazketa_teknikoa": 0.2,
+    "diseinua": 0.2,
+    "enpresa": 0.1,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "matematika": 0.2,
+    "kimika": 0.2,
+    "atzerri2": 0.1,
+    "teknologia": 0.2,
+    "marrazketa_artistikoa": 0.2,
+    "marrazketa_teknikoa_ap": 0.2,
+    "teknika_grafikoak": 0.2,
+    "zientzia_orokorrak": 0.1
+   }
+  },
+  {
+   "name": "Fundamentos de Arquitectura",
+   "w": {
+    "biologia": 0.1,
+    "marrazketa_teknikoa": 0.2,
+    "diseinua": 0.2,
+    "enpresa": 0.1,
+    "fisika": 0.2,
+    "geografia": 0.2,
+    "geologia": 0.2,
+    "artearen_historia": 0.2,
+    "matematika": 0.2,
+    "kimika": 0.2,
+    "atzerri2": 0.1,
+    "teknologia": 0.2,
+    "marrazketa_artistikoa": 0.2,
+    "marrazketa_teknikoa_ap": 0.2,
+    "teknika_grafikoak": 0.2,
+    "zientzia_orokorrak": 0.1
+   }
+  },
+  {
+   "name": "Ingeniería Agroalimentaria y de Sistemas Biológicos",
+   "w": {
+    "biologia": 0.2,
+    "marrazketa_teknikoa": 0.2,
+    "diseinua": 0.1,
+    "enpresa": 0.1,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "matematika": 0.2,
+    "kimika": 0.2,
+    "atzerri2": 0.1,
+    "teknologia": 0.2,
+    "marrazketa_teknikoa_ap": 0.1,
+    "teknika_grafikoak": 0.1,
+    "zientzia_orokorrak": 0.2
+   }
+  },
+  {
+   "name": "Ingeniería Biomédica",
+   "w": {
+    "biologia": 0.2,
+    "marrazketa_teknikoa": 0.2,
+    "diseinua": 0.1,
+    "enpresa": 0.1,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "matematika": 0.2,
+    "kimika": 0.2,
+    "atzerri2": 0.1,
+    "teknologia": 0.2,
+    "marrazketa_teknikoa_ap": 0.1,
+    "teknika_grafikoak": 0.1,
+    "zientzia_orokorrak": 0.2
+   }
+  },
+  {
+   "name": "Ingeniería Civil",
+   "w": {
+    "biologia": 0.1,
+    "marrazketa_teknikoa": 0.2,
+    "diseinua": 0.1,
+    "enpresa": 0.1,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "matematika": 0.2,
+    "kimika": 0.2,
+    "atzerri2": 0.1,
+    "teknologia": 0.2,
+    "marrazketa_teknikoa_ap": 0.1,
+    "teknika_grafikoak": 0.1,
+    "zientzia_orokorrak": 0.1
+   }
+  },
+  {
+   "name": "Ingeniería de Edificación",
+   "w": {
+    "biologia": 0.1,
+    "marrazketa_teknikoa": 0.2,
+    "diseinua": 0.2,
+    "enpresa": 0.1,
+    "fisika": 0.2,
+    "geografia": 0.2,
+    "geologia": 0.2,
+    "artearen_historia": 0.2,
+    "matematika": 0.2,
+    "kimika": 0.2,
+    "atzerri2": 0.1,
+    "teknologia": 0.2,
+    "marrazketa_artistikoa": 0.2,
+    "marrazketa_teknikoa_ap": 0.2,
+    "teknika_grafikoak": 0.2,
+    "zientzia_orokorrak": 0.1
+   }
+  },
+  {
+   "name": "Ingeniería de Recursos Minerales",
+   "w": {
+    "biologia": 0.1,
+    "marrazketa_teknikoa": 0.2,
+    "diseinua": 0.1,
+    "enpresa": 0.1,
+    "fisika": 0.2,
+    "geologia": 0.2,
+    "matematika": 0.2,
+    "kimika": 0.2,
+    "atzerri2": 0.1,
+    "teknologia": 0.2,
+    "marrazketa_teknikoa_ap": 0.1,
+    "teknika_grafikoak": 0.1,
+    "zientzia_orokorrak": 0.1
+   }
+  },
+  {
+   "name": "Ingeniería de Sistemas de Telecomunicación",
+   "w": {
+    "marrazketa_teknikoa": 0.1,
+    "fisika": 0.2,
+    "matematika": 0.2,
+    "kimika": 0.1,
+    "teknologia": 0.2
+   }
+  },
+  {
+   "name": "Ingeniería Eléctrica",
+   "w": {
+    "biologia": 0.1,
+    "marrazketa_teknikoa": 0.2,
+    "diseinua": 0.1,
+    "enpresa": 0.1,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "matematika": 0.2,
+    "kimika": 0.2,
+    "atzerri2": 0.1,
+    "teknologia": 0.2,
+    "marrazketa_teknikoa_ap": 0.1,
+    "teknika_grafikoak": 0.1,
+    "zientzia_orokorrak": 0.1
+   }
+  },
+  {
+   "name": "Ingeniería Electrónica Industrial y Automática",
+   "w": {
+    "biologia": 0.1,
+    "marrazketa_teknikoa": 0.2,
+    "diseinua": 0.1,
+    "enpresa": 0.1,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "matematika": 0.2,
+    "kimika": 0.2,
+    "atzerri2": 0.1,
+    "teknologia": 0.2,
+    "marrazketa_teknikoa_ap": 0.1,
+    "teknika_grafikoak": 0.1,
+    "zientzia_orokorrak": 0.1
+   }
+  },
+  {
+   "name": "Ingeniería en Tecnologías Industriales",
+   "w": {
+    "biologia": 0.1,
+    "marrazketa_teknikoa": 0.2,
+    "diseinua": 0.1,
+    "enpresa": 0.1,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "matematika": 0.2,
+    "kimika": 0.2,
+    "atzerri2": 0.1,
+    "teknologia": 0.2,
+    "marrazketa_teknikoa_ap": 0.1,
+    "teknika_grafikoak": 0.1,
+    "zientzia_orokorrak": 0.1
+   }
+  },
+  {
+   "name": "Ingeniería Mecánica",
+   "w": {
+    "biologia": 0.1,
+    "marrazketa_teknikoa": 0.2,
+    "diseinua": 0.1,
+    "enpresa": 0.1,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "matematika": 0.2,
+    "kimika": 0.2,
+    "atzerri2": 0.1,
+    "teknologia": 0.2,
+    "marrazketa_teknikoa_ap": 0.1,
+    "teknika_grafikoak": 0.1,
+    "zientzia_orokorrak": 0.1
+   }
+  },
+  {
+   "name": "Ingeniería Química Industrial",
+   "w": {
+    "biologia": 0.1,
+    "marrazketa_teknikoa": 0.2,
+    "diseinua": 0.1,
+    "enpresa": 0.1,
+    "fisika": 0.2,
+    "geologia": 0.1,
+    "matematika": 0.2,
+    "kimika": 0.2,
+    "atzerri2": 0.1,
+    "teknologia": 0.2,
+    "marrazketa_teknikoa_ap": 0.1,
+    "teknika_grafikoak": 0.1,
+    "zientzia_orokorrak": 0.1
+   }
+  },
+  {
+   "name": "Ingeniería Telemática",
+   "w": {
+    "marrazketa_teknikoa": 0.1,
+    "fisika": 0.2,
+    "matematika": 0.2,
+    "kimika": 0.1,
+    "teknologia": 0.2
+   }
+  }
+ ]
+}

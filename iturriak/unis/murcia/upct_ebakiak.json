@@ -1,0 +1,366 @@
+{
+ "2026": {
+  "Grado en Ingeniería de Edificación": {
+   "code": "502",
+   "v": 7.777
+  },
+  "Grado en Fundamentos de Arquitectura": {
+   "code": "519",
+   "v": 10.404
+  },
+  "Grado en Ingeniería Agroalimentaria y Sistemas Biológicos": {
+   "code": "518",
+   "v": 7.139
+  },
+  "Grado en Ingeniería Civil": {
+   "code": "516",
+   "v": 7.41
+  },
+  "Grado en Ingeniería de Recursos Minerales y Energía": {
+   "code": "517",
+   "v": 6.93
+  },
+  "Programa de Ingeniero/a de Caminos": {
+   "code": "570",
+   "v": 6.06
+  },
+  "Grado en Ingeniería Eléctrica": {
+   "code": "506",
+   "v": 8.389
+  },
+  "Grado en Ingeniería Electrónica Industrial y Automática": {
+   "code": "507",
+   "v": 8.683
+  },
+  "Grado en Ingeniería Mecánica": {
+   "code": "508",
+   "v": 10.736
+  },
+  "Grado en Ingeniería Química Industrial": {
+   "code": "509",
+   "v": 8.013
+  },
+  "Grado en Ingeniería Tecnologías Industriales": {
+   "code": "512",
+   "v": 9.797
+  },
+  "Grado en Diseño Industrial y Desarrollo de Producto": {
+   "code": "521",
+   "v": 11.172
+  },
+  "Grado en Ingeniería Biomédica": {
+   "code": "524",
+   "v": 12.549
+  },
+  "Doble Título Específico: Ingeniería Biomédica + Electrónica Industrial y Automática": {
+   "code": "591",
+   "v": 12.581
+  },
+  "Doble Título Específico: Ingeniería Mecánica + Diseño Industrial y Desarrollo del Producto": {
+   "code": "590",
+   "v": 12.853
+  },
+  "Programa de Ingeniero/a Industrial": {
+   "code": "571",
+   "v": 10.264
+  },
+  "Grado en Arquitectura Naval e Ingeniería de Sistemas Marinos": {
+   "code": "513",
+   "v": 9.325
+  },
+  "Grado en Ingeniería en Sistemas de Telecomunicación": {
+   "code": "504",
+   "v": 8.763
+  },
+  "Grado en Ingeniería Telemática": {
+   "code": "505",
+   "v": 7.673
+  },
+  "Grado en Ciencia e Ingeniería de Datos": {
+   "code": "525",
+   "v": 11.455
+  },
+  "Grado en Administración y Dirección de Empresas": {
+   "code": "510",
+   "v": 6.65
+  },
+  "Grado en Turismo": {
+   "code": "520",
+   "v": 5.45
+  },
+  "Doble Título Específico: ADE + Turismo": {
+   "code": "592",
+   "v": 6.57
+  }
+ },
+ "2025": {
+  "Grado en Ingeniería de Edificación": {
+   "code": "502",
+   "v": 7.518
+  },
+  "Grado en Fundamentos de Arquitectura": {
+   "code": "519",
+   "v": 10.69
+  },
+  "Grado en Ingeniería Agroalimentaria y Sistemas Biológicos": {
+   "code": "518",
+   "v": 8.125
+  },
+  "Grado en Ingeniería Civil": {
+   "code": "516",
+   "v": 7.986
+  },
+  "Grado en Ingeniería de Recursos Minerales y Energía": {
+   "code": "517",
+   "v": 6.39
+  },
+  "Programa de Ingeniero/a de Caminos": {
+   "code": "570",
+   "v": 7.856
+  },
+  "Grado en Ingeniería Eléctrica": {
+   "code": "506",
+   "v": 8.325
+  },
+  "Grado en Ingeniería Electrónica Industrial y Automática": {
+   "code": "507",
+   "v": 9.235
+  },
+  "Grado en Ingeniería Mecánica": {
+   "code": "508",
+   "v": 10.786
+  },
+  "Grado en Ingeniería Química Industrial": {
+   "code": "509",
+   "v": 9.24
+  },
+  "Grado en Ingeniería Tecnologías Industriales": {
+   "code": "512",
+   "v": 10.3
+  },
+  "Grado en Diseño Industrial y Desarrollo de Producto": {
+   "code": "521",
+   "v": 11.353
+  },
+  "Grado en Ingeniería Biomédica": {
+   "code": "524",
+   "v": 12.694
+  },
+  "Doble Título Específico: Ingeniería Biomédica + Electrónica Industrial y Automática": {
+   "code": "591",
+   "v": 12.732
+  },
+  "Doble Título Específico: Ingeniería Mecánica + Diseño Industrial y Desarrollo del Producto": {
+   "code": "590",
+   "v": 12.559
+  },
+  "Programa de Ingeniero/a Industrial": {
+   "code": "571",
+   "v": 11.225
+  },
+  "Grado en Arquitectura Naval e Ingeniería de Sistemas Marinos": {
+   "code": "513",
+   "v": 10.116
+  },
+  "Grado en Ingeniería en Sistemas de Telecomunicación": {
+   "code": "504",
+   "v": 9.203
+  },
+  "Grado en Ingeniería Telemática": {
+   "code": "505",
+   "v": 6.018
+  },
+  "Grado en Ciencia e Ingeniería de Datos": {
+   "code": "525",
+   "v": 11.133
+  },
+  "Grado en Administración y Dirección de Empresas": {
+   "code": "510",
+   "v": 6.55
+  },
+  "Grado en Turismo": {
+   "code": "520",
+   "v": 5.744
+  },
+  "Doble Título Específico: ADE + Turismo": {
+   "code": "592",
+   "v": 6.466
+  }
+ },
+ "2024": {
+  "Grado en Ingeniería de Edificación": {
+   "code": "502",
+   "v": 8.638
+  },
+  "Grado en Fundamentos de Arquitectura": {
+   "code": "519",
+   "v": 10.953
+  },
+  "Grado en Ingeniería Agroalimentaria y Sistemas Biológicos": {
+   "code": "518",
+   "v": 8.447
+  },
+  "Grado en Ingeniería Civil": {
+   "code": "516",
+   "v": 8.79
+  },
+  "Grado en Ingeniería de Recursos Minerales y Energía": {
+   "code": "517",
+   "v": 5.152
+  },
+  "Programa de Ingeniero/a de Caminos": {
+   "code": "570",
+   "v": 9.008
+  },
+  "Grado en Ingeniería Eléctrica": {
+   "code": "506",
+   "v": 8.541
+  },
+  "Grado en Ingeniería Electrónica Industrial y Automática": {
+   "code": "507",
+   "v": 9.182
+  },
+  "Grado en Ingeniería Mecánica": {
+   "code": "508",
+   "v": 10.943
+  },
+  "Grado en Ingeniería Química Industrial": {
+   "code": "509",
+   "v": 8.706
+  },
+  "Grado en Ingeniería Tecnologías Industriales": {
+   "code": "512",
+   "v": 10.019
+  },
+  "Grado en Diseño Industrial y Desarrollo de Producto": {
+   "code": "521",
+   "v": 11.542
+  },
+  "Grado en Ingeniería Biomédica": {
+   "code": "524",
+   "v": 12.871
+  },
+  "Doble Titulo de Itinerario Específico de Grado en Ingeniería Biomédica y Grado en Ingeniería Electrónica Industrial y Automática": {
+   "code": "591",
+   "v": 12.775
+  },
+  "Doble Titulo de Itinerario Específico de Grado de Ingeniería Mecánica y Grado en Diseño Industrial y Desarrollo del Producto": {
+   "code": "590",
+   "v": 12.672
+  },
+  "Programa de Ingeniero/a Industrial": {
+   "code": "571",
+   "v": 10.304
+  },
+  "Grado en Arquitectura Naval e Ingeniería de Sistemas Marinos": {
+   "code": "513",
+   "v": 10.468
+  },
+  "Grado en Ingeniería en Sistemas de Telecomunicación": {
+   "code": "504",
+   "v": 9.896
+  },
+  "Grado en Ingeniería Telemática": {
+   "code": "505",
+   "v": 6.35
+  },
+  "Grado en Ingeniería de Datos": {
+   "code": "525",
+   "v": 11.02
+  },
+  "Grado en Administración y Dirección de Empresas": {
+   "code": "510",
+   "v": 6.596
+  },
+  "Grado en Turismo": {
+   "code": "520",
+   "v": 5.308
+  },
+  "Doble Título de Itinerario Especifico de Grado en Administración y Dirección de Empresas y de Grado en Turismo": {
+   "code": "592",
+   "v": 8.634
+  }
+ },
+ "2023": {
+  "Grado en Ingeniería de Edificación": {
+   "code": null,
+   "v": 8.396
+  },
+  "Grado en Fundamentos de Arquitectura": {
+   "code": null,
+   "v": 11.1
+  },
+  "Grado en Ingeniería Agroalimentaria y Sistemas Biológicos": {
+   "code": null,
+   "v": 9.507
+  },
+  "Grado en Ingeniería Civil": {
+   "code": null,
+   "v": 8.977
+  },
+  "Grado en Ingeniería de Recursos Minerales y Energía": {
+   "code": null,
+   "v": 5.0
+  },
+  "Grado en Ingeniería Eléctrica": {
+   "code": null,
+   "v": 8.53
+  },
+  "Grado en Ingeniería Electrónica Industrial y Automática": {
+   "code": null,
+   "v": 9.337
+  },
+  "Grado en Ingeniería Mecánica": {
+   "code": null,
+   "v": 10.68
+  },
+  "Grado en Ingeniería Química Industrial": {
+   "code": null,
+   "v": 10.56
+  },
+  "Grado en Ingeniería Tecnologías Industriales": {
+   "code": null,
+   "v": 11.31
+  },
+  "Grado en Diseño Industrial y Desarrollo de Producto": {
+   "code": null,
+   "v": 10.737
+  },
+  "Grado en Ingeniería Biomédica": {
+   "code": null,
+   "v": 13.03
+  },
+  "Programa Conjunto de Estudios Oficiales de Grado en Ingeniería Biomédica y Grado en Ingeniería Electrónica Industrial y Automática": {
+   "code": null,
+   "v": 12.79
+  },
+  "Programa Conjunto de Estudios Oficiales de Grado de Ingeniería Mecánica y Grado en Diseño Industrial y Desarrollo del Producto": {
+   "code": null,
+   "v": 12.63
+  },
+  "Grado en Arquitectura Naval e Ingeniería de Sistemas Marinos": {
+   "code": null,
+   "v": 10.31
+  },
+  "Grado en Ingeniería en Sistemas de Telecomunicación": {
+   "code": null,
+   "v": 10.17
+  },
+  "Grado en Ingeniería Telemática": {
+   "code": null,
+   "v": 7.713
+  },
+  "Grado en Ciencia e Ingeniería de Datos": {
+   "code": null,
+   "v": 11.7
+  },
+  "Grado en Administración y Dirección de Empresas": {
+   "code": null,
+   "v": 7.167
+  },
+  "Grado en Turismo": {
+   "code": null,
+   "v": 5.0
+  }
+ }
+}

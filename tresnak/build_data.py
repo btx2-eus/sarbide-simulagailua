@@ -272,7 +272,7 @@ for pf in sorted(glob.glob(os.path.join(IT, 'unis', '*', 'pack.json'))):
     if problems:
         raise SystemExit(f'{pf}:\n  - ' + '\n  - '.join(problems))
     u = pack['uni']; code = u['code']
-    UNIS[code] = {k: u[k] for k in ('short', 'name', 'comm', 'max', 'src', 'checked', 'pub', 'fpPrio', 'fpSrc') if k in u}
+    UNIS[code] = {k: u[k] for k in ('short', 'name', 'comm', 'max', 'src', 'checked', 'pub', 'fpPrio', 'fpSrc', 'fpR') if k in u}
     for row, w in pack['weights'].items():
         W[f'{code}:{row}'] = {'w': w, 'prio': False, 'rama': None}
     for d in pack['degrees']:
@@ -281,6 +281,7 @@ for pf in sorted(glob.glob(os.path.join(IT, 'unis', '*', 'pack.json'))):
                'h': {y: {'p': v.get('p'), 'c': v.get('c') if v.get('f') != '*' else None, 'f': v.get('f', '')} for y, v in sorted(d['h'].items())}}
         if d.get('req'): deg['req'] = d['req']
         if d.get('note'): deg['note'] = d['note']
+        if d.get('fpC'): deg['fpC'] = [str(c) for c in d['fpC']]
         degrees.append(deg)
     print('pack', code, len(pack['degrees']), 'degrees')
 

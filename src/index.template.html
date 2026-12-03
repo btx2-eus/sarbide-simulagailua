@@ -480,7 +480,7 @@ footer a { color: var(--accent); }
       needNo: 'ez da behar', needFp5: 'gutxienez 5',
       ovNeedFp: 'Zikloa behar', ovNoNagFp: 'Zikloaren nota sartzean, hemen ikusiko duzu gradu bakoitzean sartuko zinatekeen. Bitartean, “Zikloa behar”: azken ebaki-notara iristeko behar duzun zikloaren nota, orain dituzun haztapenekin.',
       fpPrio: r => `Lehentasuna: zure zikloaren lanbide-familia gradu honen jakintza-adarrari (${r}) lotuta badago, lehentasuna duzu; bestela, lehentasuna dutenen ondoren sartzen zara.`,
-      fpPrioLink: 'Familiak eta adarrak (EHU)',
+      fpPrioLink: u => `Familiak eta adarrak (${u})`,
       ramak: { 1: 'Arte eta Humanitateak', 2: 'Zientziak', 3: 'Osasun Zientziak', 4: 'Gizarte eta Lege Zientziak', 5: 'Ingeniaritza eta Arkitektura' },
       wiNAU: 'Zikloaren nota',
       fpCyc: 'Zure zikloa (lehentasuna egiaztatzeko)', fpCycPick: 'Aukeratu zikloa…',
@@ -490,7 +490,7 @@ footer a { color: var(--accent); }
       prioYes: (c, r) => `Lehentasuna duzu: zure zikloa (${c}) gradu honen adarrari (${r}) lotuta dago.`,
       prioNo: (c, r) => `Ez duzu lehentasunik: zure zikloa (${c}) ez dago gradu honen adarrari (${r}) lotuta. Lehentasuna dutenak zure aurretik doaz, eta ebaki-notek ez dute hori islatzen.`,
       prioPick: 'Aukeratu zure zikloa (01) lehentasuna duzun jakiteko.', tagNoPrio: 'Lehentasunik ez',
-      prioOther: 'Lanbide-familiaren araberako lehentasuna EHUrena da, eta hemen ez da erakusten. Egiaztatu unibertsitate honen onarpen-arauak.',
+      prioOther: 'Lanbide-familiaren araberako lehentasuna (EHUn eta Murtzian) ez da hemen erakusten unibertsitate honetarako. Egiaztatu unibertsitate honen onarpen-arauak.',
       prioNone: url => `Unibertsitate honetan ez dago lanbide-familiaren araberako lehentasunik: plazak onarpen-notaren arabera esleitzen dira, eskaerako lehentasun-ordenarekin. <a href="${url}" target="_blank" rel="noopener">Iturria</a>.`,
       wipe: 'Inprimakia hustu', wiped: 'Inprimakia hustu da.', wiped2: 'Zure notak eta graduak kendu dira.', undo: 'Desegin', undoDrop: 'Ados',
       sampleBanner: 'Adibideko notak dira.', sampleBanner2: 'Aldatu zureak jartzeko, edo hasi hutsetik.',
@@ -565,6 +565,8 @@ footer a { color: var(--accent); }
       flagStar: 'Plazak ez ziren bete: 5 nahikoa zen.',
       flagDiff: (eu, es) => `EHUren bi zerrendek ez datoz bat: ${eu} euskarazkoan eta ${es} gaztelaniazkoan. Altuena hartu dugu.`,
       flagE: v => `Ohiko deialdian plazak ez ziren bete (5 nahikoa). ${v} ezohiko deialdiko nota da.`,
+      flagS: v => `Lehen epean plazak ez ziren bete (5 nahikoa). ${v} bigarren epeko nota da.`,
+      flagP: v => `Lehentasuna zuten guztiak sartu ziren (5 nahikoa). ${v} lehentasunik gabeko LHko azken onartuaren nota da: zure zikloak gradu honetan lehentasunik ez badu, hori da zure ebakia.`,
       legYou: 'Zure nota', legLast: `${LAST}-${(LAST + 1) % 100}`, legOld: 'Aurreko urteak', legBand: 'Bost urteetako tartea',
       ovTitle: 'Zure zerrenda', ovDeg: 'Gradua', ovYou: 'Zure nota', ovCut: 'Ebaki-nota', ovNeed: 'SF behar', ovRes: 'Emaitza',
       ovNoNag: 'USaPeko notak sartzean, hemen ikusiko duzu gradu bakoitzean sartuko zinatekeen. Bitartean, “SF behar”: azken ebaki-notara iristeko sarbide-fasean behar duzuna, orain dituzun haztapenekin.',
@@ -607,7 +609,7 @@ footer a { color: var(--accent); }
         'Batxilergoko nota (BN): BTX1 eta BTX2ko ikasgai guztien batez bestekoa (Erlijioa kanpo), bi hamartarrekin.',
         'Sarbide-fasea (SF): 5 azterketen batez bestekoa (4, euskaratik salbuetsita bazaude), hiru hamartarrekin. Gutxienez 4.',
         'Onarpen-fasean (eta sarbide-fasean) 5 edo gehiago ateratako ikasgaiak gradu bakoitzaren taularen arabera haztatzen dira (0,1 edo 0,2). Bi onenak hartzen dira.',
-        'LHtik (goi-mailako zikloa): NAG = zikloaren nota + a·M1 + b·M2. Ez dago sarbide-faserik; onarpen-fasean gehienez 3 ikasgai + atzerriko hizkuntza bat. EHUn, lanbide-familiari lotutako adarreko graduetan lehentasuna dago.',
+        'LHtik (goi-mailako zikloa): NAG = zikloaren nota + a·M1 + b·M2. Ez dago sarbide-faserik; onarpen-fasean gehienez 3 ikasgai + atzerriko hizkuntza bat. EHUn eta Murtziako unibertsitateetan, lanbide-familiari lotutako adarreko graduetan lehentasuna dago.',
       ],
       how2: [
         'Gradu bakoitzean zure onarpen-nota azken bost urteetako ebaki-notekin alderatzen da.',
@@ -617,7 +619,7 @@ footer a { color: var(--accent); }
       how3: [
         'Ebaki-notak urtero aldatzen dira: iragana ez da etorkizunaren bermea.',
         'Emandako notak EHUk argitaratutako behin betiko gutxieneko notak dira (zerrenda guztien ondoren). Uztaileko lehen esleipenean altuagoak izan ohi dira: 2026an, Biomedical Engineering 12,523 lehen zerrendan eta 12,112 azkenean. Beraz, lehen zerrendan sartzen ez bazara, itxaron: hurrengo zerrendetan plazak askatzen dira. EHUk ez du lehen esleipeneko zerrenda osorik argitaratzen; horregatik ez dago hemen.',
-        '* = plazak bete gabe; E = ohiko deialdian plazak bete gabe, eta ezohikoan emandako nota.',
+        '* = plazak bete gabe; E = ohiko deialdian plazak bete gabe, eta ezohikoan emandako nota; S = lehen epean plazak bete gabe, eta bigarren epeko nota (Murtzia); P = lehentasuna zuten guztiak sartu ziren, eta lehentasunik gabeko LHko azken onartuaren nota (Murtzia).',
         'Haztapenak: EHUren 2026-2027 eta hurrengo ikasturteetarako taula.',
       ],
       disclaimer: 'Tresna ez-ofiziala, orientatzeko. Datuak unibertsitateen agiri ofizialetatik jasoak (EHU: 2026-11-30; besteak: 2026-12). Egiaztatu beti iturrian.',
@@ -639,7 +641,7 @@ footer a { color: var(--accent); }
       needNo: 'no hace falta', needFp5: 'mínimo 5',
       ovNeedFp: 'Ciclo necesario', ovNoNagFp: 'Cuando metas la nota del ciclo verás aquí si habrías entrado en cada grado. Mientras tanto, «Ciclo necesario»: la nota del ciclo que necesitas para llegar al último corte, con tus ponderaciones actuales.',
       fpPrio: r => `Prioridad: si la familia profesional de tu ciclo está vinculada a la rama de este grado (${r}), tienes prioridad; si no, entras después de quienes la tienen.`,
-      fpPrioLink: 'Familias y ramas (EHU)',
+      fpPrioLink: u => `Familias y ramas (${u})`,
       ramak: { 1: 'Artes y Humanidades', 2: 'Ciencias', 3: 'Ciencias de la Salud', 4: 'Ciencias Sociales y Jurídicas', 5: 'Ingeniería y Arquitectura' },
       wiNAU: 'Nota del ciclo',
       fpCyc: 'Tu ciclo (para comprobar la prioridad)', fpCycPick: 'Elige ciclo…',
@@ -649,7 +651,7 @@ footer a { color: var(--accent); }
       prioYes: (c, r) => `Tienes prioridad: tu ciclo (${c}) está vinculado a la rama de este grado (${r}).`,
       prioNo: (c, r) => `Sin prioridad: tu ciclo (${c}) no está vinculado a la rama de este grado (${r}). Quienes tienen prioridad van por delante, y las notas de corte no lo reflejan.`,
       prioPick: 'Elige tu ciclo (01) para saber si tienes prioridad.', tagNoPrio: 'Sin prioridad',
-      prioOther: 'La prioridad por familia profesional es de la EHU y aquí no se muestra. Consulta las normas de admisión de esta universidad.',
+      prioOther: 'La prioridad por familia profesional (en la EHU y en Murcia) no se muestra aquí para esta universidad. Consulta sus normas de admisión.',
       prioNone: url => `En esta universidad no hay prioridad por familia profesional: las plazas se adjudican por nota de admisión, según el orden de preferencias de la solicitud. <a href="${url}" target="_blank" rel="noopener">Fuente</a>.`,
       wipe: 'Vaciar formulario', wiped: 'Formulario vaciado.', wiped2: 'Se han quitado tus notas y grados.', undo: 'Deshacer', undoDrop: 'Vale',
       sampleBanner: 'Son notas de ejemplo.', sampleBanner2: 'Cámbialas por las tuyas o empieza de cero.',
@@ -721,6 +723,8 @@ footer a { color: var(--accent); }
       flagStar: 'Quedaron plazas libres: bastaba un 5.',
       flagDiff: (eu, es) => `Las dos listas de la EHU no coinciden: ${eu} en la de euskera y ${es} en la de castellano. Usamos la más alta.`,
       flagE: v => `En la convocatoria ordinaria quedaron plazas libres (bastaba un 5). ${v} es la nota de la extraordinaria.`,
+      flagS: v => `En el primer plazo quedaron plazas libres (bastaba un 5). ${v} es la nota del segundo plazo.`,
+      flagP: v => `Entraron todas las personas con prioridad (bastaba un 5). ${v} es la nota de la última persona admitida de FP sin prioridad: si tu ciclo no tiene prioridad en este grado, ese es tu corte.`,
       legYou: 'Tu nota', legLast: `${LAST}-${(LAST + 1) % 100}`, legOld: 'Años anteriores', legBand: 'Rango de los cinco años',
       ovTitle: 'Tu lista', ovDeg: 'Grado', ovYou: 'Tu nota', ovCut: 'Corte', ovNeed: 'FA necesaria', ovRes: 'Resultado',
       ovNoNag: 'Cuando metas las notas de la PAU verás aquí si habrías entrado en cada grado. Mientras tanto, «FA necesaria»: lo que necesitas en la fase de acceso para llegar al último corte, con tus ponderaciones actuales.',
@@ -763,7 +767,7 @@ footer a { color: var(--accent); }
         'Nota de bachillerato (NB): media de todas las materias de 1.º y 2.º (sin Religión), con dos decimales.',
         'Fase de acceso (FA): media de los 5 exámenes (4 si estás exento/a de euskera), con tres decimales. Mínimo 4.',
         'Las materias de la fase de admisión (y de acceso) con 5 o más se ponderan según la tabla de cada grado (0,1 o 0,2). Se cogen las dos mejores.',
-        'Desde FP (ciclo superior): NAG = nota del ciclo + a·M1 + b·M2. No hay fase de acceso; en admisión, hasta 3 materias + una lengua extranjera. En la EHU hay prioridad en los grados de la rama vinculada a la familia profesional.',
+        'Desde FP (ciclo superior): NAG = nota del ciclo + a·M1 + b·M2. No hay fase de acceso; en admisión, hasta 3 materias + una lengua extranjera. En la EHU y en las universidades de Murcia hay prioridad en los grados de la rama vinculada a la familia profesional.',
       ],
       how2: [
         'En cada grado se compara tu nota de admisión con las notas de corte de los últimos cinco años.',
@@ -773,7 +777,7 @@ footer a { color: var(--accent); }
       how3: [
         'Las notas de corte cambian cada año: el pasado no garantiza el futuro.',
         'Son las notas mínimas definitivas publicadas por la EHU (tras todas las listas). En la primera adjudicación de julio suelen ser más altas: en 2026, Biomedical Engineering pedía 12,523 en la primera lista y 12,112 al final. Si no entras en la primera lista, espera: en las siguientes se liberan plazas. La EHU no publica completa la lista de la primera adjudicación, por eso no aparece aquí.',
-        '* = quedaron plazas libres; E = en la ordinaria quedaron plazas libres, y la nota es la de la extraordinaria.',
+        '* = quedaron plazas libres; E = en la ordinaria quedaron plazas libres, y la nota es la de la extraordinaria; S = en el primer plazo quedaron plazas libres, y la nota es la del segundo plazo (Murcia); P = entraron todas las personas con prioridad, y la nota es la de la última persona admitida de FP sin prioridad (Murcia).',
         'Ponderaciones: tabla de la EHU para el curso 2026-2027 y siguientes.',
       ],
       disclaimer: 'Herramienta no oficial, orientativa. Datos tomados de los documentos oficiales de cada universidad (EHU: 30-11-2026; resto: 12-2026). Compruébalos siempre en la fuente.',
@@ -946,10 +950,16 @@ footer a { color: var(--accent); }
   const CYC = Object.fromEntries((D.cycles || []).map(c => [c.c, c]));
   const myCycle = () => FP() && S.fp && CYC[S.fp.cyc] || null;
   const cyN = c => S.lang === 'eu' && c.ne || c.n, cyF = c => S.lang === 'eu' && c.fe || c.f;
-  const hasPrio = (d, cy) => d.rama.some(r => cy.r.includes(r));
-  // FP priority by professional family → branch: checked only for the EHU. Other universities (e.g. Madrid's
-  // distrito único, 2026-27 agreement §11) order by admission grade within each call; no priority is shown there.
-  const prioApplies = d => !!d && d.uni === 'ehu' && !!(d.rama && d.rama.length);
+  // FP priority by professional family → branch: the EHU (its 2018 table, D.cycles) and universities whose pack sets
+  // fpPrio: true (e.g. Murcia's DURM); fpR = that pack's differences from the EHU table, fpC = cycles with priority for
+  // one degree (Murcia: Ganadería y Asistencia en Sanidad Animal → Veterinaria). Others (e.g. Madrid's distrito único,
+  // 2026-27 agreement §11) order by admission grade within each call; no priority is shown there.
+  const cycR = (d, cy) => (d.uni !== 'ehu' && UNIS[d.uni] && UNIS[d.uni].fpR && UNIS[d.uni].fpR[cy.c]) || cy.r;
+  const hasPrio = (d, cy) => !!(d.fpC && d.fpC.includes(String(cy.c))) || d.rama.some(r => cycR(d, cy).includes(r));
+  const prioApplies = d => !!d && (d.uni === 'ehu' || !!(UNIS[d.uni] && UNIS[d.uni].fpPrio === true)) && !!(d.rama && d.rama.length);
+  // FP student whose cycle has no priority for d (no cycle chosen yet counts as no priority: the safe side)
+  const noPrio = d => FP() && prioApplies(d) && !(myCycle() && hasPrio(d, myCycle()));
+  const fpPrioURL = d => d.uni === 'ehu' ? FP_URL : UNIS[d.uni].fpSrc || UNIS[d.uni].src.prein;
   // Admission-phase exams also match '<id>@adm' weights (subjects some universities weight only when taken
   // in the admission phase, e.g. Madrid: Historia de la Filosofía / de España).
   const examOf = id => { const ids = id === 'ingelesa' ? ['ingelesa', 'atzerri1'] : [id]; return { ids: ids.concat(ids.map(i => i + '@adm')) }; };
@@ -1063,7 +1073,9 @@ footer a { color: var(--accent); }
     best.b = r3(best.b);
     return best;
   }
-  function effCut(y) { return y.f ? 5 : y.c; }
+  // Effective cut-off: any flag means 5 was enough, except 'P' (all applicants with priority got in; c is the last FP
+  // applicant without priority), which still applies to an FP student without priority for that degree.
+  function effCut(y, d) { return y.f === 'P' && d && noPrio(d) ? y.c : y.f ? 5 : y.c; }
 
   // ---------------------------------------------------------------- render: input sheet
   function gradeInput(id, val, extra = '') {
@@ -1226,7 +1238,7 @@ footer a { color: var(--accent); }
   const pos = v => `${((Math.min(HI, Math.max(LO, v)) - LO) / (HI - LO) * 100).toFixed(2)}%`;
   function rulerHTML(d, nag) {
     const ys = YEARS.filter(y => d.h[y]);
-    const cuts = ys.map(y => effCut(d.h[y]));
+    const cuts = ys.map(y => effCut(d.h[y], d));
     const mn = Math.min(...cuts), mx = Math.max(...cuts);
     let s = `<div class="ruler" aria-hidden="true"><div class="track"></div>`;
     for (let v = LO; v <= HI; v += 0.5) {
@@ -1237,7 +1249,7 @@ footer a { color: var(--accent); }
     s += `<div class="band" style="left:${pos(mn)};width:calc(${pos(mx)} - ${pos(mn)})"></div>`;
     ys.forEach(y => {
       const h = d.h[y];
-      s += `<div class="dot${y === LAST ? '' : ' old'}${h.f ? ' free' : ''}" style="left:${pos(effCut(h))}" title="${y}: ${fmt(effCut(h))}"></div>`;
+      s += `<div class="dot${y === LAST ? '' : ' old'}${h.f && effCut(h, d) === 5 ? ' free' : ''}" style="left:${pos(effCut(h, d))}" title="${y}: ${fmt(effCut(h, d))}"></div>`;
     });
     if (nag != null) s += `<div class="me${nag > 11.5 ? ' flip' : ''}" style="left:${pos(nag)}"><span>${fmt(nag)}</span></div>`;
     return s + '</div>';
@@ -1386,7 +1398,7 @@ footer a { color: var(--accent); }
     const ys = YEARS.filter(y => d.h[y]);
     let k = null, cls = 'none';
     if (nag != null) {
-      k = ys.filter(y => nag >= effCut(d.h[y])).length;
+      k = ys.filter(y => nag >= effCut(d.h[y], d)).length;
       cls = ys.length < 3 ? 'thin' : k === ys.length ? 'good' : k * 2 > ys.length ? 'ok' : k > 0 ? 'warn' : 'bad';
     }
     return { bon, nag, ys, k, cls };
@@ -1398,7 +1410,7 @@ footer a { color: var(--accent); }
     const { bon, nag, ys, k, cls } = degStats(d, ctx);
     const last = d.h[LAST];
     const rows = ys.slice().reverse().map(y => {
-      const h = d.h[y], c = effCut(h);
+      const h = d.h[y], c = effCut(h, d);
       const inn = nag != null ? nag >= c : null;
       const flag = (h.f ? `<sup class="flag">${h.f}</sup>` : '') + (h.d ? '<sup class="flag">≠</sup>' : '');
       const diff = nag != null ? nag - c : null;
@@ -1414,12 +1426,12 @@ footer a { color: var(--accent); }
       const n = ys.length;
       const msg = L.yearsK(k, n) + (cls === 'thin' ? ' ' + L.thinMsg(n) : '') + (ctx.prov ? ` <b>(${L.prov})</b>` : '');
       verdict = `<div class="verdict v-${cls}"><span class="pill">${L.v[cls]}</span><span>${msg}</span>
-        <span class="ticks" aria-hidden="true">${ys.map(y => `<span class="${nag >= effCut(d.h[y]) ? 'y' : ''}" title="${y}"></span>`).join('')}</span></div>`;
+        <span class="ticks" aria-hidden="true">${ys.map(y => `<span class="${nag >= effCut(d.h[y], d) ? 'y' : ''}" title="${y}"></span>`).join('')}</span></div>`;
     }
     // what do you need
     let need;
     if (ctx.fp) {
-      const cl = effCut(last), cm = Math.max(...ys.map(y => effCut(d.h[y])));
+      const cl = effCut(last, d), cm = Math.max(...ys.map(y => effCut(d.h[y], d)));
       const top = topCoefs(d), showB = top.sum > 0 && ctx.nau != null;
       const goals = [[L.needLastRow(`${LAST}-${(LAST + 1) % 100}`), cl]];
       if (cm > cl) goals.push([L.needMaxRow, cm]);
@@ -1429,7 +1441,7 @@ footer a { color: var(--accent); }
         </tbody></table></div>${showB ? `<div class="small">${L.needFpNote}</div>` : ''}</div>`;
     } else if (bn == null) need = `<div class="need"><b>${L.needTitle}</b> ${L.needBN}</div>`;
     else {
-      const cl = effCut(last), cm = Math.max(...ys.map(y => effCut(d.h[y])));
+      const cl = effCut(last, d), cm = Math.max(...ys.map(y => effCut(d.h[y], d)));
       const top = topCoefs(d);
       const goals = [[L.needLastRow(`${LAST}-${(LAST + 1) % 100}`), cl]];
       if (cm > cl) goals.push([L.needMaxRow, cm]);
@@ -1446,7 +1458,7 @@ footer a { color: var(--accent); }
     if (!ctx.fp && d.prio && S.mota !== 'zt') notes.push(`<div class="note prio">${L.prio}</div>`);
     if (ctx.fp && prioApplies(d)) {
       const cy = myCycle(), rn = d.rama.map(r => L.ramak[r]).join(' / ');
-      const link = ` <a href="${FP_URL}" target="_blank" rel="noopener">${L.fpPrioLink}</a>`;
+      const link = ` <a href="${fpPrioURL(d)}" target="_blank" rel="noopener">${L.fpPrioLink(d.uni === 'ehu' ? 'EHU' : uShort(d.uni))}</a>`;
       if (cy) notes.unshift(`<div class="note ${hasPrio(d, cy) ? 'good' : 'prio'}">${hasPrio(d, cy) ? L.prioYes(esc(cyN(cy)), rn) : L.prioNo(esc(cyN(cy)), rn)}${link}</div>`);
       else notes.push(`<div class="note">${L.fpPrio(rn)} ${L.prioPick}${link}</div>`);
     } else if (ctx.fp && !d.custom && uniOf(d) !== 'ehu') { const u = UNIS[uniOf(d)]; notes.push(`<div class="note">${u && u.fpPrio === false && u.fpSrc ? L.prioNone(u.fpSrc) : L.prioOther}</div>`); }
@@ -1488,7 +1500,7 @@ footer a { color: var(--accent); }
     const L = t();
     const li = ys.filter(y => d.h[y].f || d.h[y].d).reverse().map(y => {
       const h = d.h[y];
-      return (h.f ? `<li><b>${h.f}</b> ${yrLabel(y)}: ${h.f === '*' ? L.flagStar : L.flagE(fmt(h.c))}</li>` : '')
+      return (h.f ? `<li><b>${h.f}</b> ${yrLabel(y)}: ${h.f === '*' ? L.flagStar : (L['flag' + h.f] || L.flagE)(fmt(h.c))}</li>` : '')
         + (h.d ? `<li><b>≠</b> ${yrLabel(y)}: ${L.flagDiff(fmt(h.d[0]), fmt(h.d[1]))}</li>` : '');
     });
     return li.length ? `<ul class="flags">${li.join('')}</ul>` : '';
@@ -1502,7 +1514,7 @@ footer a { color: var(--accent); }
     st.forEach(x => { if (x.cls in counts) counts[x.cls]++; });
     let star = false;
     const rows = st.map((x, i) => {
-      const h = x.d.h[LAST], c = effCut(h);
+      const h = x.d.h[LAST], c = effCut(h, x.d);
       if (h.f) star = true;
       let col;
       if (x.nag != null) { const df = x.nag - c; col = `<span class="diff ${df >= 0 ? 'pos' : 'neg'}">${df >= 0 ? '+' : '−'}${fmt(Math.abs(df))}</span>`; }
@@ -1905,7 +1917,7 @@ footer a { color: var(--accent); }
     listIdx = 0;
     const L = t();
     ul.innerHTML = listItems.length
-      ? listItems.map((d, i) => `<li role="option" id="deg-opt-${i}" aria-selected="${i === 0}"><button type="button" data-act="adddeg" data-v="${d.id}" class="${i === 0 ? 'on' : ''}"><span>${esc(nm(d))}</span><span class="meta">${placeOf(d)} · ${fmt(effCut(d.h[LAST]))}</span></button></li>`).join('')
+      ? listItems.map((d, i) => `<li role="option" id="deg-opt-${i}" aria-selected="${i === 0}"><button type="button" data-act="adddeg" data-v="${d.id}" class="${i === 0 ? 'on' : ''}"><span>${esc(nm(d))}</span><span class="meta">${placeOf(d)} · ${fmt(effCut(d.h[LAST], d))}</span></button></li>`).join('')
       : `<li class="empty">${L.noMatch}</li>`;
     ul.hidden = false;
     inp.setAttribute('aria-expanded', 'true');

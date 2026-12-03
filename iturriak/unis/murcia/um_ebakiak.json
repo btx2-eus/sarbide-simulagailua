@@ -1,0 +1,1372 @@
+{
+ "2022": {
+  "Bellas Artes": {
+   "n": "Bellas Artes",
+   "v": "7,4(J)"
+  },
+  "Ciencia y Tecnología Geográfica": {
+   "n": "Ciencia y Tecnología Geográfica",
+   "v": "5,324(J)"
+  },
+  "Estudios Franceses": {
+   "n": "Estudios Franceses",
+   "v": "6,514(S)(P3)"
+  },
+  "Estudios Ingleses": {
+   "n": "Estudios Ingleses",
+   "v": "6,93(J)(NP)"
+  },
+  "Filología Clásica": {
+   "n": "Filología Clásica",
+   "v": "7,756(S)"
+  },
+  "Filosofía": {
+   "n": "Filosofía",
+   "v": "8,195(S)"
+  },
+  "Historia": {
+   "n": "Historia",
+   "v": "7,657(S)(P3)"
+  },
+  "Historia del Arte": {
+   "n": "Historia del Arte",
+   "v": "5,1(S)"
+  },
+  "Lengua y Literatura Española": {
+   "n": "Lengua y Literatura Española",
+   "v": "8,44(S)(NP)"
+  },
+  "Traducción e Interpretación (F)": {
+   "n": "Traducción e Interpretación (F)",
+   "v": "7,25(S)"
+  },
+  "Traducción e Interpretación (I)": {
+   "n": "Traducción e Interpretación (I)",
+   "v": "11,81(J)"
+  },
+  "Enfermería Cartagena": {
+   "n": "Enfermería Cartagena",
+   "v": "11,503(J)"
+  },
+  "Enfermería Lorca": {
+   "n": "Enfermería Lorca",
+   "v": "11,414(J)"
+  },
+  "Enfermería Murcia": {
+   "n": "Enfermería Murcia",
+   "v": "12,01(J)"
+  },
+  "Farmacia": {
+   "n": "Farmacia",
+   "v": "11,383(J)"
+  },
+  "Fisioterapia": {
+   "n": "Fisioterapia",
+   "v": "10,559(J)"
+  },
+  "Logopedia": {
+   "n": "Logopedia",
+   "v": "12,27(s)"
+  },
+  "Medicina": {
+   "n": "Medicina",
+   "v": "13,25(J)"
+  },
+  "Nutrición Humana y Dietética": {
+   "n": "Nutrición Humana y Dietética",
+   "v": "6,3(J)"
+  },
+  "Odontología": {
+   "n": "Odontología",
+   "v": "12,609(J)"
+  },
+  "Óptica y Optometría": {
+   "n": "Óptica y Optometría",
+   "v": "5,524(J)"
+  },
+  "Psicología": {
+   "n": "Psicología",
+   "v": "10,408(J)"
+  },
+  "Veterinaria": {
+   "n": "Veterinaria",
+   "v": "11,576(J)"
+  },
+  "A.D.E.": {
+   "n": "A.D.E.",
+   "v": "6,145(S)"
+  },
+  "Ciencias de la Actividad Física y del Deporte": {
+   "n": "Ciencias de la Actividad Física y del Deporte",
+   "v": "12,141(J)"
+  },
+  "Ciencias Políticas, Gobierno y Administración Publica": {
+   "n": "Ciencias Políticas, Gobierno y Administración Publica",
+   "v": "6435,866(S)(P3)"
+  },
+  "Comunicación Audiovisual": {
+   "n": "Comunicación Audiovisual",
+   "v": "8,479(J)"
+  },
+  "Criminología": {
+   "n": "Criminología",
+   "v": "9,913(J)"
+  },
+  "Derecho": {
+   "n": "Derecho",
+   "v": "8,083(J)"
+  },
+  "Economía": {
+   "n": "Economía",
+   "v": "7,845(J)"
+  },
+  "Educación Infantil": {
+   "n": "Educación Infantil",
+   "v": "10,186(J)"
+  },
+  "Educación Primaria": {
+   "n": "Educación Primaria",
+   "v": "10,384(J)"
+  },
+  "Educación Infantil ISEN": {
+   "n": "Educación Infantil ISEN",
+   "v": "7,553(S)(P3)"
+  },
+  "Educación Primaria ISEN": {
+   "n": "Educación Primaria ISEN",
+   "v": "9,89(S)(NP)"
+  },
+  "Educación Social": {
+   "n": "Educación Social",
+   "v": "7,111(S)"
+  },
+  "Estudios de Comuniación y Medios Bachelor Communication and Media Studios": {
+   "n": "Estudios de Comuniación y Medios Bachelor Communication and Media Studios",
+   "v": "9,764(S)"
+  },
+  "Gestión de Información y Contenidos Digitales": {
+   "n": "Gestión de Información y Contenidos Digitales",
+   "v": "8,189(S)"
+  },
+  "Marketing": {
+   "n": "Marketing",
+   "v": "10,434(J)"
+  },
+  "Pedagogía": {
+   "n": "Pedagogía",
+   "v": "5,32(S)(P3)"
+  },
+  "Periodismo": {
+   "n": "Periodismo",
+   "v": "9,4(J)"
+  },
+  "Publicidad y Relaciones Públicas": {
+   "n": "Publicidad y Relaciones Públicas",
+   "v": "9,261(J)"
+  },
+  "Relaciones Internacionales": {
+   "n": "Relaciones Internacionales",
+   "v": "5,456(S)(P3)"
+  },
+  "Relaciones Laborales y RRHH": {
+   "n": "Relaciones Laborales y RRHH",
+   "v": "8,4(S)(NP)"
+  },
+  "Seguridad ISEN": {
+   "n": "Seguridad ISEN",
+   "v": "8,12(S)(NP)"
+  },
+  "Sociología": {
+   "n": "Sociología",
+   "v": "5,606(S)(P3)"
+  },
+  "Terapia Ocupacional": {
+   "n": "Terapia Ocupacional",
+   "v": "6,22(J)"
+  },
+  "Trabajo Social": {
+   "n": "Trabajo Social",
+   "v": "7,07(S)(NP)"
+  },
+  "Turismo": {
+   "n": "Turismo",
+   "v": "5,702(S)"
+  },
+  "DTIE ADE y Derecho": {
+   "n": "DTIE ADE y Derecho",
+   "v": "11,375(J)"
+  },
+  "DTIE CAFD y Nutrición Humana y Dietética": {
+   "n": "DTIE CAFD y Nutrición Humana y Dietética",
+   "v": "10,578(J)"
+  },
+  "DTIE Criminología y Seguridad": {
+   "n": "DTIE Criminología y Seguridad",
+   "v": "10,23(J)"
+  },
+  "DTIE Educación Infantil y Educación Primaria": {
+   "n": "DTIE Educación Infantil y Educación Primaria",
+   "v": "12,323(J)"
+  },
+  "DTIE Educación Infantil y Educación Primaria ISEN": {
+   "n": "DTIE Educación Infantil y Educación Primaria ISEN",
+   "v": "7,482(S)"
+  },
+  "DTIE Educación Primariay CAFD": {
+   "n": "DTIE Educación Primariay CAFD",
+   "v": "9,666(J)"
+  },
+  "Biología": {
+   "n": "Biología",
+   "v": "9,577(J)"
+  },
+  "Bioquímica": {
+   "n": "Bioquímica",
+   "v": "11,072(J)"
+  },
+  "Biotecnología": {
+   "n": "Biotecnología",
+   "v": "12,062(J)"
+  },
+  "Ciencia y Tecnología de los Alimentos": {
+   "n": "Ciencia y Tecnología de los Alimentos",
+   "v": "7,149(J)"
+  },
+  "Ciencias Ambientales": {
+   "n": "Ciencias Ambientales",
+   "v": "5,658(S)(P3)"
+  },
+  "Física": {
+   "n": "Física",
+   "v": "11,083(J)"
+  },
+  "Matemáticas": {
+   "n": "Matemáticas",
+   "v": "11,607(J)"
+  },
+  "Química": {
+   "n": "Química",
+   "v": "8,991(J)"
+  },
+  "DTIE Matemáticas e Ingeniería Informática": {
+   "n": "DTIE Matemáticas e Ingeniería Informática",
+   "v": "13,104(J)"
+  },
+  "DTIE Matemáticas y Física": {
+   "n": "DTIE Matemáticas y Física",
+   "v": "13,651(J)"
+  },
+  "DTIE Química e Ingeniería Química": {
+   "n": "DTIE Química e Ingeniería Química",
+   "v": "11,886(J)"
+  },
+  "Ciencia e Ingeniería de Datos": {
+   "n": "Ciencia e Ingeniería de Datos",
+   "v": "11,622(J)"
+  },
+  "Ingeniería Informática": {
+   "n": "Ingeniería Informática",
+   "v": "9,674(J)"
+  },
+  "Ingeniería Química": {
+   "n": "Ingeniería Química",
+   "v": "9,114(J)"
+  }
+ },
+ "2023": {
+  "Bellas Artes": {
+   "n": "Bellas Artes",
+   "v": "8,27(S)"
+  },
+  "Ciencia y Tecnología Geográfica": {
+   "n": "Ciencia y Tecnología Geográfica",
+   "v": "6,73(S)"
+  },
+  "Estudios Franceses": {
+   "n": "Estudios Franceses",
+   "v": "7,163(S)"
+  },
+  "Estudios Ingleses": {
+   "n": "Estudios Ingleses",
+   "v": "5,098(S)"
+  },
+  "Filología Clásica": {
+   "n": "Filología Clásica",
+   "v": "7,102(S)"
+  },
+  "Filosofía": {
+   "n": "Filosofía",
+   "v": "6,654(S)"
+  },
+  "Historia": {
+   "n": "Historia",
+   "v": "5,7(NP)(S)"
+  },
+  "Historia del Arte": {
+   "n": "Historia del Arte",
+   "v": "6,26(S)"
+  },
+  "Lengua y Literatura Española": {
+   "n": "Lengua y Literatura Española",
+   "v": "5,962(S)"
+  },
+  "Traducción e Interpretación (F)": {
+   "n": "Traducción e Interpretación (F)",
+   "v": "7,466(S)"
+  },
+  "Traducción e Interpretación (I)": {
+   "n": "Traducción e Interpretación (I)",
+   "v": "11,021(J)"
+  },
+  "Enfermería Cartagena": {
+   "n": "Enfermería Cartagena",
+   "v": "11,577(J)"
+  },
+  "Enfermería Lorca": {
+   "n": "Enfermería Lorca",
+   "v": "11,42(J)"
+  },
+  "Enfermería Murcia": {
+   "n": "Enfermería Murcia",
+   "v": "11,863(J)"
+  },
+  "Farmacia": {
+   "n": "Farmacia",
+   "v": "11,774(J)"
+  },
+  "Fisioterapia": {
+   "n": "Fisioterapia",
+   "v": "10,661(J)"
+  },
+  "Logopedia": {
+   "n": "Logopedia",
+   "v": "5,684(S)"
+  },
+  "Medicina": {
+   "n": "Medicina",
+   "v": "13,157(J)"
+  },
+  "Nutrición Humana y Dietética": {
+   "n": "Nutrición Humana y Dietética",
+   "v": "6,23(S)"
+  },
+  "Odontología": {
+   "n": "Odontología",
+   "v": "12,516(J)"
+  },
+  "Óptica y Optometría": {
+   "n": "Óptica y Optometría",
+   "v": "7,214(NP)(S)"
+  },
+  "Psicología": {
+   "n": "Psicología",
+   "v": "10,805(J)"
+  },
+  "Veterinaria": {
+   "n": "Veterinaria",
+   "v": "11,58(J)"
+  },
+  "A.D.E.": {
+   "n": "A.D.E.",
+   "v": "5,172(S)"
+  },
+  "Ciencias de la Actividad Física y del Deporte": {
+   "n": "Ciencias de la Actividad Física y del Deporte",
+   "v": "9,012(J)"
+  },
+  "Ciencias Políticas, Gobierno y Administración Publica": {
+   "n": "Ciencias Políticas, Gobierno y Administración Publica",
+   "v": "6,38(S)"
+  },
+  "Comunicación Audiovisual": {
+   "n": "Comunicación Audiovisual",
+   "v": "8,295(S)"
+  },
+  "Criminología": {
+   "n": "Criminología",
+   "v": "10,396(J)"
+  },
+  "Derecho": {
+   "n": "Derecho",
+   "v": "8,884(J)"
+  },
+  "Economía": {
+   "n": "Economía",
+   "v": "7,745(J)"
+  },
+  "Educación Infantil": {
+   "n": "Educación Infantil",
+   "v": "10,188(J)"
+  },
+  "Educación Primaria": {
+   "n": "Educación Primaria",
+   "v": "10,586(J)"
+  },
+  "Educación Infantil ISEN": {
+   "n": "Educación Infantil ISEN",
+   "v": "6,466(S)"
+  },
+  "Educación Primaria ISEN": {
+   "n": "Educación Primaria ISEN",
+   "v": "5,555(S)"
+  },
+  "Educación Social": {
+   "n": "Educación Social",
+   "v": "7,5(NP)(S)"
+  },
+  "Estudios de Comuniación y Medios Bachelor Communication and Media Studios": {
+   "n": "Estudios de Comuniación y Medios Bachelor Communication and Media Studios",
+   "v": "5,811(S)"
+  },
+  "Gestión de Información y Contenidos Digitales": {
+   "n": "Gestión de Información y Contenidos Digitales",
+   "v": "7,26(S)"
+  },
+  "Marketing": {
+   "n": "Marketing",
+   "v": "8,632(J)"
+  },
+  "Pedagogía": {
+   "n": "Pedagogía",
+   "v": "6,788(J)"
+  },
+  "Periodismo": {
+   "n": "Periodismo",
+   "v": "6,671(S)"
+  },
+  "Publicidad y Relaciones Públicas": {
+   "n": "Publicidad y Relaciones Públicas",
+   "v": "7,57(J)"
+  },
+  "Relaciones Internacionales": {
+   "n": "Relaciones Internacionales",
+   "v": "5,753(S)"
+  },
+  "Relaciones Laborales y RRHH": {
+   "n": "Relaciones Laborales y RRHH",
+   "v": "5,43(S)"
+  },
+  "Seguridad ISEN": {
+   "n": "Seguridad ISEN",
+   "v": "7,8(S)(NP)"
+  },
+  "Sociología": {
+   "n": "Sociología",
+   "v": "5,736(S)"
+  },
+  "Terapia Ocupacional": {
+   "n": "Terapia Ocupacional",
+   "v": "7,986(S)"
+  },
+  "Trabajo Social": {
+   "n": "Trabajo Social",
+   "v": "5,46(S)"
+  },
+  "Turismo": {
+   "n": "Turismo",
+   "v": "5,694(S)"
+  },
+  "DTIE ADE y Derecho": {
+   "n": "DTIE ADE y Derecho",
+   "v": "12,266(J)"
+  },
+  "DTIE CAFD y Nutrición Humana y Dietética": {
+   "n": "DTIE CAFD y Nutrición Humana y Dietética",
+   "v": "10,773(J)"
+  },
+  "DTIE Criminología y Seguridad": {
+   "n": "DTIE Criminología y Seguridad",
+   "v": "10,168(J)"
+  },
+  "DTIE Educación Infantil y Educación Primaria": {
+   "n": "DTIE Educación Infantil y Educación Primaria",
+   "v": "12,072(J)"
+  },
+  "DTIE Educación Infantil y Educación Primaria ISEN": {
+   "n": "DTIE Educación Infantil y Educación Primaria ISEN",
+   "v": "5,278(S)"
+  },
+  "DTIE Educación Primariay CAFD": {
+   "n": "DTIE Educación Primariay CAFD",
+   "v": "11,004(J)"
+  },
+  "Biología": {
+   "n": "Biología",
+   "v": "9,326(J)"
+  },
+  "Bioquímica": {
+   "n": "Bioquímica",
+   "v": "10,524(J)"
+  },
+  "Biotecnología": {
+   "n": "Biotecnología",
+   "v": "11,911(J)"
+  },
+  "Ciencia y Tecnología de los Alimentos": {
+   "n": "Ciencia y Tecnología de los Alimentos",
+   "v": "8,71(NP)(S)"
+  },
+  "Ciencias Ambientales": {
+   "n": "Ciencias Ambientales",
+   "v": "5,437(S)"
+  },
+  "Física": {
+   "n": "Física",
+   "v": "11,114(J)"
+  },
+  "Matemáticas": {
+   "n": "Matemáticas",
+   "v": "11,457(J)"
+  },
+  "Química": {
+   "n": "Química",
+   "v": "8,311(S)"
+  },
+  "DTIE Matemáticas e Ingeniería Informática": {
+   "n": "DTIE Matemáticas e Ingeniería Informática",
+   "v": "12,924(J)"
+  },
+  "DTIE Matemáticas y Física": {
+   "n": "DTIE Matemáticas y Física",
+   "v": "11,007(J)"
+  },
+  "DTIE Química e Ingeniería Química": {
+   "n": "DTIE Química e Ingeniería Química",
+   "v": "11,32(J)"
+  },
+  "Ciencia e Ingeniería de Datos": {
+   "n": "Ciencia e Ingeniería de Datos",
+   "v": "11,748(J)"
+  },
+  "Ingeniería Informática": {
+   "n": "Ingeniería Informática",
+   "v": "9,847(J)"
+  },
+  "Ingeniería Química": {
+   "n": "Ingeniería Química",
+   "v": "11,881(S)"
+  }
+ },
+ "2024": {
+  "Bellas Artes": {
+   "n": "Bellas Artes",
+   "v": "7,30(NP)(S)"
+  },
+  "Ciencia y Tecnología Geográfica": {
+   "n": "Ciencia y Tecnología Geográfica",
+   "v": "5,407(S)"
+  },
+  "Estudios Franceses": {
+   "n": "Estudios Franceses",
+   "v": "8,429(S)"
+  },
+  "Estudios Ingleses": {
+   "n": "Estudios Ingleses",
+   "v": "5,398(S)"
+  },
+  "Filología Clásica": {
+   "n": "Filología Clásica",
+   "v": "6,716(S)"
+  },
+  "Filosofía": {
+   "n": "Filosofía",
+   "v": "5,494(S)"
+  },
+  "Historia": {
+   "n": "Historia",
+   "v": "5,198(S)"
+  },
+  "Historia del Arte": {
+   "n": "Historia del Arte",
+   "v": "5,805(S)"
+  },
+  "Lengua y Literatura Española": {
+   "n": "Lengua y Literatura Española",
+   "v": "6,795(S)"
+  },
+  "Traducción e Interpretación (F)": {
+   "n": "Traducción e Interpretación (F)",
+   "v": "7,708(S)"
+  },
+  "Traducción e Interpretación (I)": {
+   "n": "Traducción e Interpretación (I)",
+   "v": "10,495(J)"
+  },
+  "Enfermería Cartagena": {
+   "n": "Enfermería Cartagena",
+   "v": "11,816(J)"
+  },
+  "Enfermería Lorca": {
+   "n": "Enfermería Lorca",
+   "v": "11,634(J)"
+  },
+  "Enfermería Murcia": {
+   "n": "Enfermería Murcia",
+   "v": "12,164(J)"
+  },
+  "Farmacia": {
+   "n": "Farmacia",
+   "v": "11,556(J)"
+  },
+  "Fisioterapia": {
+   "n": "Fisioterapia",
+   "v": "10,699(J)"
+  },
+  "Logopedia": {
+   "n": "Logopedia",
+   "v": "5,409(J)"
+  },
+  "Medicina": {
+   "n": "Medicina",
+   "v": "13,227(J)"
+  },
+  "Nutrición Humana y Dietética": {
+   "n": "Nutrición Humana y Dietética",
+   "v": "10,04(S)"
+  },
+  "Odontología": {
+   "n": "Odontología",
+   "v": "12,71(J)"
+  },
+  "Óptica y Optometría": {
+   "n": "Óptica y Optometría",
+   "v": "5,189(S)"
+  },
+  "Psicología": {
+   "n": "Psicología",
+   "v": "10,072(J)"
+  },
+  "Veterinaria": {
+   "n": "Veterinaria",
+   "v": "11,6(J)"
+  },
+  "A.D.E.": {
+   "n": "A.D.E.",
+   "v": "5,432(S)"
+  },
+  "Ciencias de la Actividad Física y del Deporte": {
+   "n": "Ciencias de la Actividad Física y del Deporte",
+   "v": "9,549(J)"
+  },
+  "Ciencias Políticas, Gobierno y Administración Publica": {
+   "n": "Ciencias Políticas, Gobierno y Administración Publica",
+   "v": "6,761(S)"
+  },
+  "Comunicación Audiovisual": {
+   "n": "Comunicación Audiovisual",
+   "v": "7,453(S)"
+  },
+  "Criminología": {
+   "n": "Criminología",
+   "v": "10,377(J)"
+  },
+  "Derecho": {
+   "n": "Derecho",
+   "v": "9,455(J)"
+  },
+  "Economía": {
+   "n": "Economía",
+   "v": "7,619(J)"
+  },
+  "Educación Infantil": {
+   "n": "Educación Infantil",
+   "v": "10,433(J)"
+  },
+  "Educación Primaria": {
+   "n": "Educación Primaria",
+   "v": "10,952(J)"
+  },
+  "Educación Infantil ISEN": {
+   "n": "Educación Infantil ISEN",
+   "v": "6,397(S)"
+  },
+  "Educación Primaria ISEN": {
+   "n": "Educación Primaria ISEN",
+   "v": "5,517(S)"
+  },
+  "Educación Social": {
+   "n": "Educación Social",
+   "v": "5,331(S)"
+  },
+  "Estudios de Comuniación y Medios Bachelor Communication and Media Studios": {
+   "n": "Estudios de Comuniación y Medios Bachelor Communication and Media Studios",
+   "v": "7,652(S)"
+  },
+  "Gestión de Información y Contenidos Digitales": {
+   "n": "Gestión de Información y Contenidos Digitales",
+   "v": "6,843(S)"
+  },
+  "Marketing": {
+   "n": "Marketing",
+   "v": "10,464(J)"
+  },
+  "Pedagogía": {
+   "n": "Pedagogía",
+   "v": "8,472(J)"
+  },
+  "Periodismo": {
+   "n": "Periodismo",
+   "v": "6,794(S)"
+  },
+  "Publicidad y Relaciones Públicas": {
+   "n": "Publicidad y Relaciones Públicas",
+   "v": "8,287(J)"
+  },
+  "Relaciones Internacionales": {
+   "n": "Relaciones Internacionales",
+   "v": "7,87(NP)(S)"
+  },
+  "Relaciones Laborales y RRHH": {
+   "n": "Relaciones Laborales y RRHH",
+   "v": "5,474(S)"
+  },
+  "Seguridad ISEN": {
+   "n": "Seguridad ISEN",
+   "v": "7,161(S)"
+  },
+  "Sociología": {
+   "n": "Sociología",
+   "v": "6,841(S)"
+  },
+  "Terapia Ocupacional": {
+   "n": "Terapia Ocupacional",
+   "v": "5,927(S)"
+  },
+  "Trabajo Social": {
+   "n": "Trabajo Social",
+   "v": "5,083(S)"
+  },
+  "Turismo": {
+   "n": "Turismo",
+   "v": "5,55(S)"
+  },
+  "DTIE ADE y Derecho": {
+   "n": "DTIE ADE y Derecho",
+   "v": "12,216(J)"
+  },
+  "DTIE CAFD y Nutrición Humana y Dietética": {
+   "n": "DTIE CAFD y Nutrición Humana y Dietética",
+   "v": "9,670(J)"
+  },
+  "DTIE Criminología y Seguridad": {
+   "n": "DTIE Criminología y Seguridad",
+   "v": "9,784(J)"
+  },
+  "DTIE Educación Infantil y Educación Primaria": {
+   "n": "DTIE Educación Infantil y Educación Primaria",
+   "v": "12,515(J)"
+  },
+  "DTIE Educación Infantil y Educación Primaria ISEN": {
+   "n": "DTIE Educación Infantil y Educación Primaria ISEN",
+   "v": "7,15(S)"
+  },
+  "DTIE Educación Primariay CAFD": {
+   "n": "DTIE Educación Primariay CAFD",
+   "v": "11,107(J)"
+  },
+  "Biología": {
+   "n": "Biología",
+   "v": "9,422(J)"
+  },
+  "Bioquímica": {
+   "n": "Bioquímica",
+   "v": "10,736(J)"
+  },
+  "Biotecnología": {
+   "n": "Biotecnología",
+   "v": "11,621(J)"
+  },
+  "Ciencia y Tecnología de los Alimentos": {
+   "n": "Ciencia y Tecnología de los Alimentos",
+   "v": "8,67(S)"
+  },
+  "Ciencias Ambientales": {
+   "n": "Ciencias Ambientales",
+   "v": "5,918(S)"
+  },
+  "Física": {
+   "n": "Física",
+   "v": "10,956(J)"
+  },
+  "Matemáticas": {
+   "n": "Matemáticas",
+   "v": "12,14(J)"
+  },
+  "Química": {
+   "n": "Química",
+   "v": "9,294(J)"
+  },
+  "DTIE Matemáticas e Ingeniería Informática": {
+   "n": "DTIE Matemáticas e Ingeniería Informática",
+   "v": "12,996(J)"
+  },
+  "DTIE Matemáticas y Física": {
+   "n": "DTIE Matemáticas y Física",
+   "v": "13,179(J)"
+  },
+  "DTIE Química e Ingeniería Química": {
+   "n": "DTIE Química e Ingeniería Química",
+   "v": "10,349(J)"
+  },
+  "Ciencia e Ingeniería de Datos": {
+   "n": "Ciencia e Ingeniería de Datos",
+   "v": "11,884(J)"
+  },
+  "Ingeniería Informática": {
+   "n": "Ingeniería Informática",
+   "v": "9,494(J)"
+  },
+  "Ingeniería Química": {
+   "n": "Ingeniería Química",
+   "v": "7,113(S)"
+  }
+ },
+ "2025": {
+  "231": {
+   "n": "GRADO EN ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS",
+   "v": "5,474(S)"
+  },
+  "209": {
+   "n": "GRADO EN BELLAS ARTES",
+   "v": "6,413(S)"
+  },
+  "220": {
+   "n": "GRADO EN BIOLOGÍA",
+   "v": "9,056"
+  },
+  "218": {
+   "n": "GRADO EN BIOQUIMICA",
+   "v": "9,51"
+  },
+  "200": {
+   "n": "GRADO EN BIOTECNOLOGÍA",
+   "v": "11,232"
+  },
+  "239": {
+   "n": "GRADO EN CC. DE LA ACTIVIDAD FÍSICA Y DEL DEPORTE",
+   "v": "9,301"
+  },
+  "265": {
+   "n": "GRADO EN CC. POLÍTICAS, GOBIERNO Y ADMINISTRACIÓN PÚBLICA",
+   "v": "5,394(S)"
+  },
+  "278": {
+   "n": "GRADO EN CIENCIA E INGENIERÍA DE DATOS",
+   "v": "12,074"
+  },
+  "217": {
+   "n": "GRADO EN CIENCIA Y TECNOLOGÍA DE LOS ALIMENTOS",
+   "v": "7,38(S)"
+  },
+  "272": {
+   "n": "GRADO EN CIENCIA Y TECNOLOGÍA GEOGRÁFICAS",
+   "v": "5(NP)(S)"
+  },
+  "219": {
+   "n": "GRADO EN CIENCIAS AMBIENTALES",
+   "v": "6,86(NP)(S)"
+  },
+  "201": {
+   "n": "GRADO EN COMUNICACIÓN AUDIOVISUAL",
+   "v": "6,77"
+  },
+  "222": {
+   "n": "GRADO EN CRIMINOLOGÍA",
+   "v": "9,634"
+  },
+  "230": {
+   "n": "GRADO EN DERECHO",
+   "v": "8,489"
+  },
+  "229": {
+   "n": "GRADO EN ECONOMIA",
+   "v": "9,012(S)"
+  },
+  "223": {
+   "n": "GRADO EN EDUCACIÓN INFANTIL",
+   "v": "9,592"
+  },
+  "242": {
+   "n": "GRADO EN EDUCACIÓN INFANTIL ISEN",
+   "v": "5,893(S)"
+  },
+  "206": {
+   "n": "GRADO EN EDUCACIÓN PRIMARIA",
+   "v": "9,77"
+  },
+  "255": {
+   "n": "GRADO EN EDUCACIÓN PRIMARIA ISEN",
+   "v": "5,052(S)"
+  },
+  "225": {
+   "n": "GRADO EN EDUCACIÓN SOCIAL",
+   "v": "5,486(S)"
+  },
+  "238": {
+   "n": "GRADO EN ENFERMERÍA (C.A. CARTAGENA)",
+   "v": "11,75"
+  },
+  "253": {
+   "n": "GRADO EN ENFERMERÍA (LORCA)",
+   "v": "11,615"
+  },
+  "237": {
+   "n": "GRADO EN ENFERMERÍA (MURCIA)",
+   "v": "11,989"
+  },
+  "277": {
+   "n": "GRADO EN ESTUDIOS DE COMUNICACIÓN Y MEDIOS/BACHELOR",
+   "v": "7,284(S)"
+  },
+  "243": {
+   "n": "GRADO EN ESTUDIOS FRANCESES",
+   "v": "5,572(S)"
+  },
+  "213": {
+   "n": "GRADO EN ESTUDIOS INGLESES",
+   "v": "5,738(S)"
+  },
+  "245": {
+   "n": "GRADO EN FARMACIA",
+   "v": "10,927"
+  },
+  "216": {
+   "n": "GRADO EN FILOLOGÍA CLÁSICA",
+   "v": "7,557(S)"
+  },
+  "212": {
+   "n": "GRADO EN FILOSOFIA",
+   "v": "5,386(S)"
+  },
+  "233": {
+   "n": "GRADO EN FÍSICA",
+   "v": "11,569"
+  },
+  "240": {
+   "n": "GRADO EN FISIOTERAPIA",
+   "v": "10,474"
+  },
+  "271": {
+   "n": "GRADO EN GESTIÓN DE INFORMACIÓN Y CONTENIDOS DIGITALES",
+   "v": "6(S)"
+  },
+  "211": {
+   "n": "GRADO EN HISTORIA",
+   "v": "5,25(S)"
+  },
+  "208": {
+   "n": "GRADO EN HISTORIA DEL ARTE",
+   "v": "6,413(S)"
+  },
+  "221": {
+   "n": "GRADO EN INGENIERIA EN INFORMÁTICA",
+   "v": "8,157"
+  },
+  "246": {
+   "n": "GRADO EN INGENIERÍA QUÍMICA",
+   "v": "6,77"
+  },
+  "207": {
+   "n": "GRADO EN LENGUA Y LITERATURA ESPAÑOLAS",
+   "v": "5,93"
+  },
+  "204": {
+   "n": "GRADO EN LOGOPEDIA",
+   "v": "6,372"
+  },
+  "252": {
+   "n": "GRADO EN MARKETING",
+   "v": "8,436"
+  },
+  "214": {
+   "n": "GRADO EN MATEMÁTICAS",
+   "v": "11,618"
+  },
+  "250": {
+   "n": "GRADO EN MEDICINA",
+   "v": "12,965"
+  },
+  "256": {
+   "n": "GRADO EN NUTRICIÓN HUMANA Y DIETÉTICA (LORCA)",
+   "v": "7,324(S)"
+  },
+  "202": {
+   "n": "GRADO EN ODONTOLOGÍA",
+   "v": "12,548"
+  },
+  "205": {
+   "n": "GRADO EN OPTICA Y OPTOMETRIA",
+   "v": "5,458(S)"
+  },
+  "232": {
+   "n": "GRADO EN PEDAGOGÍA",
+   "v": "5,618"
+  },
+  "236": {
+   "n": "GRADO EN PERIODISMO",
+   "v": "6,268(S)"
+  },
+  "203": {
+   "n": "GRADO EN PSICOLOGÍA",
+   "v": "8,685"
+  },
+  "227": {
+   "n": "GRADO EN PUBLICIDAD Y RR. PÚBLICAS",
+   "v": "7,07"
+  },
+  "215": {
+   "n": "GRADO EN QUIMICA",
+   "v": "7,068"
+  },
+  "261": {
+   "n": "GRADO EN RELACIONES INTERNACIONALES",
+   "v": "5,026(S)"
+  },
+  "234": {
+   "n": "GRADO EN RELACIONES LABORALES Y RECURSOS HUMANOS",
+   "v": "5,456(S)"
+  },
+  "260": {
+   "n": "GRADO EN SEGURIDAD",
+   "v": "5(NP)(S)"
+  },
+  "259": {
+   "n": "GRADO EN SOCIOLOGÍA",
+   "v": "9,2(NP)(S)"
+  },
+  "276": {
+   "n": "GRADO EN TERAPIA OCUPACIONAL",
+   "v": "5,901(S)"
+  },
+  "226": {
+   "n": "GRADO EN TRABAJO SOCIAL",
+   "v": "7,43(NP)(S)"
+  },
+  "262_en": {
+   "n": "GRADO EN TRADUCCIÓN E INTERPRETACIÓN (LENGUA B INGLÉS)",
+   "v": "9,742"
+  },
+  "262_fr": {
+   "n": "GRADO EN TRADUCCIÓN E INTERPRETACIÓN (LENGUA B FRANCÉS)",
+   "v": "6,643(S)"
+  },
+  "247": {
+   "n": "GRADO EN TURISMO (MURCIA)",
+   "v": "5,756(S)"
+  },
+  "241": {
+   "n": "GRADO EN VETERINARIA",
+   "v": "11,34"
+  },
+  "249": {
+   "n": "DTIE GRADO EN ADE Y GRADO EN DERECHO",
+   "v": "10,594"
+  },
+  "279": {
+   "n": "DTIE GRADO EN CC. ACTIV FÍSICA Y DEPORTE Y GRADO EN NUTRICIÓN HUMANA Y DIETÉTICA",
+   "v": "9,96"
+  },
+  "264": {
+   "n": "DTIE GRADO EN CRIMINOLOGÍA Y GRADO EN SEGURIDAD",
+   "v": "7,985"
+  },
+  "263": {
+   "n": "DTIE GRADO EN EDUCACIÓN INFANTIL Y GRADO EN EDUCACIÓN PRIMARIA",
+   "v": "10,35"
+  },
+  "269": {
+   "n": "DTIE GRADO EN EDUCACIÓN INFANTIL Y GRADO EN EDUCACIÓN PRIMARIA ISEN",
+   "v": "7,89(S)"
+  },
+  "273": {
+   "n": "DTIE GRADO EN EDUCACIÓN PRIMARIA Y GRADO EN CC. ACTIV FÍSICA Y DEPORTE",
+   "v": "10,2"
+  },
+  "270": {
+   "n": "DTIE GRADO EN MATEMÁTICAS E INGENIERÍA INFORMÁTICA",
+   "v": "9,924"
+  },
+  "274": {
+   "n": "DTIE GRADO EN MATEMÁTICAS Y GRADO EN FÍSICA",
+   "v": "12,802"
+  },
+  "267": {
+   "n": "DTIE GRADO EN QUÍMICA Y GRADO EN INGENIERÍA QUÍMICA",
+   "v": "10,758"
+  }
+ },
+ "2026": {
+  "231": {
+   "n": "GRADO EN ADMINISTRACIÓN Y DIRECCIÓN DE EMPRESAS",
+   "v": "7,47(NP)(S)"
+  },
+  "209": {
+   "n": "GRADO EN BELLAS ARTES",
+   "v": "6,5(NP)(S)"
+  },
+  "220": {
+   "n": "GRADO EN BIOLOGÍA",
+   "v": "9,097"
+  },
+  "218": {
+   "n": "GRADO EN BIOQUIMICA",
+   "v": "10,339"
+  },
+  "200": {
+   "n": "GRADO EN BIOTECNOLOGÍA",
+   "v": "11,079"
+  },
+  "239": {
+   "n": "GRADO EN CC. DE LA ACTIVIDAD FÍSICA Y DEL DEPORTE",
+   "v": "9,133"
+  },
+  "265": {
+   "n": "GRADO EN CC. POLÍTICAS, GOBIERNO Y ADMINISTRACIÓN PÚBLICA",
+   "v": "5,466(S)"
+  },
+  "278": {
+   "n": "GRADO EN CIENCIA E INGENIERÍA DE DATOS",
+   "v": "11,613"
+  },
+  "217": {
+   "n": "GRADO EN CIENCIA Y TECNOLOGÍA DE LOS ALIMENTOS",
+   "v": "6,11"
+  },
+  "272": {
+   "n": "GRADO EN CIENCIA Y TECNOLOGÍA GEOGRÁFICAS",
+   "v": "5,533(S)"
+  },
+  "219": {
+   "n": "GRADO EN CIENCIAS AMBIENTALES",
+   "v": "5,966(S)"
+  },
+  "201": {
+   "n": "GRADO EN COMUNICACIÓN AUDIOVISUAL",
+   "v": "7,81"
+  },
+  "222": {
+   "n": "GRADO EN CRIMINOLOGÍA",
+   "v": "9,224"
+  },
+  "230": {
+   "n": "GRADO EN DERECHO",
+   "v": "7,98"
+  },
+  "229": {
+   "n": "GRADO EN ECONOMIA",
+   "v": "7,278(S)"
+  },
+  "223": {
+   "n": "GRADO EN EDUCACIÓN INFANTIL",
+   "v": "9,808"
+  },
+  "242": {
+   "n": "GRADO EN EDUCACIÓN INFANTIL ISEN",
+   "v": "7,13(NP)(S)"
+  },
+  "206": {
+   "n": "GRADO EN EDUCACIÓN PRIMARIA",
+   "v": "10,13"
+  },
+  "255": {
+   "n": "GRADO EN EDUCACIÓN PRIMARIA ISEN",
+   "v": "5,678(S)"
+  },
+  "225": {
+   "n": "GRADO EN EDUCACIÓN SOCIAL",
+   "v": "5,633(S)"
+  },
+  "238": {
+   "n": "GRADO EN ENFERMERÍA (C.A. CARTAGENA)",
+   "v": "11,554"
+  },
+  "253": {
+   "n": "GRADO EN ENFERMERÍA (LORCA)",
+   "v": "11,169"
+  },
+  "237": {
+   "n": "GRADO EN ENFERMERÍA (MURCIA)",
+   "v": "11,869"
+  },
+  "277": {
+   "n": "GRADO EN ESTUDIOS DE COMUNICACIÓN Y MEDIOS/BACHELOR",
+   "v": "6,899(S)"
+  },
+  "243": {
+   "n": "GRADO EN ESTUDIOS FRANCESES",
+   "v": "5,625(S)"
+  },
+  "213": {
+   "n": "GRADO EN ESTUDIOS INGLESES",
+   "v": "7,422(S)"
+  },
+  "245": {
+   "n": "GRADO EN FARMACIA",
+   "v": "11,611"
+  },
+  "216": {
+   "n": "GRADO EN FILOLOGÍA CLÁSICA",
+   "v": "8,107(S)"
+  },
+  "212": {
+   "n": "GRADO EN FILOSOFIA",
+   "v": "5(S)"
+  },
+  "233": {
+   "n": "GRADO EN FÍSICA",
+   "v": "10,621"
+  },
+  "240": {
+   "n": "GRADO EN FISIOTERAPIA",
+   "v": "10,676"
+  },
+  "271": {
+   "n": "GRADO EN GESTIÓN DE INFORMACIÓN Y CONTENIDOS DIGITALES",
+   "v": "5,972(S)"
+  },
+  "211": {
+   "n": "GRADO EN HISTORIA",
+   "v": "5,908(S)"
+  },
+  "208": {
+   "n": "GRADO EN HISTORIA DEL ARTE",
+   "v": "5,305(S)"
+  },
+  "221": {
+   "n": "GRADO EN INGENIERIA EN INFORMÁTICA",
+   "v": "8,867"
+  },
+  "246": {
+   "n": "GRADO EN INGENIERÍA QUÍMICA",
+   "v": "9,684"
+  },
+  "207": {
+   "n": "GRADO EN LENGUA Y LITERATURA ESPAÑOLAS",
+   "v": "7,67(NP)"
+  },
+  "204": {
+   "n": "GRADO EN LOGOPEDIA",
+   "v": "5,975"
+  },
+  "252": {
+   "n": "GRADO EN MARKETING",
+   "v": "7,14"
+  },
+  "214": {
+   "n": "GRADO EN MATEMÁTICAS",
+   "v": "11,011"
+  },
+  "250": {
+   "n": "GRADO EN MEDICINA",
+   "v": "12,998"
+  },
+  "256": {
+   "n": "GRADO EN NUTRICIÓN HUMANA Y DIETÉTICA (LORCA)",
+   "v": "5,503(S)"
+  },
+  "202": {
+   "n": "GRADO EN ODONTOLOGÍA",
+   "v": "12,553"
+  },
+  "205": {
+   "n": "GRADO EN OPTICA Y OPTOMETRIA",
+   "v": "7,235(S)"
+  },
+  "232": {
+   "n": "GRADO EN PEDAGOGÍA",
+   "v": "7,915"
+  },
+  "236": {
+   "n": "GRADO EN PERIODISMO",
+   "v": "8,214(S)"
+  },
+  "203": {
+   "n": "GRADO EN PSICOLOGÍA",
+   "v": "9,531"
+  },
+  "227": {
+   "n": "GRADO EN PUBLICIDAD Y RR. PÚBLICAS",
+   "v": "7,755"
+  },
+  "215": {
+   "n": "GRADO EN QUIMICA",
+   "v": "9,38"
+  },
+  "261": {
+   "n": "GRADO EN RELACIONES INTERNACIONALES",
+   "v": "9,47(NP)(S)"
+  },
+  "234": {
+   "n": "GRADO EN RELACIONES LABORALES Y RECURSOS HUMANOS",
+   "v": "7,59(NP)(S)"
+  },
+  "260": {
+   "n": "GRADO EN SEGURIDAD",
+   "v": "6,07(NP)(S)"
+  },
+  "259": {
+   "n": "GRADO EN SOCIOLOGÍA",
+   "v": "5,762(S)"
+  },
+  "276": {
+   "n": "GRADO EN TERAPIA OCUPACIONAL",
+   "v": "6,93(NP)"
+  },
+  "226": {
+   "n": "GRADO EN TRABAJO SOCIAL",
+   "v": "7,29(NP)(S)"
+  },
+  "262_en": {
+   "n": "GRADO EN TRADUCCIÓN E INTERPRETACIÓN (LENGUA B INGLÉS)",
+   "v": "6,614"
+  },
+  "262_fr": {
+   "n": "GRADO EN TRADUCCIÓN E INTERPRETACIÓN (LENGUA B FRANCÉS)",
+   "v": "5,865(S)"
+  },
+  "247": {
+   "n": "GRADO EN TURISMO (MURCIA)",
+   "v": "5,787(S)"
+  },
+  "241": {
+   "n": "GRADO EN VETERINARIA",
+   "v": "11,28"
+  },
+  "249": {
+   "n": "DTIE GRADO EN ADE Y GRADO EN DERECHO",
+   "v": "10,749"
+  },
+  "279": {
+   "n": "DTIE GRADO EN CC. ACTIV FÍSICA Y DEPORTE Y GRADO EN NUTRICIÓN HUMANA Y DIETÉTICA",
+   "v": "9,641"
+  },
+  "286": {
+   "n": "DTIE GRADO EN CRIMINOLOGÍA Y GRADO EN SEGURIDAD",
+   "v": "9,338"
+  },
+  "280": {
+   "n": "DTIE GRADO EN EDUCACIÓN INFANTIL Y GRADO EN EDUCACIÓN PRIMARIA",
+   "v": "11,565"
+  },
+  "281": {
+   "n": "DTIE GRADO EN EDUCACIÓN INFANTIL Y GRADO EN EDUCACIÓN PRIMARIA ISEN",
+   "v": "7,177(S)"
+  },
+  "282": {
+   "n": "DTIE GRADO EN EDUCACIÓN PRIMARIA Y GRADO EN CC. ACTIV FÍSICA Y DEPORTE",
+   "v": "10,841"
+  },
+  "284": {
+   "n": "DTIE GRADO EN MATEMÁTICAS E INGENIERÍA INFORMÁTICA",
+   "v": "11,629"
+  },
+  "283": {
+   "n": "DTIE GRADO EN MATEMÁTICAS Y GRADO EN FÍSICA",
+   "v": "12,755"
+  },
+  "267": {
+   "n": "DTIE GRADO EN QUÍMICA Y GRADO EN INGENIERÍA QUÍMICA",
+   "v": "10,608"
+  }
+ }
+}

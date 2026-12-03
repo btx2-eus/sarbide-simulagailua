@@ -1,0 +1,4626 @@
+{
+ "uni": {
+  "code": "murcia",
+  "short": {
+   "eus": "Murtzia",
+   "cas": "Murcia"
+  },
+  "pub": {
+   "eus": "Murtziako unibertsitate publikoek",
+   "cas": "las universidades públicas de Murcia"
+  },
+  "name": {
+   "eus": "Murtziako unibertsitate publikoak (barruti bakarra: UM eta UPCT)",
+   "cas": "Universidades públicas de la Región de Murcia (distrito único: UM y UPCT)"
+  },
+  "comm": {
+   "eus": "Murtzia",
+   "cas": "Región de Murcia"
+  },
+  "max": 6,
+  "src": {
+   "cuts": "https://www.um.es/web/estudios/admision/notas-de-corte",
+   "weights": "https://www.um.es/web/estudios/utilidades/ponderaciones",
+   "prein": "https://www.um.es/web/estudios/admision/preinscripcion-grado"
+  },
+  "fpPrio": true,
+  "fpSrc": "https://www.um.es/documents/d/estudios/adscripcion-de-familias-profesionales-de-fp-a-ramas-de-conocimiento-de-grados-pdf",
+  "fpR": {
+   "541": [
+    2,
+    5
+   ],
+   "542": [
+    2,
+    5
+   ],
+   "543": [
+    2,
+    5
+   ],
+   "545": [
+    5
+   ],
+   "551": [
+    2,
+    3
+   ],
+   "740": [
+    2,
+    5
+   ],
+   "758": [
+    5
+   ],
+   "766": [
+    2,
+    3
+   ],
+   "779": [
+    2
+   ],
+   "781": [
+    4
+   ],
+   "782": [
+    4
+   ],
+   "783": [
+    5
+   ],
+   "784": [
+    2,
+    3
+   ]
+  },
+  "checked": "2026-12-03"
+ },
+ "weights": {
+  "R1": {
+   "atzerri2": 0.2,
+   "artearen_historia": 0.1,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "geografia": 0.2,
+   "enpresa": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "zientzia_orokorrak": 0.1
+  },
+  "R2": {
+   "atzerri2": 0.2,
+   "arte_eszenikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "diseinua": 0.2,
+   "artearen_historia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "geografia": 0.2,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "kimika": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "teknika_grafikoak": 0.2,
+   "mugimenduak": 0.2
+  },
+  "R3": {
+   "atzerri2": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "biologia": 0.2,
+   "kimika": 0.2,
+   "zientzia_orokorrak": 0.1
+  },
+  "R4": {
+   "atzerri2": 0.1,
+   "enpresa": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "biologia": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "teknologia": 0.1
+  },
+  "R5": {
+   "atzerri2": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "biologia": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.1
+  },
+  "R6": {
+   "atzerri2": 0.2,
+   "arte_eszenikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "diseinua": 0.2,
+   "artearen_historia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "geografia": 0.2,
+   "enpresa": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "biologia": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "teknologia": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "teknika_grafikoak": 0.2,
+   "korua": 0.2,
+   "musika_analisia": 0.2,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "mugimenduak": 0.2
+  },
+  "R7": {
+   "atzerri2": 0.2,
+   "arte_eszenikoak": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "diseinua": 0.1,
+   "artearen_historia": 0.1,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "geografia": 0.2,
+   "enpresa": 0.2,
+   "mate_gz": 0.2,
+   "geologia": 0.1,
+   "zientzia_orokorrak": 0.1,
+   "mugimenduak": 0.2
+  },
+  "R8": {
+   "atzerri2": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "biologia": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "teknologia": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "teknika_grafikoak": 0.1
+  },
+  "R9": {
+   "atzerri2": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "biologia": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "zientzia_orokorrak": 0.1,
+   "teknologia": 0.1
+  },
+  "R10": {
+   "atzerri2": 0.2,
+   "arte_eszenikoak": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "diseinua": 0.1,
+   "artearen_historia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "geografia": 0.2,
+   "enpresa": 0.2,
+   "mate_gz": 0.2,
+   "geologia": 0.2,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "mugimenduak": 0.1
+  },
+  "R11": {
+   "atzerri2": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "biologia": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "zientzia_orokorrak": 0.2
+  },
+  "R12": {
+   "atzerri2": 0.2,
+   "arte_eszenikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "diseinua": 0.2,
+   "artearen_historia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "geografia": 0.2,
+   "enpresa": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.1,
+   "geologia": 0.1,
+   "biologia": 0.1,
+   "kimika": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "marrazketa_teknikoa_ap": 0.2,
+   "teknika_grafikoak": 0.2,
+   "mugimenduak": 0.1
+  },
+  "R13": {
+   "atzerri2": 0.2,
+   "arte_eszenikoak": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "diseinua": 0.1,
+   "artearen_historia": 0.1,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "geografia": 0.2,
+   "enpresa": 0.2,
+   "mate_gz": 0.2,
+   "geologia": 0.1,
+   "biologia": 0.2,
+   "kimika": 0.1,
+   "zientzia_orokorrak": 0.1,
+   "mugimenduak": 0.2
+  },
+  "R14": {
+   "atzerri2": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "biologia": 0.2,
+   "kimika": 0.2
+  },
+  "R15": {
+   "atzerri2": 0.2,
+   "arte_eszenikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "diseinua": 0.2,
+   "artearen_historia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "geografia": 0.2,
+   "enpresa": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.1,
+   "geologia": 0.1,
+   "biologia": 0.1,
+   "kimika": 0.1,
+   "marrazketa_teknikoa": 0.1
+  },
+  "R16": {
+   "atzerri2": 0.2,
+   "arte_eszenikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "artearen_historia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "geografia": 0.2,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "mugimenduak": 0.1
+  },
+  "R17": {
+   "atzerri2": 0.2,
+   "arte_eszenikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "artearen_historia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "geografia": 0.2,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "literatura_dramatikoa": 0.2,
+   "mugimenduak": 0.1
+  },
+  "R18": {
+   "atzerri2": 0.1,
+   "enpresa": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "biologia": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "R19": {
+   "atzerri2": 0.2,
+   "arte_eszenikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "diseinua": 0.2,
+   "artearen_historia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "geografia": 0.2,
+   "enpresa": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "biologia": 0.1,
+   "kimika": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "teknika_grafikoak": 0.2
+  },
+  "R20": {
+   "atzerri2": 0.2,
+   "arte_eszenikoak": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "diseinua": 0.1,
+   "artearen_historia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "geografia": 0.2,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "mugimenduak": 0.1
+  },
+  "R21": {
+   "atzerri2": 0.2,
+   "arte_eszenikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "diseinua": 0.1,
+   "artearen_historia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "geografia": 0.2,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "teknika_grafikoak": 0.2,
+   "musika_historia": 0.2,
+   "mugimenduak": 0.2
+  },
+  "R22": {
+   "atzerri2": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "biologia": 0.1,
+   "kimika": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "R23": {
+   "atzerri2": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "biologia": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "R24": {
+   "atzerri2": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "biologia": 0.2,
+   "kimika": 0.2,
+   "zientzia_orokorrak": 0.1
+  },
+  "R25": {
+   "atzerri2": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "biologia": 0.1,
+   "kimika": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.1
+  },
+  "R26": {
+   "atzerri2": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "biologia": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.1
+  },
+  "R27": {
+   "atzerri2": 0.2,
+   "arte_eszenikoak": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "diseinua": 0.2,
+   "artearen_historia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "geografia": 0.2,
+   "enpresa": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.1,
+   "geologia": 0.1,
+   "biologia": 0.1,
+   "kimika": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "mugimenduak": 0.2
+  },
+  "R28": {
+   "atzerri2": 0.2,
+   "arte_eszenikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "diseinua": 0.2,
+   "artearen_historia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "geografia": 0.2,
+   "enpresa": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "teknika_grafikoak": 0.2
+  },
+  "R29": {
+   "atzerri2": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "artearen_historia": 0.1,
+   "greziera": 0.1,
+   "latina": 0.2,
+   "geografia": 0.2,
+   "enpresa": 0.2,
+   "mate_gz": 0.2,
+   "mugimenduak": 0.2
+  },
+  "R30": {
+   "atzerri2": 0.2,
+   "arte_eszenikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "artearen_historia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "geografia": 0.2,
+   "enpresa": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "biologia": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "teknologia": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "teknika_grafikoak": 0.2,
+   "korua": 0.2,
+   "musika_analisia": 0.2,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "mugimenduak": 0.2
+  },
+  "R31": {
+   "atzerri2": 0.2,
+   "arte_eszenikoak": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "diseinua": 0.1,
+   "artearen_historia": 0.1,
+   "greziera": 0.1,
+   "latina": 0.2,
+   "geografia": 0.2,
+   "enpresa": 0.2,
+   "mate_gz": 0.2
+  },
+  "R32": {
+   "atzerri2": 0.2,
+   "artearen_historia": 0.1,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "geografia": 0.2,
+   "enpresa": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "zientzia_orokorrak": 0.1,
+   "mugimenduak": 0.1
+  },
+  "R33": {
+   "atzerri2": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "biologia": 0.2,
+   "kimika": 0.2
+  },
+  "R34": {
+   "atzerri2": 0.2,
+   "arte_eszenikoak": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "artearen_historia": 0.1,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "geografia": 0.2,
+   "enpresa": 0.2,
+   "mate_gz": 0.2,
+   "mugimenduak": 0.2
+  },
+  "R35": {
+   "atzerri2": 0.2,
+   "arte_eszenikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "artearen_historia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "geografia": 0.2,
+   "enpresa": 0.2,
+   "mate_gz": 0.2,
+   "mugimenduak": 0.1
+  },
+  "R36": {
+   "atzerri2": 0.2,
+   "arte_eszenikoak": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "artearen_historia": 0.2,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "geografia": 0.2,
+   "enpresa": 0.2,
+   "mate_gz": 0.2,
+   "geologia": 0.1,
+   "mugimenduak": 0.1
+  },
+  "R37": {
+   "atzerri2": 0.2,
+   "arte_eszenikoak": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "diseinua": 0.1,
+   "artearen_historia": 0.1,
+   "greziera": 0.2,
+   "latina": 0.2,
+   "geografia": 0.2,
+   "enpresa": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "zientzia_orokorrak": 0.1,
+   "mugimenduak": 0.2
+  },
+  "R38": {
+   "atzerri2": 0.1,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "biologia": 0.1,
+   "kimika": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.1
+  },
+  "R39": {
+   "atzerri2": 0.1,
+   "enpresa": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "biologia": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.1
+  },
+  "R40": {
+   "arte_eszenikoak": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "geografia": 0.1,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.1,
+   "atzerri2": 0.1,
+   "teknologia": 0.1,
+   "marrazketa_artistikoa": 0.1,
+   "marrazketa_teknikoa_ap": 0.1,
+   "teknika_grafikoak": 0.1,
+   "zientzia_orokorrak": 0.1,
+   "korua": 0.1,
+   "musika_analisia": 0.1,
+   "musika_historia": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "mugimenduak": 0.1
+  },
+  "R41": {
+   "arte_eszenikoak": 0.1,
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "fisika": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "kimika": 0.1,
+   "atzerri2": 0.2,
+   "teknologia": 0.1,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "teknika_grafikoak": 0.2,
+   "zientzia_orokorrak": 0.1,
+   "korua": 0.1,
+   "musika_analisia": 0.2,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "mugimenduak": 0.2
+  },
+  "R42": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "atzerri2": 0.1,
+   "teknologia": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "teknika_grafikoak": 0.1,
+   "zientzia_orokorrak": 0.1
+  },
+  "R43": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "atzerri2": 0.1,
+   "teknologia": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "teknika_grafikoak": 0.1,
+   "zientzia_orokorrak": 0.2
+  },
+  "R44": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "atzerri2": 0.1,
+   "teknologia": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "teknika_grafikoak": 0.2,
+   "zientzia_orokorrak": 0.1
+  },
+  "R45": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.2,
+   "artearen_historia": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "atzerri2": 0.1,
+   "teknologia": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "teknika_grafikoak": 0.2,
+   "zientzia_orokorrak": 0.1
+  },
+  "R46": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "atzerri2": 0.1,
+   "teknologia": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "teknika_grafikoak": 0.1,
+   "zientzia_orokorrak": 0.2
+  },
+  "R47": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "atzerri2": 0.1,
+   "teknologia": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "teknika_grafikoak": 0.1,
+   "zientzia_orokorrak": 0.2
+  },
+  "R48": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "atzerri2": 0.1,
+   "teknologia": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "teknika_grafikoak": 0.1,
+   "zientzia_orokorrak": 0.1
+  },
+  "R49": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "atzerri2": 0.1,
+   "teknologia": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "teknika_grafikoak": 0.1,
+   "zientzia_orokorrak": 0.1
+  },
+  "R50": {
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.1,
+   "teknologia": 0.2
+  }
+ },
+ "degrees": [
+  {
+   "key": "um_231",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Administración y Dirección de Empresas",
+   "cas": "Administración y Dirección de Empresas",
+   "w": [
+    "R1"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.145,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.172,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.432,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.474,
+     "f": "S"
+    },
+    "2026": {
+     "p": 360,
+     "c": 7.47,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_209",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Bellas Artes",
+   "cas": "Bellas Artes",
+   "w": [
+    "R2"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.4,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.27,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.3,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.413,
+     "f": "S"
+    },
+    "2026": {
+     "p": 100,
+     "c": 6.5,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_220",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Biología",
+   "cas": "Biología",
+   "w": [
+    "R3"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.577,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.326,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.422,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.056,
+     "f": ""
+    },
+    "2026": {
+     "p": 90,
+     "c": 9.097,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_218",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Bioquímica",
+   "cas": "Bioquímica",
+   "w": [
+    "R4"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.072,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.524,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.736,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.51,
+     "f": ""
+    },
+    "2026": {
+     "p": 80,
+     "c": 10.339,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_200",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Biotecnología",
+   "cas": "Biotecnología",
+   "w": [
+    "R5"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.062,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.911,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.621,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.232,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 11.079,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_239",
+   "campus": {
+    "eus": "UM · San Javier",
+    "cas": "UM · San Javier"
+   },
+   "eus": "Ciencias de la Actividad Física y del Deporte",
+   "cas": "Ciencias de la Actividad Física y del Deporte",
+   "w": [
+    "R6"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.141,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.012,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.549,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.301,
+     "f": ""
+    },
+    "2026": {
+     "p": 95,
+     "c": 9.133,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_265",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Ciencias Políticas, Gobierno y Administración Pública",
+   "cas": "Ciencias Políticas, Gobierno y Administración Pública",
+   "w": [
+    "R7"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 6.38,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.761,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.394,
+     "f": "S"
+    },
+    "2026": {
+     "p": 60,
+     "c": 5.466,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_278",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Ciencia e Ingeniería de Datos",
+   "cas": "Ciencia e Ingeniería de Datos",
+   "w": [
+    "R8"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.622,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.748,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.884,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.074,
+     "f": ""
+    },
+    "2026": {
+     "p": 40,
+     "c": 11.613,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_217",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Ciencia y Tecnología de los Alimentos",
+   "cas": "Ciencia y Tecnología de los Alimentos",
+   "w": [
+    "R9"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.149,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.71,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 8.67,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.38,
+     "f": "S"
+    },
+    "2026": {
+     "p": 60,
+     "c": 6.11,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_272",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Ciencia y Tecnología Geográficas",
+   "cas": "Ciencia y Tecnología Geográficas",
+   "w": [
+    "R10"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.324,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 6.73,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.407,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 40,
+     "c": 5.533,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_219",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Ciencias Ambientales",
+   "cas": "Ciencias Ambientales",
+   "w": [
+    "R11"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.658,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.437,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.918,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.86,
+     "f": "S"
+    },
+    "2026": {
+     "p": 60,
+     "c": 5.966,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_201",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Comunicación Audiovisual",
+   "cas": "Comunicación Audiovisual",
+   "w": [
+    "R12"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.479,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.295,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.453,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.77,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 7.81,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_222",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Criminología",
+   "cas": "Criminología",
+   "w": [
+    "R13"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.913,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.396,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.377,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.634,
+     "f": ""
+    },
+    "2026": {
+     "p": 55,
+     "c": 9.224,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_230",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Derecho",
+   "cas": "Derecho",
+   "w": [
+    "R7"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.083,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.884,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.455,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.489,
+     "f": ""
+    },
+    "2026": {
+     "p": 370,
+     "c": 7.98,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_229",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Economía",
+   "cas": "Economía",
+   "w": [
+    "R1"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.845,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.745,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.619,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.012,
+     "f": "S"
+    },
+    "2026": {
+     "p": 140,
+     "c": 7.278,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_223",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Educación Infantil",
+   "cas": "Educación Infantil",
+   "w": [
+    "R6"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.186,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.188,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.433,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.592,
+     "f": ""
+    },
+    "2026": {
+     "p": 140,
+     "c": 9.808,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_242",
+   "campus": {
+    "eus": "UM · Cartagena",
+    "cas": "UM · Cartagena"
+   },
+   "eus": "Educación Infantil (ISEN)",
+   "cas": "Educación Infantil (ISEN)",
+   "w": [
+    "R6"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.553,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.466,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.397,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.893,
+     "f": "S"
+    },
+    "2026": {
+     "p": 80,
+     "c": 7.13,
+     "f": "S"
+    }
+   },
+   "note": {
+    "eus": "ISEN Unibertsitate Zentroa (UMri atxikia, Cartagena).",
+    "cas": "Centro Universitario ISEN (adscrito a la UM, Cartagena)."
+   }
+  },
+  {
+   "key": "um_206",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Educación Primaria",
+   "cas": "Educación Primaria",
+   "w": [
+    "R6"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.384,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.586,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.952,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.77,
+     "f": ""
+    },
+    "2026": {
+     "p": 280,
+     "c": 10.13,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_255",
+   "campus": {
+    "eus": "UM · Cartagena",
+    "cas": "UM · Cartagena"
+   },
+   "eus": "Educación Primaria (ISEN)",
+   "cas": "Educación Primaria (ISEN)",
+   "w": [
+    "R6"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.89,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.555,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.517,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.052,
+     "f": "S"
+    },
+    "2026": {
+     "p": 100,
+     "c": 5.678,
+     "f": "S"
+    }
+   },
+   "note": {
+    "eus": "ISEN Unibertsitate Zentroa (UMri atxikia, Cartagena).",
+    "cas": "Centro Universitario ISEN (adscrito a la UM, Cartagena)."
+   }
+  },
+  {
+   "key": "um_225",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Educación Social",
+   "cas": "Educación Social",
+   "w": [
+    "R6"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.111,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 7.5,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.331,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.486,
+     "f": "S"
+    },
+    "2026": {
+     "p": 140,
+     "c": 5.633,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_238",
+   "campus": {
+    "eus": "UM · Cartagena",
+    "cas": "UM · Cartagena"
+   },
+   "eus": "Enfermería",
+   "cas": "Enfermería",
+   "w": [
+    "R14"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.503,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.577,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.816,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.75,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 11.554,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_253",
+   "campus": {
+    "eus": "UM · Lorca",
+    "cas": "UM · Lorca"
+   },
+   "eus": "Enfermería",
+   "cas": "Enfermería",
+   "w": [
+    "R14"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.414,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.42,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.634,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.615,
+     "f": ""
+    },
+    "2026": {
+     "p": 70,
+     "c": 11.169,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_237",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Enfermería",
+   "cas": "Enfermería",
+   "w": [
+    "R14"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.01,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.863,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.164,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.989,
+     "f": ""
+    },
+    "2026": {
+     "p": 180,
+     "c": 11.869,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_277",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Estudios de Comunicación y Medios / Bachelor in Communication and Media Studies",
+   "cas": "Estudios de Comunicación y Medios / Bachelor in Communication and Media Studies",
+   "w": [
+    "R15"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.764,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.811,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.652,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.284,
+     "f": "S"
+    },
+    "2026": {
+     "p": 30,
+     "c": 6.899,
+     "f": "S"
+    }
+   },
+   "note": {
+    "eus": "Ingeleseko B2 maila egiaztatu behar da (ACLES edo CRUE ziurtagiria; R-683/2026, VII. eranskina).",
+    "cas": "Se exige acreditar el nivel B2 de inglés (acreditaciones ACLES o CRUE; R-683/2026, anexo VII)."
+   }
+  },
+  {
+   "key": "um_243",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Estudios Franceses",
+   "cas": "Estudios Franceses",
+   "w": [
+    "R16"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.514,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 7.163,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 8.429,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.572,
+     "f": "S"
+    },
+    "2026": {
+     "p": 60,
+     "c": 5.625,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_213",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Estudios Ingleses",
+   "cas": "Estudios Ingleses",
+   "w": [
+    "R16"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.93,
+     "f": "P"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.098,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.398,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.738,
+     "f": "S"
+    },
+    "2026": {
+     "p": 160,
+     "c": 7.422,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_245",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Farmacia",
+   "cas": "Farmacia",
+   "w": [
+    "R14"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.383,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.774,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.556,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.927,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 11.611,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_216",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Filología Clásica",
+   "cas": "Filología Clásica",
+   "w": [
+    "R17"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.756,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 7.102,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.716,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.557,
+     "f": "S"
+    },
+    "2026": {
+     "p": 60,
+     "c": 8.107,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_212",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Filosofía",
+   "cas": "Filosofía",
+   "w": [
+    "R6"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.195,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.654,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.494,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.386,
+     "f": "S"
+    },
+    "2026": {
+     "p": 60,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "um_233",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Física",
+   "cas": "Física",
+   "w": [
+    "R18"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.083,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.114,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.956,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.569,
+     "f": ""
+    },
+    "2026": {
+     "p": 70,
+     "c": 10.621,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_240",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Fisioterapia",
+   "cas": "Fisioterapia",
+   "w": [
+    "R14"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.559,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.661,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.699,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.474,
+     "f": ""
+    },
+    "2026": {
+     "p": 80,
+     "c": 10.676,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_271",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Gestión de Información y Contenidos Digitales",
+   "cas": "Gestión de Información y Contenidos Digitales",
+   "w": [
+    "R19"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.189,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 7.26,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.843,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.0,
+     "f": "S"
+    },
+    "2026": {
+     "p": 60,
+     "c": 5.972,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_211",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Historia",
+   "cas": "Historia",
+   "w": [
+    "R20"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.657,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.7,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.198,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.25,
+     "f": "S"
+    },
+    "2026": {
+     "p": 140,
+     "c": 5.908,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_208",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Historia del Arte",
+   "cas": "Historia del Arte",
+   "w": [
+    "R21"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.1,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.26,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.805,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.413,
+     "f": "S"
+    },
+    "2026": {
+     "p": 80,
+     "c": 5.305,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_221",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Ingeniería Informática",
+   "cas": "Ingeniería Informática",
+   "w": [
+    "R22"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.674,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.847,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.494,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.157,
+     "f": ""
+    },
+    "2026": {
+     "p": 240,
+     "c": 8.867,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_246",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Ingeniería Química",
+   "cas": "Ingeniería Química",
+   "w": [
+    "R23"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.114,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.881,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.113,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.77,
+     "f": ""
+    },
+    "2026": {
+     "p": 65,
+     "c": 9.684,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_207",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Lengua y Literatura Españolas",
+   "cas": "Lengua y Literatura Españolas",
+   "w": [
+    "R17"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.44,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.962,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.795,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.93,
+     "f": ""
+    },
+    "2026": {
+     "p": 80,
+     "c": 7.67,
+     "f": "P"
+    }
+   }
+  },
+  {
+   "key": "um_204",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Logopedia",
+   "cas": "Logopedia",
+   "w": [
+    "R24"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.27,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.684,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.409,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.372,
+     "f": ""
+    },
+    "2026": {
+     "p": 100,
+     "c": 5.975,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_252",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Marketing",
+   "cas": "Marketing",
+   "w": [
+    "R1"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.434,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.632,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.464,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.436,
+     "f": ""
+    },
+    "2026": {
+     "p": 70,
+     "c": 7.14,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_214",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Matemáticas",
+   "cas": "Matemáticas",
+   "w": [
+    "R25"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.607,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.457,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.14,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.618,
+     "f": ""
+    },
+    "2026": {
+     "p": 70,
+     "c": 11.011,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_250",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Medicina",
+   "cas": "Medicina",
+   "w": [
+    "R14"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 13.25,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 13.157,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 13.227,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.965,
+     "f": ""
+    },
+    "2026": {
+     "p": 220,
+     "c": 12.998,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_256",
+   "campus": {
+    "eus": "UM · Lorca",
+    "cas": "UM · Lorca"
+   },
+   "eus": "Nutrición Humana y Dietética",
+   "cas": "Nutrición Humana y Dietética",
+   "w": [
+    "R14"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.3,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 6.23,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 10.04,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.324,
+     "f": "S"
+    },
+    "2026": {
+     "p": 60,
+     "c": 5.503,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_202",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Odontología",
+   "cas": "Odontología",
+   "w": [
+    "R14"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.609,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.516,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.71,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.548,
+     "f": ""
+    },
+    "2026": {
+     "p": 45,
+     "c": 12.553,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_205",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Óptica y Optometría",
+   "cas": "Óptica y Optometría",
+   "w": [
+    "R26"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.524,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.214,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.189,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.458,
+     "f": "S"
+    },
+    "2026": {
+     "p": 70,
+     "c": 7.235,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_232",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Pedagogía",
+   "cas": "Pedagogía",
+   "w": [
+    "R6"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.32,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.788,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.472,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 5.618,
+     "f": ""
+    },
+    "2026": {
+     "p": 80,
+     "c": 7.915,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_236",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Periodismo",
+   "cas": "Periodismo",
+   "w": [
+    "R27"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.4,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 6.671,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.794,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.268,
+     "f": "S"
+    },
+    "2026": {
+     "p": 60,
+     "c": 8.214,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_203",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Psicología",
+   "cas": "Psicología",
+   "w": [
+    "R24"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.408,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.805,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.072,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.685,
+     "f": ""
+    },
+    "2026": {
+     "p": 202,
+     "c": 9.531,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_227",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Publicidad y Relaciones Públicas",
+   "cas": "Publicidad y Relaciones Públicas",
+   "w": [
+    "R28"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.261,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.57,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.287,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.07,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 7.755,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_215",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Química",
+   "cas": "Química",
+   "w": [
+    "R4"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.991,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.311,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 9.294,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.068,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 9.38,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_261",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Relaciones Internacionales",
+   "cas": "Relaciones Internacionales",
+   "w": [
+    "R29"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.456,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.753,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.87,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.026,
+     "f": "S"
+    },
+    "2026": {
+     "p": 240,
+     "c": 9.47,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_234",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Relaciones Laborales y Recursos Humanos",
+   "cas": "Relaciones Laborales y Recursos Humanos",
+   "w": [
+    "R30"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.4,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.43,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.474,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.456,
+     "f": "S"
+    },
+    "2026": {
+     "p": 160,
+     "c": 7.59,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_260",
+   "campus": {
+    "eus": "UM · Cartagena",
+    "cas": "UM · Cartagena"
+   },
+   "eus": "Seguridad (ISEN)",
+   "cas": "Seguridad (ISEN)",
+   "w": [
+    "R31"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.12,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 7.8,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.161,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 115,
+     "c": 6.07,
+     "f": "S"
+    }
+   },
+   "note": {
+    "eus": "ISEN Unibertsitate Zentroa (UMri atxikia, Cartagena).",
+    "cas": "Centro Universitario ISEN (adscrito a la UM, Cartagena)."
+   }
+  },
+  {
+   "key": "um_259",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Sociología",
+   "cas": "Sociología",
+   "w": [
+    "R32"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.606,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.736,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.841,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 9.2,
+     "f": "S"
+    },
+    "2026": {
+     "p": 70,
+     "c": 5.762,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_276",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Terapia Ocupacional",
+   "cas": "Terapia Ocupacional",
+   "w": [
+    "R33"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.22,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.986,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.927,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.901,
+     "f": "S"
+    },
+    "2026": {
+     "p": 40,
+     "c": 6.93,
+     "f": "P"
+    }
+   }
+  },
+  {
+   "key": "um_226",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Trabajo Social",
+   "cas": "Trabajo Social",
+   "w": [
+    "R34"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.07,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.46,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.083,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.43,
+     "f": "S"
+    },
+    "2026": {
+     "p": 150,
+     "c": 7.29,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_262_en",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Traducción e Interpretación (Lengua B: Inglés)",
+   "cas": "Traducción e Interpretación (Lengua B: Inglés)",
+   "w": [
+    "R35"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.81,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.021,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.495,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.742,
+     "f": ""
+    },
+    "2026": {
+     "p": 75,
+     "c": 6.614,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_262_fr",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Traducción e Interpretación (Lengua B: Francés)",
+   "cas": "Traducción e Interpretación (Lengua B: Francés)",
+   "w": [
+    "R35"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.25,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 7.466,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.708,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.643,
+     "f": "S"
+    },
+    "2026": {
+     "p": 35,
+     "c": 5.865,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_247",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Turismo",
+   "cas": "Turismo",
+   "w": [
+    "R36"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.702,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.694,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.55,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.756,
+     "f": "S"
+    },
+    "2026": {
+     "p": 100,
+     "c": 5.787,
+     "f": "S"
+    }
+   }
+  },
+  {
+   "key": "um_241",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Veterinaria",
+   "cas": "Veterinaria",
+   "w": [
+    "R14"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.576,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.58,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.6,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.34,
+     "f": ""
+    },
+    "2026": {
+     "p": 90,
+     "c": 11.28,
+     "f": ""
+    }
+   },
+   "fpC": [
+    "765"
+   ]
+  },
+  {
+   "key": "um_249",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Administración y Dirección de Empresas + Derecho",
+   "cas": "Administración y Dirección de Empresas + Derecho",
+   "w": [
+    "R37"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.375,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.266,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.216,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.594,
+     "f": ""
+    },
+    "2026": {
+     "p": 90,
+     "c": 10.749,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_279",
+   "campus": {
+    "eus": "UM · San Javier",
+    "cas": "UM · San Javier"
+   },
+   "eus": "Ciencias de la Actividad Física y del Deporte + Nutrición Humana y Dietética",
+   "cas": "Ciencias de la Actividad Física y del Deporte + Nutrición Humana y Dietética",
+   "w": [
+    "R6"
+   ],
+   "rama": [
+    3,
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.578,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.773,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.67,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.96,
+     "f": ""
+    },
+    "2026": {
+     "p": 20,
+     "c": 9.641,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_286",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Criminología + Seguridad",
+   "cas": "Criminología + Seguridad",
+   "w": [
+    "R7"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.23,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.168,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.784,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.985,
+     "f": ""
+    },
+    "2026": {
+     "p": 25,
+     "c": 9.338,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_280",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Educación Infantil + Educación Primaria",
+   "cas": "Educación Infantil + Educación Primaria",
+   "w": [
+    "R6"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.323,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.072,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.515,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.35,
+     "f": ""
+    },
+    "2026": {
+     "p": 70,
+     "c": 11.565,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_281",
+   "campus": {
+    "eus": "UM · Cartagena",
+    "cas": "UM · Cartagena"
+   },
+   "eus": "Educación Infantil + Educación Primaria (ISEN)",
+   "cas": "Educación Infantil + Educación Primaria (ISEN)",
+   "w": [
+    "R6"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.482,
+     "f": "S"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.278,
+     "f": "S"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.15,
+     "f": "S"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.89,
+     "f": "S"
+    },
+    "2026": {
+     "p": 40,
+     "c": 7.177,
+     "f": "S"
+    }
+   },
+   "note": {
+    "eus": "ISEN Unibertsitate Zentroa (UMri atxikia, Cartagena).",
+    "cas": "Centro Universitario ISEN (adscrito a la UM, Cartagena)."
+   }
+  },
+  {
+   "key": "um_282",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Educación Primaria + Ciencias de la Actividad Física y del Deporte",
+   "cas": "Educación Primaria + Ciencias de la Actividad Física y del Deporte",
+   "w": [
+    "R6"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.666,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.004,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.107,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.2,
+     "f": ""
+    },
+    "2026": {
+     "p": 70,
+     "c": 10.841,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_284",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Matemáticas + Ingeniería Informática",
+   "cas": "Matemáticas + Ingeniería Informática",
+   "w": [
+    "R38"
+   ],
+   "rama": [
+    2,
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 13.104,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.924,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.996,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.924,
+     "f": ""
+    },
+    "2026": {
+     "p": 40,
+     "c": 11.629,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_283",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Matemáticas + Física",
+   "cas": "Matemáticas + Física",
+   "w": [
+    "R39"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 13.651,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.007,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 13.179,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.802,
+     "f": ""
+    },
+    "2026": {
+     "p": 20,
+     "c": 12.755,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "um_267",
+   "campus": {
+    "eus": "UM · Murcia",
+    "cas": "UM · Murcia"
+   },
+   "eus": "Química + Ingeniería Química",
+   "cas": "Química + Ingeniería Química",
+   "w": [
+    "R23"
+   ],
+   "rama": [
+    2,
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.886,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.32,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.349,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.758,
+     "f": ""
+    },
+    "2026": {
+     "p": 20,
+     "c": 10.608,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "upct_510",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Administración y Dirección de Empresas",
+   "cas": "Administración y Dirección de Empresas",
+   "w": [
+    "R40"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 7.167,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.596,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.55,
+     "f": ""
+    },
+    "2026": {
+     "p": 180,
+     "c": 6.65,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_520",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Turismo",
+   "cas": "Turismo",
+   "w": [
+    "R41"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.308,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 5.744,
+     "f": ""
+    },
+    "2026": {
+     "p": 30,
+     "c": 5.45,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_592",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Administración y Dirección de Empresas + Turismo",
+   "cas": "Administración y Dirección de Empresas + Turismo",
+   "w": [
+    "R40"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 8.634,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.466,
+     "f": ""
+    },
+    "2026": {
+     "p": 20,
+     "c": 6.57,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_513",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Arquitectura Naval e Ingeniería de Sistemas Marinos",
+   "cas": "Arquitectura Naval e Ingeniería de Sistemas Marinos",
+   "w": [
+    "R42"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 10.31,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.468,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.116,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 9.325,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_525",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Ciencia e Ingeniería de Datos",
+   "cas": "Ciencia e Ingeniería de Datos",
+   "w": [
+    "R43"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 11.7,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.02,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.133,
+     "f": ""
+    },
+    "2026": {
+     "p": 40,
+     "c": 11.455,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_521",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Diseño Industrial y Desarrollo de Producto",
+   "cas": "Diseño Industrial y Desarrollo de Producto",
+   "w": [
+    "R44"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 10.737,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.542,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.353,
+     "f": ""
+    },
+    "2026": {
+     "p": 25,
+     "c": 11.172,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_519",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Fundamentos de Arquitectura",
+   "cas": "Fundamentos de Arquitectura",
+   "w": [
+    "R45"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 11.1,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.953,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.69,
+     "f": ""
+    },
+    "2026": {
+     "p": 75,
+     "c": 10.404,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_518",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Ingeniería Agroalimentaria y de Sistemas Biológicos",
+   "cas": "Ingeniería Agroalimentaria y de Sistemas Biológicos",
+   "w": [
+    "R46"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 9.507,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.447,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.125,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 7.139,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_524",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Ingeniería Biomédica",
+   "cas": "Ingeniería Biomédica",
+   "w": [
+    "R47"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 13.03,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.871,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.694,
+     "f": ""
+    },
+    "2026": {
+     "p": 25,
+     "c": 12.549,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_516",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Ingeniería Civil",
+   "cas": "Ingeniería Civil",
+   "w": [
+    "R48"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 8.977,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.79,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.986,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 7.41,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_502",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Ingeniería de Edificación",
+   "cas": "Ingeniería de Edificación",
+   "w": [
+    "R45"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 8.396,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.638,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.518,
+     "f": ""
+    },
+    "2026": {
+     "p": 40,
+     "c": 7.777,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_517",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Ingeniería de Recursos Minerales y Energía",
+   "cas": "Ingeniería de Recursos Minerales y Energía",
+   "w": [
+    "R48"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.152,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.39,
+     "f": ""
+    },
+    "2026": {
+     "p": 45,
+     "c": 6.93,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_506",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Ingeniería Eléctrica",
+   "cas": "Ingeniería Eléctrica",
+   "w": [
+    "R49"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 8.53,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.541,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.325,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 8.389,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_507",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Ingeniería Electrónica Industrial y Automática",
+   "cas": "Ingeniería Electrónica Industrial y Automática",
+   "w": [
+    "R49"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 9.337,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.182,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.235,
+     "f": ""
+    },
+    "2026": {
+     "p": 75,
+     "c": 8.683,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_504",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Ingeniería en Sistemas de Telecomunicación",
+   "cas": "Ingeniería en Sistemas de Telecomunicación",
+   "w": [
+    "R50"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 10.17,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.896,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.203,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 8.763,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_512",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Ingeniería en Tecnologías Industriales",
+   "cas": "Ingeniería en Tecnologías Industriales",
+   "w": [
+    "R49"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 11.31,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.019,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.3,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 9.797,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_508",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Ingeniería Mecánica",
+   "cas": "Ingeniería Mecánica",
+   "w": [
+    "R49"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 10.68,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.943,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.786,
+     "f": ""
+    },
+    "2026": {
+     "p": 100,
+     "c": 10.736,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_509",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Ingeniería Química Industrial",
+   "cas": "Ingeniería Química Industrial",
+   "w": [
+    "R49"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 10.56,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.706,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.24,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 8.013,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_505",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Ingeniería Telemática",
+   "cas": "Ingeniería Telemática",
+   "w": [
+    "R50"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 7.713,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.35,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.018,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 7.673,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_590",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Ingeniería Mecánica + Diseño Industrial y Desarrollo de Producto",
+   "cas": "Ingeniería Mecánica + Diseño Industrial y Desarrollo de Producto",
+   "w": [
+    "R44"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 12.63,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.672,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.559,
+     "f": ""
+    },
+    "2026": {
+     "p": 15,
+     "c": 12.853,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_591",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Ingeniería Biomédica + Ingeniería Electrónica Industrial y Automática",
+   "cas": "Ingeniería Biomédica + Ingeniería Electrónica Industrial y Automática",
+   "w": [
+    "R47"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 12.79,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.775,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.732,
+     "f": ""
+    },
+    "2026": {
+     "p": 15,
+     "c": 12.581,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_570",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Programa de Ingeniero/a de Caminos, Canales y Puertos (PARS)",
+   "cas": "Programa de Ingeniero/a de Caminos, Canales y Puertos (PARS)",
+   "w": [
+    "R48"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 9.008,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.856,
+     "f": ""
+    },
+    "2026": {
+     "p": 15,
+     "c": 6.06,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  },
+  {
+   "key": "upct_571",
+   "campus": {
+    "eus": "UPCT · Cartagena",
+    "cas": "UPCT · Cartagena"
+   },
+   "eus": "Programa de Ingeniero/a Industrial (PARS)",
+   "cas": "Programa de Ingeniero/a Industrial (PARS)",
+   "w": [
+    "R49"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 10.304,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.225,
+     "f": ""
+    },
+    "2026": {
+     "p": 20,
+     "c": 10.264,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "UPCT: lehen esleipeneko ebaki-notak (uztaileko \"lista 1\"); UPCTk ez du azken notarik argitaratzen, eta azkena baxuagoa izan ohi da (adib. Ingeniería Civil 2024: 8,790 lehen zerrendan, 5,867 bigarrenean).",
+    "cas": "UPCT: notas de corte de la primera adjudicación (\"lista 1\" de julio); la UPCT no publica la nota final, que suele ser más baja (p. ej., Ingeniería Civil 2024: 8,790 en la primera lista y 5,867 en la segunda)."
+   }
+  }
+ ]
+}
