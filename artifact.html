@@ -515,7 +515,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       grpAuk: 'Aukerakoak (76/2023 Dekretua)', otherSubj: 'Beste bat (ikastetxekoa)…', otherPh: 'Idatzi ikasgaiaren izena',
       s2: 'USaP · sarbide-fasea', s2hint: 'Derrigorrezkoa. Bost azterketen batez bestekoa; gutxienez 4 behar da. Oraindik ez badakizu, utzi hutsik: emaitzetan zenbat behar duzun ikusiko duzu.',
       gazt: 'Gaztelania eta Literatura II', eusk: 'Euskara eta Literatura II', euskEx: 'Euskaratik salbuetsita nago',
-      l2Lang: 'Bigarren atzerriko hizkuntza: zein hizkuntza', lang: 'Atzerriko hizkuntza II', langs: { ingelesa: 'Ingelesa', frantsesa: 'Frantsesa', alemana: 'Alemana', italiera: 'Italiera', portugesa: 'Portugesa' },
+      author: 'Egilea', license: 'Lizentzia', l2Lang: 'Bigarren atzerriko hizkuntza: zein hizkuntza', lang: 'Atzerriko hizkuntza II', langs: { ingelesa: 'Ingelesa', frantsesa: 'Frantsesa', alemana: 'Alemana', italiera: 'Italiera', portugesa: 'Portugesa' },
       hist: 'Aukerakoa', histOpts: { espainiako_historia: 'Espainiako Historia', filosofiaren_historia: 'Filosofiaren Historia' },
       mod: 'Modalitateko ikasgaia',
       sf: 'Sarbide-fasea (SF)',
@@ -679,7 +679,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       grpAuk: 'Optativas (Decreto 76/2023)', otherSubj: 'Otra (propia del centro)…', otherPh: 'Escribe el nombre de la materia',
       s2: 'PAU · fase de acceso', s2hint: 'Obligatoria. Media de los cinco exámenes; hace falta al menos un 4. Si aún no lo sabes, déjalo en blanco: en los resultados verás cuánto necesitas.',
       gazt: 'Lengua Castellana y Literatura II', eusk: 'Euskara y Literatura II', euskEx: 'Estoy exento/a de euskera',
-      l2Lang: 'Segunda lengua extranjera: qué idioma', lang: 'Lengua extranjera II', langs: { ingelesa: 'Inglés', frantsesa: 'Francés', alemana: 'Alemán', italiera: 'Italiano', portugesa: 'Portugués' },
+      author: 'Autor', license: 'Licencia', l2Lang: 'Segunda lengua extranjera: qué idioma', lang: 'Lengua extranjera II', langs: { ingelesa: 'Inglés', frantsesa: 'Francés', alemana: 'Alemán', italiera: 'Italiano', portugesa: 'Portugués' },
       hist: 'A elegir', histOpts: { espainiako_historia: 'Historia de España', filosofiaren_historia: 'Historia de la Filosofía' },
       mod: 'Materia de modalidad',
       sf: 'Fase de acceso (FA)',
@@ -1794,7 +1794,8 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       <div><h3>${L.howT2}</h3>${li(L.how2)}</div>
       <div><h3>${L.howT3}</h3>${li(L.how3)}</div></section>
       <footer><span>${L.disclaimer} ${L.saved}</span>
-      <span>${L.src}: <a href="${D.sources.cuts}" target="_blank" rel="noopener">${L.srcCuts}</a> · <a href="${D.sources.weights}" target="_blank" rel="noopener">${L.srcW}</a> · <a href="${D.sources.guide}" target="_blank" rel="noopener">${L.srcGuide}</a>${[...new Set(S.degrees.map(id => uniOf(DEG[id])).filter(u => u !== 'ehu'))].map(u => ` · ${esc(uShort(u))}: <a href="${UNIS[u].src.cuts}" target="_blank" rel="noopener">${L.srcCutsU}</a>, <a href="${UNIS[u].src.weights}" target="_blank" rel="noopener">${L.srcWU}</a>`).join('')}</span></footer>`;
+      <span>${L.src}: <a href="${D.sources.cuts}" target="_blank" rel="noopener">${L.srcCuts}</a> · <a href="${D.sources.weights}" target="_blank" rel="noopener">${L.srcW}</a> · <a href="${D.sources.guide}" target="_blank" rel="noopener">${L.srcGuide}</a>${[...new Set(S.degrees.map(id => uniOf(DEG[id])).filter(u => u !== 'ehu'))].map(u => ` · ${esc(uShort(u))}: <a href="${UNIS[u].src.cuts}" target="_blank" rel="noopener">${L.srcCutsU}</a>, <a href="${UNIS[u].src.weights}" target="_blank" rel="noopener">${L.srcWU}</a>`).join('')}</span>
+      <span class="author">${L.author}: Luken San Sebastián · <a href="mailto:luken@lasalledonostia.com">luken@lasalledonostia.com</a> · ${L.license}: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.${S.lang === 'eu' ? 'eu' : 'es'}" target="_blank" rel="noopener license">CC BY-NC-SA 4.0</a></span></footer>`;
   }
   const app = document.getElementById('app');
   function renderAll() {
