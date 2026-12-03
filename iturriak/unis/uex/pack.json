@@ -1,0 +1,3340 @@
+{
+ "uni": {
+  "code": "uex",
+  "short": {
+   "eus": "Extremadura",
+   "cas": "Extremadura"
+  },
+  "pub": {
+   "eus": "UExk",
+   "cas": "la UEx"
+  },
+  "name": {
+   "eus": "Extremadurako Unibertsitatea (UEx)",
+   "cas": "Universidad de Extremadura (UEx)"
+  },
+  "comm": {
+   "eus": "Extremadura",
+   "cas": "Extremadura"
+  },
+  "max": 7,
+  "src": {
+   "cuts": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/10/Notas-corte-2026-2027_DEF_20261007.pdf",
+   "weights": "https://alumnado.unex.es/wp-content/uploads/sites/51/2026/05/Cert_CG5_2026_10_1_tabla_ponde_2026-27-28_Tc.report.pdf",
+   "prein": "https://alumnado.unex.es/preinscripcion/"
+  },
+  "fpPrio": false,
+  "fpSrc": "https://secgral.unex.es/wp-content/uploads/sites/29/2026/05/2026_NormativaAdmision_GRADO_UEx_DEF-1.pdf",
+  "checked": "2026-12-03"
+ },
+ "weights": {
+  "R1": {
+   "musika_analisia": 0.1,
+   "arte_eszenikoak": 0.1,
+   "biologia": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "korua": 0.1,
+   "marrazketa_artistikoa": 0.1,
+   "marrazketa_teknikoa_ap": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "geografia": 0.1,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "musika_historia": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.1,
+   "mugimenduak": 0.1,
+   "kimika": 0.1,
+   "teknika_grafikoak": 0.1,
+   "teknologia": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.1
+  },
+  "R2": {
+   "biologia": 0.2,
+   "zientzia_orokorrak": 0.1,
+   "fisika": 0.2,
+   "geografia": 0.1,
+   "geologia": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "R3": {
+   "fisika": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "ingelesa": 0.1,
+   "atzerri2": 0.1
+  },
+  "R4": {
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.1,
+   "atzerri2": 0.1
+  },
+  "R5": {
+   "biologia": 0.2,
+   "zientzia_orokorrak": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "R6": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.1
+  },
+  "R7": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.1
+  },
+  "R8": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "gaztelania": 0.1
+  },
+  "R9": {
+   "arte_eszenikoak": 0.2,
+   "biologia": 0.1,
+   "marrazketa_teknikoa_ap": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "fisika": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.1,
+   "mugimenduak": 0.1,
+   "kimika": 0.1,
+   "teknika_grafikoak": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "R10": {
+   "fisika": 0.2,
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "R11": {
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "R12": {
+   "biologia": 0.1,
+   "zientzia_orokorrak": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.1
+  },
+  "R13": {
+   "fisika": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.2,
+   "kimika": 0.1,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.2,
+   "enpresa": 0.2,
+   "diseinua": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "arte_eszenikoak": 0.1,
+   "biologia": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "R14": {
+   "arte_eszenikoak": 0.1,
+   "zientzia_orokorrak": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.1,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.1,
+   "mugimenduak": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.1,
+   "atzerri2": 0.1
+  },
+  "R15": {
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.1,
+   "atzerri2": 0.1
+  },
+  "R16": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.1,
+   "kimika": 0.2
+  },
+  "R17": {
+   "biologia": 0.2,
+   "zientzia_orokorrak": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "R18": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.1
+  },
+  "R19": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "R20": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "R21": {
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "R22": {
+   "biologia": 0.1,
+   "zientzia_orokorrak": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "R23": {
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "R24": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.1,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.1
+  },
+  "R25": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "R26": {
+   "fisika": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2
+  },
+  "R27": {
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.1,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.1,
+   "kimika": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.1,
+   "atzerri2": 0.1
+  },
+  "R28": {
+   "musika_analisia": 0.1,
+   "arte_eszenikoak": 0.2,
+   "biologia": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "musika_historia": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.1,
+   "ingelesa": 0.1,
+   "atzerri2": 0.1
+  },
+  "R29": {
+   "biologia": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2
+  },
+  "R30": {
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.1,
+   "kimika": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "R31": {
+   "fisika": 0.2,
+   "geografia": 0.1,
+   "geologia": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "R32": {
+   "musika_analisia": 0.1,
+   "arte_eszenikoak": 0.2,
+   "biologia": 0.1,
+   "zientzia_orokorrak": 0.1,
+   "korua": 0.1,
+   "marrazketa_artistikoa": 0.1,
+   "marrazketa_teknikoa_ap": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "geografia": 0.1,
+   "geologia": 0.2,
+   "greziera": 0.1,
+   "musika_historia": 0.1,
+   "artearen_historia": 0.2,
+   "latina": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.1,
+   "mugimenduak": 0.1,
+   "kimika": 0.1,
+   "teknika_grafikoak": 0.1,
+   "teknologia": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.1
+  },
+  "R33": {
+   "arte_eszenikoak": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "literatura_dramatikoa": 0.1,
+   "mate_gz": 0.1,
+   "mugimenduak": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "R34": {
+   "arte_eszenikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "mate_gz": 0.1,
+   "mugimenduak": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "R35": {
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "ingelesa": 0.1,
+   "atzerri2": 0.1
+  },
+  "R36": {
+   "arte_eszenikoak": 0.1,
+   "biologia": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "geografia": 0.2,
+   "geologia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "enpresa": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "diseinua": 0.1,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "R37": {
+   "arte_eszenikoak": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "musika_historia": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "mugimenduak": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "R38": {
+   "arte_eszenikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "mugimenduak": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "R39": {
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.1,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "teknologia": 0.2
+  },
+  "R40": {
+   "fisika": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.1,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "teknologia": 0.2
+  },
+  "R41": {
+   "arte_eszenikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.1,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "literatura_dramatikoa": 0.1,
+   "mate_gz": 0.1,
+   "mugimenduak": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "R42": {
+   "fisika": 0.1,
+   "arte_eszenikoak": 0.1,
+   "biologia": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.1,
+   "kimika": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "R43": {
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "R44": {
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "geografia": 0.1,
+   "geologia": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "teknologia": 0.2
+  }
+ },
+ "degrees": [
+  {
+   "key": "1890",
+   "campus": {
+    "eus": "UEx · Almendralejo",
+    "cas": "UEx · Almendralejo"
+   },
+   "eus": "Educación Primaria + Educación Infantil",
+   "cas": "Educación Primaria + Educación Infantil",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Santa Ana Unibertsitate Zentroa (zentro atxikia, Almendralejo).",
+    "cas": "Centro Universitario Santa Ana (centro adscrito, Almendralejo)."
+   }
+  },
+  {
+   "key": "1808",
+   "campus": {
+    "eus": "UEx · Almendralejo",
+    "cas": "UEx · Almendralejo"
+   },
+   "eus": "Educación Infantil",
+   "cas": "Educación Infantil",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Santa Ana Unibertsitate Zentroa (zentro atxikia, Almendralejo).",
+    "cas": "Centro Universitario Santa Ana (centro adscrito, Almendralejo)."
+   }
+  },
+  {
+   "key": "1809",
+   "campus": {
+    "eus": "UEx · Almendralejo",
+    "cas": "UEx · Almendralejo"
+   },
+   "eus": "Educación Primaria",
+   "cas": "Educación Primaria",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Santa Ana Unibertsitate Zentroa (zentro atxikia, Almendralejo).",
+    "cas": "Centro Universitario Santa Ana (centro adscrito, Almendralejo)."
+   }
+  },
+  {
+   "key": "1813",
+   "campus": {
+    "eus": "UEx · Almendralejo",
+    "cas": "UEx · Almendralejo"
+   },
+   "eus": "Ingeniería de las Industrias Agrarias y Alimentarias",
+   "cas": "Ingeniería de las Industrias Agrarias y Alimentarias",
+   "w": [
+    "R2"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Santa Ana Unibertsitate Zentroa (zentro atxikia, Almendralejo).",
+    "cas": "Centro Universitario Santa Ana (centro adscrito, Almendralejo)."
+   }
+  },
+  {
+   "key": "1807",
+   "campus": {
+    "eus": "UEx · Almendralejo",
+    "cas": "UEx · Almendralejo"
+   },
+   "eus": "Trabajo Social",
+   "cas": "Trabajo Social",
+   "w": [
+    "R3"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Santa Ana Unibertsitate Zentroa (zentro atxikia, Almendralejo).",
+    "cas": "Centro Universitario Santa Ana (centro adscrito, Almendralejo)."
+   }
+  },
+  {
+   "key": "1112",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Administración y Dirección de Empresas",
+   "cas": "Administración y Dirección de Empresas",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": 5.128,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "0120",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Biología",
+   "cas": "Biología",
+   "w": [
+    "R5"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.366,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.789,
+     "f": "E"
+    },
+    "2026": {
+     "p": null,
+     "c": 6.05,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "0136",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Biotecnología",
+   "cas": "Biotecnología",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 11.006,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.778,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.961,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 10.811,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "0516",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Ciencia y Tecnología de los Alimentos",
+   "cas": "Ciencia y Tecnología de los Alimentos",
+   "w": [
+    "R7"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "0121",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Ciencias Ambientales",
+   "cas": "Ciencias Ambientales",
+   "w": [
+    "R8"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "1704",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Comunicación Audiovisual",
+   "cas": "Comunicación Audiovisual",
+   "w": [
+    "R9"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "1199",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Administración y Dirección de Empresas + Derecho",
+   "cas": "Administración y Dirección de Empresas + Derecho",
+   "w": [
+    "R10"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": 5.85,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "1197",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Administración y Dirección de Empresas + Economía",
+   "cas": "Administración y Dirección de Empresas + Economía",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 9.091,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.069,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": 8.575,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "1198",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Administración y Dirección de Empresas + Relaciones Laborales y Recursos Humanos",
+   "cas": "Administración y Dirección de Empresas + Relaciones Laborales y Recursos Humanos",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "0890",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Ingeniería en Tecnologías Industriales + Administración y Dirección de Empresas",
+   "cas": "Ingeniería en Tecnologías Industriales + Administración y Dirección de Empresas",
+   "w": [
+    "R11"
+   ],
+   "h": {
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "0190",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Matemáticas + Estadística",
+   "cas": "Matemáticas + Estadística",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 12.502,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.261,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.536,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 10.364,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "1792",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Periodismo + Comunicación Audiovisual",
+   "cas": "Periodismo + Comunicación Audiovisual",
+   "w": [
+    "R13"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 9.889,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.939,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.375,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 5.8,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "1710",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Documentación y Gestión de la Información Digital",
+   "cas": "Documentación y Gestión de la Información Digital",
+   "w": [
+    "R14"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "1114",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Economía",
+   "cas": "Economía",
+   "w": [
+    "R15"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.669,
+     "f": "E"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "0616",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Educación Infantil",
+   "cas": "Educación Infantil",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 5.028,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.511,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.29,
+     "f": "E"
+    },
+    "2026": {
+     "p": null,
+     "c": 6.94,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "0617",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Educación Primaria",
+   "cas": "Educación Primaria",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 5.575,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 5.57,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.6,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 7.75,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "0210",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Enfermería",
+   "cas": "Enfermería",
+   "w": [
+    "R16"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 11.634,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.695,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.403,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 11.686,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "0130",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Enología",
+   "cas": "Enología",
+   "w": [
+    "R17"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "0129",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Estadística",
+   "cas": "Estadística",
+   "w": [
+    "R18"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "0216",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Fisioterapia",
+   "cas": "Fisioterapia",
+   "w": [
+    "R19"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 10.666,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.87,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.211,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 11.011,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "0140",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Física",
+   "cas": "Física",
+   "w": [
+    "R20"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 10.61,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.946,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.025,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 7.392,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "0817",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Ingeniería Electrónica y Automática (Rama Industrial)",
+   "cas": "Ingeniería Electrónica y Automática (Rama Industrial)",
+   "w": [
+    "R21"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "0816",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Ingeniería Eléctrica (Rama Industrial)",
+   "cas": "Ingeniería Eléctrica (Rama Industrial)",
+   "w": [
+    "R21"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "0513",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Ingeniería Hortofrutícola y Jardinería",
+   "cas": "Ingeniería Hortofrutícola y Jardinería",
+   "w": [
+    "R2"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.454,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "0818",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Ingeniería Mecánica (Rama Industrial)",
+   "cas": "Ingeniería Mecánica (Rama Industrial)",
+   "w": [
+    "R21"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.079,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.539,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 9.911,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "0139",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Ingeniería Química Industrial",
+   "cas": "Ingeniería Química Industrial",
+   "w": [
+    "R22"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "0511",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Ingeniería de las Explotaciones Agropecuarias",
+   "cas": "Ingeniería de las Explotaciones Agropecuarias",
+   "w": [
+    "R2"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": 5.261,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "0512",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Ingeniería de las Industrias Agrarias y Alimentarias",
+   "cas": "Ingeniería de las Industrias Agrarias y Alimentarias",
+   "w": [
+    "R2"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "0828",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Ingeniería en Tecnologías Industriales",
+   "cas": "Ingeniería en Tecnologías Industriales",
+   "w": [
+    "R23"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.45,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 5.788,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "0124",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Matemáticas",
+   "cas": "Matemáticas",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 11.531,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.403,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.252,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 10.711,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "0218",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Medicina",
+   "cas": "Medicina",
+   "w": [
+    "R19"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 12.915,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.945,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.773,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 12.845,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "1709",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Periodismo",
+   "cas": "Periodismo",
+   "w": [
+    "R13"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 5.383,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.797,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": 5.225,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "0624",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Psicología",
+   "cas": "Psicología",
+   "w": [
+    "R24"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 11.474,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.65,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.275,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 11.589,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "0125",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Química",
+   "cas": "Química",
+   "w": [
+    "R25"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 6.69,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.314,
+     "f": "E"
+    },
+    "2026": {
+     "p": null,
+     "c": 7.3,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "1117",
+   "campus": {
+    "eus": "UEx · Badajoz",
+    "cas": "UEx · Badajoz"
+   },
+   "eus": "Relaciones Laborales y Recursos Humanos",
+   "cas": "Relaciones Laborales y Recursos Humanos",
+   "w": [
+    "R26"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "1407",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Administración y Dirección de Empresas",
+   "cas": "Administración y Dirección de Empresas",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "0305",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Administración y Gestión Pública",
+   "cas": "Administración y Gestión Pública",
+   "w": [
+    "R27"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "1010",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Bioquímica",
+   "cas": "Bioquímica",
+   "w": [
+    "R25"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 10.0,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.5,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.703,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 9.928,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "0903",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Ciencias de la Actividad Física y del Deporte",
+   "cas": "Ciencias de la Actividad Física y del Deporte",
+   "w": [
+    "R28"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 10.649,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.864,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.72,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 11.128,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "0310",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Criminología",
+   "cas": "Criminología",
+   "w": [
+    "R29"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 9.664,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.375,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.675,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 10.675,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "0306",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Derecho",
+   "cas": "Derecho",
+   "w": [
+    "R30"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 5.532,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.95,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.125,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 8.953,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "1491",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Administración y Dirección de Empresas + Turismo",
+   "cas": "Administración y Dirección de Empresas + Turismo",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "0391",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Criminología + Derecho",
+   "cas": "Criminología + Derecho",
+   "w": [
+    "R29"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 10.52,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.728,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.128,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 10.289,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "0392",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Derecho + Administración y Dirección de Empresas",
+   "cas": "Derecho + Administración y Dirección de Empresas",
+   "w": [
+    "R10"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 9.047,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.636,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.38,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 5.949,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "1626",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Edificación",
+   "cas": "Edificación",
+   "w": [
+    "R31"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": 5.609,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "0716",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Educación Infantil",
+   "cas": "Educación Infantil",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 5.15,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.856,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.93,
+     "f": "E"
+    },
+    "2026": {
+     "p": null,
+     "c": 5.625,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "0717",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Educación Primaria",
+   "cas": "Educación Primaria",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 7.653,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.93,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.475,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 7.9,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "0724",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Educación Primaria (Mod. Bilingüe Español-Inglés)",
+   "cas": "Educación Primaria (Mod. Bilingüe Español-Inglés)",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "0726",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Educación Social",
+   "cas": "Educación Social",
+   "w": [
+    "R32"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 6.43,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.95,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.33,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 6.53,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "1305",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Enfermería",
+   "cas": "Enfermería",
+   "w": [
+    "R16"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 10.943,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.275,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.952,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 11.05,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "0424",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Estudios Ingleses",
+   "cas": "Estudios Ingleses",
+   "w": [
+    "R33"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 9.293,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.878,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": 5.522,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "0425",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Filología Clásica",
+   "cas": "Filología Clásica",
+   "w": [
+    "R34"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "0426",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Filología Hispánica",
+   "cas": "Filología Hispánica",
+   "w": [
+    "R34"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "1413",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Finanzas y Contabilidad",
+   "cas": "Finanzas y Contabilidad",
+   "w": [
+    "R35"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "0439",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Geografía y Ordenación del Territorio",
+   "cas": "Geografía y Ordenación del Territorio",
+   "w": [
+    "R36"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "0445",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Historia del Arte y Patrimonio Histórico-Artístico",
+   "cas": "Historia del Arte y Patrimonio Histórico-Artístico",
+   "w": [
+    "R37"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "0440",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Historia y Patrimonio Histórico",
+   "cas": "Historia y Patrimonio Histórico",
+   "w": [
+    "R38"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "1640",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Ingeniería Civil",
+   "cas": "Ingeniería Civil",
+   "w": [
+    "R31"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "1648",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Ingeniería de Tecnologías de Telecomunicación",
+   "cas": "Ingeniería de Tecnologías de Telecomunicación",
+   "w": [
+    "R39"
+   ],
+   "h": {
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "1647",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Ingeniería en Informática",
+   "cas": "Ingeniería en Informática",
+   "w": [
+    "R40"
+   ],
+   "h": {
+    "2026": {
+     "p": null,
+     "c": 5.739,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "0430",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Lenguas y Literaturas Modernas - Francés",
+   "cas": "Lenguas y Literaturas Modernas - Francés",
+   "w": [
+    "R41"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "0431",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Lenguas y Literaturas Modernas - Portugués",
+   "cas": "Lenguas y Literaturas Modernas - Portugués",
+   "w": [
+    "R41"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "1306",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Terapia Ocupacional",
+   "cas": "Terapia Ocupacional",
+   "w": [
+    "R19"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 9.268,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.082,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.47,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 8.6,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "1408",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Turismo",
+   "cas": "Turismo",
+   "w": [
+    "R42"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "1006",
+   "campus": {
+    "eus": "UEx · Cáceres",
+    "cas": "UEx · Cáceres"
+   },
+   "eus": "Veterinaria",
+   "cas": "Veterinaria",
+   "w": [
+    "R19"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 11.278,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.394,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.55,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 11.44,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "1592",
+   "campus": {
+    "eus": "UEx · Mérida",
+    "cas": "UEx · Mérida"
+   },
+   "eus": "Ingeniería Telemática en Telecomunicación + Ingeniería Informática en Tecnologías de la Información",
+   "cas": "Ingeniería Telemática en Telecomunicación + Ingeniería Informática en Tecnologías de la Información",
+   "w": [
+    "R39"
+   ],
+   "h": {
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "1511",
+   "campus": {
+    "eus": "UEx · Mérida",
+    "cas": "UEx · Mérida"
+   },
+   "eus": "Enfermería",
+   "cas": "Enfermería",
+   "w": [
+    "R16"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 11.02,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.31,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.785,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 10.99,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "1524",
+   "campus": {
+    "eus": "UEx · Mérida",
+    "cas": "UEx · Mérida"
+   },
+   "eus": "Ingeniería Informática",
+   "cas": "Ingeniería Informática",
+   "w": [
+    "R40"
+   ],
+   "h": {
+    "2026": {
+     "p": null,
+     "c": 6.25,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "1523",
+   "campus": {
+    "eus": "UEx · Mérida",
+    "cas": "UEx · Mérida"
+   },
+   "eus": "Ingeniería de Tecnologías de Telecomunicación",
+   "cas": "Ingeniería de Tecnologías de Telecomunicación",
+   "w": [
+    "R39"
+   ],
+   "h": {
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "1512",
+   "campus": {
+    "eus": "UEx · Mérida",
+    "cas": "UEx · Mérida"
+   },
+   "eus": "Ingeniería en Diseño Industrial y Desarrollo de Productos",
+   "cas": "Ingeniería en Diseño Industrial y Desarrollo de Productos",
+   "w": [
+    "R43"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "1520",
+   "campus": {
+    "eus": "UEx · Mérida",
+    "cas": "UEx · Mérida"
+   },
+   "eus": "Ingeniería en Geoinformación y Geomática",
+   "cas": "Ingeniería en Geoinformación y Geomática",
+   "w": [
+    "R44"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "1209",
+   "campus": {
+    "eus": "UEx · Plasencia",
+    "cas": "UEx · Plasencia"
+   },
+   "eus": "Administración y Dirección de Empresas",
+   "cas": "Administración y Dirección de Empresas",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "1210",
+   "campus": {
+    "eus": "UEx · Plasencia",
+    "cas": "UEx · Plasencia"
+   },
+   "eus": "Enfermería",
+   "cas": "Enfermería",
+   "w": [
+    "R16"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 10.805,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.939,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.79,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 10.74,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "1211",
+   "campus": {
+    "eus": "UEx · Plasencia",
+    "cas": "UEx · Plasencia"
+   },
+   "eus": "Ingeniería Forestal y del Medio Natural",
+   "cas": "Ingeniería Forestal y del Medio Natural",
+   "w": [
+    "R2"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "1212",
+   "campus": {
+    "eus": "UEx · Plasencia",
+    "cas": "UEx · Plasencia"
+   },
+   "eus": "Podología",
+   "cas": "Podología",
+   "w": [
+    "R16"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 6.17,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.116,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.73,
+     "f": ""
+    },
+    "2026": {
+     "p": null,
+     "c": 7.227,
+     "f": ""
+    }
+   }
+  }
+ ]
+}

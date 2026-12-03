@@ -1,0 +1,1665 @@
+{
+ "2023": {
+  "1190": {
+   "n": "Doble Grado en A.D.E. / Derecho",
+   "campus": "B",
+   "v": "#"
+  },
+  "1197": {
+   "n": "Doble Grado en A.D.E. / Economía",
+   "campus": "B",
+   "v": "9.091"
+  },
+  "1198": {
+   "n": "Doble Grado en A.D.E. / Relaciones Laborales y Rec. Humanos",
+   "campus": "B",
+   "v": "#"
+  },
+  "1491": {
+   "n": "Doble Grado en A.D.E. / Turismo",
+   "campus": "C",
+   "v": "#"
+  },
+  "1791": {
+   "n": "Doble Grado en Comunicación Audiovisual / Informac. y Docum.",
+   "campus": "B",
+   "v": "#"
+  },
+  "0391": {
+   "n": "Doble Grado en Criminología / Derecho",
+   "campus": "C",
+   "v": "10.520"
+  },
+  "0390": {
+   "n": "Doble Grado en Derecho / A.D.E.",
+   "campus": "C",
+   "v": "9.047"
+  },
+  "1890": {
+   "n": "Doble Grado en Educación Primaria / Educación Infantil",
+   "campus": "A",
+   "v": "#"
+  },
+  "1591": {
+   "n": "Doble Grado en Ing. Telemática / Ing. Informática",
+   "campus": "M",
+   "v": "#"
+  },
+  "0190": {
+   "n": "Doble Grado en Matemáticas / Estadística",
+   "campus": "B",
+   "v": "12.502"
+  },
+  "1792": {
+   "n": "Doble Grado en Periodismo / Comunicación Audiovisual",
+   "campus": "B",
+   "v": "9.889"
+  },
+  "1793": {
+   "n": "Doble Grado en Periodismo / Información y Documentación",
+   "campus": "B",
+   "v": "#"
+  },
+  "1112": {
+   "n": "Administración y Dirección de Empresas",
+   "campus": "B",
+   "v": "#"
+  },
+  "1407": {
+   "n": "Administración y Dirección de Empresas",
+   "campus": "C",
+   "v": "#"
+  },
+  "1209": {
+   "n": "Administración y Dirección de Empresas",
+   "campus": "P",
+   "v": "#"
+  },
+  "0305": {
+   "n": "Administración y Gestión Pública",
+   "campus": "C",
+   "v": "#"
+  },
+  "0120": {
+   "n": "Biología",
+   "campus": "B",
+   "v": "#"
+  },
+  "1010": {
+   "n": "Bioquímica",
+   "campus": "C",
+   "v": "10.000"
+  },
+  "0136": {
+   "n": "Biotecnología",
+   "campus": "B",
+   "v": "11.006"
+  },
+  "0516": {
+   "n": "Ciencia y Tecnología de los Alimentos",
+   "campus": "B",
+   "v": "#"
+  },
+  "0121": {
+   "n": "Ciencias Ambientales",
+   "campus": "B",
+   "v": "#"
+  },
+  "0903": {
+   "n": "Ciencias de la Actividad Física y del Deporte",
+   "campus": "C",
+   "v": "10.649"
+  },
+  "1704": {
+   "n": "Comunicación Audiovisual",
+   "campus": "B",
+   "v": "#"
+  },
+  "0310": {
+   "n": "Criminología",
+   "campus": "C",
+   "v": "9.664"
+  },
+  "0306": {
+   "n": "Derecho",
+   "campus": "C",
+   "v": "5.532"
+  },
+  "1114": {
+   "n": "Economía",
+   "campus": "B",
+   "v": "#"
+  },
+  "1626": {
+   "n": "Edificación",
+   "campus": "C",
+   "v": "#"
+  },
+  "1808": {
+   "n": "Educación Infantil",
+   "campus": "A",
+   "v": "#"
+  },
+  "0616": {
+   "n": "Educación Infantil",
+   "campus": "B",
+   "v": "[5.028]"
+  },
+  "0716": {
+   "n": "Educación Infantil",
+   "campus": "C",
+   "v": "[5.150]"
+  },
+  "1809": {
+   "n": "Educación Primaria",
+   "campus": "A",
+   "v": "#"
+  },
+  "0617": {
+   "n": "Educación Primaria",
+   "campus": "B",
+   "v": "5.575"
+  },
+  "0717": {
+   "n": "Educación Primaria",
+   "campus": "C",
+   "v": "7.653"
+  },
+  "0724": {
+   "n": "Educación Primaria [Mod. Bilingüe Español-Inglés]",
+   "campus": "C",
+   "v": "#"
+  },
+  "0726": {
+   "n": "Educación Social",
+   "campus": "C",
+   "v": "6.430"
+  },
+  "0210": {
+   "n": "Enfermería",
+   "campus": "B",
+   "v": "11.634"
+  },
+  "1305": {
+   "n": "Enfermería",
+   "campus": "C",
+   "v": "10.943"
+  },
+  "1511": {
+   "n": "Enfermería",
+   "campus": "M",
+   "v": "11.020"
+  },
+  "1210": {
+   "n": "Enfermería",
+   "campus": "P",
+   "v": "10.805"
+  },
+  "0130": {
+   "n": "Enología",
+   "campus": "B",
+   "v": "#"
+  },
+  "0129": {
+   "n": "Estadística",
+   "campus": "B",
+   "v": "#"
+  },
+  "0424": {
+   "n": "Estudios Ingleses",
+   "campus": "C",
+   "v": "9.293"
+  },
+  "0425": {
+   "n": "Filología Clásica",
+   "campus": "C",
+   "v": "#"
+  },
+  "0426": {
+   "n": "Filología Hispánica",
+   "campus": "C",
+   "v": "#"
+  },
+  "1413": {
+   "n": "Finanzas y Contabilidad",
+   "campus": "C",
+   "v": "#"
+  },
+  "0140": {
+   "n": "Física",
+   "campus": "B",
+   "v": "10.610"
+  },
+  "0216": {
+   "n": "Fisioterapia",
+   "campus": "B",
+   "v": "10.666"
+  },
+  "0439": {
+   "n": "Geografía y Ordenación del Territorio",
+   "campus": "C",
+   "v": "#"
+  },
+  "0441": {
+   "n": "Historia del Arte y Patrimonio Histórico-Artístico",
+   "campus": "C",
+   "v": "#"
+  },
+  "0440": {
+   "n": "Historia y Patrimonio Histórico",
+   "campus": "C",
+   "v": "#"
+  },
+  "1706": {
+   "n": "Información y Documentación",
+   "campus": "B",
+   "v": "#"
+  },
+  "1640": {
+   "n": "Ingeniería Civil",
+   "campus": "C",
+   "v": "#"
+  },
+  "0511": {
+   "n": "Ingeniería de las Explotaciones Agropecuarias",
+   "campus": "B",
+   "v": "#"
+  },
+  "1813": {
+   "n": "Ingeniería de las Industrias Agrarias y Alimentarias",
+   "campus": "A",
+   "v": "#"
+  },
+  "0512": {
+   "n": "Ingeniería de las Industrias Agrarias y Alimentarias",
+   "campus": "B",
+   "v": "#"
+  },
+  "1628": {
+   "n": "Ingeniería de Sonido e Imagen en Telecomunicación",
+   "campus": "C",
+   "v": "#"
+  },
+  "0816": {
+   "n": "Ingeniería Eléctrica [Rama Industrial]",
+   "campus": "B",
+   "v": "#"
+  },
+  "0817": {
+   "n": "Ingeniería Electrónica y Automática [Rama Industrial]",
+   "campus": "B",
+   "v": "#"
+  },
+  "1512": {
+   "n": "Ingeniería en Diseño Industrial y Desarrollo de Productos",
+   "campus": "M",
+   "v": "#"
+  },
+  "1520": {
+   "n": "Ingeniería en Geoinformación y Geomática",
+   "campus": "M",
+   "v": "#"
+  },
+  "0828": {
+   "n": "Ingeniería en Tecnologías Industriales",
+   "campus": "B",
+   "v": "#"
+  },
+  "1211": {
+   "n": "Ingeniería Forestal y del Medio Natural",
+   "campus": "P",
+   "v": "#"
+  },
+  "0513": {
+   "n": "Ingeniería Hortofrutícola y Jardinería",
+   "campus": "B",
+   "v": "#"
+  },
+  "1627": {
+   "n": "Ingeniería Informática en Ingeniería de Computadores",
+   "campus": "C",
+   "v": "[5.000]"
+  },
+  "1632": {
+   "n": "Ingeniería Informática en Ingeniería del Software",
+   "campus": "C",
+   "v": "9.886"
+  },
+  "1514": {
+   "n": "Ingeniería Informática en Tecnologías de la Información",
+   "campus": "M",
+   "v": "#"
+  },
+  "0818": {
+   "n": "Ingeniería Mecánica [Rama Industrial]",
+   "campus": "B",
+   "v": "#"
+  },
+  "0139": {
+   "n": "Ingeniería Química Industrial",
+   "campus": "B",
+   "v": "#"
+  },
+  "1515": {
+   "n": "Ingeniería Telemática en Telecomunicación",
+   "campus": "M",
+   "v": "#"
+  },
+  "0430": {
+   "n": "Lenguas y Literaturas Modernas - Francés",
+   "campus": "C",
+   "v": "#"
+  },
+  "0431": {
+   "n": "Lenguas y Literaturas Modernas - Portugués",
+   "campus": "C",
+   "v": "#"
+  },
+  "0124": {
+   "n": "Matemáticas",
+   "campus": "B",
+   "v": "11.531"
+  },
+  "0212": {
+   "n": "Medicina",
+   "campus": "B",
+   "v": "12.915"
+  },
+  "1709": {
+   "n": "Periodismo",
+   "campus": "B",
+   "v": "[5.383]"
+  },
+  "1212": {
+   "n": "Podología",
+   "campus": "P",
+   "v": "6.170"
+  },
+  "0624": {
+   "n": "Psicología",
+   "campus": "B",
+   "v": "11.474"
+  },
+  "0125": {
+   "n": "Química",
+   "campus": "B",
+   "v": "6.690"
+  },
+  "1117": {
+   "n": "Relaciones Laborales y Recursos Humanos",
+   "campus": "B",
+   "v": "#"
+  },
+  "1306": {
+   "n": "Terapia Ocupacional",
+   "campus": "C",
+   "v": "9.268"
+  },
+  "1807": {
+   "n": "Trabajo Social",
+   "campus": "A",
+   "v": "#"
+  },
+  "1408": {
+   "n": "Turismo",
+   "campus": "C",
+   "v": "#"
+  },
+  "1006": {
+   "n": "Veterinaria",
+   "campus": "C",
+   "v": "11.278"
+  }
+ },
+ "2024": {
+  "1199": {
+   "n": "Doble Grado en A.D.E. / Derecho",
+   "campus": "B",
+   "v": "#"
+  },
+  "1197": {
+   "n": "Doble Grado en A.D.E. / Economía",
+   "campus": "B",
+   "v": "[6.069]"
+  },
+  "1492": {
+   "n": "Doble Grado en A.D.E / Ingeniería Informática Ing. Computadores",
+   "campus": "C",
+   "v": "[5.578]"
+  },
+  "1493": {
+   "n": "Doble Grado en A.D.E. / Ingeniería Informática Ing. Software",
+   "campus": "C",
+   "v": "[7.850]"
+  },
+  "1198": {
+   "n": "Doble Grado en A.D.E. / Relac. Laborales y Recursos Humanos",
+   "campus": "B",
+   "v": "#"
+  },
+  "1491": {
+   "n": "Doble Grado en A.D.E. / Turismo",
+   "campus": "C",
+   "v": "#"
+  },
+  "1791": {
+   "n": "Doble Grado en Comunic. Audiovisual / Información y Document.",
+   "campus": "B",
+   "v": "#"
+  },
+  "0391": {
+   "n": "Doble Grado en Criminología / Derecho",
+   "campus": "C",
+   "v": "9.728"
+  },
+  "0392": {
+   "n": "Doble Grado en Derecho / A.D.E.",
+   "campus": "C",
+   "v": "[6.636]"
+  },
+  "1890": {
+   "n": "Doble Grado en Educación Primaria / Educación Infantil",
+   "campus": "A",
+   "v": "#"
+  },
+  "1591": {
+   "n": "Doble Grado en Ing. Telemática / Ing. Informática",
+   "campus": "M",
+   "v": "#"
+  },
+  "0190": {
+   "n": "Doble Grado en Matemáticas / Estadística",
+   "campus": "B",
+   "v": "12.261"
+  },
+  "1792": {
+   "n": "Doble Grado en Periodismo / Comunicación Audiovisual",
+   "campus": "B",
+   "v": "7.939"
+  },
+  "1793": {
+   "n": "Doble Grado en Periodismo / Información y Documentación",
+   "campus": "B",
+   "v": "#"
+  },
+  "1112": {
+   "n": "Administración y Dirección de Empresas",
+   "campus": "B",
+   "v": "#"
+  },
+  "1407": {
+   "n": "Administración y Dirección de Empresas",
+   "campus": "C",
+   "v": "#"
+  },
+  "1209": {
+   "n": "Administración y Dirección de Empresas",
+   "campus": "P",
+   "v": "#"
+  },
+  "0305": {
+   "n": "Administración y Gestión Pública",
+   "campus": "C",
+   "v": "#"
+  },
+  "0120": {
+   "n": "Biología",
+   "campus": "B",
+   "v": "[5.366]"
+  },
+  "1010": {
+   "n": "Bioquímica",
+   "campus": "C",
+   "v": "10.500"
+  },
+  "0136": {
+   "n": "Biotecnología",
+   "campus": "B",
+   "v": "10.778"
+  },
+  "0516": {
+   "n": "Ciencia y Tecnología de los Alimentos",
+   "campus": "B",
+   "v": "#"
+  },
+  "0121": {
+   "n": "Ciencias Ambientales",
+   "campus": "B",
+   "v": "#"
+  },
+  "0903": {
+   "n": "Ciencias de la Actividad Física y del Deporte",
+   "campus": "C",
+   "v": "10.864"
+  },
+  "1704": {
+   "n": "Comunicación Audiovisual",
+   "campus": "B",
+   "v": "#"
+  },
+  "0310": {
+   "n": "Criminología",
+   "campus": "C",
+   "v": "10.375"
+  },
+  "0306": {
+   "n": "Derecho",
+   "campus": "C",
+   "v": "7.950"
+  },
+  "1114": {
+   "n": "Economía",
+   "campus": "B",
+   "v": "#"
+  },
+  "1626": {
+   "n": "Edificación",
+   "campus": "C",
+   "v": "#"
+  },
+  "1808": {
+   "n": "Educación Infantil",
+   "campus": "A",
+   "v": "#"
+  },
+  "0616": {
+   "n": "Educación Infantil",
+   "campus": "B",
+   "v": "[5.511]"
+  },
+  "0716": {
+   "n": "Educación Infantil",
+   "campus": "C",
+   "v": "[5.856]"
+  },
+  "1809": {
+   "n": "Educación Primaria",
+   "campus": "A",
+   "v": "#"
+  },
+  "0617": {
+   "n": "Educación Primaria",
+   "campus": "B",
+   "v": "5.570"
+  },
+  "0717": {
+   "n": "Educación Primaria",
+   "campus": "C",
+   "v": "6.930"
+  },
+  "0724": {
+   "n": "Educación Primaria [Mod. Bilingüe Español-Inglés]",
+   "campus": "C",
+   "v": "#"
+  },
+  "0726": {
+   "n": "Educación Social",
+   "campus": "C",
+   "v": "6.950"
+  },
+  "0210": {
+   "n": "Enfermería",
+   "campus": "B",
+   "v": "11.695"
+  },
+  "1305": {
+   "n": "Enfermería",
+   "campus": "C",
+   "v": "11.275"
+  },
+  "1511": {
+   "n": "Enfermería",
+   "campus": "M",
+   "v": "11.310"
+  },
+  "1210": {
+   "n": "Enfermería",
+   "campus": "P",
+   "v": "10.939"
+  },
+  "0130": {
+   "n": "Enología",
+   "campus": "B",
+   "v": "#"
+  },
+  "0129": {
+   "n": "Estadística",
+   "campus": "B",
+   "v": "#"
+  },
+  "0424": {
+   "n": "Estudios Ingleses",
+   "campus": "C",
+   "v": "9.878"
+  },
+  "0425": {
+   "n": "Filología Clásica",
+   "campus": "C",
+   "v": "#"
+  },
+  "0426": {
+   "n": "Filología Hispánica",
+   "campus": "C",
+   "v": "#"
+  },
+  "1413": {
+   "n": "Finanzas y Contabilidad",
+   "campus": "C",
+   "v": "#"
+  },
+  "0140": {
+   "n": "Física",
+   "campus": "B",
+   "v": "10.946"
+  },
+  "0216": {
+   "n": "Fisioterapia",
+   "campus": "B",
+   "v": "10.870"
+  },
+  "0439": {
+   "n": "Geografía y Ordenación del Territorio",
+   "campus": "C",
+   "v": "#"
+  },
+  "0441": {
+   "n": "Historia del Arte y Patrimonio Histórico-Artístico",
+   "campus": "C",
+   "v": "#"
+  },
+  "0440": {
+   "n": "Historia y Patrimonio Histórico",
+   "campus": "C",
+   "v": "#"
+  },
+  "1706": {
+   "n": "Información y Documentación",
+   "campus": "B",
+   "v": "#"
+  },
+  "1640": {
+   "n": "Ingeniería Civil",
+   "campus": "C",
+   "v": "#"
+  },
+  "0511": {
+   "n": "Ingeniería de las Explotaciones Agropecuarias",
+   "campus": "B",
+   "v": "#"
+  },
+  "1813": {
+   "n": "Ingeniería de las Industrias Agrarias y Alimentarias",
+   "campus": "A",
+   "v": "#"
+  },
+  "0512": {
+   "n": "Ingeniería de las Industrias Agrarias y Alimentarias",
+   "campus": "B",
+   "v": "#"
+  },
+  "1628": {
+   "n": "Ingeniería de Sonido e Imagen en Telecomunicación",
+   "campus": "C",
+   "v": "#"
+  },
+  "0816": {
+   "n": "Ingeniería Eléctrica [Rama Industrial]",
+   "campus": "B",
+   "v": "#"
+  },
+  "0817": {
+   "n": "Ingeniería Electrónica y Automática [Rama Industrial]",
+   "campus": "B",
+   "v": "#"
+  },
+  "1512": {
+   "n": "Ingeniería en Diseño Industrial y Desarrollo de Productos",
+   "campus": "M",
+   "v": "#"
+  },
+  "1520": {
+   "n": "Ingeniería en Geoinformación y Geomática",
+   "campus": "M",
+   "v": "#"
+  },
+  "0828": {
+   "n": "Ingeniería en Tecnologías Industriales",
+   "campus": "B",
+   "v": "#"
+  },
+  "1211": {
+   "n": "Ingeniería Forestal y del Medio Natural",
+   "campus": "P",
+   "v": "#"
+  },
+  "0513": {
+   "n": "Ingeniería Hortofrutícola y Jardinería",
+   "campus": "B",
+   "v": "[5.454]"
+  },
+  "1627": {
+   "n": "Ingeniería Informática en Ingeniería de Computadores",
+   "campus": "C",
+   "v": "6.024"
+  },
+  "1632": {
+   "n": "Ingeniería Informática en Ingeniería del Software",
+   "campus": "C",
+   "v": "10.364"
+  },
+  "1514": {
+   "n": "Ingeniería Informática en Tecnologías de la Información",
+   "campus": "M",
+   "v": "#"
+  },
+  "0818": {
+   "n": "Ingeniería Mecánica [Rama Industrial]",
+   "campus": "B",
+   "v": "6.079"
+  },
+  "0139": {
+   "n": "Ingeniería Química Industrial",
+   "campus": "B",
+   "v": "#"
+  },
+  "1515": {
+   "n": "Ingeniería Telemática en Telecomunicación",
+   "campus": "M",
+   "v": "#"
+  },
+  "0430": {
+   "n": "Lenguas y Literaturas Modernas - Francés",
+   "campus": "C",
+   "v": "#"
+  },
+  "0431": {
+   "n": "Lenguas y Literaturas Modernas - Portugués",
+   "campus": "C",
+   "v": "#"
+  },
+  "0124": {
+   "n": "Matemáticas",
+   "campus": "B",
+   "v": "11.403"
+  },
+  "0212": {
+   "n": "Medicina",
+   "campus": "B",
+   "v": "12.945"
+  },
+  "1709": {
+   "n": "Periodismo",
+   "campus": "B",
+   "v": "[5.797]"
+  },
+  "1212": {
+   "n": "Podología",
+   "campus": "P",
+   "v": "6.116"
+  },
+  "0624": {
+   "n": "Psicología",
+   "campus": "B",
+   "v": "11.650"
+  },
+  "0125": {
+   "n": "Química",
+   "campus": "B",
+   "v": "#"
+  },
+  "1117": {
+   "n": "Relaciones Laborales y Recursos Humanos",
+   "campus": "B",
+   "v": "#"
+  },
+  "1306": {
+   "n": "Terapia Ocupacional",
+   "campus": "C",
+   "v": "9.082"
+  },
+  "1807": {
+   "n": "Trabajo Social",
+   "campus": "A",
+   "v": "#"
+  },
+  "1408": {
+   "n": "Turismo",
+   "campus": "C",
+   "v": "#"
+  },
+  "1006": {
+   "n": "Veterinaria",
+   "campus": "C",
+   "v": "11.394"
+  }
+ },
+ "2025": {
+  "1199": {
+   "n": "Doble Grado en A.D.E. / Derecho",
+   "campus": "B",
+   "v": "#"
+  },
+  "1197": {
+   "n": "Doble Grado en A.D.E. / Economía",
+   "campus": "B",
+   "v": "#"
+  },
+  "1492": {
+   "n": "Doble Grado en A.D.E / Ingeniería Informática Ing. Computadores",
+   "campus": "C",
+   "v": "#"
+  },
+  "1493": {
+   "n": "Doble Grado en A.D.E. / Ingeniería Informática Ing. Software",
+   "campus": "C",
+   "v": "[5.691]"
+  },
+  "1198": {
+   "n": "Doble Grado en A.D.E. / Relac. Laborales y Recursos Humanos",
+   "campus": "B",
+   "v": "#"
+  },
+  "1491": {
+   "n": "Doble Grado en A.D.E. / Turismo",
+   "campus": "C",
+   "v": "#"
+  },
+  "1791": {
+   "n": "Doble Grado en Comunic. Audiovisual / Información y Document.",
+   "campus": "B",
+   "v": "#"
+  },
+  "0391": {
+   "n": "Doble Grado en Criminología / Derecho",
+   "campus": "C",
+   "v": "9.128"
+  },
+  "0392": {
+   "n": "Doble Grado en Derecho / A.D.E.",
+   "campus": "C",
+   "v": "7.380"
+  },
+  "1890": {
+   "n": "Doble Grado en Educación Primaria / Educación Infantil",
+   "campus": "A",
+   "v": "#"
+  },
+  "1591": {
+   "n": "Doble Grado en Ing. Telemática / Ing. Informática",
+   "campus": "M",
+   "v": "[5.624]"
+  },
+  "0890": {
+   "n": "Doble Grado en Ingeniería en Tecnologías Industriales / Grado en Ade",
+   "campus": null,
+   "v": "#"
+  },
+  "0190": {
+   "n": "Doble Grado en Matemáticas / Estadística",
+   "campus": "B",
+   "v": "11.536"
+  },
+  "1792": {
+   "n": "Doble Grado en Periodismo / Comunicación Audiovisual",
+   "campus": "B",
+   "v": "9.375"
+  },
+  "1793": {
+   "n": "Doble Grado en Periodismo / Información y Documentación",
+   "campus": "B",
+   "v": "#"
+  },
+  "1112": {
+   "n": "Administración y Dirección de Empresas",
+   "campus": "B",
+   "v": "#"
+  },
+  "1407": {
+   "n": "Administración y Dirección de Empresas",
+   "campus": "C",
+   "v": "#"
+  },
+  "1209": {
+   "n": "Administración y Dirección de Empresas",
+   "campus": "P",
+   "v": "#"
+  },
+  "0305": {
+   "n": "Administración y Gestión Pública",
+   "campus": "C",
+   "v": "#"
+  },
+  "0120": {
+   "n": "Biología",
+   "campus": "B",
+   "v": "[5.789]"
+  },
+  "1010": {
+   "n": "Bioquímica",
+   "campus": "C",
+   "v": "10.703"
+  },
+  "0136": {
+   "n": "Biotecnología",
+   "campus": "B",
+   "v": "9.961"
+  },
+  "0516": {
+   "n": "Ciencia y Tecnología de los Alimentos",
+   "campus": "B",
+   "v": "#"
+  },
+  "0121": {
+   "n": "Ciencias Ambientales",
+   "campus": "B",
+   "v": "#"
+  },
+  "0903": {
+   "n": "Ciencias de la Actividad Física y del Deporte",
+   "campus": "C",
+   "v": "10.720"
+  },
+  "1704": {
+   "n": "Comunicación Audiovisual",
+   "campus": "B",
+   "v": "#"
+  },
+  "0310": {
+   "n": "Criminología",
+   "campus": "C",
+   "v": "10.675"
+  },
+  "0306": {
+   "n": "Derecho",
+   "campus": "C",
+   "v": "9.125"
+  },
+  "1114": {
+   "n": "Economía",
+   "campus": "B",
+   "v": "[5.669]"
+  },
+  "1626": {
+   "n": "Edificación",
+   "campus": "C",
+   "v": "#"
+  },
+  "1808": {
+   "n": "Educación Infantil",
+   "campus": "A",
+   "v": "#"
+  },
+  "0616": {
+   "n": "Educación Infantil",
+   "campus": "B",
+   "v": "[5.290]"
+  },
+  "0716": {
+   "n": "Educación Infantil",
+   "campus": "C",
+   "v": "[5.930]"
+  },
+  "1809": {
+   "n": "Educación Primaria",
+   "campus": "A",
+   "v": "#"
+  },
+  "0617": {
+   "n": "Educación Primaria",
+   "campus": "B",
+   "v": "6.600"
+  },
+  "0717": {
+   "n": "Educación Primaria",
+   "campus": "C",
+   "v": "7.475"
+  },
+  "0724": {
+   "n": "Educación Primaria [Mod. Bilingüe Español-Inglés]",
+   "campus": "C",
+   "v": "#"
+  },
+  "0726": {
+   "n": "Educación Social",
+   "campus": "C",
+   "v": "7.330"
+  },
+  "0210": {
+   "n": "Enfermería",
+   "campus": "B",
+   "v": "11.403"
+  },
+  "1305": {
+   "n": "Enfermería",
+   "campus": "C",
+   "v": "10.952"
+  },
+  "1511": {
+   "n": "Enfermería",
+   "campus": "M",
+   "v": "10.785"
+  },
+  "1210": {
+   "n": "Enfermería",
+   "campus": "P",
+   "v": "10.790"
+  },
+  "0130": {
+   "n": "Enología",
+   "campus": "B",
+   "v": "#"
+  },
+  "0129": {
+   "n": "Estadística",
+   "campus": "B",
+   "v": "#"
+  },
+  "0424": {
+   "n": "Estudios Ingleses",
+   "campus": "C",
+   "v": "#"
+  },
+  "0425": {
+   "n": "Filología Clásica",
+   "campus": "C",
+   "v": "#"
+  },
+  "0426": {
+   "n": "Filología Hispánica",
+   "campus": "C",
+   "v": "#"
+  },
+  "1413": {
+   "n": "Finanzas y Contabilidad",
+   "campus": "C",
+   "v": "#"
+  },
+  "0140": {
+   "n": "Física",
+   "campus": "B",
+   "v": "9.025"
+  },
+  "0216": {
+   "n": "Fisioterapia",
+   "campus": "B",
+   "v": "11.211"
+  },
+  "0439": {
+   "n": "Geografía y Ordenación del Territorio",
+   "campus": "C",
+   "v": "#"
+  },
+  "0441": {
+   "n": "Historia del Arte y Patrimonio Histórico-Artístico",
+   "campus": "C",
+   "v": "#"
+  },
+  "0440": {
+   "n": "Historia y Patrimonio Histórico",
+   "campus": "C",
+   "v": "#"
+  },
+  "1706": {
+   "n": "Información y Documentación",
+   "campus": "B",
+   "v": "#"
+  },
+  "1640": {
+   "n": "Ingeniería Civil",
+   "campus": "C",
+   "v": "#"
+  },
+  "0511": {
+   "n": "Ingeniería de las Explotaciones Agropecuarias",
+   "campus": "B",
+   "v": "#"
+  },
+  "1813": {
+   "n": "Ingeniería de las Industrias Agrarias y Alimentarias",
+   "campus": "A",
+   "v": "#"
+  },
+  "0512": {
+   "n": "Ingeniería de las Industrias Agrarias y Alimentarias",
+   "campus": "B",
+   "v": "#"
+  },
+  "1628": {
+   "n": "Ingeniería de Sonido e Imagen en Telecomunicación",
+   "campus": "C",
+   "v": "#"
+  },
+  "0816": {
+   "n": "Ingeniería Eléctrica [Rama Industrial]",
+   "campus": "B",
+   "v": "#"
+  },
+  "0817": {
+   "n": "Ingeniería Electrónica y Automática [Rama Industrial]",
+   "campus": "B",
+   "v": "#"
+  },
+  "1512": {
+   "n": "Ingeniería en Diseño Industrial y Desarrollo de Productos",
+   "campus": "M",
+   "v": "#"
+  },
+  "1520": {
+   "n": "Ingeniería en Geoinformación y Geomática",
+   "campus": "M",
+   "v": "#"
+  },
+  "0828": {
+   "n": "Ingeniería en Tecnologías Industriales",
+   "campus": "B",
+   "v": "7.450"
+  },
+  "1211": {
+   "n": "Ingeniería Forestal y del Medio Natural",
+   "campus": "P",
+   "v": "#"
+  },
+  "0513": {
+   "n": "Ingeniería Hortofrutícola y Jardinería",
+   "campus": "B",
+   "v": "#"
+  },
+  "1627": {
+   "n": "Ingeniería Informática en Ingeniería de Computadores",
+   "campus": "C",
+   "v": "6.460"
+  },
+  "1632": {
+   "n": "Ingeniería Informática en Ingeniería del Software",
+   "campus": "C",
+   "v": "9.700"
+  },
+  "1514": {
+   "n": "Ingeniería Informática en Tecnologías de la Información",
+   "campus": "M",
+   "v": "[5.257]"
+  },
+  "0818": {
+   "n": "Ingeniería Mecánica [Rama Industrial]",
+   "campus": "B",
+   "v": "7.539"
+  },
+  "0139": {
+   "n": "Ingeniería Química Industrial",
+   "campus": "B",
+   "v": "#"
+  },
+  "1515": {
+   "n": "Ingeniería Telemática en Telecomunicación",
+   "campus": "M",
+   "v": "#"
+  },
+  "0430": {
+   "n": "Lenguas y Literaturas Modernas - Francés",
+   "campus": "C",
+   "v": "#"
+  },
+  "0431": {
+   "n": "Lenguas y Literaturas Modernas - Portugués",
+   "campus": "C",
+   "v": "#"
+  },
+  "0124": {
+   "n": "Matemáticas",
+   "campus": "B",
+   "v": "11.252"
+  },
+  "0218": {
+   "n": "Medicina",
+   "campus": "B",
+   "v": "12.773"
+  },
+  "1709": {
+   "n": "Periodismo",
+   "campus": "B",
+   "v": "#"
+  },
+  "1212": {
+   "n": "Podología",
+   "campus": "P",
+   "v": "7.730"
+  },
+  "0624": {
+   "n": "Psicología",
+   "campus": "B",
+   "v": "11.275"
+  },
+  "0125": {
+   "n": "Química",
+   "campus": "B",
+   "v": "[5.314]"
+  },
+  "1117": {
+   "n": "Relaciones Laborales y Recursos Humanos",
+   "campus": "B",
+   "v": "#"
+  },
+  "1306": {
+   "n": "Terapia Ocupacional",
+   "campus": "C",
+   "v": "8.470"
+  },
+  "1807": {
+   "n": "Trabajo Social",
+   "campus": "A",
+   "v": "#"
+  },
+  "1408": {
+   "n": "Turismo",
+   "campus": "C",
+   "v": "#"
+  },
+  "1006": {
+   "n": "Veterinaria",
+   "campus": "C",
+   "v": "11.550"
+  }
+ },
+ "2026": {
+  "1592": {
+   "n": "Doble Gr Ing Tec Telec -Men Telemátic- / Gr Ing Infor -Men Tec Infor",
+   "campus": null,
+   "v": "#"
+  },
+  "1199": {
+   "n": "Doble Grado en A.D.E. / Derecho",
+   "campus": "B",
+   "v": "[5.850]"
+  },
+  "1197": {
+   "n": "Doble Grado en A.D.E. / Economía",
+   "campus": "B",
+   "v": "8.575"
+  },
+  "1198": {
+   "n": "Doble Grado en A.D.E. / Relac. Laborales y Recursos Humanos",
+   "campus": "B",
+   "v": "#"
+  },
+  "1491": {
+   "n": "Doble Grado en A.D.E. / Turismo",
+   "campus": "C",
+   "v": "#"
+  },
+  "0391": {
+   "n": "Doble Grado en Criminología / Derecho",
+   "campus": "C",
+   "v": "10.289"
+  },
+  "0392": {
+   "n": "Doble Grado en Derecho / A.D.E.",
+   "campus": "C",
+   "v": "5.949"
+  },
+  "1890": {
+   "n": "Doble Grado en Educación Primaria / Educación Infantil",
+   "campus": "A",
+   "v": "#"
+  },
+  "0890": {
+   "n": "Doble Grado en Ingeniería en Tecnologías Industriales / Grado en Ade",
+   "campus": null,
+   "v": "#"
+  },
+  "0190": {
+   "n": "Doble Grado en Matemáticas / Estadística",
+   "campus": "B",
+   "v": "10.364"
+  },
+  "1792": {
+   "n": "Doble Grado en Periodismo / Comunicación Audiovisual",
+   "campus": "B",
+   "v": "5.800"
+  },
+  "1112": {
+   "n": "Administración y Dirección de Empresas",
+   "campus": "B",
+   "v": "[5.128]"
+  },
+  "1407": {
+   "n": "Administración y Dirección de Empresas",
+   "campus": "C",
+   "v": "#"
+  },
+  "1209": {
+   "n": "Administración y Dirección de Empresas",
+   "campus": "P",
+   "v": "#"
+  },
+  "0305": {
+   "n": "Administración y Gestión Pública",
+   "campus": "C",
+   "v": "#"
+  },
+  "0120": {
+   "n": "Biología",
+   "campus": "B",
+   "v": "6.050"
+  },
+  "1010": {
+   "n": "Bioquímica",
+   "campus": "C",
+   "v": "9.928"
+  },
+  "0136": {
+   "n": "Biotecnología",
+   "campus": "B",
+   "v": "10.811"
+  },
+  "0516": {
+   "n": "Ciencia y Tecnología de los Alimentos",
+   "campus": "B",
+   "v": "#"
+  },
+  "0121": {
+   "n": "Ciencias Ambientales",
+   "campus": "B",
+   "v": "#"
+  },
+  "0903": {
+   "n": "Ciencias de la Actividad Física y del Deporte",
+   "campus": "C",
+   "v": "11.128"
+  },
+  "1704": {
+   "n": "Comunicación Audiovisual",
+   "campus": "B",
+   "v": "#"
+  },
+  "0310": {
+   "n": "Criminología",
+   "campus": "C",
+   "v": "10.675"
+  },
+  "0306": {
+   "n": "Derecho",
+   "campus": "C",
+   "v": "8.953"
+  },
+  "1710": {
+   "n": "Documentación y Gestión de la Información Digital",
+   "campus": "B",
+   "v": "#"
+  },
+  "1114": {
+   "n": "Economía",
+   "campus": "B",
+   "v": "[5.000]"
+  },
+  "1626": {
+   "n": "Edificación",
+   "campus": "C",
+   "v": "[5.609]"
+  },
+  "1808": {
+   "n": "Educación Infantil",
+   "campus": "A",
+   "v": "#"
+  },
+  "0616": {
+   "n": "Educación Infantil",
+   "campus": "B",
+   "v": "6.940"
+  },
+  "0716": {
+   "n": "Educación Infantil",
+   "campus": "C",
+   "v": "[5.625]"
+  },
+  "1809": {
+   "n": "Educación Primaria",
+   "campus": "A",
+   "v": "#"
+  },
+  "0617": {
+   "n": "Educación Primaria",
+   "campus": "B",
+   "v": "7.750"
+  },
+  "0717": {
+   "n": "Educación Primaria",
+   "campus": "C",
+   "v": "7.900"
+  },
+  "0724": {
+   "n": "Educación Primaria [Mod. Bilingüe Español-Inglés]",
+   "campus": "C",
+   "v": "#"
+  },
+  "0726": {
+   "n": "Educación Social",
+   "campus": "C",
+   "v": "6.530"
+  },
+  "0210": {
+   "n": "Enfermería",
+   "campus": "B",
+   "v": "11.686"
+  },
+  "1305": {
+   "n": "Enfermería",
+   "campus": "C",
+   "v": "11.050"
+  },
+  "1511": {
+   "n": "Enfermería",
+   "campus": "M",
+   "v": "10.990"
+  },
+  "1210": {
+   "n": "Enfermería",
+   "campus": "P",
+   "v": "10.740"
+  },
+  "0130": {
+   "n": "Enología",
+   "campus": "B",
+   "v": "#"
+  },
+  "0129": {
+   "n": "Estadística",
+   "campus": "B",
+   "v": "#"
+  },
+  "0424": {
+   "n": "Estudios Ingleses",
+   "campus": "C",
+   "v": "[5.522]"
+  },
+  "0425": {
+   "n": "Filología Clásica",
+   "campus": "C",
+   "v": "#"
+  },
+  "0426": {
+   "n": "Filología Hispánica",
+   "campus": "C",
+   "v": "#"
+  },
+  "1413": {
+   "n": "Finanzas y Contabilidad",
+   "campus": "C",
+   "v": "#"
+  },
+  "0140": {
+   "n": "Física",
+   "campus": "B",
+   "v": "7.392"
+  },
+  "0216": {
+   "n": "Fisioterapia",
+   "campus": "B",
+   "v": "11.011"
+  },
+  "0439": {
+   "n": "Geografía y Ordenación del Territorio",
+   "campus": "C",
+   "v": "#"
+  },
+  "0445": {
+   "n": "Historia del Arte y Patrimonio Histórico-Artístico",
+   "campus": "C",
+   "v": "#"
+  },
+  "0440": {
+   "n": "Historia y Patrimonio Histórico",
+   "campus": "C",
+   "v": "#"
+  },
+  "1640": {
+   "n": "Ingeniería Civil",
+   "campus": "C",
+   "v": "#"
+  },
+  "0511": {
+   "n": "Ingeniería de las Explotaciones Agropecuarias",
+   "campus": "B",
+   "v": "[5.261]"
+  },
+  "1813": {
+   "n": "Ingeniería de las Industrias Agrarias y Alimentarias",
+   "campus": "A",
+   "v": "#"
+  },
+  "0512": {
+   "n": "Ingeniería de las Industrias Agrarias y Alimentarias",
+   "campus": "B",
+   "v": "#"
+  },
+  "1648": {
+   "n": "Ingeniería de Tecnologías de Telecomunicación",
+   "campus": "C",
+   "v": "#"
+  },
+  "1523": {
+   "n": "Ingeniería de Tecnologías de Telecomunicación",
+   "campus": "M",
+   "v": "#"
+  },
+  "0816": {
+   "n": "Ingeniería Eléctrica [Rama Industrial]",
+   "campus": "B",
+   "v": "#"
+  },
+  "0817": {
+   "n": "Ingeniería Electrónica y Automática [Rama Industrial]",
+   "campus": "B",
+   "v": "#"
+  },
+  "1512": {
+   "n": "Ingeniería en Diseño Industrial y Desarrollo de Productos",
+   "campus": "M",
+   "v": "#"
+  },
+  "1520": {
+   "n": "Ingeniería en Geoinformación y Geomática",
+   "campus": "M",
+   "v": "#"
+  },
+  "1647": {
+   "n": "Ingeniería en Informática",
+   "campus": "C",
+   "v": "5.739"
+  },
+  "0828": {
+   "n": "Ingeniería en Tecnologías Industriales",
+   "campus": "B",
+   "v": "5.788"
+  },
+  "1211": {
+   "n": "Ingeniería Forestal y del Medio Natural",
+   "campus": "P",
+   "v": "#"
+  },
+  "0513": {
+   "n": "Ingeniería Hortofrutícola y Jardinería",
+   "campus": "B",
+   "v": "#"
+  },
+  "1524": {
+   "n": "Ingeniería Informática",
+   "campus": "M",
+   "v": "6.250"
+  },
+  "0818": {
+   "n": "Ingeniería Mecánica [Rama Industrial]",
+   "campus": "B",
+   "v": "9.911"
+  },
+  "0139": {
+   "n": "Ingeniería Química Industrial",
+   "campus": "B",
+   "v": "#"
+  },
+  "0430": {
+   "n": "Lenguas y Literaturas Modernas - Francés",
+   "campus": "C",
+   "v": "#"
+  },
+  "0431": {
+   "n": "Lenguas y Literaturas Modernas - Portugués",
+   "campus": "C",
+   "v": "#"
+  },
+  "0124": {
+   "n": "Matemáticas",
+   "campus": "B",
+   "v": "10.711"
+  },
+  "0218": {
+   "n": "Medicina",
+   "campus": "B",
+   "v": "12.845"
+  },
+  "1709": {
+   "n": "Periodismo",
+   "campus": "B",
+   "v": "[5.225]"
+  },
+  "1212": {
+   "n": "Podología",
+   "campus": "P",
+   "v": "7.227"
+  },
+  "0624": {
+   "n": "Psicología",
+   "campus": "B",
+   "v": "11.589"
+  },
+  "0125": {
+   "n": "Química",
+   "campus": "B",
+   "v": "7.300"
+  },
+  "1117": {
+   "n": "Relaciones Laborales y Recursos Humanos",
+   "campus": "B",
+   "v": "#"
+  },
+  "1306": {
+   "n": "Terapia Ocupacional",
+   "campus": "C",
+   "v": "8.600"
+  },
+  "1807": {
+   "n": "Trabajo Social",
+   "campus": "A",
+   "v": "#"
+  },
+  "1408": {
+   "n": "Turismo",
+   "campus": "C",
+   "v": "#"
+  },
+  "1006": {
+   "n": "Veterinaria",
+   "campus": "C",
+   "v": "11.440"
+  }
+ }
+}

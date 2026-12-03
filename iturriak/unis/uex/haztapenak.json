@@ -1,0 +1,1294 @@
+[
+ {
+  "name": "Grado en Biología",
+  "w": {
+   "biologia": 0.2,
+   "zientzia_orokorrak": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Bioquímica",
+  "w": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Biotecnología",
+  "w": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Ciencia y Tecnología de los Alimentos",
+  "w": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Ciencias Ambientales",
+  "w": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "gaztelania": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Enología",
+  "w": {
+   "biologia": 0.2,
+   "zientzia_orokorrak": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Estadística",
+  "w": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Física",
+  "w": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Matemáticas",
+  "w": {
+   "biologia": 0.1,
+   "zientzia_orokorrak": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Química",
+  "w": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Doble Grado en: Matemáticas / Estadística",
+  "w": {
+   "biologia": 0.1,
+   "zientzia_orokorrak": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Administración y Dirección de Empresas",
+  "w": {
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.1,
+   "atzerri2": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Administración y Gestión Pública",
+  "w": {
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.1,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.1,
+   "kimika": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.1,
+   "atzerri2": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Ciencias de la Actividad Física y del Deporte",
+  "w": {
+   "musika_analisia": 0.1,
+   "arte_eszenikoak": 0.2,
+   "biologia": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "musika_historia": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.1,
+   "ingelesa": 0.1,
+   "atzerri2": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Comunicación Audiovisual",
+  "w": {
+   "arte_eszenikoak": 0.2,
+   "biologia": 0.1,
+   "marrazketa_teknikoa_ap": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "fisika": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.1,
+   "mugimenduak": 0.1,
+   "kimika": 0.1,
+   "teknika_grafikoak": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Criminología",
+  "w": {
+   "biologia": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Derecho",
+  "w": {
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.1,
+   "kimika": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Documentación y Gestión de la Información Digital",
+  "w": {
+   "arte_eszenikoak": 0.1,
+   "zientzia_orokorrak": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.1,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.1,
+   "mugimenduak": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.1,
+   "atzerri2": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Economía",
+  "w": {
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.1,
+   "atzerri2": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Educación Infantil",
+  "w": {
+   "musika_analisia": 0.1,
+   "arte_eszenikoak": 0.1,
+   "biologia": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "korua": 0.1,
+   "marrazketa_artistikoa": 0.1,
+   "marrazketa_teknikoa_ap": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "geografia": 0.1,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "musika_historia": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.1,
+   "mugimenduak": 0.1,
+   "kimika": 0.1,
+   "teknika_grafikoak": 0.1,
+   "teknologia": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Educación Primaria",
+  "w": {
+   "musika_analisia": 0.1,
+   "arte_eszenikoak": 0.1,
+   "biologia": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "korua": 0.1,
+   "marrazketa_artistikoa": 0.1,
+   "marrazketa_teknikoa_ap": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "geografia": 0.1,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "musika_historia": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.1,
+   "mugimenduak": 0.1,
+   "kimika": 0.1,
+   "teknika_grafikoak": 0.1,
+   "teknologia": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Ed. Primaria [Mod. Bilingüe Español-Inglés]",
+  "w": {
+   "musika_analisia": 0.1,
+   "arte_eszenikoak": 0.1,
+   "biologia": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "korua": 0.1,
+   "marrazketa_artistikoa": 0.1,
+   "marrazketa_teknikoa_ap": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "geografia": 0.1,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "musika_historia": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.1,
+   "mugimenduak": 0.1,
+   "kimika": 0.1,
+   "teknika_grafikoak": 0.1,
+   "teknologia": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Educación Social",
+  "w": {
+   "musika_analisia": 0.1,
+   "arte_eszenikoak": 0.2,
+   "biologia": 0.1,
+   "zientzia_orokorrak": 0.1,
+   "korua": 0.1,
+   "marrazketa_artistikoa": 0.1,
+   "marrazketa_teknikoa_ap": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "geografia": 0.1,
+   "geologia": 0.2,
+   "greziera": 0.1,
+   "musika_historia": 0.1,
+   "artearen_historia": 0.2,
+   "latina": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.1,
+   "mugimenduak": 0.1,
+   "kimika": 0.1,
+   "teknika_grafikoak": 0.1,
+   "teknologia": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Finanzas y Contabilidad",
+  "w": {
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "ingelesa": 0.1,
+   "atzerri2": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Periodismo",
+  "w": {
+   "arte_eszenikoak": 0.1,
+   "biologia": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "diseinua": 0.2,
+   "enpresa": 0.2,
+   "fisika": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.2,
+   "kimika": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Psicología",
+  "w": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "greziera": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "espainiako_historia": 0.1,
+   "filosofiaren_historia": 0.1,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Relaciones Laborales y Recursos Humanos",
+  "w": {
+   "fisika": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Trabajo Social",
+  "w": {
+   "fisika": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "ingelesa": 0.1,
+   "atzerri2": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Turismo",
+  "w": {
+   "fisika": 0.1,
+   "arte_eszenikoak": 0.1,
+   "biologia": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.1,
+   "kimika": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Doble Grado en: A.D.E. / Derecho",
+  "w": {
+   "fisika": 0.2,
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Doble Grado en: A.D.E. / Economía",
+  "w": {
+   "fisika": 0.2,
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.1,
+   "atzerri2": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Doble Grado en: A.D.E. / Rel. Labor. y Rec. Humanos",
+  "w": {
+   "fisika": 0.2,
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.1,
+   "atzerri2": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Doble Grado en: A.D.E. / Turismo",
+  "w": {
+   "fisika": 0.2,
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.1,
+   "atzerri2": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Doble Grado en: Derecho / A.D.E.",
+  "w": {
+   "fisika": 0.2,
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Doble Grado en: Criminología / Derecho",
+  "w": {
+   "biologia": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Doble Grado en: Ed. Primaria / Ed. Infantil",
+  "w": {
+   "musika_analisia": 0.1,
+   "arte_eszenikoak": 0.1,
+   "biologia": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "korua": 0.1,
+   "marrazketa_artistikoa": 0.1,
+   "marrazketa_teknikoa_ap": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "diseinua": 0.1,
+   "enpresa": 0.1,
+   "fisika": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "geografia": 0.1,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "musika_historia": 0.1,
+   "artearen_historia": 0.1,
+   "latina": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.1,
+   "mugimenduak": 0.1,
+   "kimika": 0.1,
+   "teknika_grafikoak": 0.1,
+   "teknologia": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Doble Grado en: Periodismo / Comunic. Audiovisual",
+  "w": {
+   "fisika": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.2,
+   "kimika": 0.1,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "espainiako_historia": 0.2,
+   "enpresa": 0.2,
+   "diseinua": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "arte_eszenikoak": 0.1,
+   "biologia": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Edificación",
+  "w": {
+   "fisika": 0.2,
+   "geografia": 0.1,
+   "geologia": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Ingeniería Civil",
+  "w": {
+   "fisika": 0.2,
+   "geografia": 0.1,
+   "geologia": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Ingeniería de las Explotaciones Agropec.",
+  "w": {
+   "fisika": 0.2,
+   "geografia": 0.1,
+   "geologia": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "biologia": 0.2,
+   "zientzia_orokorrak": 0.1,
+   "teknologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Ingeniería de Tecnologías deTelecomunicación",
+  "w": {
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.1,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "teknologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Ingeniería Eléctrica [Rama Industrial]",
+  "w": {
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Ing. Electrónica y Automática [Rama Indus.]",
+  "w": {
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Ing. en Diseño Industr. y Desarr. de Productos",
+  "w": {
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Ingeniería en Geoinformación y Geomática",
+  "w": {
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "geografia": 0.1,
+   "geologia": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "teknologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Ingeniería en Tecnologías Industriales",
+  "w": {
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Ingeniería Forestal y del Medio Natural",
+  "w": {
+   "biologia": 0.2,
+   "zientzia_orokorrak": 0.1,
+   "fisika": 0.2,
+   "geografia": 0.1,
+   "geologia": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Ingeniería Hortofrutícola y Jardinería",
+  "w": {
+   "biologia": 0.2,
+   "zientzia_orokorrak": 0.1,
+   "fisika": 0.2,
+   "geografia": 0.1,
+   "geologia": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Ingeniería Industrias Agrarias y Alimentarias",
+  "w": {
+   "biologia": 0.2,
+   "zientzia_orokorrak": 0.1,
+   "fisika": 0.2,
+   "geografia": 0.1,
+   "geologia": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Ingeniería Informática",
+  "w": {
+   "fisika": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.1,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "teknologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Ingeniería Mecánica [Rama Industrial]",
+  "w": {
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Ingeniería Química Industrial",
+  "w": {
+   "biologia": 0.1,
+   "zientzia_orokorrak": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Doble Grado en: Ing. Telec -Telemática / Informática - Tecn. Inf.",
+  "w": {
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.1,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "teknologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Doble Grado en: ITI / ADE",
+  "w": {
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "teknologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Estudios Ingleses",
+  "w": {
+   "arte_eszenikoak": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "literatura_dramatikoa": 0.1,
+   "mate_gz": 0.1,
+   "mugimenduak": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Filología Clásica",
+  "w": {
+   "arte_eszenikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "mate_gz": 0.1,
+   "mugimenduak": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Filología Hispánica",
+  "w": {
+   "arte_eszenikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "mate_gz": 0.1,
+   "mugimenduak": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Geografía y Ordenación del Territorio",
+  "w": {
+   "arte_eszenikoak": 0.1,
+   "biologia": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "geografia": 0.2,
+   "geologia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "enpresa": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "diseinua": 0.1,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Historia del Arte y Patrimonio Hist.-Artístico",
+  "w": {
+   "arte_eszenikoak": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "musika_historia": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "mugimenduak": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.2,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Historia y Patrimonio Histórico",
+  "w": {
+   "arte_eszenikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "mugimenduak": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Lenguas y Literaturas Modernas - Francés",
+  "w": {
+   "arte_eszenikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.1,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "literatura_dramatikoa": 0.1,
+   "mate_gz": 0.1,
+   "mugimenduak": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Lenguas y Literaturas Modernas - Portugués",
+  "w": {
+   "arte_eszenikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.1,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "literatura_dramatikoa": 0.1,
+   "mate_gz": 0.1,
+   "mugimenduak": 0.1,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1,
+   "gaztelania": 0.2,
+   "ingelesa": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Enfermería",
+  "w": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.1,
+   "kimika": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Fisioterapia",
+  "w": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Medicina",
+  "w": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Podología",
+  "w": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.1,
+   "kimika": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Terapia Ocupacional",
+  "w": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Grado en Veterinaria",
+  "w": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "langs": null
+ }
+]
