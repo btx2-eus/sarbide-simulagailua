@@ -37,6 +37,7 @@ python3 sortu.py        # → pack.json (eta gradu bakoitzaren urteak pantailan)
   - 1. hizkuntza: hirurak berdinak → `atzerri1`; bestela ingelesa → `ingelesa` eta frantsesa/alemanaren txikiena → `atzerri1` (aplikazioak handiena hartzen du, beraz ingelesa duenak ingelesarena).
   - 2. hizkuntza → `atzerri2` = frantsesa eta alemanaren txikiena (Euskadin 2. hizkuntza ia beti frantsesa edo alemana).
   - Hizkuntzak bat ez datozen graduetan oharra benetako balioekin.
+  - 2. hizkuntza: `atzerri2`-ren balioa ez duten hizkuntzak → `atzerri2~<hizkuntza>` (ingelesa, frantsesa, alemana, italiera, portugesa; gelaxka hutsa = 0). Ikasleak onarpen-fasean hizkuntza aukeratzen du (`sortu.py`-ko `l2w`).
 - Taulan ez dagoen gradu bikoitz berria (Pedagogía + Educación Social, 2026): bi graduen haztapenen maximoa, oharrarekin (`COMBO`).
 
 ## LHko lehentasuna

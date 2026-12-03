@@ -519,7 +519,11 @@
 "fisika": 0.2,
 "geologia": 0.1,
 "kimika": 0.2,
-"atzerri2": 0.1
+"atzerri2": 0.1,
+"atzerri2~alemana": 0,
+"atzerri2~italiera": 0,
+"atzerri2~portugesa": 0,
+"atzerri2~ingelesa": 0
 },
 "R34": {
 "matematika": 0.2,
@@ -528,7 +532,11 @@
 "fisika": 0.2,
 "geologia": 0.1,
 "kimika": 0.2,
-"atzerri2": 0.1
+"atzerri2": 0.1,
+"atzerri2~alemana": 0,
+"atzerri2~italiera": 0,
+"atzerri2~portugesa": 0,
+"atzerri2~ingelesa": 0
 },
 "R35": {
 "matematika": 0.2,
@@ -574,7 +582,11 @@
 "biologia": 0.2,
 "fisika": 0.2,
 "geologia": 0.1,
-"kimika": 0.2
+"kimika": 0.2,
+"atzerri2~alemana": 0,
+"atzerri2~italiera": 0,
+"atzerri2~portugesa": 0,
+"atzerri2~ingelesa": 0
 },
 "R40": {
 "matematika": 0.2,
@@ -911,7 +923,11 @@
 "kimika": 0.2,
 "teknologia": 0.2,
 "atzerri2": 0.1,
-"zientzia_orokorrak": 0.2
+"zientzia_orokorrak": 0.2,
+"atzerri2~alemana": 0,
+"atzerri2~italiera": 0,
+"atzerri2~portugesa": 0,
+"atzerri2~ingelesa": 0
 },
 "R61": {
 "arte_eszenikoak": 0.1,
@@ -1270,7 +1286,11 @@
 "espainiako_historia@adm": 0.2,
 "kimika": 0.2,
 "teknologia": 0.2,
-"atzerri2": 0.1
+"atzerri2": 0.1,
+"atzerri2~alemana": 0,
+"atzerri2~italiera": 0,
+"atzerri2~portugesa": 0,
+"atzerri2~ingelesa": 0
 },
 "R76": {
 "marrazketa_teknikoa": 0.1,

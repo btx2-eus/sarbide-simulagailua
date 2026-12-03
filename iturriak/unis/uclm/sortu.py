@@ -89,6 +89,9 @@ def val(s):
     return (float(m.group(1) + '.' + m.group(2)), m.group(3)) if m else None
 
 
+L2N = {'en': 'ingelesa', 'fr': 'frantsesa', 'de': 'alemana', 'it': 'italiera', 'pt': 'portugesa'}
+
+
 def main():
     rows = [l.split('|') for l in open(os.path.join(HERE, 'ebakiak.txt'), encoding='utf-8').read().splitlines()
             if l and not l.startswith('#')]
@@ -167,15 +170,19 @@ def main():
                     'Historia + Geografía, Desarrollo Territorial y Sostenibilidad': 'Historia + Geografía, Desarrollo Territorial y Sostenibilidad',
                     }.get(disp, disp)
             slug = '_'.join(w[:5] for w in k.split())[:40].rstrip('_')
-            d = {'key': f"{plain(town)[:3]}_{slug}", 'campus': {'eus': f'UCLM · {town}', 'cas': f'UCLM · {town}'},
-                 'eus': disp, 'cas': disp, 'w': [wrow(h['w'])], 'h': hist}
-            notes = []
             lg = h.get('langs')
+            ww = dict(h['w'])
+            if lg:  # 2. hizkuntza hizkuntzaka: 'atzerri2' (= min(frantsesa, alemana)) ez bezalakoak → 'atzerri2~<hizkuntza>'
+                gen = ww.get('atzerri2', 0)
+                ww.update({f'atzerri2~{L2N[c]}': v for c, v in lg.items() if v != gen})
+            d = {'key': f"{plain(town)[:3]}_{slug}", 'campus': {'eus': f'UCLM · {town}', 'cas': f'UCLM · {town}'},
+                 'eus': disp, 'cas': disp, 'w': [wrow(ww)], 'h': hist}
+            notes = []
             if lg:
                 nm = {'en': ('ingelesa', 'inglés'), 'fr': ('frantsesa', 'francés'), 'de': ('alemana', 'alemán'), 'it': ('italiera', 'italiano')}
                 part = lambda i: ' · '.join(f"{nm[c][i]} {('%.1f' % lg[c]).replace('.', ',') if lg[c] else '—'}" for c in ('en', 'fr', 'de', 'it'))
-                notes.append((f'2. atzerriko hizkuntza hizkuntzaren arabera haztatzen da: {part(0)}. Simulagailuak frantsesa/alemana hartzen ditu.',
-                              f'La 2.ª lengua extranjera pondera según el idioma: {part(1)}. El simulador toma francés/alemán.'))
+                notes.append((f'2. atzerriko hizkuntza hizkuntzaren arabera haztatzen da: {part(0)}. Simulagailuak aukeratzen duzun hizkuntzaren balioa erabiltzen du.',
+                              f'La 2.ª lengua extranjera pondera según el idioma: {part(1)}. El simulador usa el del idioma que elijas.'))
             if notes:
                 d['note'] = {'eus': ' '.join(a for a, _ in notes), 'cas': ' '.join(b for _, b in notes)}
             degrees.append(d)

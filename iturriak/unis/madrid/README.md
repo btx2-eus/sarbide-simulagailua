@@ -25,7 +25,7 @@ python3 sortu.py            # → pack.json + lotura.json (gradua → haztapen-l
 
 - "Parámetros de ponderación de las materias de modalidad en las universidades públicas madrileñas 2027-2028" (Madrilgo Erkidegoa, 2026-11-10). Matrize handia: gradua (unibertsitatea) × 27 ikasgai. `haztapenak.py`-k balioak x-posizioaren arabera zutabeari esleitzen dizkio (zutabeak beti leku berean).
 - **Filosofiaren Historia / Espainiako Historia**: "sólo de fase de admisión" → `filosofiaren_historia@adm` / `espainiako_historia@adm` gakoak. Txantiloian, `@adm` gakoak onarpen-faseko azterketekin bakarrik bat egiten dute (`examOf`); sarbide-fasekoak ez du haztatzen.
-- (1) oharra: Filosofiaren Historia bakarrik (Psikologia UAM, URJC). (2) oharra: bigarren atzerriko hizkuntza, frantsesa bakarrik → graduaren oharra (gure ereduak ez daki zein hizkuntza den).
+- (1) oharra: Filosofiaren Historia bakarrik (Psikologia UAM, URJC). (2) oharra: bigarren atzerriko hizkuntza, frantsesa bakarrik → graduaren oharra eta `atzerri2~<hizkuntza>: 0` beste hizkuntzetarako (ikasleak onarpen-fasean hizkuntza aukeratzen du).
 - "Lengua Extranjera adicional" → `atzerri2`.
 - Gradu bikoitz batzuk bi adarretan agertzen dira; bi lerroak desberdinak badira, koefiziente altuena (`conflicts` JSONean: Ing. Informática - Matemáticas UAM).
 - Lotura: unibertsitatea + izenaren osagaiak (laburdurak zabalduta: ADE, Admón., RR.HH., Ing.…; gradu bikoitzak multzo gisa, ordena axola gabe; UC3M "A y B"). Automatikoki lotzen ez direnak `MAP`-en (aipamenak, PARS, Máster bikoitzak, titulu internazionalak…). `lotura.json`-en dago gradu bakoitzaren lerroa; berrikusi urtero.

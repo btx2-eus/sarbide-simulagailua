@@ -68,6 +68,19 @@ DISPLAY = {
 LANGN = {'en': ('ingelesa', 'inglés'), 'fr': ('frantsesa', 'francés'), 'de': ('alemana', 'alemán')}
 
 
+def l2w(h):
+    """2. atzerriko hizkuntza hizkuntzaka: 'atzerri2' (= min(frantsesa, alemana)) ez bezalakoak → 'atzerri2~<hizkuntza>'.
+    Italiera eta portugesa: `it_pt` (gelaxka hutsa = 0)."""
+    w = dict(h['w'])
+    gen = w.get('atzerri2', 0)
+    l2 = (h.get('langs') or {}).get('2') or {'en': gen, 'fr': gen, 'de': gen}
+    ip = h.get('it_pt') or {}
+    vals = {'ingelesa': l2['en'], 'frantsesa': l2['fr'], 'alemana': l2['de'],
+            'italiera': ip.get('LE2_it', 0), 'portugesa': ip.get('LE2_pt', 0)}
+    w.update({f'atzerri2~{k}': v for k, v in vals.items() if v != gen})
+    return w
+
+
 def plain(s):
     s = unicodedata.normalize('NFD', s.lower())
     return ''.join(c for c in s if unicodedata.category(c) != 'Mn')
@@ -162,7 +175,7 @@ def main():
         disp = DISPLAY.get(name, name)
         d = {'key': slug(disp + ('_' + town if name == 'Enfermería' else '')),
              'campus': {'eus': f'Uniovi · {town}', 'cas': f'Uniovi · {town}'},
-             'eus': disp, 'cas': disp, 'w': [wrow(h['w'])], 'h': hist}
+             'eus': disp, 'cas': disp, 'w': [wrow(l2w(h))], 'h': hist}
         notes = []
         if re.search(r'\(2\)', r['n']):
             notes.append(('Zentro publiko atxikia (Gijóngo Erizaintza Fakultatea).', 'Centro adscrito público (Facultad de Enfermería de Gijón).'))
@@ -175,9 +188,9 @@ def main():
         if lg:
             part = lambda k, ln: ' · '.join(f'{LANGN[c][ln]} {fmt(lg[k][c])}' for c in ('en', 'fr', 'de'))
             notes.append((f'Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: {part("1", 0)}. '
-                          f'2. atzerriko hizkuntza: {part("2", 0)}. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.',
+                          f'2. atzerriko hizkuntza: {part("2", 0)}. Simulagailuak aukeratzen duzun 2. hizkuntzaren balioa erabiltzen du.',
                           f'Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: {part("1", 1)}. '
-                          f'2.ª lengua extranjera: {part("2", 1)}. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán.'))
+                          f'2.ª lengua extranjera: {part("2", 1)}. El simulador usa el valor del idioma que elijas como 2.ª lengua.'))
         if notes:
             d['note'] = {'eus': ' '.join(a for a, _ in notes), 'cas': ' '.join(b for _, b in notes)}
         degrees.append(d)

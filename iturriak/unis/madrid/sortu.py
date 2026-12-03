@@ -215,7 +215,10 @@ def main():
             'fpSrc': 'https://www.ucm.es/file/acuerdo-universidades-dum-26-27?ver=',
             'checked': '2026-12-01',
         },
-        'weights': {row: weights[wk] for wk, row in used.items()},
+        # (2) oharra: 2. atzerriko hizkuntza, frantsesa bakarrik → beste hizkuntzak 0
+        'weights': {row: {**weights[wk], **({f'atzerri2~{l}': 0 for l in ('alemana', 'italiera', 'portugesa', 'ingelesa')}
+                                             if '2' in notes.get(wk, []) and 'atzerri2' in weights[wk] else {})}
+                    for wk, row in used.items()},
         'degrees': degs,
     }
     json.dump(pack, open(os.path.join(HERE, 'pack.json'), 'w'), ensure_ascii=False, indent=0)

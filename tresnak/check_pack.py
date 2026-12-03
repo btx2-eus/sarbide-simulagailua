@@ -36,6 +36,10 @@ def check(pack, subject_ids, years=YEARS):
     W = pack.get('weights') or {}
     for row, w in W.items():
         for s, v in w.items():
+            # 'atzerri2~<hizkuntza>': 2. atzerriko hizkuntzaren balioa hizkuntza horretarako (0 barne), 'atzerri2'-ren ordez
+            if re.fullmatch(r'atzerri2~(frantsesa|alemana|italiera|portugesa|ingelesa)', s):
+                if v not in COEFS | {0}: err.append(f'weights.{row}.{s}: coefficient {v} not 0/0.1/0.2')
+                continue
             if s.removesuffix('@adm') not in subject_ids: err.append(f'weights.{row}: unknown subject {s!r}')  # '@adm': only when taken in the admission phase
             if v not in COEFS: err.append(f'weights.{row}.{s}: coefficient {v} not 0.1/0.2')
     keys = set()

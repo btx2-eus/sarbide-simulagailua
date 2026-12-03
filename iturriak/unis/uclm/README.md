@@ -35,7 +35,7 @@ python3 sortu.py        # ebakiak.txt + haztapenak.json → pack.json (eta gradu
 - Iturria: "Parámetros de ponderación para estudiantes que superen la PAU · Admisión a estudios de Grado. Curso 2027/28 y curso 2028/29" (Secretaría General), `pdf/ponderaciones_2027-28.pdf`.
 - `haztapenak.py`: orri bakarra; ezkerrean campus bakoitzeko "X"-ak, eskuinean ikasgai-zutabeak goiburu biratuekin → 67 errenkada, 32 zutabe, 852 zenbaki.
 - PDFaren metadatuek `pdftotext -bbox` hausten dute: script-ak lehenik `pdftocairo -pdf`-rekin berridazten du aldi baterako fitxategi batean.
-- Hizkuntzak: "Segunda Lengua Extranjera II: X" zutabe bananduak → `atzerri2` = frantsesa eta alemanaren txikiena. Bat ez datorren kasu bakarra (RRLL y Desarrollo de RRHH: ingelesa eta italiera 0,2, frantsesa eta alemana 0) graduaren oharrean.
+- Hizkuntzak: "Segunda Lengua Extranjera II: X" zutabe bananduak → `atzerri2` = frantsesa eta alemanaren txikiena. Bat ez datorren kasu bakarra (RRLL y Desarrollo de RRHH: ingelesa eta italiera 0,2, frantsesa eta alemana 0) → `atzerri2~ingelesa` / `atzerri2~italiera` (hizkuntzaren araberako balioa; ikaslea onarpen-fasean hizkuntza aukeratzen du) eta graduaren oharra.
 - Izen desberdinak `WALIAS`-en (haztapen-taula → plazak) eta `PALIAS`-en (Power BI → plazak). Haztapen-errenkada guztiak erabiltzen dira.
 
 ## LHko lehentasuna

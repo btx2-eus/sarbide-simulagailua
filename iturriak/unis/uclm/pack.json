@@ -241,7 +241,9 @@
    "enpresa": 0.2,
    "geografia": 0.2,
    "greziera": 0.1,
-   "artearen_historia": 0.1
+   "artearen_historia": 0.1,
+   "atzerri2~ingelesa": 0.2,
+   "atzerri2~italiera": 0.2
   },
   "R18": {
    "biologia": 0.1,
@@ -1497,8 +1499,8 @@
     }
    },
    "note": {
-    "eus": "2. atzerriko hizkuntza hizkuntzaren arabera haztatzen da: ingelesa 0,2 · frantsesa — · alemana — · italiera 0,2. Simulagailuak frantsesa/alemana hartzen ditu.",
-    "cas": "La 2.ª lengua extranjera pondera según el idioma: inglés 0,2 · francés — · alemán — · italiano 0,2. El simulador toma francés/alemán."
+    "eus": "2. atzerriko hizkuntza hizkuntzaren arabera haztatzen da: ingelesa 0,2 · frantsesa — · alemana — · italiera 0,2. Simulagailuak aukeratzen duzun hizkuntzaren balioa erabiltzen du.",
+    "cas": "La 2.ª lengua extranjera pondera según el idioma: inglés 0,2 · francés — · alemán — · italiano 0,2. El simulador usa el del idioma que elijas."
    }
   },
   {
@@ -2116,8 +2118,8 @@
     }
    },
    "note": {
-    "eus": "2. atzerriko hizkuntza hizkuntzaren arabera haztatzen da: ingelesa 0,2 · frantsesa — · alemana — · italiera 0,2. Simulagailuak frantsesa/alemana hartzen ditu.",
-    "cas": "La 2.ª lengua extranjera pondera según el idioma: inglés 0,2 · francés — · alemán — · italiano 0,2. El simulador toma francés/alemán."
+    "eus": "2. atzerriko hizkuntza hizkuntzaren arabera haztatzen da: ingelesa 0,2 · frantsesa — · alemana — · italiera 0,2. Simulagailuak aukeratzen duzun hizkuntzaren balioa erabiltzen du.",
+    "cas": "La 2.ª lengua extranjera pondera según el idioma: inglés 0,2 · francés — · alemán — · italiano 0,2. El simulador usa el del idioma que elijas."
    }
   },
   {
@@ -2831,8 +2833,8 @@
     }
    },
    "note": {
-    "eus": "2. atzerriko hizkuntza hizkuntzaren arabera haztatzen da: ingelesa 0,2 · frantsesa — · alemana — · italiera 0,2. Simulagailuak frantsesa/alemana hartzen ditu.",
-    "cas": "La 2.ª lengua extranjera pondera según el idioma: inglés 0,2 · francés — · alemán — · italiano 0,2. El simulador toma francés/alemán."
+    "eus": "2. atzerriko hizkuntza hizkuntzaren arabera haztatzen da: ingelesa 0,2 · frantsesa — · alemana — · italiera 0,2. Simulagailuak aukeratzen duzun hizkuntzaren balioa erabiltzen du.",
+    "cas": "La 2.ª lengua extranjera pondera según el idioma: inglés 0,2 · francés — · alemán — · italiano 0,2. El simulador usa el del idioma que elijas."
    }
   },
   {

@@ -225,7 +225,8 @@
    "mate_gz": 0.2,
    "enpresa": 0.2,
    "geografia": 0.1,
-   "ingelesa": 0.2
+   "ingelesa": 0.2,
+   "atzerri2~ingelesa": 0.2
   },
   "R18": {
    "filosofiaren_historia": 0.1,
@@ -240,7 +241,8 @@
    "oinarri_artistikoak": 0.1,
    "teknika_grafikoak": 0.1,
    "mugimenduak": 0.1,
-   "ingelesa": 0.1
+   "ingelesa": 0.1,
+   "atzerri2~ingelesa": 0.1
   },
   "R19": {
    "matematika": 0.2,
@@ -249,7 +251,10 @@
    "geografia": 0.2,
    "ingelesa": 0.2,
    "atzerri1": 0.1,
-   "atzerri2": 0.1
+   "atzerri2": 0.1,
+   "atzerri2~ingelesa": 0.2,
+   "atzerri2~italiera": 0,
+   "atzerri2~portugesa": 0
   },
   "R20": {
    "filosofiaren_historia": 0.2,
@@ -263,7 +268,8 @@
    "geologia": 0.1,
    "kimika": 0.1,
    "teknologia": 0.1,
-   "ingelesa": 0.2
+   "ingelesa": 0.2,
+   "atzerri2~ingelesa": 0.2
   },
   "R21": {
    "filosofiaren_historia": 0.2,
@@ -272,7 +278,8 @@
    "enpresa": 0.2,
    "ingelesa": 0.2,
    "atzerri1": 0.1,
-   "atzerri2": 0.1
+   "atzerri2": 0.1,
+   "atzerri2~ingelesa": 0.2
   },
   "R22": {
    "filosofiaren_historia": 0.2,
@@ -283,7 +290,8 @@
    "geografia": 0.1,
    "ingelesa": 0.2,
    "atzerri1": 0.1,
-   "atzerri2": 0.1
+   "atzerri2": 0.1,
+   "atzerri2~ingelesa": 0.2
   },
   "R23": {
    "filosofiaren_historia": 0.2,
@@ -299,7 +307,8 @@
    "biologia": 0.2,
    "ingelesa": 0.2,
    "atzerri1": 0.1,
-   "atzerri2": 0.1
+   "atzerri2": 0.1,
+   "atzerri2~ingelesa": 0.2
   },
   "R24": {
    "filosofiaren_historia": 0.2,
@@ -326,7 +335,8 @@
    "mate_gz": 0.2,
    "enpresa": 0.2,
    "geografia": 0.2,
-   "ingelesa": 0.2
+   "ingelesa": 0.2,
+   "atzerri2~ingelesa": 0.2
   },
   "R26": {
    "espainiako_historia": 0.1,
@@ -339,7 +349,9 @@
    "oinarri_artistikoak": 0.1,
    "mugimenduak": 0.1,
    "geografia": 0.1,
-   "ingelesa": 0.2
+   "ingelesa": 0.2,
+   "atzerri2~ingelesa": 0.2,
+   "atzerri2~frantsesa": 0.2
   },
   "R27": {
    "filosofiaren_historia": 0.2,
@@ -372,7 +384,10 @@
    "artearen_historia": 0.2,
    "ingelesa": 0.2,
    "atzerri1": 0.1,
-   "atzerri2": 0.1
+   "atzerri2": 0.1,
+   "atzerri2~ingelesa": 0.2,
+   "atzerri2~italiera": 0,
+   "atzerri2~portugesa": 0
   },
   "R30": {
    "matematika": 0.2,
@@ -1337,8 +1352,8 @@
     }
    },
    "note": {
-    "eus": "Ibilbide elebiduna du (ingelesa). Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
-    "cas": "Tiene itinerario bilingüe (inglés). Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés — · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés — · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+    "eus": "Ibilbide elebiduna du (ingelesa). Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. Simulagailuak aukeratzen duzun 2. hizkuntzaren balioa erabiltzen du.",
+    "cas": "Tiene itinerario bilingüe (inglés). Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés — · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés — · alemán —. El simulador usa el valor del idioma que elijas como 2.ª lengua."
    }
   },
   {
@@ -1370,8 +1385,8 @@
     }
    },
    "note": {
-    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,1 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa 0,1 · frantsesa — · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
-    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,1 · francés — · alemán —. 2.ª lengua extranjera: inglés 0,1 · francés — · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,1 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa 0,1 · frantsesa — · alemana —. Simulagailuak aukeratzen duzun 2. hizkuntzaren balioa erabiltzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,1 · francés — · alemán —. 2.ª lengua extranjera: inglés 0,1 · francés — · alemán —. El simulador usa el valor del idioma que elijas como 2.ª lengua."
    }
   },
   {
@@ -1408,8 +1423,8 @@
     }
    },
    "note": {
-    "eus": "Ibilbide elebiduna du (ingelesa). Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
-    "cas": "Tiene itinerario bilingüe (inglés). Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. 2.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+    "eus": "Ibilbide elebiduna du (ingelesa). Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. Simulagailuak aukeratzen duzun 2. hizkuntzaren balioa erabiltzen du.",
+    "cas": "Tiene itinerario bilingüe (inglés). Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. 2.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. El simulador usa el valor del idioma que elijas como 2.ª lengua."
    }
   },
   {
@@ -1446,8 +1461,8 @@
     }
    },
    "note": {
-    "eus": "Ibilbide elebiduna du (ingelesa). Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
-    "cas": "Tiene itinerario bilingüe (inglés). Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés — · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés — · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+    "eus": "Ibilbide elebiduna du (ingelesa). Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. Simulagailuak aukeratzen duzun 2. hizkuntzaren balioa erabiltzen du.",
+    "cas": "Tiene itinerario bilingüe (inglés). Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés — · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés — · alemán —. El simulador usa el valor del idioma que elijas como 2.ª lengua."
    }
   },
   {
@@ -1479,8 +1494,8 @@
     }
    },
    "note": {
-    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
-    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés — · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés — · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. Simulagailuak aukeratzen duzun 2. hizkuntzaren balioa erabiltzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés — · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés — · alemán —. El simulador usa el valor del idioma que elijas como 2.ª lengua."
    }
   },
   {
@@ -1517,8 +1532,8 @@
     }
    },
    "note": {
-    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
-    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. 2.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. Simulagailuak aukeratzen duzun 2. hizkuntzaren balioa erabiltzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. 2.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. El simulador usa el valor del idioma que elijas como 2.ª lengua."
    }
   },
   {
@@ -1555,8 +1570,8 @@
     }
    },
    "note": {
-    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
-    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. 2.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. Simulagailuak aukeratzen duzun 2. hizkuntzaren balioa erabiltzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. 2.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. El simulador usa el valor del idioma que elijas como 2.ª lengua."
    }
   },
   {
@@ -1588,8 +1603,8 @@
     }
    },
    "note": {
-    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
-    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. 2.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. Simulagailuak aukeratzen duzun 2. hizkuntzaren balioa erabiltzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. 2.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. El simulador usa el valor del idioma que elijas como 2.ª lengua."
    }
   },
   {
@@ -1649,8 +1664,8 @@
     }
    },
    "note": {
-    "eus": "Ibilbide elebiduna du (ingelesa). Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
-    "cas": "Tiene itinerario bilingüe (inglés). Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés — · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés — · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+    "eus": "Ibilbide elebiduna du (ingelesa). Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. Simulagailuak aukeratzen duzun 2. hizkuntzaren balioa erabiltzen du.",
+    "cas": "Tiene itinerario bilingüe (inglés). Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés — · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés — · alemán —. El simulador usa el valor del idioma que elijas como 2.ª lengua."
    }
   },
   {
@@ -1687,8 +1702,8 @@
     }
    },
    "note": {
-    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
-    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés — · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés — · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. Simulagailuak aukeratzen duzun 2. hizkuntzaren balioa erabiltzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés — · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés — · alemán —. El simulador usa el valor del idioma que elijas como 2.ª lengua."
    }
   },
   {
@@ -1725,8 +1740,8 @@
     }
    },
    "note": {
-    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
-    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. Simulagailuak aukeratzen duzun 2. hizkuntzaren balioa erabiltzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. El simulador usa el valor del idioma que elijas como 2.ª lengua."
    }
   },
   {
@@ -1763,8 +1778,8 @@
     }
    },
    "note": {
-    "eus": "Ibilbide elebiduna du (ingelesa). Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
-    "cas": "Tiene itinerario bilingüe (inglés). Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+    "eus": "Ibilbide elebiduna du (ingelesa). Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. Simulagailuak aukeratzen duzun 2. hizkuntzaren balioa erabiltzen du.",
+    "cas": "Tiene itinerario bilingüe (inglés). Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. El simulador usa el valor del idioma que elijas como 2.ª lengua."
    }
   },
   {
@@ -1791,8 +1806,8 @@
     }
    },
    "note": {
-    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
-    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. Simulagailuak aukeratzen duzun 2. hizkuntzaren balioa erabiltzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. El simulador usa el valor del idioma que elijas como 2.ª lengua."
    }
   },
   {
@@ -1819,8 +1834,8 @@
     }
    },
    "note": {
-    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
-    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,2 · alemana —. Simulagailuak aukeratzen duzun 2. hizkuntzaren balioa erabiltzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés 0,2 · alemán —. El simulador usa el valor del idioma que elijas como 2.ª lengua."
    }
   },
   {
@@ -1891,8 +1906,8 @@
     }
    },
    "note": {
-    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
-    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés — · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés — · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa — · alemana —. Simulagailuak aukeratzen duzun 2. hizkuntzaren balioa erabiltzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés — · alemán —. 2.ª lengua extranjera: inglés 0,2 · francés — · alemán —. El simulador usa el valor del idioma que elijas como 2.ª lengua."
    }
   },
   {
@@ -1963,8 +1978,8 @@
     }
    },
    "note": {
-    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
-    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. 2.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. 2. atzerriko hizkuntza: ingelesa 0,2 · frantsesa 0,1 · alemana 0,1. Simulagailuak aukeratzen duzun 2. hizkuntzaren balioa erabiltzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. 2.ª lengua extranjera: inglés 0,2 · francés 0,1 · alemán 0,1. El simulador usa el valor del idioma que elijas como 2.ª lengua."
    }
   },
   {
@@ -2717,8 +2732,8 @@
     }
    },
    "note": {
-    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,1 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa — · frantsesa — · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
-    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,1 · francés — · alemán —. 2.ª lengua extranjera: inglés — · francés — · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,1 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa — · frantsesa — · alemana —. Simulagailuak aukeratzen duzun 2. hizkuntzaren balioa erabiltzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,1 · francés — · alemán —. 2.ª lengua extranjera: inglés — · francés — · alemán —. El simulador usa el valor del idioma que elijas como 2.ª lengua."
    }
   },
   {
@@ -2755,8 +2770,8 @@
     }
    },
    "note": {
-    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,1 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa — · frantsesa — · alemana —. Simulagailuak 2. hizkuntzarako frantsesa eta alemanaren balio txikiena hartzen du.",
-    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,1 · francés — · alemán —. 2.ª lengua extranjera: inglés — · francés — · alemán —. El simulador toma para la 2.ª lengua el valor menor entre francés y alemán."
+    "eus": "Uniovik hizkuntza bakoitza bere aldetik haztatzen du. 1. atzerriko hizkuntza: ingelesa 0,1 · frantsesa — · alemana —. 2. atzerriko hizkuntza: ingelesa — · frantsesa — · alemana —. Simulagailuak aukeratzen duzun 2. hizkuntzaren balioa erabiltzen du.",
+    "cas": "Uniovi pondera cada idioma por separado. 1.ª lengua extranjera: inglés 0,1 · francés — · alemán —. 2.ª lengua extranjera: inglés — · francés — · alemán —. El simulador usa el valor del idioma que elijas como 2.ª lengua."
    }
   }
  ]
