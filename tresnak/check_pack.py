@@ -29,7 +29,10 @@ def check(pack, subject_ids, years=YEARS):
     fpR = u.get('fpR') or {}
     if fpR and u.get('fpPrio') is not True: err.append('uni.fpR needs fpPrio: true')
     for c, r in fpR.items():
-        if not re.fullmatch(r'\d{3}', c) or not r or any(x not in (1, 2, 3, 4, 5) for x in r): err.append(f'uni.fpR.{c}: cycle code / branches 1..5')
+        # [] = the cycle has priority for no branch in that pack (e.g. not in its linkage table)
+        if not re.fullmatch(r'\d{3}', c) or not isinstance(r, list) or any(x not in (1, 2, 3, 4, 5) for x in r): err.append(f'uni.fpR.{c}: cycle code / branches 1..5')
+    # mathOne: when Matemáticas II and Mat. Aplicadas CC. SS. II both weigh 0,2, only the better of the two counts (Andalucía)
+    if 'mathOne' in u and not isinstance(u['mathOne'], bool): err.append('uni.mathOne must be true/false')
     W = pack.get('weights') or {}
     for row, w in W.items():
         for s, v in w.items():
@@ -48,6 +51,8 @@ def check(pack, subject_ids, years=YEARS):
         if not d.get('w') or any(r not in W for r in d['w']): err.append(f'{where}: weight rows missing or unknown')
         if any(r not in (1, 2, 3, 4, 5) for r in d.get('rama', [])): err.append(f'{where}: rama must be 1..5')
         if u.get('fpPrio') is True and not d.get('rama'): err.append(f'{where}: rama needed (uni.fpPrio)')
+        # fpAll: a double degree whose cycles need a link to every branch in rama (Andalucía, "sin área")
+        if 'fpAll' in d and (d['fpAll'] is not True or len(d.get('rama', [])) < 2 or u.get('fpPrio') is not True): err.append(f'{where}: fpAll = true, needs 2+ ramas and uni.fpPrio')
         if d.get('fpC') and (u.get('fpPrio') is not True or any(not re.fullmatch(r'\d{3}', str(c)) for c in d['fpC'])): err.append(f'{where}: fpC = cycle codes, needs uni.fpPrio')
         h = d.get('h') or {}
         if last not in h: err.append(f'{where}: no cut-off for {last}')

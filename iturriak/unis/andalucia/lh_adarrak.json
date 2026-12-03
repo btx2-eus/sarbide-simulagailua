@@ -1,0 +1,1476 @@
+{
+ "fpR": {
+  "509": [
+   1,
+   4
+  ],
+  "510": [
+   1,
+   4
+  ],
+  "631": [
+   5
+  ],
+  "632": [
+   5
+  ],
+  "736": [
+   5
+  ],
+  "758": [
+   5
+  ],
+  "766": [
+   2,
+   3
+  ],
+  "768": [
+   1,
+   4
+  ],
+  "769": [
+   1,
+   4
+  ],
+  "779": [
+   2
+  ],
+  "781": [
+   4
+  ],
+  "782": [
+   4
+  ],
+  "783": [
+   5
+  ],
+  "784": [
+   2,
+   3
+  ],
+  "786": [],
+  "787": [],
+  "788": [],
+  "789": [],
+  "790": [],
+  "792": []
+ },
+ "grados": {
+  "administracion y direccion de empresas": {
+   "rama": [
+    4
+   ]
+  },
+  "administracion y direccion de empresas derecho": {
+   "rama": [
+    4
+   ]
+  },
+  "administracion y direccion de empresas derecho grupo formacion bilingue": {
+   "rama": [
+    4
+   ]
+  },
+  "administracion y direccion de empresas economia": {
+   "rama": [
+    4
+   ]
+  },
+  "administracion y direccion de empresas finanzas y contabilidad": {
+   "rama": [
+    4
+   ]
+  },
+  "administracion y direccion de empresas grupo en ingles": {
+   "rama": [
+    4
+   ]
+  },
+  "administracion y direccion de empresas grupo formacion en ingles": {
+   "rama": [
+    4
+   ]
+  },
+  "administracion y direccion de empresas grupo ingles": {
+   "rama": [
+    4
+   ]
+  },
+  "administracion y direccion de empresas turismo": {
+   "rama": [
+    4
+   ]
+  },
+  "analisis economico": {
+   "rama": [
+    4
+   ]
+  },
+  "antropologia social y cultural": {
+   "rama": [
+    4
+   ]
+  },
+  "arqueologia": {
+   "rama": [
+    1
+   ]
+  },
+  "arqueologia historia": {
+   "rama": [
+    1
+   ]
+  },
+  "arquitectura naval e ingenieria maritima": {
+   "rama": [
+    5
+   ]
+  },
+  "bellas artes": {
+   "rama": [
+    1
+   ]
+  },
+  "biologia": {
+   "rama": [
+    2
+   ]
+  },
+  "biomedicina basica y experimental": {
+   "rama": [
+    3
+   ]
+  },
+  "bioquimica": {
+   "rama": [
+    2
+   ]
+  },
+  "biotecnologia": {
+   "rama": [
+    2
+   ]
+  },
+  "biotecnologia bioquimica": {
+   "rama": [
+    2
+   ]
+  },
+  "ciberseguridad e inteligencia artificial": {
+   "rama": [
+    5
+   ]
+  },
+  "ciencia de datos e inteligencia artificial": {
+   "rama": [
+    5
+   ]
+  },
+  "ciencia de datos e inteligencia artificial melilla": {
+   "rama": [
+    5
+   ]
+  },
+  "ciencia y tecnologia de los alimentos": {
+   "rama": [
+    2
+   ]
+  },
+  "ciencias ambientales": {
+   "rama": [
+    2
+   ]
+  },
+  "ciencias ambientales ciencias del mar": {
+   "rama": [
+    2
+   ]
+  },
+  "ciencias ambientales ingenieria forestal y del medio natural": {
+   "rama": [
+    2,
+    5
+   ],
+   "fpAll": true
+  },
+  "ciencias de la actividad fisica y del deporte": {
+   "rama": [
+    4
+   ]
+  },
+  "ciencias de la actividad fisica y del deporte ensenanza bilingue": {
+   "rama": [
+    4
+   ]
+  },
+  "ciencias del mar": {
+   "rama": [
+    2
+   ]
+  },
+  "ciencias del mar ciencias ambientales": {
+   "rama": [
+    2
+   ]
+  },
+  "ciencias gastronomicas y gestion hotelera": {
+   "rama": [
+    4
+   ]
+  },
+  "ciencias politicas y de la administracion": {
+   "rama": [
+    4
+   ]
+  },
+  "ciencias politicas y de la administracion periodismo": {
+   "rama": [
+    4
+   ]
+  },
+  "ciencias politicas y de la administracion sociologia": {
+   "rama": [
+    4
+   ]
+  },
+  "cine y cultura": {
+   "rama": [
+    1
+   ]
+  },
+  "cine y cultura no presencial": {
+   "rama": [
+    1
+   ]
+  },
+  "comunicacion audiovisual": {
+   "rama": [
+    4
+   ]
+  },
+  "conservacion y restauracion de bienes culturales": {
+   "rama": [
+    1
+   ]
+  },
+  "criminologia": {
+   "rama": [
+    4
+   ]
+  },
+  "criminologia psicologia": {
+   "rama": [
+    3,
+    4
+   ],
+   "fpAll": true
+  },
+  "criminologia y seguridad": {
+   "rama": [
+    4
+   ]
+  },
+  "derecho": {
+   "rama": [
+    4
+   ]
+  },
+  "derecho ciencias politicas y de la administracion": {
+   "rama": [
+    4
+   ]
+  },
+  "derecho criminologia": {
+   "rama": [
+    4
+   ]
+  },
+  "derecho criminologia y seguridad": {
+   "rama": [
+    4
+   ]
+  },
+  "derecho economia": {
+   "rama": [
+    4
+   ]
+  },
+  "derecho filosofia": {
+   "rama": [
+    1,
+    4
+   ],
+   "fpAll": true
+  },
+  "derecho finanzas contabilidad y auditoria": {
+   "rama": [
+    4
+   ]
+  },
+  "derecho finanzas y contabilidad": {
+   "rama": [
+    4
+   ]
+  },
+  "derecho gestion y administracion publica": {
+   "rama": [
+    4
+   ]
+  },
+  "derecho hispano aleman bachelor in law": {
+   "rama": [
+    4
+   ]
+  },
+  "derecho laurea magistrale in giurisprudenza unifi": {
+   "rama": [
+    4
+   ]
+  },
+  "derecho relaciones laborales y recursos humanos": {
+   "rama": [
+    4
+   ]
+  },
+  "diseno grafico y creatividad digital": {
+   "rama": [
+    1
+   ]
+  },
+  "economia": {
+   "rama": [
+    4
+   ]
+  },
+  "economia administracion y direccion de empresas formacion bilingue": {
+   "rama": [
+    4
+   ]
+  },
+  "economia bilingue": {
+   "rama": [
+    4
+   ]
+  },
+  "edificacion administracion y direccion de empresas": {
+   "rama": [
+    4,
+    5
+   ],
+   "fpAll": true
+  },
+  "edificacion antes arquitectura tecnica": {
+   "rama": [
+    5
+   ]
+  },
+  "educacion infantil": {
+   "rama": [
+    4
+   ]
+  },
+  "educacion infantil educacion primaria": {
+   "rama": [
+    4
+   ]
+  },
+  "educacion primaria": {
+   "rama": [
+    4
+   ]
+  },
+  "educacion primaria ciencias de la actividad fisica y del deporte": {
+   "rama": [
+    4
+   ]
+  },
+  "educacion primaria estudios franceses": {
+   "rama": [
+    1,
+    4
+   ],
+   "fpAll": true
+  },
+  "educacion primaria estudios ingleses": {
+   "rama": [
+    1,
+    4
+   ],
+   "fpAll": true
+  },
+  "educacion primaria formacion bilingue": {
+   "rama": [
+    4
+   ]
+  },
+  "educacion primaria itinerario bilingue": {
+   "rama": [
+    4
+   ]
+  },
+  "educacion primaria itinerario bilingue estudios ingleses": {
+   "rama": [
+    1,
+    4
+   ],
+   "fpAll": true
+  },
+  "educacion social": {
+   "rama": [
+    4
+   ]
+  },
+  "enfermeria": {
+   "rama": [
+    3
+   ]
+  },
+  "enologia": {
+   "rama": [
+    2
+   ]
+  },
+  "enologia ingenieria agroalimentaria y del medio rural": {
+   "rama": [
+    5
+   ]
+  },
+  "estadistica": {
+   "rama": [
+    2
+   ]
+  },
+  "estadistica y empresa": {
+   "rama": [
+    4
+   ]
+  },
+  "estudios arabes e islamicos": {
+   "rama": [
+    1
+   ]
+  },
+  "estudios arabes e islamicos estudios ingleses": {
+   "rama": [
+    1
+   ]
+  },
+  "estudios de arquitectura": {
+   "rama": [
+    5
+   ]
+  },
+  "estudios de asia oriental": {
+   "rama": [
+    1
+   ]
+  },
+  "estudios franceses": {
+   "rama": [
+    1
+   ]
+  },
+  "estudios franceses estudios ingleses": {
+   "rama": [
+    1
+   ]
+  },
+  "estudios franceses filologia hispanica": {
+   "rama": [
+    1
+   ]
+  },
+  "estudios ingleses": {
+   "rama": [
+    1
+   ]
+  },
+  "estudios ingleses filologia hispanica": {
+   "rama": [
+    1
+   ]
+  },
+  "estudios transculturales europeos lenguas culturas interacciones": {
+   "rama": [
+    1
+   ]
+  },
+  "farmacia": {
+   "rama": [
+    3
+   ]
+  },
+  "farmacia nutricion humana y dietetica": {
+   "rama": [
+    3
+   ]
+  },
+  "farmacia optica y optometria": {
+   "rama": [
+    3
+   ]
+  },
+  "filologia clasica": {
+   "rama": [
+    1
+   ]
+  },
+  "filologia clasica estudios ingleses": {
+   "rama": [
+    1
+   ]
+  },
+  "filologia clasica filologia hispanica": {
+   "rama": [
+    1
+   ]
+  },
+  "filologia hispanica": {
+   "rama": [
+    1
+   ]
+  },
+  "filologia hispanica estudios ingleses": {
+   "rama": [
+    1
+   ]
+  },
+  "filosofia": {
+   "rama": [
+    1
+   ]
+  },
+  "finanzas contabilidad y auditoria": {
+   "rama": [
+    4
+   ]
+  },
+  "finanzas y contabilidad": {
+   "rama": [
+    4
+   ]
+  },
+  "finanzas y contabilidad administracion y direccion de empresas": {
+   "rama": [
+    4
+   ]
+  },
+  "finanzas y contabilidad grupo en ingles": {
+   "rama": [
+    4
+   ]
+  },
+  "finanzas y contabilidad relaciones laborales y recursos humanos": {
+   "rama": [
+    4
+   ]
+  },
+  "finanzas y contabilidad turismo": {
+   "rama": [
+    4
+   ]
+  },
+  "fisica": {
+   "rama": [
+    2
+   ],
+   "fpC": [
+    "760"
+   ]
+  },
+  "fisica ingenieria de materiales": {
+   "rama": [
+    2,
+    5
+   ],
+   "fpAll": true,
+   "fpC": [
+    "707"
+   ]
+  },
+  "fisica matematicas": {
+   "rama": [
+    2
+   ]
+  },
+  "fisioterapia": {
+   "rama": [
+    3
+   ]
+  },
+  "fisioterapia ciencias de la actividad fisica y del deporte": {
+   "rama": [
+    3,
+    4
+   ],
+   "fpAll": true
+  },
+  "fundamentos de arquitectura": {
+   "rama": [
+    5
+   ]
+  },
+  "geografia e historia": {
+   "rama": [
+    1
+   ]
+  },
+  "geografia e historia historia del arte": {
+   "rama": [
+    1
+   ]
+  },
+  "geografia y gestion del territorio": {
+   "rama": [
+    4
+   ]
+  },
+  "geografia y gestion del territorio historia": {
+   "rama": [
+    1,
+    4
+   ],
+   "fpAll": true
+  },
+  "geologia": {
+   "rama": [
+    2
+   ]
+  },
+  "geologia dual": {
+   "rama": [
+    2
+   ]
+  },
+  "gestion cultural": {
+   "rama": [
+    1
+   ]
+  },
+  "gestion cultural modalidad virtual": {
+   "rama": [
+    1
+   ]
+  },
+  "gestion y administracion publica": {
+   "rama": [
+    4
+   ]
+  },
+  "historia": {
+   "rama": [
+    1
+   ]
+  },
+  "historia del arte": {
+   "rama": [
+    1
+   ]
+  },
+  "historia historia del arte": {
+   "rama": [
+    1
+   ]
+  },
+  "historia humanidades": {
+   "rama": [
+    1
+   ]
+  },
+  "historia y ciencias de la musica": {
+   "rama": [
+    1
+   ]
+  },
+  "humanidades": {
+   "rama": [
+    1
+   ]
+  },
+  "humanidades traduccion e interpretacion ingles": {
+   "rama": [
+    1
+   ]
+  },
+  "industria digital": {
+   "rama": [
+    5
+   ]
+  },
+  "industria digital 1 2 3 campus cientifico tecnologico de linares": {
+   "rama": [
+    5
+   ]
+  },
+  "industrias del espanol y sus culturas": {
+   "rama": [
+    1
+   ]
+  },
+  "informacion y documentacion": {
+   "rama": [
+    4
+   ]
+  },
+  "ingenieria aeroespacial": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria aeroespacial pars con master en ingenieria aeronautica": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria agricola": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria agricola ciencias ambientales upo": {
+   "rama": [
+    2,
+    5
+   ],
+   "fpAll": true
+  },
+  "ingenieria agroalimentaria y del medio rural": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria biomedica 1 2 uja 3 4 ugr": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria civil": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria civil administracion y direccion de empresas": {
+   "rama": [
+    4,
+    5
+   ],
+   "fpAll": true
+  },
+  "ingenieria civil ingenieria en tecnologias mineras": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria civil pars con master en ingenieria de caminos canales y puertos": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria civil pars con master universitario en ingenieria de caminos canales y puertos": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria civil virtual": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria de energias renovables y tecnologias del hidrogeno": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria de la energia": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria de la energia ingenieria en tecnologias mineras": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria de la energia y recursos minerales": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria de la energia y recursos minerales ingenieria civil": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria de la energia y recursos minerales ingenieria electrica": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria de la salud": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria de materiales": {
+   "rama": [
+    5
+   ],
+   "fpC": [
+    "707"
+   ]
+  },
+  "ingenieria de organizacion industrial": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria de sistemas de telecomunicacion": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria de sonido e imagen": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria de tecnologias de telecomunicacion": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria de tecnologias de telecomunicacion grupo en ingles pars con master ing de telecom": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria de tecnologias de telecomunicacion matematicas": {
+   "rama": [
+    2,
+    5
+   ],
+   "fpAll": true
+  },
+  "ingenieria de tecnologias de telecomunicacion pars con master univ en ing de telecomunicacion": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria de tecnologias mineras": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria del software": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria electrica": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria electrica ing de energias renovables y tecnologia del hidrogeno": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria electrica ingenieria electronica industrial": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria electrica ingenieria mecanica": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria electronica de telecomunicacion": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria electronica industrial": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria electronica industrial ingenieria electrica": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria electronica industrial ingenieria mecanica": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria electronica industrial y automatica": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria electronica industrial y automatica ingenieria mecanica": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria electronica robotica y mecatronica": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria en diseno industrial y desarrollo del producto": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria en energias renovables": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria en tecnologias industriales": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria en tecnologias industriales pars con master en ingenieria industrial": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria forestal": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria forestal ingenieria agroalimentaria y del medio rural": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria forestal y del medio natural": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria geomatica y topografica": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria informatica": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria informatica administracion y direccion de empresas": {
+   "rama": [
+    4,
+    5
+   ],
+   "fpAll": true
+  },
+  "ingenieria informatica ingenieria de computadores": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria informatica ingenieria del software": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria informatica ingenieria del software grupo en ingles": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria informatica inteligencia artificial": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria informatica matematicas": {
+   "rama": [
+    2,
+    5
+   ],
+   "fpAll": true
+  },
+  "ingenieria informatica mencion en ciencia de datos": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria informatica mencion en sistemas de informacion": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria informatica pars con master universitario en ingenieria informatica": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria informatica tecnologia informatica": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria informatica tecnologia informatica matematicas": {
+   "rama": [
+    2,
+    5
+   ],
+   "fpAll": true
+  },
+  "ingenieria mecanica": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria mecanica ingenieria de organizacion industrial": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria mecanica ingenieria electrica": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria mecanica ingenieria en diseno industrial y desarrollo del producto": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria mecanica ingenieria minera": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria minera": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria quimica": {
+   "rama": [
+    5
+   ],
+   "fpC": [
+    "707"
+   ]
+  },
+  "ingenieria quimica biotecnologia": {
+   "rama": [
+    2,
+    5
+   ],
+   "fpAll": true
+  },
+  "ingenieria quimica industrial": {
+   "rama": [
+    5
+   ],
+   "fpC": [
+    "707"
+   ]
+  },
+  "ingenieria quimica pars con master en ingenieria quimica": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria quimica pars con master universitario en ingenieria quimica": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria radioelectronica": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria telematica": {
+   "rama": [
+    5
+   ]
+  },
+  "ingenieria telematica ingenieria de tecnologias de telecomunicacion": {
+   "rama": [
+    5
+   ]
+  },
+  "inteligencia artificial y ciberseguridad": {
+   "rama": [
+    5
+   ]
+  },
+  "inteligencia y analitica de mercados": {
+   "rama": [
+    4
+   ]
+  },
+  "lenguas modernas literaturas y culturas": {
+   "rama": [
+    1
+   ]
+  },
+  "lenguas modernas literaturas y culturas educacion primaria": {
+   "rama": [
+    1,
+    4
+   ],
+   "fpAll": true
+  },
+  "lenguas modernas y sus literaturas": {
+   "rama": [
+    1
+   ]
+  },
+  "linguistica y lenguas aplicadas": {
+   "rama": [
+    1
+   ]
+  },
+  "linguistica y lenguas aplicadas estudios ingleses": {
+   "rama": [
+    1
+   ]
+  },
+  "literaturas comparadas": {
+   "rama": [
+    1
+   ]
+  },
+  "logopedia": {
+   "rama": [
+    3
+   ]
+  },
+  "marina": {
+   "rama": [
+    5
+   ]
+  },
+  "marketing e investigacion de mercados": {
+   "rama": [
+    4
+   ]
+  },
+  "marketing e investigacion de mercados turismo": {
+   "rama": [
+    4
+   ]
+  },
+  "marketing y comunicacion digital": {
+   "rama": [
+    4
+   ]
+  },
+  "matematicas": {
+   "rama": [
+    2
+   ]
+  },
+  "matematicas estadistica": {
+   "rama": [
+    2
+   ]
+  },
+  "matematicas fisica": {
+   "rama": [
+    2
+   ]
+  },
+  "matematicas ingenieria informatica": {
+   "rama": [
+    2,
+    5
+   ],
+   "fpAll": true
+  },
+  "matematicas y filosofia": {
+   "rama": [
+    2
+   ]
+  },
+  "medicina": {
+   "rama": [
+    3
+   ]
+  },
+  "nautica y transporte maritimo": {
+   "rama": [
+    5
+   ]
+  },
+  "nutricion humana y dietetica": {
+   "rama": [
+    3
+   ]
+  },
+  "nutricion humana y dietetica ciencia y tecnologia de los alimentos": {
+   "rama": [
+    2,
+    3
+   ],
+   "fpAll": true
+  },
+  "odontologia": {
+   "rama": [
+    3
+   ]
+  },
+  "optica y optometria": {},
+  "pedagogia": {
+   "rama": [
+    4
+   ]
+  },
+  "periodismo": {
+   "rama": [
+    4
+   ]
+  },
+  "periodismo comunicacion audiovisual": {
+   "rama": [
+    4
+   ]
+  },
+  "podologia": {
+   "rama": [
+    3
+   ]
+  },
+  "psicologia": {
+   "rama": [
+    3
+   ],
+   "fpC": [
+    "564",
+    "565",
+    "577",
+    "704",
+    "731",
+    "781"
+   ]
+  },
+  "psicologia logopedia": {
+   "rama": [
+    3
+   ]
+  },
+  "publicidad y comunicacion para los medios": {
+   "rama": [
+    4
+   ]
+  },
+  "publicidad y relaciones publicas": {
+   "rama": [
+    4
+   ]
+  },
+  "publicidad y relaciones publicas marketing e investigacion de mercados": {
+   "rama": [
+    4
+   ]
+  },
+  "publicidad y relaciones publicas turismo": {
+   "rama": [
+    4
+   ]
+  },
+  "quimica": {
+   "rama": [
+    2
+   ]
+  },
+  "quimica enologia": {
+   "rama": [
+    2
+   ]
+  },
+  "quimica ingenieria de materiales": {
+   "rama": [
+    2,
+    5
+   ],
+   "fpAll": true,
+   "fpC": [
+    "707"
+   ]
+  },
+  "relaciones internacionales": {
+   "rama": [
+    4
+   ]
+  },
+  "relaciones internacionales ciencias politicas y de la administracion": {
+   "rama": [
+    4
+   ]
+  },
+  "relaciones internacionales derecho": {
+   "rama": [
+    4
+   ]
+  },
+  "relaciones internacionales geografia e historia": {
+   "rama": [
+    1,
+    4
+   ],
+   "fpAll": true
+  },
+  "relaciones laborales y recursos humanos": {
+   "rama": [
+    4
+   ]
+  },
+  "relaciones laborales y recursos humanos virtual": {
+   "rama": [
+    4
+   ]
+  },
+  "sociologia": {
+   "rama": [
+    4
+   ]
+  },
+  "terapia ocupacional": {
+   "rama": [
+    3
+   ]
+  },
+  "trabajo social": {
+   "rama": [
+    4
+   ]
+  },
+  "trabajo social educacion social": {
+   "rama": [
+    4
+   ]
+  },
+  "trabajo social sociologia": {
+   "rama": [
+    4
+   ]
+  },
+  "traduccion e interpretacion aleman": {
+   "rama": [
+    1
+   ]
+  },
+  "traduccion e interpretacion aleman relaciones internacionales": {
+   "rama": [
+    1,
+    4
+   ],
+   "fpAll": true
+  },
+  "traduccion e interpretacion aleman turismo": {
+   "rama": [
+    1,
+    4
+   ],
+   "fpAll": true
+  },
+  "traduccion e interpretacion arabe": {
+   "rama": [
+    1
+   ]
+  },
+  "traduccion e interpretacion frances": {
+   "rama": [
+    1
+   ]
+  },
+  "traduccion e interpretacion frances filologia hispanica": {
+   "rama": [
+    1
+   ]
+  },
+  "traduccion e interpretacion frances relaciones internacionales": {
+   "rama": [
+    1,
+    4
+   ],
+   "fpAll": true
+  },
+  "traduccion e interpretacion frances turismo": {
+   "rama": [
+    1,
+    4
+   ],
+   "fpAll": true
+  },
+  "traduccion e interpretacion ingles": {
+   "rama": [
+    1
+   ]
+  },
+  "traduccion e interpretacion ingles estudios ingleses": {
+   "rama": [
+    1
+   ]
+  },
+  "traduccion e interpretacion ingles filologia hispanica": {
+   "rama": [
+    1
+   ]
+  },
+  "traduccion e interpretacion ingles turismo": {
+   "rama": [
+    1,
+    4
+   ],
+   "fpAll": true
+  },
+  "turismo": {
+   "rama": [
+    4
+   ]
+  },
+  "turismo grupo en ingles": {
+   "rama": [
+    4
+   ]
+  },
+  "turismo itinerario bili ngue administracion y direccion de empresas": {
+   "rama": [
+    4
+   ]
+  },
+  "turismo itinerario bilingue": {
+   "rama": [
+    4
+   ]
+  },
+  "turismo publicidad y relaciones publicas": {
+   "rama": [
+    4
+   ]
+  },
+  "turismo traduccion e interpretacion ingles": {
+   "rama": [
+    1,
+    4
+   ],
+   "fpAll": true
+  },
+  "veterinaria": {
+   "rama": [
+    3
+   ],
+   "fpC": [
+    "765"
+   ]
+  }
+ }
+}

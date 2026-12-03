@@ -48,12 +48,13 @@ Azken urteko ebaki-notak QEDUrekin alderatu (Ministerioa, unibertsitate publikoa
 ```
 
 - `code`: letra xeheak eta zenbakiak (ez `ehu`, ez `x`). Graduen id-ak `<code>_<key>` izango dira.
-- `max`: zenbat gradu eska daitezkeen unibertsitate horren aurre-matrikulan.
+- `max`: zenbat gradu eska daitezkeen unibertsitate horren aurre-matrikulan (1–30; mugarik ez badago, 30).
 - `weights`: ikasgaien id-ak `build_data.py`-ko `SUBJ` zerrendakoak; koefizienteak 0.1 edo 0.2.
   Gradu bikoitzetan, `w`-n bi errenkada (altuena hartzen da).
 - `rama`: jakintza-adarra(k), 1 Arte eta Humanitateak, 2 Zientziak, 3 Osasun Zientziak, 4 Gizarte eta Lege Zientziak, 5 Ingeniaritza eta Arkitektura (LHko lehentasunerako).
 - `h`: urtea → `p` plazak (ezezaguna bada `null`), `c` ebaki-nota (5–14), `f`: `""`, `"*"` (plazak bete gabe, `c: null`), `"E"` (ohiko deialdian plazak bete gabe; `c` ezohikoko nota), `"S"` (lehen epean plazak bete gabe; `c` bigarren epeko nota) edo `"P"` (lehentasuna zuten guztiak sartu ziren; `c` = lehentasunik gabeko LHko azken onartua; `fpPrio: true` behar du). Banderadun urteetan ebakia 5 da, `"P"`-n izan ezik lehentasunik gabeko LHko ikaslearentzat (orduan `c`). Azken urtea derrigorrezkoa.
-- LHko lehentasuna (aukerakoa, `uni`-n): `fpPrio: true` unibertsitateak lanbide-familia → adar lehentasuna badu (EHUren antzera); orduan gradu guztiek `rama` behar dute. `fpR` = `{zikloaren kodea: [adarrak]}`, EHUren taularekiko (`iturriak/fp/zikloak.json`) aldeak bakarrik. Graduan `fpC` = gradu horretan lehentasuna duten ziklo gehigarrien kodeak (adib. Murtzia: Ganadería → Veterinaria). `fpPrio: false` + `fpSrc`: lehentasunik ez (iturriarekin).
+- LHko lehentasuna (aukerakoa, `uni`-n): `fpPrio: true` unibertsitateak lanbide-familia → adar lehentasuna badu (EHUren antzera); orduan gradu guztiek `rama` behar dute. `fpR` = `{zikloaren kodea: [adarrak]}`, EHUren taularekiko (`iturriak/fp/zikloak.json`) aldeak bakarrik. Graduan `fpC` = gradu horretan lehentasuna duten ziklo gehigarrien kodeak (adib. Murtzia: Ganadería → Veterinaria). `fpR`-n `[]` = zikloak ez du lehentasunik inon. Graduan `fpAll: true` (2+ adar): zikloak adar guztiei lotuta egon behar du (Andaluziako "sin área" gradu bikoitzak). `fpPrio: false` + `fpSrc`: lehentasunik ez (iturriarekin).
+- `mathOne: true` (aukerakoa, `uni`-n): Matemáticas II eta Matemáticas Aplicadas a las CC. SS. II biek 0,2 haztatzen badute, onena bakarrik kontatzen da beste ikasgai batekin (Andaluzia).
 - `short`: testua edo `{"eus", "cas"}` (adib. Madril / Madrid). `pub` (aukerakoa, `{"eus", "cas"}`): nork argitaratzen dituen notak, taularen oharrerako ("Madrilgo Erkidegoak" / "la Comunidad de Madrid"); bestela `<short>k` / `la <short>`.
 - Haztapen-gakoa `<id>@adm`: ikasgaia onarpen-fasean egiten bada bakarrik haztatzen du (adib. Madril: Filosofiaren / Espainiako Historia).
 - Eskaera bakarra unibertsitate batzuentzat (Madrilgo barruti bakarra): pakete bakarra, eta unibertsitatea campusean.

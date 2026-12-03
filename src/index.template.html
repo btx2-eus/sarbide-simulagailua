@@ -489,6 +489,7 @@ footer a { color: var(--accent); }
       kinds: { fp: 'LH', arte: 'Arte Plastikoak eta Diseinua', kirol: 'Kirol Teknikaria' },
       prioYes: (c, r) => `Lehentasuna duzu: zure zikloa (${c}) gradu honen adarrari (${r}) lotuta dago.`,
       prioNo: (c, r) => `Ez duzu lehentasunik: zure zikloa (${c}) ez dago gradu honen adarrari (${r}) lotuta. Lehentasuna dutenak zure aurretik doaz, eta ebaki-notek ez dute hori islatzen.`,
+      ramaBoth: rs => `bi adarrak batera: ${rs.join(' eta ')}`,
       prioPick: 'Aukeratu zure zikloa (01) lehentasuna duzun jakiteko.', tagNoPrio: 'Lehentasunik ez',
       prioOther: 'Lanbide-familiaren araberako lehentasuna (EHUn eta Murtzian) ez da hemen erakusten unibertsitate honetarako. Egiaztatu unibertsitate honen onarpen-arauak.',
       prioNone: url => `Unibertsitate honetan ez dago lanbide-familiaren araberako lehentasunik: plazak onarpen-notaren arabera esleitzen dira, eskaerako lehentasun-ordenarekin. <a href="${url}" target="_blank" rel="noopener">Iturria</a>.`,
@@ -590,6 +591,7 @@ footer a { color: var(--accent); }
       wsum: 'Haztapena', wnone: 'Ez duzu gradu honetan haztatzen duen ikasgairik (≥ 5) oraindik.',
       admOnly: 'onarpen-fasean bakarrik',
       wHow: 'Zein ikasgaik haztatzen dute gradu honetan?', w2: '0,2', w1: '0,1', wHave: 'Horiz inguratuta: zuk badituzu.',
+      mathOne: 'Andaluzian, Matematika II eta Gizarte Zientziei Aplikatutako Matematika II biek 0,2 haztatzen badute, onena bakarrik kontatzen da, beste ikasgai desberdin batekin batera.',
       double: 'Gradu bikoitza: bi graduen haztapenak kalkulatzen dira eta altuena hartzen da.',
       prio: 'Lehentasunezko batxilergoa: Zientzia eta Teknologia. Beste batxilergo batetik bazatoz, ZT ikasleak lehenago esleitzen dira; ebaki-notak ez dizu bermatzen plaza.',
       newDeg: 'Gradu berria: urte gutxiagoko datuak daude.',
@@ -650,6 +652,7 @@ footer a { color: var(--accent); }
       kinds: { fp: 'FP', arte: 'Artes Plásticas y Diseño', kirol: 'Técnico Deportivo' },
       prioYes: (c, r) => `Tienes prioridad: tu ciclo (${c}) está vinculado a la rama de este grado (${r}).`,
       prioNo: (c, r) => `Sin prioridad: tu ciclo (${c}) no está vinculado a la rama de este grado (${r}). Quienes tienen prioridad van por delante, y las notas de corte no lo reflejan.`,
+      ramaBoth: rs => `las dos a la vez: ${rs.join(' y ')}`,
       prioPick: 'Elige tu ciclo (01) para saber si tienes prioridad.', tagNoPrio: 'Sin prioridad',
       prioOther: 'La prioridad por familia profesional (en la EHU y en Murcia) no se muestra aquí para esta universidad. Consulta sus normas de admisión.',
       prioNone: url => `En esta universidad no hay prioridad por familia profesional: las plazas se adjudican por nota de admisión, según el orden de preferencias de la solicitud. <a href="${url}" target="_blank" rel="noopener">Fuente</a>.`,
@@ -748,6 +751,7 @@ footer a { color: var(--accent); }
       wsum: 'Ponderación', wnone: 'Aún no tienes ninguna materia (≥ 5) que pondere en este grado.',
       admOnly: 'solo en la fase de admisión',
       wHow: '¿Qué materias ponderan en este grado?', w2: '0,2', w1: '0,1', wHave: 'Recuadro amarillo: las que tienes.',
+      mathOne: 'En Andalucía, si Matemáticas II y Matemáticas Aplicadas a las CC. SS. II ponderan ambas 0,2, solo cuenta la mejor de las dos, junto con otra materia distinta.',
       double: 'Doble grado: se calculan las ponderaciones de ambos grados y se toma la más alta.',
       prio: 'Bachillerato prioritario: Ciencias y Tecnología. Si vienes de otra modalidad, primero se adjudica al alumnado de CyT; la nota de corte no te garantiza plaza.',
       newDeg: 'Grado nuevo: hay datos de menos años.',
@@ -952,10 +956,11 @@ footer a { color: var(--accent); }
   const cyN = c => S.lang === 'eu' && c.ne || c.n, cyF = c => S.lang === 'eu' && c.fe || c.f;
   // FP priority by professional family → branch: the EHU (its 2018 table, D.cycles) and universities whose pack sets
   // fpPrio: true (e.g. Murcia's DURM); fpR = that pack's differences from the EHU table, fpC = cycles with priority for
-  // one degree (Murcia: Ganadería y Asistencia en Sanidad Animal → Veterinaria). Others (e.g. Madrid's distrito único,
+  // one degree (Murcia: Ganadería y Asistencia en Sanidad Animal → Veterinaria), fpAll = a double degree whose cycles
+  // need a link to every one of its branches (Andalucía's "sin área" double degrees). Others (e.g. Madrid's distrito único,
   // 2026-27 agreement §11) order by admission grade within each call; no priority is shown there.
   const cycR = (d, cy) => (d.uni !== 'ehu' && UNIS[d.uni] && UNIS[d.uni].fpR && UNIS[d.uni].fpR[cy.c]) || cy.r;
-  const hasPrio = (d, cy) => !!(d.fpC && d.fpC.includes(String(cy.c))) || d.rama.some(r => cycR(d, cy).includes(r));
+  const hasPrio = (d, cy) => !!(d.fpC && d.fpC.includes(String(cy.c))) || d.rama[d.fpAll ? 'every' : 'some'](r => cycR(d, cy).includes(r));
   const prioApplies = d => !!d && (d.uni === 'ehu' || !!(UNIS[d.uni] && UNIS[d.uni].fpPrio === true)) && !!(d.rama && d.rama.length);
   // FP student whose cycle has no priority for d (no cycle chosen yet counts as no priority: the safe side)
   const noPrio = d => FP() && prioApplies(d) && !(myCycle() && hasPrio(d, myCycle()));
@@ -1059,14 +1064,29 @@ footer a { color: var(--accent); }
     }
     return out;
   }
+  // Andalucía (uni.mathOne): where Matemáticas II and Matemáticas Aplicadas a las CC. SS. II both weigh 0,2, only the
+  // better of the two counts, together with a different subject (DUA agreement of 15-5-2025, §4).
+  const MATHS = ['matematika', 'mate_gz'];
+  const mathOne = (uni, w) => !!(UNIS[uni] && UNIS[uni].mathOne) && MATHS.every(id => w[id] === 0.2);
+  // best two items (sorted by value, highest first); with mathOne, at most one of them may be a maths subject
+  function pick2(items, one) {
+    const out = [];
+    for (const it of items) {
+      if (out.length === 2) break;
+      if (one && it.math && out.some(o => o.math)) continue;
+      out.push(it);
+    }
+    return out;
+  }
   function bonusFor(deg, cands) {
     let best = { b: 0, used: [] };
     for (const row of deg.w) {
       const w = D.weights[row];
-      const scored = cands.map(c => {
+      const scored = pick2(cands.map(c => {
         const coef = Math.max(0, ...c.ids.map(id => w[id] || 0));
-        return { ...c, coef, pts: coef * c.g };
-      }).filter(c => c.coef > 0).sort((a, b) => b.pts - a.pts).slice(0, 2);
+        const math = c.ids.some(id => MATHS.includes(id) && (w[id] || 0) === coef);
+        return { ...c, coef, math, pts: coef * c.g };
+      }).filter(c => c.coef > 0).sort((a, b) => b.pts - a.pts), mathOne(deg.uni, w));
       const b = scored.reduce((s, c) => s + c.pts, 0);
       if (b > best.b) best = { b, used: scored };
     }
@@ -1264,7 +1284,7 @@ footer a { color: var(--accent); }
     if (!list.length) return '';
     return `<details><summary>${L.wHow}</summary><div class="wgrid">${list.map(([id, v]) =>
       `<span class="wtag ${v === 0.2 ? 'w2' : 'w1'}${have.has(id) ? ' have' : ''}">${esc(wname(id))} · ${v === 0.2 ? L.w2 : L.w1}</span>`).join('')}</div>
-      <p class="small">${L.wHave}</p></details>`;
+      <p class="small">${L.wHave}</p>${mathOne(d.uni, merged) ? `<p class="small">${L.mathOne}</p>` : ''}</details>`;
   }
   // Lowest access-phase grade x that meets every rule at once: x >= 4, 0,6·BN + 0,4·x >= 5, and NAG >= cut.
   const EPS = 1e-9;
@@ -1316,7 +1336,8 @@ footer a { color: var(--accent); }
   function topCoefs(d) {
     let best = { sum: 0, label: '' };
     for (const row of d.w) {
-      const cs = Object.values(D.weights[row]).sort((a, b) => b - a).slice(0, 2);
+      const w = D.weights[row];
+      const cs = pick2(Object.entries(w).map(([id, v]) => ({ v, math: MATHS.includes(id) })).sort((a, b) => b.v - a.v), mathOne(d.uni, w)).map(x => x.v);
       const sum = cs.reduce((a, b) => a + b, 0);
       if (sum > best.sum) best = { sum, label: cs.map(c => fmt(c, 1)).join(' + ') };
     }
@@ -1457,7 +1478,7 @@ footer a { color: var(--accent); }
     if (d.w.length > 1) notes.push(`<div class="note">${L.double}</div>`);
     if (!ctx.fp && d.prio && S.mota !== 'zt') notes.push(`<div class="note prio">${L.prio}</div>`);
     if (ctx.fp && prioApplies(d)) {
-      const cy = myCycle(), rn = d.rama.map(r => L.ramak[r]).join(' / ');
+      const cy = myCycle(), rn = d.fpAll ? L.ramaBoth(d.rama.map(r => L.ramak[r])) : d.rama.map(r => L.ramak[r]).join(' / ');
       const link = ` <a href="${fpPrioURL(d)}" target="_blank" rel="noopener">${L.fpPrioLink(d.uni === 'ehu' ? 'EHU' : uShort(d.uni))}</a>`;
       if (cy) notes.unshift(`<div class="note ${hasPrio(d, cy) ? 'good' : 'prio'}">${hasPrio(d, cy) ? L.prioYes(esc(cyN(cy)), rn) : L.prioNo(esc(cyN(cy)), rn)}${link}</div>`);
       else notes.push(`<div class="note">${L.fpPrio(rn)} ${L.prioPick}${link}</div>`);
@@ -1544,14 +1565,17 @@ footer a { color: var(--accent); }
     ex.push({ ids: [f.hist] }, { ids: [f.mod] });
     return ex;
   }
-  function top2(w, exams) {
-    const cs = exams.map(e => Math.max(0, ...e.ids.map(id => w[id] || 0))).sort((a, b) => b - a);
-    return (cs[0] || 0) + (cs[1] || 0);
+  function top2(w, exams, uni) {
+    const cs = pick2(exams.map(e => {
+      const v = Math.max(0, ...e.ids.map(id => w[id] || 0));
+      return { v, math: e.ids.some(id => MATHS.includes(id) && (w[id] || 0) === v) };
+    }).sort((a, b) => b.v - a.v), mathOne(uni, w));
+    return (cs[0] ? cs[0].v : 0) + (cs[1] ? cs[1].v : 0);
   }
   function coverage(degs, exams) {
     let full = 0, sum = 0;
     for (const d of degs) {
-      const v = Math.max(...d.w.map(r => top2(D.weights[r], exams)));
+      const v = Math.max(...d.w.map(r => top2(D.weights[r], exams, d.uni)));
       sum += v;
       if (v > 0.399) full++;
     }
