@@ -992,6 +992,8 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
   const fold = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
   // ---------------------------------------------------------------- core calculation
+  // course rows: a subject chosen in an earlier row of the same course is repeated (counted once); "other" is free text
+  const rowDups = rows => { const seen = new Set(); return rows.map(r => { if (!r.s || r.s === 'x') return false; if (seen.has(r.s)) return true; seen.add(r.s); return false; }); };
   function courseSum(c) {
     if (c.mode === 'avg') {
       const a = parseG(c.avg);
@@ -999,7 +1001,8 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       const n = parseInt(c.n, 10);
       return { sum: a * n, n };
     }
-    const gs = c.rows.map(r => parseG(r.g)).filter(g => g != null && !isNaN(g));
+    const dup = rowDups(c.rows);
+    const gs = c.rows.filter((r, i) => !dup[i]).map(r => parseG(r.g)).filter(g => g != null && !isNaN(g));
     return gs.length ? { sum: gs.reduce((x, y) => x + y, 0), n: gs.length } : null;
   }
   function calcBN() {
@@ -1042,7 +1045,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
         return 'ok';
       });
     }
-    const acc = new Set([S.sf.hist, S.sf.mod]);
+    const acc = new Set(['gaztelania', 'euskara', 'ingelesa', 'atzerri1', S.sf.hist, S.sf.mod]);  // = noAdm in sheetHTML
     const seen = new Set();
     let n3 = 0;
     return S.adm.map(r => {
@@ -1111,7 +1114,8 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     const others = [...new Set(Object.values(BM[key]).flat())].filter(id => !seen.has(id)).sort(cmp);
     const auk = BA[key].filter(id => !seen.has(id) && !others.includes(id)).sort(cmp);
     const o = id => `<option value="${id}"${r.s === id ? ' selected' : ''}>${esc(bsName(id))}</option>`;
-    const grp = (lbl, ids) => ids.length ? `<optgroup label="${esc(lbl)}">${ids.map(o).join('')}</optgroup>` : '';
+    const taken = new Set(S[key].rows.filter((x, j) => j !== i && x.s && x.s !== 'x').map(x => x.s));
+    const grp = (lbl, all) => { const ids = all.filter(id => id === r.s || !taken.has(id)); return ids.length ? `<optgroup label="${esc(lbl)}">${ids.map(o).join('')}</optgroup>` : ''; };
     const pick = r.k === 'mod' ? L.pickMod : r.k === 'auk' ? L.pickAuk : L.pickSubj;
     return `<select id="${key}-r${i}-s" data-bind="${key}.rows.${i}.s" aria-label="${L.subject} ${i + 1}"><option value=""${r.s ? '' : ' selected'}>${pick}</option>`
       + grp(L.grpKom, BK[key]) + grp(L.grpMod(L.motak[S.mota] || ''), mine) + grp(L.grpOther, others) + grp(L.grpAuk, auk)
@@ -1127,10 +1131,11 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
         <div class="field"><label class="lbl" for="${key}-avg">${L.avg}</label>${gradeInput(key + '-avg', c.avg, `data-bind="${key}.avg"`)}</div>
         <div class="field"><label class="lbl" for="${key}-n">${L.nsub}</label><input type="text" inputmode="numeric" id="${key}-n" class="g${String(c.n ?? '').trim() && !nOK(c.n) ? ' bad' : ''}" value="${esc(c.n)}" data-bind="${key}.n" data-int="1"></div></div>`;
     }
+    const dup = rowDups(c.rows);
     const rows = c.rows.map((r, i) => { const nm = (r.s === 'x' ? r.n : bsName(r.s)) || `${L.subject} ${i + 1}`; return `<div class="row">
       <div class="subj">${subjSelect(key, r, i)}${r.s === 'x' ? `<input type="text" id="${key}-r${i}-n" value="${esc(r.n)}" placeholder="${L.otherPh}" aria-label="${L.otherPh}" data-bind="${key}.rows.${i}.n">` : ''}</div>
       ${gradeInput(`${key}-r${i}-g`, r.g, `aria-label="${L.grade}: ${esc(nm)}" data-bind="${key}.rows.${i}.g"`)}
-      <button type="button" class="x" data-act="delrow" data-k="${key}" data-i="${i}" aria-label="${L.remove}: ${esc(nm)}">×</button></div>`; }).join('');
+      <button type="button" class="x" data-act="delrow" data-k="${key}" data-i="${i}" aria-label="${L.remove}: ${esc(nm)}">×</button></div>${dup[i] ? `<p class="admwarn">${L.admDup}</p>` : ''}`; }).join('');
     return head + rows + `<button type="button" class="btn quiet" data-act="addrow" data-k="${key}">${L.addRow}</button>`;
   }
   function cycleField() {
@@ -1153,7 +1158,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     const L = t(), f = S.sf;
     const opt = (obj, sel) => Object.entries(obj).map(([k, v]) => `<option value="${k}"${k === sel ? ' selected' : ''}>${esc(v)}</option>`).join('');
     const fp = FP();
-    const noAdm = new Set(fp ? [L2] : ['gaztelania', 'euskara', 'ingelesa', 'atzerri1', f.hist, f.mod]);
+    const noAdm = new Set(fp ? [L2] : ['gaztelania', 'euskara', 'ingelesa', 'atzerri1', f.hist, f.mod]);  // = acc in admStatus
     const allOpts = D.subjects.map(s => ({ id: s.id, n: S.lang === 'eu' ? s.eus : s.cas })).sort((a, b) => a.n.localeCompare(b.n, S.lang));
     const ast = admStatus();
     const adm = S.adm.map((r, i) => {
@@ -1391,13 +1396,20 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
   function whatifHTML() {
     const L = t();
     if (!WI) return `<div class="wi-off"><button type="button" class="btn" data-act="wion">${L.wiBtn}</button>${printBtn()}</div>`;
-    const row = (key, label, min, max, step, v, extra = '') => `<div class="wi-r"><label for="wi-${key.replace('.', '-')}">${label}${extra}</label>
-      <input type="range" id="wi-${key.replace('.', '-')}" data-wi="${key}" min="${min}" max="${max}" step="${step}" value="${v}">
-      <output id="wi-${key.replace('.', '-')}-o" class="num">${fmt(v, 2)}</output></div>`;
-    const adm = WI.adm.map((a, i) => row(`adm.${i}`, esc(sname(a.s)), 0, 10, 0.1, a.g, a.rec ? ` <span class="tag best">${L.wiRec}</span>` : '')).join('');
+    // The slider must start exactly on the grade the calculation uses: a range input snaps its value to the step
+    // grid (counted from min), so a finer step is used when the starting grade is not on the coarse one.
+    const onGrid = (v, min, st) => Math.abs((v - min) / st - Math.round((v - min) / st)) < 1e-6;
+    const row = (key, label, min, max, steps, dec, v, extra = '') => {
+      const step = steps.find(st => onGrid(v, min, st)) ?? 0.001;
+      const d = Math.max(dec, step < 0.01 ? 3 : 2);
+      return `<div class="wi-r"><label for="wi-${key.replace('.', '-')}">${label}${extra}</label>
+      <input type="range" id="wi-${key.replace('.', '-')}" data-wi="${key}" data-dec="${d}" min="${min}" max="${max}" step="${step}" value="${v}">
+      <output id="wi-${key.replace('.', '-')}-o" class="num">${fmt(v, d)}</output></div>`;
+    };
+    const adm = WI.adm.map((a, i) => row(`adm.${i}`, esc(sname(a.s)), 0, 10, [0.1, 0.01], 2, a.g, a.rec ? ` <span class="tag best">${L.wiRec}</span>` : '')).join('');
     return `<div class="wi" role="group" aria-labelledby="wi-h"><div class="wi-h"><b id="wi-h">${L.wiT}</b><span class="small">${L.wiHint}</span>
       <button type="button" class="btn solid" data-act="wioff">${L.wiOff}</button></div>
-      <div class="wi-g">${FP() ? row('nau', L.wiNAU, 5, 10, 0.05, WI.nau) : row('bn', L.wiBN, 5, 10, 0.05, WI.bn) + row('sf', L.wiSF, 4, 10, 0.05, WI.sf)}${adm}</div>
+      <div class="wi-g">${FP() ? row('nau', L.wiNAU, 5, 10, [0.05, 0.01], 3, WI.nau) : row('bn', L.wiBN, 5, 10, [0.05, 0.01], 2, WI.bn) + row('sf', L.wiSF, 4, 10, [0.05, 0.01], 3, WI.sf)}${adm}</div>
       <p class="small">${FP() ? '' : L.wiSFnote} ${WI.adm.some(a => a.rec) ? L.wiRecNote : ''} ${WI.adm.length ? '' : L.wiNoAdm}</p></div>`;
   }
   function printBtn() {
@@ -1690,6 +1702,13 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     if (bad) out.push(L.missBad);
     return out;
   }
+  // any grade, subject or degree typed in, in either route (isEmpty only looks at the active one)
+  function hasData() {
+    const any = c => c.mode === 'avg' ? String(c.avg || '').trim() : c.rows.some(r => String(r.g || '').trim());
+    const f = S.sf;
+    return any(S.b1) || any(S.b2) || [f.gazt, f.eusk, f.langG, f.histG, f.modG, S.fp.nmc].some(v => String(v || '').trim())
+      || S.adm.some(r => String(r.g || '').trim()) || S.degrees.length > 0 || S.custom.length > 0;
+  }
   function isEmpty() {
     const any = c => c.mode === 'avg' ? String(c.avg || '').trim() : c.rows.some(r => String(r.g || '').trim());
     const f = S.sf;
@@ -1829,7 +1848,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       const v = parseFloat(el.value), k = el.dataset.wi;
       if (k.startsWith('adm.')) WI.adm[+k.split('.')[1]].g = v; else WI[k] = v;
       const o = document.getElementById(el.id + '-o');
-      if (o) o.textContent = fmt(v, 2);
+      if (o) o.textContent = fmt(v, +el.dataset.dec || 2);
       renderResults();
       return;
     }
@@ -1893,10 +1912,10 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       case 'adddeg': addDeg(b.dataset.v, e.detail === 0); return;
       case 'moresubj': showAllSubj = !showAllSubj; break;
       case 'clear': S = blank(S.lang); WI = null; break;
-      case 'wipe': if (!isEmpty()) setUndo(S); S = blank(S.lang); WI = null; break;
+      case 'wipe': if (hasData()) setUndo(S); S = blank(S.lang); WI = null; break;
       case 'undo': { const u = getUndo(); setUndo(null); if (u && u.b1 && u.sf) { S = u; normalize(); } WI = null; break; }
       case 'dropundo': setUndo(null); break;
-      case 'example': if (!S.sample && !isEmpty() && !getMine()) setMine(S); S = sample(S.lang); WI = null; break;
+      case 'example': if (!S.sample && hasData() && !getMine()) setMine(S); S = sample(S.lang); WI = null; break;
       case 'restore': restoreMine(); WI = null; break;
       case 'dropmine': setMine(null); break;
       case 'wion': startWI(); renderAll(); { const n = document.getElementById(FP() ? 'wi-nau' : 'wi-sf'); if (n) n.focus(); } return;
@@ -1980,8 +1999,8 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
   app.addEventListener('keydown', e => {
     if (e.target.id !== 'deg-search') return;
     const ul = document.getElementById('deg-list');
-    if (e.key === 'Escape') { hideList(); return; }
-    if (!listItems.length) return;
+    if (e.key === 'Escape') { hideList(); listItems = []; return; }
+    if (!listItems.length || !ul || ul.hidden) return;
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
       e.preventDefault();
       listIdx = (listIdx + (e.key === 'ArrowDown' ? 1 : -1) + listItems.length) % listItems.length;
