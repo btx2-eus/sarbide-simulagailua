@@ -1,0 +1,3027 @@
+{
+ "uni": {
+  "code": "uib",
+  "short": "UIB",
+  "name": {
+   "eus": "Balear Uharteetako Unibertsitatea",
+   "cas": "Universitat de les Illes Balears"
+  },
+  "comm": {
+   "eus": "Balear Uharteak",
+   "cas": "Illes Balears"
+  },
+  "max": 6,
+  "src": {
+   "cuts": "https://estudis.uib.cat/estudis-de-grau/com-hi-pots-accedir/admissio/notes-de-tall",
+   "weights": "https://estudis.uib.cat/estudis-de-grau/com-hi-pots-accedir/acces/parametres",
+   "prein": "https://estudis.uib.cat/estudis-de-grau/com-hi-pots-accedir/admissio/convocatories/convocatoria-ordinaria"
+  },
+  "fpPrio": true,
+  "fpSrc": "https://estudis.uib.cat/estudis-de-grau/com-hi-pots-accedir/acces/tecnic/informacio-general_no",
+  "fpR": {
+   "758": [
+    5
+   ],
+   "765": [
+    2,
+    3,
+    5
+   ],
+   "767": [
+    2,
+    5
+   ],
+   "770": [
+    2,
+    5
+   ],
+   "771": [
+    2,
+    3,
+    5
+   ],
+   "772": [
+    2,
+    3
+   ],
+   "778": [
+    2,
+    3
+   ],
+   "781": [
+    1,
+    3,
+    4
+   ]
+  },
+  "checked": "2026-12-03"
+ },
+ "weights": {
+  "ENGINYERIA_INFORMATICA_I_MATEMATIQUES": {
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "ENGINYERIA_TELEMATICA_I_MATEMATIQUES": {
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "EDIFICACIO": {
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.1,
+   "teknologia": 0.2
+  },
+  "ENGINYERIA_ELECTRONICA_INDUSTRIAL_I_AUTOMATICA": {
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2
+  },
+  "ENGINYERIA_AGROALIMENTARIA_I_DEL_MEDI_RURAL": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "teknologia": 0.2
+  },
+  "ENGINYERIA_INFORMATICA": {
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "ENGINYERIA_TELEMATICA": {
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "MATEMATIQUES": {
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.2
+  },
+  "ECONOMIA_I_TURISME": {
+   "zientzia_orokorrak": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "atzerri2": 0.2,
+   "mugimenduak": 0.1,
+   "teknologia": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "biologia": 0.2
+  },
+  "ADMINISTRACIO_DEMPRESES": {
+   "biologia": 0.2,
+   "zientzia_orokorrak": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "geografia": 0.1,
+   "geologia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "atzerri2": 0.1,
+   "teknologia": 0.1,
+   "marrazketa_teknikoa": 0.2
+  },
+  "ECONOMIA": {
+   "zientzia_orokorrak": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "geografia": 0.1,
+   "geologia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "atzerri2": 0.1,
+   "teknologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "biologia": 0.2
+  },
+  "EDUCACIO_INFANTIL_I_EDUCACIO_PRIMARIA": {
+   "zientzia_orokorrak": 0.2,
+   "korua": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "fisika": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.2,
+   "kimika": 0.2,
+   "teknika_grafikoak": 0.2,
+   "teknologia": 0.2,
+   "gaztelania": 0.2,
+   "biologia": 0.2,
+   "arte_eszenikoak": 0.2,
+   "musika_analisia": 0.2
+  },
+  "EDUCACIO_INFANTIL": {
+   "zientzia_orokorrak": 0.2,
+   "korua": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "filosofiaren_historia": 0.2,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "mugimenduak": 0.2,
+   "teknika_grafikoak": 0.2,
+   "gaztelania": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "biologia": 0.1,
+   "arte_eszenikoak": 0.2,
+   "musika_analisia": 0.2
+  },
+  "EDUCACIO_PRIMARIA": {
+   "biologia": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "korua": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "fisika": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "musika_historia": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.2,
+   "kimika": 0.2,
+   "teknika_grafikoak": 0.2,
+   "teknologia": 0.2,
+   "gaztelania": 0.2,
+   "arte_eszenikoak": 0.2,
+   "musika_analisia": 0.2
+  },
+  "EDUCACIO_SOCIAL": {
+   "zientzia_orokorrak": 0.2,
+   "enpresa": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "mate_gz": 0.2,
+   "mugimenduak": 0.2,
+   "arte_eszenikoak": 0.2,
+   "teknologia": 0.2
+  },
+  "CIENCIES_DE_LACTIVITAT_FISICA_I_DE_LESPORT": {
+   "arte_eszenikoak": 0.2,
+   "biologia": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "gaztelania": 0.2
+  },
+  "PEDAGOGIA": {
+   "zientzia_orokorrak": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "gaztelania": 0.2,
+   "mate_gz": 0.2,
+   "mugimenduak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.2,
+   "teknologia": 0.2
+  },
+  "INFERMERIA": {
+   "biologia": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "FISIOTERAPIA": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2
+  },
+  "MATEMATIQUES_I_FISICA": {
+   "fisika": 0.2,
+   "matematika": 0.2
+  },
+  "BIOLOGIA": {
+   "biologia": 0.2,
+   "zientzia_orokorrak": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "BIOQUIMICA": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "CIENCIES_DE_LA_MAR": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "geologia": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "zientzia_orokorrak": 0.1
+  },
+  "FARMACIA": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "FISICA": {
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "geologia": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.2,
+   "kimika": 0.1
+  },
+  "QUIMICA": {
+   "geologia": 0.1,
+   "mate_gz": 0.1,
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "DRET_I_ADMINISTRACIO_DEMPRESES": {
+   "zientzia_orokorrak": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "geografia": 0.2,
+   "geologia": 0.1,
+   "greziera": 0.1,
+   "filosofiaren_historia": 0.2,
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "atzerri2": 0.1,
+   "teknologia": 0.1,
+   "espainiako_historia": 0.2,
+   "fisika": 0.2,
+   "enpresa": 0.2,
+   "biologia": 0.1
+  },
+  "DRET": {
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "filosofiaren_historia": 0.2,
+   "espainiako_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.1,
+   "atzerri2": 0.2,
+   "artearen_historia": 0.1
+  },
+  "RELACIONS_LABORALS": {
+   "latina": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "espainiako_historia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "artearen_historia": 0.1,
+   "greziera": 0.1,
+   "geografia": 0.2,
+   "enpresa": 0.2,
+   "atzerri2": 0.2
+  },
+  "ESTUDIS_ANGLESOS": {
+   "arte_eszenikoak": 0.1,
+   "greziera": 0.2,
+   "artearen_historia": 0.1,
+   "literatura_dramatikoa": 0.2,
+   "mugimenduak": 0.1,
+   "atzerri2": 0.2,
+   "latina": 0.2
+  },
+  "HISTORIA": {
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "filosofiaren_historia": 0.1,
+   "artearen_historia": 0.2,
+   "espainiako_historia": 0.2,
+   "mugimenduak": 0.1,
+   "atzerri2": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.2
+  },
+  "HISTORIA_DE_LART": {
+   "arte_eszenikoak": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.1,
+   "greziera": 0.1,
+   "filosofiaren_historia": 0.1,
+   "diseinua": 0.1,
+   "musika_historia": 0.1,
+   "artearen_historia": 0.2,
+   "espainiako_historia": 0.2,
+   "latina": 0.1,
+   "mugimenduak": 0.2,
+   "atzerri2": 0.2
+  },
+  "FILOSOFIA": {
+   "zientzia_orokorrak": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "geografia": 0.1,
+   "greziera": 0.2,
+   "filosofiaren_historia": 0.2,
+   "artearen_historia": 0.1,
+   "mugimenduak": 0.2,
+   "atzerri2": 0.2,
+   "latina": 0.2
+  },
+  "GEOGRAFIA": {
+   "zientzia_orokorrak": 0.2,
+   "enpresa": 0.1,
+   "espainiako_historia": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.1,
+   "atzerri2": 0.2,
+   "geologia": 0.2,
+   "geografia": 0.2,
+   "biologia": 0.2
+  },
+  "LLENGUA_I_LITERATURA_CATALANES": {
+   "arte_eszenikoak": 0.1,
+   "greziera": 0.2,
+   "filosofiaren_historia": 0.1,
+   "artearen_historia": 0.1,
+   "espainiako_historia": 0.1,
+   "literatura_dramatikoa": 0.2,
+   "latina": 0.2,
+   "mugimenduak": 0.1,
+   "atzerri2": 0.2
+  },
+  "LLENGUA_I_LITERATURA_ESPANYOLES": {
+   "arte_eszenikoak": 0.1,
+   "greziera": 0.2,
+   "filosofiaren_historia": 0.1,
+   "artearen_historia": 0.1,
+   "espainiako_historia": 0.1,
+   "literatura_dramatikoa": 0.2,
+   "latina": 0.2,
+   "mugimenduak": 0.1,
+   "atzerri2": 0.2
+  },
+  "TREBALL_SOCIAL": {
+   "mate_gz": 0.2,
+   "mugimenduak": 0.1,
+   "filosofiaren_historia": 0.1,
+   "atzerri2": 0.2
+  },
+  "MEDICINA": {
+   "biologia": 0.2,
+   "fisika": 0.1,
+   "mate_gz": 0.1,
+   "matematika": 0.1,
+   "kimika": 0.2
+  },
+  "PSICOLOGIA": {
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "biologia": 0.2
+  },
+  "ADMINISTRACIO_DEMPRESES_I_TURISME": {
+   "biologia": 0.2,
+   "zientzia_orokorrak": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "geografia": 0.2,
+   "geologia": 0.2,
+   "filosofiaren_historia": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2,
+   "atzerri2": 0.2,
+   "teknologia": 0.1,
+   "mugimenduak": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2
+  },
+  "TURISME": {
+   "biologia": 0.2,
+   "geologia": 0.2,
+   "artearen_historia": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.1,
+   "kimika": 0.2,
+   "geografia": 0.2,
+   "oinarri_artistikoak": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.2,
+   "zientzia_orokorrak": 0.1,
+   "diseinua": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "atzerri2": 0.2,
+   "teknologia": 0.1
+  },
+  "ODONTOLOGIA_ADEMA": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "BELLES_ARTS_ADEMA": {
+   "arte_eszenikoak": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "diseinua": 0.2,
+   "enpresa": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "geografia": 0.1,
+   "greziera": 0.2,
+   "filosofiaren_historia": 0.2,
+   "artearen_historia": 0.2,
+   "latina": 0.2,
+   "mate_gz": 0.1,
+   "mugimenduak": 0.2,
+   "atzerri2": 0.2,
+   "teknika_grafikoak": 0.2
+  },
+  "NUTRICIO_HUMANA_I_DIETETICA_ADEMA": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "kimika": 0.2
+  },
+  "DIRECCIO_HOTELERA_ESCOLA_UNIVERSITARIA_DHOTELERIA": {
+   "biologia": 0.1,
+   "enpresa": 0.2,
+   "fisika": 0.1,
+   "mate_gz": 0.2,
+   "matematika": 0.2,
+   "mugimenduak": 0.1,
+   "teknologia": 0.2,
+   "atzerri2": 0.2,
+   "geografia": 0.2
+  }
+ },
+ "degrees": [
+  {
+   "key": "gmi2_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Doble grado en Matemáticas e Ingeniería Informática",
+   "cas": "Doble grado en Matemáticas e Ingeniería Informática",
+   "w": [
+    "ENGINYERIA_INFORMATICA_I_MATEMATIQUES"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 12.012,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.22,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.92,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 6.594,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "gmt5_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Doble grado en Matemáticas e Ingeniería Telemática",
+   "cas": "Doble grado en Matemáticas e Ingeniería Telemática",
+   "w": [
+    "ENGINYERIA_TELEMATICA_I_MATEMATIQUES"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.316,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.226,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.702,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.94,
+     "f": ""
+    },
+    "2026": {
+     "p": 7,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "geed_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Edificación",
+   "cas": "Edificación",
+   "w": [
+    "EDIFICACIO"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.42,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.17,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.98,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 8.326,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "geei_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Ingeniería Electrónica Industrial y Automática",
+   "cas": "Ingeniería Electrónica Industrial y Automática",
+   "w": [
+    "ENGINYERIA_ELECTRONICA_INDUSTRIAL_I_AUTOMATICA"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.496,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.33,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.11,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.04,
+     "f": ""
+    },
+    "2026": {
+     "p": 70,
+     "c": 8.814,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "geca_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Ingeniería en Ciencias Agroalimentarias",
+   "cas": "Ingeniería en Ciencias Agroalimentarias",
+   "w": [
+    "ENGINYERIA_AGROALIMENTARIA_I_DEL_MEDI_RURAL"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.5,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 45,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Ingeniaritza Agroelikagaia eta Landa Ingurunekoa gradu berritua; haztapenak izen zaharrarekin argitaratu dira.",
+    "cas": "Renovación del grado en Ingeniería Agroalimentaria y del Medio Rural; las ponderaciones se publican con el nombre antiguo."
+   }
+  },
+  {
+   "key": "gin3_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Ingeniería Informática",
+   "cas": "Ingeniería Informática",
+   "w": [
+    "ENGINYERIA_INFORMATICA"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.782,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.015,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 5.514,
+     "f": ""
+    },
+    "2026": {
+     "p": 150,
+     "c": 6.174,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "gin3_e",
+   "campus": {
+    "eus": "Eivissa",
+    "cas": "Ibiza"
+   },
+   "eus": "Ingeniería Informática",
+   "cas": "Ingeniería Informática",
+   "w": [
+    "ENGINYERIA_INFORMATICA"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 15,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "gin3_m",
+   "campus": {
+    "eus": "Menorca",
+    "cas": "Menorca"
+   },
+   "eus": "Ingeniería Informática",
+   "cas": "Ingeniería Informática",
+   "w": [
+    "ENGINYERIA_INFORMATICA"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 15,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "gtt2_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Ingeniería Telemática",
+   "cas": "Ingeniería Telemática",
+   "w": [
+    "ENGINYERIA_TELEMATICA"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 7.398,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 45,
+     "c": 7.106,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "gma3_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Matemáticas",
+   "cas": "Matemáticas",
+   "w": [
+    "MATEMATIQUES"
+   ],
+   "rama": [
+    5
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.772,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.628,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.386,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.988,
+     "f": ""
+    },
+    "2026": {
+     "p": 35,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "get2_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Doble grado en Economía y Turismo",
+   "cas": "Doble grado en Economía y Turismo",
+   "w": [
+    "ECONOMIA_I_TURISME"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 30,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "gade_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Administración de Empresas",
+   "cas": "Administración de Empresas",
+   "w": [
+    "ADMINISTRACIO_DEMPRESES"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 280,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "gade_e",
+   "campus": {
+    "eus": "Eivissa",
+    "cas": "Ibiza"
+   },
+   "eus": "Administración de Empresas",
+   "cas": "Administración de Empresas",
+   "w": [
+    "ADMINISTRACIO_DEMPRESES"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 30,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "gade_m",
+   "campus": {
+    "eus": "Menorca",
+    "cas": "Menorca"
+   },
+   "eus": "Administración de Empresas",
+   "cas": "Administración de Empresas",
+   "w": [
+    "ADMINISTRACIO_DEMPRESES"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 30,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "geco_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Economía",
+   "cas": "Economía",
+   "w": [
+    "ECONOMIA"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 90,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "geip_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Doble grado en Educación Infantil y Educación Primaria",
+   "cas": "Doble grado en Educación Infantil y Educación Primaria",
+   "w": [
+    "EDUCACIO_INFANTIL_I_EDUCACIO_PRIMARIA"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.044,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.854,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.05,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.27,
+     "f": ""
+    },
+    "2026": {
+     "p": 30,
+     "c": 10.242,
+     "f": ""
+    }
+   },
+   "req": {
+    "eus": "UIBren onarpen-proba gainditu behar da (Educació Infantil eta Primària).",
+    "cas": "Hay que superar la prueba de admisión de la UIB (Educación Infantil y Primaria)."
+   }
+  },
+  {
+   "key": "geip_e",
+   "campus": {
+    "eus": "Eivissa",
+    "cas": "Ibiza"
+   },
+   "eus": "Doble grado en Educación Infantil y Educación Primaria",
+   "cas": "Doble grado en Educación Infantil y Educación Primaria",
+   "w": [
+    "EDUCACIO_INFANTIL_I_EDUCACIO_PRIMARIA"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.738,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.73,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.92,
+     "f": ""
+    },
+    "2026": {
+     "p": 20,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "req": {
+    "eus": "UIBren onarpen-proba gainditu behar da (Educació Infantil eta Primària).",
+    "cas": "Hay que superar la prueba de admisión de la UIB (Educación Infantil y Primaria)."
+   }
+  },
+  {
+   "key": "geip_m",
+   "campus": {
+    "eus": "Menorca",
+    "cas": "Menorca"
+   },
+   "eus": "Doble grado en Educación Infantil y Educación Primaria",
+   "cas": "Doble grado en Educación Infantil y Educación Primaria",
+   "w": [
+    "EDUCACIO_INFANTIL_I_EDUCACIO_PRIMARIA"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.77,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.282,
+     "f": "E"
+    },
+    "2026": {
+     "p": 20,
+     "c": 6.75,
+     "f": ""
+    }
+   },
+   "req": {
+    "eus": "UIBren onarpen-proba gainditu behar da (Educació Infantil eta Primària).",
+    "cas": "Hay que superar la prueba de admisión de la UIB (Educación Infantil y Primaria)."
+   }
+  },
+  {
+   "key": "gei2_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Educación Infantil",
+   "cas": "Educación Infantil",
+   "w": [
+    "EDUCACIO_INFANTIL"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.83,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 6.192,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.4,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 5.56,
+     "f": ""
+    },
+    "2026": {
+     "p": 100,
+     "c": 6.76,
+     "f": ""
+    }
+   },
+   "req": {
+    "eus": "UIBren onarpen-proba gainditu behar da (Educació Infantil eta Primària).",
+    "cas": "Hay que superar la prueba de admisión de la UIB (Educación Infantil y Primaria)."
+   }
+  },
+  {
+   "key": "gep2_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Educación Primaria",
+   "cas": "Educación Primaria",
+   "w": [
+    "EDUCACIO_PRIMARIA"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.032,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 6.92,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.29,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.38,
+     "f": ""
+    },
+    "2026": {
+     "p": 150,
+     "c": 7.56,
+     "f": ""
+    }
+   },
+   "req": {
+    "eus": "UIBren onarpen-proba gainditu behar da (Educació Infantil eta Primària).",
+    "cas": "Hay que superar la prueba de admisión de la UIB (Educación Infantil y Primaria)."
+   }
+  },
+  {
+   "key": "geds_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Educación Social",
+   "cas": "Educación Social",
+   "w": [
+    "EDUCACIO_SOCIAL"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.778,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 5.048,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 6.014,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.46,
+     "f": ""
+    },
+    "2026": {
+     "p": 65,
+     "c": 6.92,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "geds_v",
+   "campus": {
+    "eus": "Online",
+    "cas": "En línea"
+   },
+   "eus": "Educación Social (en línea)",
+   "cas": "Educación Social (en línea)",
+   "w": [
+    "EDUCACIO_SOCIAL"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 55,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Online (ez presentziala).",
+    "cas": "En línea (no presencial)."
+   }
+  },
+  {
+   "key": "gcaf_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Ciencias de la Actividad Física y del Deporte",
+   "cas": "Ciencias de la Actividad Física y del Deporte",
+   "w": [
+    "CIENCIES_DE_LACTIVITAT_FISICA_I_DE_LESPORT"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 9.576,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.1,
+     "f": ""
+    },
+    "2026": {
+     "p": 35,
+     "c": 9.8,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "gpd3_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Pedagogía",
+   "cas": "Pedagogía",
+   "w": [
+    "PEDAGOGIA"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 8.07,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 8.708,
+     "f": "P"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.84,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 6.75,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "gif3_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Enfermería",
+   "cas": "Enfermería",
+   "w": [
+    "INFERMERIA"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.75,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.312,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.436,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.58,
+     "f": ""
+    },
+    "2026": {
+     "p": 155,
+     "c": 10.206,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "gif3_e",
+   "campus": {
+    "eus": "Eivissa",
+    "cas": "Ibiza"
+   },
+   "eus": "Enfermería",
+   "cas": "Enfermería",
+   "w": [
+    "INFERMERIA"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.642,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.004,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.13,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.86,
+     "f": ""
+    },
+    "2026": {
+     "p": 25,
+     "c": 9.82,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "gif3_m",
+   "campus": {
+    "eus": "Menorca",
+    "cas": "Menorca"
+   },
+   "eus": "Enfermería",
+   "cas": "Enfermería",
+   "w": [
+    "INFERMERIA"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.65,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.982,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.275,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.14,
+     "f": ""
+    },
+    "2026": {
+     "p": 20,
+     "c": 9.98,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "gft2_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Fisioterapia",
+   "cas": "Fisioterapia",
+   "w": [
+    "FISIOTERAPIA"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.45,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.98,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.128,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.65,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 9.89,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "gmif_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Doble grado en Matemáticas y Física",
+   "cas": "Doble grado en Matemáticas y Física",
+   "w": [
+    "MATEMATIQUES_I_FISICA"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2026": {
+     "p": 10,
+     "c": 5.5,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "gbio_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Biología",
+   "cas": "Biología",
+   "w": [
+    "BIOLOGIA"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.384,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.68,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.41,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.35,
+     "f": ""
+    },
+    "2026": {
+     "p": 90,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "gbiq_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Bioquímica",
+   "cas": "Bioquímica",
+   "w": [
+    "BIOQUIMICA"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.233,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.658,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.83,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.41,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 8.29,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "gmar_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Ciencias del Mar",
+   "cas": "Ciencias del Mar",
+   "w": [
+    "CIENCIES_DE_LA_MAR"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2026": {
+     "p": 35,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "gfar_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Farmacia",
+   "cas": "Farmacia",
+   "w": [
+    "FARMACIA"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": 9.88,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.54,
+     "f": ""
+    },
+    "2026": {
+     "p": 35,
+     "c": 10.62,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "gfis_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Física",
+   "cas": "Física",
+   "w": [
+    "FISICA"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.736,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 5.874,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.386,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.85,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 7.068,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "gqui_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Química",
+   "cas": "Química",
+   "w": [
+    "QUIMICA"
+   ],
+   "rama": [
+    2
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.67,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.136,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.466,
+     "f": ""
+    },
+    "2026": {
+     "p": 54,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "gad3_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Doble grado en Administración de Empresas y Derecho",
+   "cas": "Doble grado en Administración de Empresas y Derecho",
+   "w": [
+    "DRET_I_ADMINISTRACIO_DEMPRESES"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.454,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 5.516,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.006,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.23,
+     "f": ""
+    },
+    "2026": {
+     "p": 40,
+     "c": 8.394,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "gdre_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Derecho",
+   "cas": "Derecho",
+   "w": [
+    "DRET"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.876,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.5,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.604,
+     "f": ""
+    },
+    "2026": {
+     "p": 200,
+     "c": 6.53,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "gdre_e",
+   "campus": {
+    "eus": "Eivissa",
+    "cas": "Ibiza"
+   },
+   "eus": "Derecho",
+   "cas": "Derecho",
+   "w": [
+    "DRET"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 30,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "gdre_m",
+   "campus": {
+    "eus": "Menorca",
+    "cas": "Menorca"
+   },
+   "eus": "Derecho",
+   "cas": "Derecho",
+   "w": [
+    "DRET"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 30,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "grl2_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Relaciones Laborales",
+   "cas": "Relaciones Laborales",
+   "w": [
+    "RELACIONS_LABORALS"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "gean_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Estudios Ingleses",
+   "cas": "Estudios Ingleses",
+   "w": [
+    "ESTUDIS_ANGLESOS"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.9,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ghis_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Historia",
+   "cas": "Historia",
+   "w": [
+    "HISTORIA"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 70,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "gha2_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Historia del Arte",
+   "cas": "Historia del Arte",
+   "w": [
+    "HISTORIA_DE_LART"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 70,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "gfil_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Filosofía",
+   "cas": "Filosofía",
+   "w": [
+    "FILOSOFIA"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 40,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "gge3_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Geografía",
+   "cas": "Geografía",
+   "w": [
+    "GEOGRAFIA"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "gllc_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Lengua y Literatura Catalanas",
+   "cas": "Lengua y Literatura Catalanas",
+   "w": [
+    "LLENGUA_I_LITERATURA_CATALANES"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 40,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "glle_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Lengua y Literatura Españolas",
+   "cas": "Lengua y Literatura Españolas",
+   "w": [
+    "LLENGUA_I_LITERATURA_ESPANYOLES"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 40,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "gtso_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Trabajo Social",
+   "cas": "Trabajo Social",
+   "w": [
+    "TREBALL_SOCIAL"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.23,
+     "f": "E"
+    },
+    "2026": {
+     "p": 70,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "gmed_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Medicina",
+   "cas": "Medicina",
+   "w": [
+    "MEDICINA"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 12.862,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.696,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.612,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.51,
+     "f": ""
+    },
+    "2026": {
+     "p": 69,
+     "c": 12.242,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "gps3_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Psicología",
+   "cas": "Psicología",
+   "w": [
+    "PSICOLOGIA"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.4,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.532,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.196,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.22,
+     "f": ""
+    },
+    "2026": {
+     "p": 110,
+     "c": 9.248,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "gatu_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Doble grado en Administración de Empresas y Turismo",
+   "cas": "Doble grado en Administración de Empresas y Turismo",
+   "w": [
+    "ADMINISTRACIO_DEMPRESES_I_TURISME"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.31,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.282,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 8.8,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "gtur_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Turismo",
+   "cas": "Turismo",
+   "w": [
+    "TURISME"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 140,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "gtur_m",
+   "campus": {
+    "eus": "Menorca",
+    "cas": "Menorca"
+   },
+   "eus": "Turismo",
+   "cas": "Turismo",
+   "w": [
+    "TURISME"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 30,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "godo_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Odontología",
+   "cas": "Odontología",
+   "w": [
+    "ODONTOLOGIA_ADEMA"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 9.956,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.717,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.74,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.2,
+     "f": ""
+    },
+    "2026": {
+     "p": 40,
+     "c": 5.59,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia: Escola Universitària ADEMA (Palma).",
+    "cas": "Centro adscrito: Escola Universitària ADEMA (Palma)."
+   },
+   "req": {
+    "eus": "ADEMAren onarpen-proba gainditu behar da (2025etik).",
+    "cas": "Hay que superar la prueba de admisión de ADEMA (desde 2025)."
+   }
+  },
+  {
+   "key": "godo_a",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Odontología (en inglés)",
+   "cas": "Odontología (en inglés)",
+   "w": [
+    "ODONTOLOGIA_ADEMA"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 40,
+     "c": 6.107,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia: Escola Universitària ADEMA (Palma). Ingelesez ematen da.",
+    "cas": "Centro adscrito: Escola Universitària ADEMA (Palma). Impartido en inglés."
+   }
+  },
+  {
+   "key": "gbar_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Bellas Artes",
+   "cas": "Bellas Artes",
+   "w": [
+    "BELLES_ARTS_ADEMA"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 36,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia: Escola Universitària ADEMA (Palma).",
+    "cas": "Centro adscrito: Escola Universitària ADEMA (Palma)."
+   }
+  },
+  {
+   "key": "gbar_a",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Bellas Artes (en inglés)",
+   "cas": "Bellas Artes (en inglés)",
+   "w": [
+    "BELLES_ARTS_ADEMA"
+   ],
+   "rama": [
+    1
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 36,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia: Escola Universitària ADEMA (Palma). Ingelesez ematen da.",
+    "cas": "Centro adscrito: Escola Universitària ADEMA (Palma). Impartido en inglés."
+   }
+  },
+  {
+   "key": "gnhd_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Nutrición Humana y Dietética",
+   "cas": "Nutrición Humana y Dietética",
+   "w": [
+    "NUTRICIO_HUMANA_I_DIETETICA_ADEMA"
+   ],
+   "rama": [
+    3
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 36,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia: Escola Universitària ADEMA (Palma).",
+    "cas": "Centro adscrito: Escola Universitària ADEMA (Palma)."
+   }
+  },
+  {
+   "key": "gdh2_p",
+   "campus": {
+    "eus": "Palma",
+    "cas": "Palma"
+   },
+   "eus": "Dirección Hotelera",
+   "cas": "Dirección Hotelera",
+   "w": [
+    "DIRECCIO_HOTELERA_ESCOLA_UNIVERSITARIA_DHOTELERIA"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 7.766,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.54,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 80,
+     "c": 6.074,
+     "f": ""
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia: Escola Universitària d'Hoteleria de les Illes Balears.",
+    "cas": "Centro adscrito: Escola Universitària d'Hoteleria de les Illes Balears."
+   }
+  },
+  {
+   "key": "gtef_e",
+   "campus": {
+    "eus": "Eivissa",
+    "cas": "Ibiza"
+   },
+   "eus": "Turismo",
+   "cas": "Turismo",
+   "w": [
+    "TURISME"
+   ],
+   "rama": [
+    4
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 60,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "Zentro atxikia: Escola Universitària de Turisme del Consell Insular d'Eivissa i Formentera.",
+    "cas": "Centro adscrito: Escola Universitària de Turisme del Consell Insular d'Eivissa i Formentera."
+   }
+  }
+ ]
+}
