@@ -1,0 +1,379 @@
+# UCLM Power BI 'Notas de Corte' (ponderacionesynotascorte orria), kupo orokorra, 2026-12-03an bilduta.
+# urtea|campus|Cod Plan|Admisión-Inicial|azken readmisioa|readmisio-zenbakia[|izena (2026)]
+2022|Albacete|301|9.106 - O|8.418 - O|4
+2022|Ciudad Real|302|8.138 - O|7.024 - O|4
+2022|Cuenca|303|7.603 - O|6.731 - O|4
+2022|Toledo|304|8.579 - O|8.150 - O|4
+2022|Talavera|310|8.073 - O|5.900 - O|4
+2022|Cuenca|313|6.424 - O|5.599 - S|4
+2022|Toledo|314|9.297 - O|8.920 - O|4
+2022|Albacete|316|5.794 - O|6.560 - C|4
+2022|Albacete|317|5.000 - O|5.000 - C|4
+2022|Toledo|318|7.256 - O|7.139 - O|4
+2022|Cuenca|319|5.000 - C|5.000 - C|4
+2022|Ciudad Real|320|5.600 - C|5.810 - C|4
+2022|Albacete|325|5.000 - C|6.575 - C|4
+2022|Cuenca|328|6.967 - O|5.485 - S|4
+2022|Albacete|331|13.373 - O|13.142 - O|4
+2022|Ciudad Real|332|13.385 - O|13.192 - O|4
+2022|Toledo|333|11.480 - O|11.036 - O|4
+2022|Albacete|334|7.318 - E|6.965 - S|4
+2022|Toledo|335|6.875 - E|5.000 - C|4
+2022|Cuenca|336|5.000 - C|8.670 - C|4
+2022|Ciudad Real|337|8.550 - S|8.550 - S|4
+2022|Toledo|341|12.232 - O|11.116 - O|4
+2022|Ciudad Real|345|5.000 - C|5.000 - C|4
+2022|Albacete|376|11.606 - O|10.918 - O|4
+2022|Cuenca|377|6.766 - O|7.690 - C|4
+2022|Toledo|378|9.696 - O|8.265 - O|4
+2022|Talavera|382|9.010 - O|7.018 - O|4
+2022|Ciudad Real|383|9.685 - O|5.709 - C|4
+2022|Cuenca|386|5.880 - O|5.000 - C|4
+2022|Toledo|387|11.924 - O|11.473 - O|4
+2022|Albacete|388|12.210 - O|11.695 - O|4
+2022|Cuenca|389|11.681 - O|11.262 - O|4
+2022|Ciudad Real|390|12.081 - O|11.641 - O|4
+2022|Talavera|391|11.646 - O|11.330 - O|4
+2022|Albacete|392|9.108 - O|8.424 - O|4
+2022|Ciudad Real|393|7.920 - O|7.080 - O|4
+2022|Cuenca|394|7.506 - O|6.969 - O|4
+2022|Toledo|395|9.117 - O|8.619 - O|4
+2022|Toledo|396|9.905 - O|5.000 - C|4
+2022|Albacete|397|10.250 - O|8.500 - O|4
+2022|Talavera|399|10.383 - O|8.832 - O|4
+2022|Cuenca|401|7.957 - O|7.130 - C|4
+2022|Albacete|402|12.150 - O|11.142 - O|4
+2022|Toledo|403|12.023 - O|11.164 - O|4
+2022|Talavera|405|7.244 - O|5.000 - C|4
+2022|Albacete|406|7.818 - O|5.110 - C|4
+2022|Ciudad Real|407|7.400 - O|5.839 - O|4
+2022|Albacete|413|5.000 - C|5.000 - C|4
+2022|Ciudad Real|414|5.000 - C|5.000 - C|4
+2022|Toledo|415|5.000 - C|5.000 - C|4
+2022|Albacete|416|5.420 - C|6.065 - C|4
+2022|Ciudad Real|417|7.307 - E|5.693 - S|4
+2022|Toledo|418|7.224 - O|8.211 - E|4
+2022|Albacete|420|6.604 - O|5.000 - C|4
+2022|Ciudad Real|421|6.918 - O|5.262 - E|4
+2022|Albacete|D001|10.517 - O|7.965 - E|4
+2022|Albacete|D002|8.341 - O|5.000 - C|4
+2022|Toledo|D006|12.441 - O|11.133 - O|4
+2022|Toledo|D007|12.060 - O|11.338 - O|4
+2022|Toledo|D008|9.361 - O|7.296 - O|4
+2022|Cuenca|D009|9.242 - E|8.260 - E|4
+2022|Ciudad Real|D010|5.845 - C|7.960 - C|4
+2022|Talavera|D011|11.659 - O|11.343 - O|4
+2022|Cuenca|D012|9.399 - O|7.907 - O|4
+2022|Albacete|D013|11.562 - O|10.954 - O|4
+2022|Ciudad Real|D014|11.602 - O|10.860 - O|4
+2022|Cuenca|D015|10.550 - O|8.092 - O|4
+2023|Albacete|301|9.051 - O|8.380 - O|6
+2023|Ciudad Real|302|7.751 - O|6.290 - O|6
+2023|Cuenca|303|7.411 - O|6.631 - O|6
+2023|Toledo|304|8.266 - O|7.826 - O|6
+2023|Talavera|309|5.000 - C|5.000 - C|6
+2023|Talavera|310|7.140 - O|6.190 - C|6
+2023|Talavera|312|5.000 - C|5.000 - C|6
+2023|Cuenca|313|5.806 - S|5.806 - S|6
+2023|Toledo|314|9.050 - O|8.578 - O|6
+2023|Cuenca|315|5.490 - C|5.490 - C|6
+2023|Albacete|316|6.732 - O|5.000 - C|6
+2023|Albacete|317|8.110 - C|6.417 - S|6
+2023|Toledo|318|9.280 - C|5.160 - C|6
+2023|Cuenca|319|5.000 - C|5.000 - C|6
+2023|Ciudad Real|320|5.000 - C|5.000 - C|6
+2023|Albacete|325|5.620 - S|5.620 - S|6
+2023|Cuenca|328|6.106 - E|5.606 - E|6
+2023|Talavera|329|5.000 - C|5.000 - C|6
+2023|Albacete|331|13.207 - O|12.960 - O|6
+2023|Ciudad Real|332|13.215 - O|13.020 - O|6
+2023|Toledo|333|11.028 - O|10.230 - O|6
+2023|Albacete|334|7.857 - S|7.857 - S|6
+2023|Toledo|335|8.861 - S|8.861 - S|6
+2023|Cuenca|336|5.156 - S|5.156 - S|6
+2023|Ciudad Real|337|5.000 - C|5.000 - C|6
+2023|Toledo|341|11.638 - O|10.678 - O|6
+2023|Ciudad Real|344|5.000 - C|5.000 - C|6
+2023|Ciudad Real|345|5.000 - C|5.000 - C|6
+2023|Albacete|376|10.879 - O|9.583 - O|6
+2023|Cuenca|377|7.119 - E|6.001 - E|6
+2023|Toledo|378|9.444 - O|7.182 - O|6
+2023|Talavera|382|8.121 - O|6.570 - C|6
+2023|Ciudad Real|383|7.390 - S|7.390 - S|6
+2023|Cuenca|385|5.000 - C|5.000 - C|6
+2023|Cuenca|386|10.950 - S|10.950 - S|6
+2023|Toledo|387|11.650 - O|11.059 - O|6
+2023|Albacete|388|11.929 - O|11.503 - O|6
+2023|Cuenca|389|11.373 - O|10.856 - O|6
+2023|Ciudad Real|390|11.811 - O|11.193 - O|6
+2023|Talavera|391|11.380 - O|10.870 - O|6
+2023|Albacete|392|9.082 - O|8.050 - O|6
+2023|Ciudad Real|393|8.553 - O|7.690 - O|6
+2023|Cuenca|394|7.420 - O|7.307 - O|6
+2023|Toledo|395|8.640 - O|8.414 - O|6
+2023|Toledo|396|7.946 - O|5.872 - E|6
+2023|Albacete|397|10.194 - O|8.622 - O|6
+2023|Talavera|399|9.628 - O|6.846 - O|6
+2023|Cuenca|401|6.746 - O|7.500 - C|6
+2023|Albacete|402|11.082 - O|9.407 - O|6
+2023|Toledo|403|12.038 - O|11.788 - O|6
+2023|Talavera|405|6.849 - O|5.000 - C|6
+2023|Albacete|406|7.470 - O|8.608 - S|6
+2023|Ciudad Real|407|7.420 - O|9.600 - C|6
+2023|Ciudad Real|409|7.107 - O|7.117 - E|6
+2023|Albacete|413|5.000 - C|5.000 - C|6
+2023|Ciudad Real|414|5.286 - S|5.286 - S|6
+2023|Toledo|415|5.000 - C|5.000 - C|6
+2023|Albacete|416|5.010 - C|5.010 - C|6
+2023|Ciudad Real|417|7.993 - E|7.133 - E|6
+2023|Toledo|418|6.950 - O|5.906 - E|6
+2023|Albacete|420|5.000 - C|5.000 - C|6
+2023|Ciudad Real|421|6.943 - O|7.429 - E|6
+2023|Cuenca|422|12.351 - O|8.230 - C|6
+2023|Ciudad Real|423|12.694 - O|10.416 - O|6
+2023|Toledo|424|12.283 - O|9.939 - O|6
+2023|Albacete|425|11.499 - O|9.333 - O|6
+2023|Toledo|D006|12.066 - O|11.386 - O|6
+2023|Toledo|D007|11.962 - O|11.791 - O|6
+2023|Toledo|D008|7.670 - O|9.680 - C|6
+2023|Cuenca|D009|5.000 - C|5.000 - C|6
+2023|Ciudad Real|D010|5.000 - C|5.000 - C|6
+2023|Talavera|D011|11.397 - O|10.893 - O|6
+2023|Cuenca|D012|8.936 - O|8.200 - C|6
+2023|Albacete|D013|11.327 - O|11.019 - O|6
+2023|Ciudad Real|D014|11.042 - O|9.236 - O|6
+2023|Cuenca|D015|9.707 - O|8.460 - O|6
+2023|Albacete|D019|6.770 - O|5.156 - S|6
+2024|Albacete|301|8.500 - O|8.500 - O|8
+2024|Ciudad Real|302|7.701 - O|7.590 - O|8
+2024|Cuenca|303|7.150 - O|7.150 - O|8
+2024|Toledo|304|8.364 - O|8.364 - O|8
+2024|Talavera|309|6.155 - S|6.155 - S|8
+2024|Talavera|310|7.202 - E|7.202 - E|8
+2024|Talavera|312|7.160 - C|7.160 - C|8
+2024|Cuenca|313|5.436 - E|5.436 - E|8
+2024|Toledo|314|9.040 - O|9.040 - O|8
+2024|Cuenca|315|5.800 - C|8.310 - C|8
+2024|Albacete|316|7.910 - S|7.910 - S|8
+2024|Albacete|317|5.590 - S|5.590 - S|8
+2024|Toledo|318|7.090 - S|7.090 - S|8
+2024|Cuenca|319|6.670 - C|6.670 - C|8
+2024|Ciudad Real|320|5.000 - C|5.000 - C|8
+2024|Albacete|325|5.100 - C|5.100 - C|8
+2024|Cuenca|328|5.521 - S|5.521 - S|8
+2024|Talavera|329|5.000 - C|5.000 - C|8
+2024|Toledo|333|10.628 - O|10.378 - O|8
+2024|Albacete|334|5.960 - S|5.960 - S|8
+2024|Toledo|335|5.630 - C|5.630 - C|8
+2024|Cuenca|336|5.000 - C|5.000 - C|8
+2024|Ciudad Real|337|6.401 - S|6.401 - S|8
+2024|Toledo|341|11.150 - O|10.443 - O|8
+2024|Ciudad Real|344|5.000 - C|5.000 - C|8
+2024|Ciudad Real|345|5.330 - S|5.330 - S|8
+2024|Cuenca|377|5.300 - C|5.300 - C|8
+2024|Talavera|382|5.136 - O|8.858 - S|8
+2024|Ciudad Real|383|5.110 - C|5.110 - C|8
+2024|Cuenca|385|5.000 - C|5.000 - C|8
+2024|Cuenca|386|6.870 - C|6.870 - C|8
+2024|Toledo|387|11.260 - O|11.260 - O|8
+2024|Albacete|388|11.753 - O|11.534 - O|8
+2024|Cuenca|389|11.080 - O|10.971 - O|8
+2024|Ciudad Real|390|11.570 - O|11.460 - O|8
+2024|Talavera|391|11.066 - O|10.949 - O|8
+2024|Albacete|392|9.660 - O|9.614 - O|8
+2024|Ciudad Real|393|8.564 - O|8.272 - O|8
+2024|Cuenca|394|7.080 - O|7.080 - O|8
+2024|Toledo|395|8.850 - O|8.850 - O|8
+2024|Toledo|396|7.531 - O|7.026 - O|8
+2024|Albacete|397|8.863 - O|8.863 - O|8
+2024|Talavera|399|8.250 - O|8.250 - O|8
+2024|Cuenca|401|7.267 - S|7.267 - S|8
+2024|Albacete|402|10.388 - O|9.560 - O|8
+2024|Toledo|403|12.253 - O|11.830 - O|8
+2024|Talavera|405|6.200 - O|6.200 - O|8
+2024|Albacete|406|6.206 - O|6.460 - C|8
+2024|Ciudad Real|407|7.283 - O|6.378 - O|8
+2024|Ciudad Real|409|9.604 - S|9.604 - S|8
+2024|Albacete|413|5.040 - C|5.040 - C|8
+2024|Ciudad Real|414|5.580 - S|5.580 - S|8
+2024|Toledo|415|5.000 - C|5.000 - C|8
+2024|Albacete|416|5.400 - C|5.400 - C|8
+2024|Ciudad Real|417|8.989 - S|8.989 - S|8
+2024|Toledo|418|7.930 - O|6.790 - O|8
+2024|Albacete|420|10.578 - E|10.578 - E|8
+2024|Ciudad Real|421|8.111 - O|7.000 - O|8
+2024|Cuenca|422|11.616 - O|9.607 - O|8
+2024|Ciudad Real|423|12.728 - O|11.242 - O|8
+2024|Toledo|424|11.986 - O|10.436 - O|8
+2024|Albacete|425|11.389 - O|10.750 - O|8
+2024|Albacete|426|10.436 - O|10.086 - O|8
+2024|Toledo|427|9.963 - O|8.790 - O|8
+2024|Albacete|428|13.124 - O|12.978 - O|8
+2024|Ciudad Real|429|13.190 - O|13.110 - O|8
+2024|Toledo|D006|11.739 - O|11.264 - O|8
+2024|Toledo|D007|12.064 - O|11.244 - O|8
+2024|Toledo|D008|5.000 - C|5.000 - C|8
+2024|Cuenca|D009|6.039 - E|6.039 - E|8
+2024|Ciudad Real|D010|5.000 - C|5.000 - C|8
+2024|Talavera|D011|11.077 - O|10.957 - O|8
+2024|Cuenca|D012|7.361 - O|7.325 - E|8
+2024|Albacete|D013|10.780 - O|10.528 - O|8
+2024|Ciudad Real|D014|10.714 - O|8.920 - O|8
+2024|Cuenca|D015|9.453 - O|7.876 - O|8
+2024|Cuenca|D016|5.380 - C|5.380 - C|8
+2024|Albacete|D019|5.000 - C|5.000 - C|8
+2025|Albacete|301|8.878 - O|8.500 - O|8
+2025|Ciudad Real|302|8.190 - O|8.080 - O|8
+2025|Cuenca|303|7.861 - O|7.500 - O|8
+2025|Toledo|304|8.700 - O|8.670 - O|8
+2025|Talavera|309|5.000 - C|5.000 - C|8
+2025|Talavera|310|7.328 - O|6.652 - O|8
+2025|Talavera|312|8.440 - S|8.440 - S|8
+2025|Cuenca|313|5.029 - S|5.029 - S|8
+2025|Toledo|314|9.886 - O|9.786 - O|8
+2025|Cuenca|315|8.053 - E|5.000 - C|8
+2025|Albacete|316|6.340 - C|6.030 - C|8
+2025|Albacete|317|5.625 - E|5.000 - C|8
+2025|Toledo|318|5.325 - O|5.325 - O|8
+2025|Cuenca|319|5.000 - C|5.000 - C|8
+2025|Ciudad Real|320|9.514 - S|9.514 - S|8
+2025|Albacete|325|5.000 - C|5.000 - C|8
+2025|Cuenca|328|5.847 - S|5.847 - S|8
+2025|Talavera|329|5.000 - C|5.000 - C|8
+2025|Toledo|333|11.125 - O|10.580 - O|8
+2025|Albacete|334|5.466 - O|5.140 - C|8
+2025|Toledo|335|5.998 - O|5.998 - O|8
+2025|Cuenca|336|6.250 - C|6.250 - C|8
+2025|Ciudad Real|337|7.450 - S|7.450 - S|8
+2025|Toledo|341|10.976 - O|10.628 - O|8
+2025|Talavera|382|8.070 - O|7.271 - O|8
+2025|Cuenca|385|8.060 - C|5.000 - C|8
+2025|Toledo|387|11.568 - O|11.247 - O|8
+2025|Albacete|388|11.964 - O|11.503 - O|8
+2025|Cuenca|389|11.319 - O|10.961 - O|8
+2025|Ciudad Real|390|11.783 - O|11.528 - O|8
+2025|Talavera|391|11.310 - O|11.054 - O|8
+2025|Albacete|392|9.653 - O|8.850 - O|8
+2025|Ciudad Real|393|8.790 - O|8.210 - O|8
+2025|Cuenca|394|7.964 - O|7.636 - O|8
+2025|Toledo|395|9.050 - O|9.050 - O|8
+2025|Toledo|396|8.589 - O|5.796 - O|8
+2025|Albacete|397|9.278 - O|8.500 - O|8
+2025|Talavera|399|9.443 - O|8.500 - O|8
+2025|Cuenca|401|9.500 - C|5.000 - C|8
+2025|Albacete|402|10.696 - O|9.664 - O|8
+2025|Toledo|403|12.225 - O|11.910 - O|8
+2025|Talavera|405|7.360 - O|6.770 - O|8
+2025|Albacete|406|7.124 - O|6.163 - O|8
+2025|Ciudad Real|407|7.386 - O|6.570 - O|8
+2025|Albacete|413|6.375 - E|6.375 - E|8
+2025|Ciudad Real|414|6.600 - S|6.600 - S|8
+2025|Toledo|415|7.100 - C|7.100 - C|8
+2025|Albacete|416|7.630 - C|6.340 - C|8
+2025|Ciudad Real|417|7.028 - O|7.028 - O|8
+2025|Toledo|418|8.514 - O|8.514 - O|8
+2025|Albacete|420|7.440 - O|7.440 - O|8
+2025|Ciudad Real|421|9.438 - O|7.353 - O|8
+2025|Cuenca|422|11.502 - O|10.009 - O|8
+2025|Ciudad Real|423|12.013 - O|10.786 - O|8
+2025|Toledo|424|11.711 - O|9.728 - O|8
+2025|Albacete|425|11.611 - O|11.070 - O|8
+2025|Albacete|426|10.810 - O|10.253 - O|8
+2025|Toledo|427|9.344 - O|8.528 - O|8
+2025|Albacete|428|12.972 - O|12.779 - O|8
+2025|Ciudad Real|429|13.061 - O|12.869 - O|8
+2025|Ciudad Real|430|8.228 - O|7.028 - O|8
+2025|Toledo|D006|11.336 - O|10.350 - O|8
+2025|Toledo|D007|12.138 - O|11.200 - O|8
+2025|Toledo|D008|7.154 - O|7.154 - O|8
+2025|Cuenca|D009|6.590 - C|6.590 - C|8
+2025|Ciudad Real|D010|5.000 - C|5.000 - C|8
+2025|Cuenca|D012|7.340 - O|9.489 - E|8
+2025|Albacete|D013|10.639 - O|10.225 - O|8
+2025|Ciudad Real|D014|11.678 - O|10.764 - O|8
+2025|Cuenca|D015|9.380 - O|9.340 - O|8
+2025|Cuenca|D016|8.820 - C|8.820 - C|8
+2025|Albacete|D019|5.675 - O|6.998 - S|8
+2025|Albacete|D020|10.823 - O|9.914 - O|8
+2025|Talavera|D021|9.639 - O|6.953 - O|8
+2025|Ciudad Real|D022|10.139 - O|8.014 - O|8
+2025|Albacete|D023|9.943 - O|6.770 - O|8
+2025|Talavera|D024|11.321 - O|11.255 - O|8
+2025|Ciudad Real|D025|11.053 - O|5.000 - C|8
+2026|Albacete|301|8.810 - O|8.810 - O|8|Grado en Maestro en Educación Infantil (AB)
+2026|Ciudad Real|302|8.000 - O|8.000 - O|8|Grado en Maestro en Educación Infantil (CR)
+2026|Cuenca|303|7.770 - O|7.586 - O|8|Grado en Maestro en Educación Infantil (CU)
+2026|Toledo|304|8.539 - O|8.539 - O|8|Grado en Maestro en Educación Infantil (TO)
+2026|Talavera|310|6.310 - O|6.310 - O|8|Grado en Logopedia (TA)
+2026|Toledo|314|9.614 - O|9.614 - O|8|Grado en Ciencias de la Actividad Física y del Deporte (TO)
+2026|Albacete|317|7.527 - S|7.527 - S|8|Grado en Administración y Dirección de Empresas (AB)
+2026|Toledo|318|7.136 - E|7.136 - E|8|Grado en Administración y Dirección de Empresas (TO)
+2026|Cuenca|319|5.000 - C|5.000 - C|8|Grado en Administración y Dirección de Empresas (CU)
+2026|Ciudad Real|320|5.000 - C|5.000 - C|8|Grado en Administración y Dirección de Empresas (CR)
+2026|Albacete|325|5.000 - C|5.000 - C|8|Grado en Relaciones Laborales y Desarrollo de Recursos Humanos (AB)
+2026|Cuenca|328|6.640 - S|6.640 - S|8|Grado en Educación Social (CU)
+2026|Talavera|329|5.000 - C|5.000 - C|8|Grado en Administración y Dirección de Empresas (TA)
+2026|Toledo|333|10.914 - O|10.638 - O|8|Grado en Fisioterapia (TO)
+2026|Albacete|334|5.450 - S|5.450 - S|8|Grado en Derecho (AB)
+2026|Toledo|335|7.725 - E|7.725 - E|8|Grado en Derecho (TO)
+2026|Cuenca|336|10.413 - S|10.413 - S|8|Grado en Derecho (CU)
+2026|Ciudad Real|337|5.942 - S|5.942 - S|8|Grado en Derecho (CR)
+2026|Toledo|341|10.604 - O|10.504 - O|8|Grado en Bioquímica (TO)
+2026|Ciudad Real|344|6.650 - C|6.650 - C|8|Grado en Ingeniería Química (CR)
+2026|Cuenca|377|6.792 - S|6.792 - S|8|Grado en Periodismo (CU)
+2026|Talavera|382|7.528 - O|7.528 - O|8|Grado en Terapia Ocupacional (TA)
+2026|Cuenca|385|5.000 - C|8.407 - S|8|Grado en Ingeniería de Tecnologías de Telecomunicación (CU)
+2026|Toledo|387|11.430 - O|11.253 - O|8|Grado en Enfermería (TO)
+2026|Albacete|388|11.836 - O|11.526 - O|8|Grado en Enfermería (AB)
+2026|Cuenca|389|11.178 - O|10.946 - O|8|Grado en Enfermería (CU)
+2026|Ciudad Real|390|11.674 - O|11.466 - O|8|Grado en Enfermería (CR)
+2026|Talavera|391|11.186 - O|10.930 - O|8|Grado en Enfermería (TA)
+2026|Albacete|392|9.864 - O|9.700 - O|8|Grado en Maestro en Educación Primaria (AB)
+2026|Ciudad Real|393|9.200 - O|8.889 - O|8|Grado en Maestro en Educación Primaria (CR)
+2026|Cuenca|394|8.026 - O|7.620 - O|8|Grado en Maestro en Educación Primaria (CU)
+2026|Toledo|395|9.136 - O|9.136 - O|8|Grado en Maestro en Educación Primaria (TO)
+2026|Toledo|396|6.503 - O|6.503 - O|8|Grado en Estudios Internacionales (TO)
+2026|Albacete|397|8.375 - O|8.375 - O|8|Grado en Criminología (AB)
+2026|Talavera|399|8.843 - O|8.070 - O|8|Grado en Podología (TA)
+2026|Cuenca|401|6.661 - S|6.661 - S|8|Grado en Comunicación Audiovisual (CU)
+2026|Albacete|402|10.428 - O|10.387 - O|8|Grado en Biotecnología (AB)
+2026|Toledo|403|12.261 - O|11.937 - O|8|Grado en Ingeniería Aeroespacial (TO)
+2026|Talavera|405|6.656 - O|6.070 - O|8|Grado en Ingeniería Informática (TA)
+2026|Albacete|406|6.110 - O|7.333 - E|8|Grado en Ingeniería Informática (AB)
+2026|Ciudad Real|407|7.310 - O|6.920 - O|8|Grado en Ingeniería Informática (CR)
+2026|Ciudad Real|409|10.050 - E|10.050 - E|8|Grado en Química (CR)
+2026|Albacete|413|5.189 - E|5.189 - E|8|Grado en Ingeniería Eléctrica (AB)
+2026|Ciudad Real|414|5.828 - E|5.000 - C|8|Grado en Ingeniería Eléctrica (CR)
+2026|Toledo|415|6.880 - O|6.880 - O|8|Grado en Ingeniería Eléctrica (TO)
+2026|Albacete|416|5.512 - C|5.512 - C|8|Grado en Ingeniería Electrónica Industrial y Automática (AB)
+2026|Ciudad Real|417|7.136 - O|7.136 - O|8|Grado en Ingeniería Electrónica Industrial y Automática (CR)
+2026|Toledo|418|9.268 - O|9.268 - O|8|Grado en Ingeniería Electrónica Industrial y Automática (TO)
+2026|Albacete|420|9.104 - O|9.104 - O|8|Grado en Ingeniería Mecánica (AB)
+2026|Ciudad Real|421|9.600 - O|9.600 - O|8|Grado en Ingeniería Mecánica (CR)
+2026|Cuenca|422|11.214 - O|7.500 - O|8|Grado en Ingeniería Biomédica (CU)
+2026|Ciudad Real|423|11.286 - O|10.862 - O|8|Grado en Matemáticas (CR)
+2026|Toledo|424|11.103 - O|10.063 - O|8|Grado en Física (TO)
+2026|Albacete|425|11.425 - O|10.940 - O|8|Grado en Psicología (AB)
+2026|Albacete|426|10.684 - O|10.684 - O|8|Grado en Farmacia (AB)
+2026|Albacete|428|13.027 - O|12.889 - O|8|Grado en Medicina (AB)
+2026|Ciudad Real|429|13.049 - O|12.948 - O|8|Grado en Medicina (CR)
+2026|Ciudad Real|430|8.275 - O|5.000 - C|8|Grado en Ingeniería Civil y Territorial (CR)
+2026|Toledo|434|9.766 - O|9.766 - O|8|Grado en Fundamentos de Arquitectura (TO)
+2026|Albacete|435|5.000 - C|5.000 - C|8|Grado en Economía (AB)
+2026|Toledo|D006|11.675 - O|11.675 - O|8|Doble Grado en Administración y Dirección de Empresas-Estudios Internacionales (TO)
+2026|Toledo|D007|12.307 - O|11.968 - O|8|Doble Grado en Derecho-Estudios Internacionales (TO)
+2026|Toledo|D008|7.833 - O|7.833 - O|8|Doble Grado en Derecho-Administración y Dirección de Empresas (TO)
+2026|Cuenca|D009|5.010 - C|5.010 - C|8|Doble Grado en Derecho-Administración y Dirección de Empresas (CU)
+2026|Ciudad Real|D010|5.000 - C|5.000 - C|8|Doble Grado en Derecho-Administración y Dirección de Empresas (CR)
+2026|Cuenca|D012|10.089 - S|10.089 - S|8|Doble Grado en Comunicación Audiovisual-Periodismo (CU)
+2026|Albacete|D013|10.664 - O|10.586 - O|8|Doble Grado en Maestro en Educación Primaria y Maestro en Educación Infantil (AB)
+2026|Ciudad Real|D014|11.053 - O|10.901 - O|8|Doble Grado en Maestro en Educación Primaria y Maestro en Educación Infantil (CR)
+2026|Cuenca|D015|9.528 - O|9.214 - O|8|Doble Grado en Maestro en Educación Primaria y Maestro en Educación Infantil (CU)
+2026|Cuenca|D016|5.030 - C|5.030 - C|8|Doble Grado en Administración y Dirección de Empresas-Turismo (CU)
+2026|Albacete|D019|5.000 - C|5.000 - C|8|Doble Grado en Derecho-Economía (AB)
+2026|Albacete|D020|10.646 - O|10.414 - O|8|Doble Grado en Ingeniería Agrícola y Agroalimentaria-Biotecnología (AB)
+2026|Talavera|D021|7.477 - O|7.477 - O|8|Doble Grado en Ingeniería Informática-ADE (TA)
+2026|Ciudad Real|D022|7.792 - O|7.675 - O|8|Doble Grado en Ingeniería Informática-ADE (CR)
+2026|Albacete|D023|9.886 - O|6.705 - O|8|Doble Grado en Ingeniería Informática-ADE (AB)
+2026|Talavera|D024|11.194 - O|11.103 - O|8|Doble Grado en Enfermería-Podología (TA)
+2026|Ciudad Real|D025|5.678 - O|7.370 - C|8|Doble Grado en Ingeniería Química-ADE (CR)

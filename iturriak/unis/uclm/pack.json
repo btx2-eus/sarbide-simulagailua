@@ -1,0 +1,4226 @@
+{
+ "uni": {
+  "code": "uclm",
+  "short": {
+   "eus": "Gaztela-Mantxa",
+   "cas": "Castilla-La Mancha"
+  },
+  "pub": {
+   "eus": "UCLMk",
+   "cas": "la UCLM"
+  },
+  "name": {
+   "eus": "Gaztela-Mantxako Unibertsitatea (UCLM)",
+   "cas": "Universidad de Castilla-La Mancha (UCLM)"
+  },
+  "comm": {
+   "eus": "Gaztela-Mantxa",
+   "cas": "Castilla-La Mancha"
+  },
+  "max": 9,
+  "src": {
+   "cuts": "https://www.uclm.es/es/perfiles/preuniversitario/acceso/preinscripcion/ponderacionesynotascorte",
+   "weights": "https://www.uclm.es/-/media/Files/A04-Gestion-Academica/PDFEstudiantes/PDFEvAU/Parametros_ponderaciones_2027-28y2028-29.ashx?la=es",
+   "prein": "https://www.uclm.es/es/perfiles/preuniversitario/acceso/preinscripcion"
+  },
+  "fpPrio": false,
+  "fpSrc": "https://laadministracionaldia.inap.es/noticia.asp?id=1165380",
+  "checked": "2026-12-03"
+ },
+ "weights": {
+  "R1": {
+   "marrazketa_teknikoa": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "mate_gz": 0.1,
+   "enpresa": 0.1,
+   "diseinua": 0.1
+  },
+  "R2": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "diseinua": 0.1,
+   "atzerri2": 0.2
+  },
+  "R3": {
+   "biologia": 0.2,
+   "kimika": 0.2,
+   "geologia": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.1,
+   "enpresa": 0.1
+  },
+  "R4": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "mate_gz": 0.1,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "diseinua": 0.1,
+   "zientzia_orokorrak": 0.2
+  },
+  "R5": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "mate_gz": 0.1,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "diseinua": 0.1
+  },
+  "R6": {
+   "marrazketa_teknikoa": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1
+  },
+  "R7": {
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "geologia": 0.1,
+   "teknologia": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "atzerri2": 0.2
+  },
+  "R8": {
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "geologia": 0.1,
+   "teknologia": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "atzerri2": 0.2
+  },
+  "R9": {
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.1,
+   "geologia": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "atzerri2": 0.1
+  },
+  "R10": {
+   "biologia": 0.2,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "zientzia_orokorrak": 0.2
+  },
+  "R11": {
+   "biologia": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "atzerri2": 0.2
+  },
+  "R12": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.2,
+   "teknologia": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "mugimenduak": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "diseinua": 0.2,
+   "teknika_grafikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.2,
+   "musika_analisia": 0.2,
+   "korua": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "musika_historia": 0.2,
+   "atzerri2": 0.2
+  },
+  "R13": {
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.1,
+   "biologia": 0.2
+  },
+  "R14": {
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "biologia": 0.2
+  },
+  "R15": {
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.2,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "musika_historia": 0.1,
+   "atzerri2": 0.2
+  },
+  "R16": {
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.1,
+   "biologia": 0.2,
+   "mate_gz": 0.2,
+   "enpresa": 0.2,
+   "zientzia_orokorrak": 0.2
+  },
+  "R17": {
+   "fisika": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1
+  },
+  "R18": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "diseinua": 0.1
+  },
+  "R19": {
+   "geologia": 0.2,
+   "zientzia_orokorrak": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "biologia": 0.2
+  },
+  "R20": {
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2
+  },
+  "R21": {
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.1,
+   "mate_gz": 0.1,
+   "zientzia_orokorrak": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "biologia": 0.1
+  },
+  "R22": {
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.2,
+   "teknologia": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "biologia": 0.2
+  },
+  "R23": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.1
+  },
+  "R24": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "atzerri2": 0.2
+  },
+  "R25": {
+   "geologia": 0.1,
+   "mate_gz": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "biologia": 0.2
+  },
+  "R26": {
+   "marrazketa_teknikoa": 0.1,
+   "mate_gz": 0.1,
+   "latina": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.2,
+   "diseinua": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.1,
+   "musika_historia": 0.2,
+   "atzerri2": 0.2
+  },
+  "R27": {
+   "biologia": 0.1,
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.1,
+   "atzerri2": 0.2
+  },
+  "R28": {
+   "mate_gz": 0.1,
+   "latina": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "atzerri2": 0.2
+  },
+  "R29": {
+   "mate_gz": 0.1,
+   "latina": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "atzerri2": 0.2
+  },
+  "R30": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "matematika": 0.2,
+   "geologia": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "arte_eszenikoak": 0.1,
+   "atzerri2": 0.2
+  },
+  "R31": {
+   "mate_gz": 0.1,
+   "latina": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.1,
+   "atzerri2": 0.2
+  },
+  "R32": {
+   "biologia": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "mate_gz": 0.1,
+   "enpresa": 0.1,
+   "diseinua": 0.1
+  },
+  "R33": {
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "mate_gz": 0.1,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "diseinua": 0.1
+  },
+  "R34": {
+   "marrazketa_teknikoa": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2
+  },
+  "R35": {
+   "marrazketa_teknikoa": 0.2,
+   "mate_gz": 0.1,
+   "latina": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "mugimenduak": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "diseinua": 0.2,
+   "teknika_grafikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.2,
+   "atzerri2": 0.2
+  },
+  "R36": {
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.1,
+   "teknologia": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.1,
+   "atzerri2": 0.2
+  },
+  "R37": {
+   "biologia": 0.1,
+   "fisika": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.1,
+   "atzerri2": 0.2
+  },
+  "R38": {
+   "biologia": 0.1,
+   "fisika": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "mugimenduak": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "diseinua": 0.2,
+   "teknika_grafikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.2,
+   "atzerri2": 0.2
+  },
+  "R39": {
+   "biologia": 0.1,
+   "fisika": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "diseinua": 0.2,
+   "teknika_grafikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.2,
+   "atzerri2": 0.2
+  },
+  "R40": {
+   "biologia": 0.1,
+   "fisika": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "geologia": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "mugimenduak": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "diseinua": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.1,
+   "atzerri2": 0.2
+  },
+  "R41": {
+   "fisika": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "mugimenduak": 0.1,
+   "atzerri2": 0.1
+  },
+  "R42": {
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.1,
+   "geografia": 0.1,
+   "artearen_historia": 0.1,
+   "marrazketa_artistikoa": 0.1,
+   "marrazketa_teknikoa_ap": 0.1,
+   "diseinua": 0.1,
+   "teknika_grafikoak": 0.1
+  },
+  "R43": {
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1
+  },
+  "R44": {
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "biologia": 0.2
+  },
+  "R45": {
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.2,
+   "mate_gz": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "biologia": 0.2
+  },
+  "R46": {
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "biologia": 0.1
+  },
+  "R47": {
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "geologia": 0.1,
+   "teknologia": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "mugimenduak": 0.1,
+   "atzerri2": 0.2
+  },
+  "R48": {
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "mugimenduak": 0.1,
+   "atzerri2": 0.2
+  },
+  "R49": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "arte_eszenikoak": 0.2,
+   "musika_analisia": 0.1,
+   "musika_historia": 0.1,
+   "atzerri2": 0.2
+  },
+  "R50": {
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.2,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.2,
+   "literatura_dramatikoa": 0.1,
+   "musika_historia": 0.1,
+   "atzerri2": 0.2
+  },
+  "R51": {
+   "mate_gz": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "biologia": 0.2
+  }
+ },
+ "degrees": [
+  {
+   "key": "alb_ingen_infor",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Ingeniería Informática",
+   "cas": "Ingeniería Informática",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.163,
+     "f": ""
+    },
+    "2026": {
+     "p": 150,
+     "c": 7.333,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "alb_ingen_infor_admin_direc_empre",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Ingeniería Informática + Administración y Dirección de Empresas",
+   "cas": "Ingeniería Informática + Administración y Dirección de Empresas",
+   "w": [
+    "R2"
+   ],
+   "h": {
+    "2025": {
+     "p": null,
+     "c": 6.77,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 6.705,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "alb_biote",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Biotecnología",
+   "cas": "Biotecnología",
+   "w": [
+    "R3"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.142,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.407,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.56,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.664,
+     "f": ""
+    },
+    "2026": {
+     "p": 55,
+     "c": 10.387,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "alb_ingen_agric_agroa",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Ingeniería Agrícola y Agroalimentaria",
+   "cas": "Ingeniería Agrícola y Agroalimentaria",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2026": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "alb_ingen_agric_agroa_biote",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Ingeniería Agrícola y Agroalimentaria + Biotecnología",
+   "cas": "Ingeniería Agrícola y Agroalimentaria + Biotecnología",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2025": {
+     "p": null,
+     "c": 9.914,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 10.414,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "alb_ingen_fores_medio_natur",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Ingeniería Forestal y del Medio Natural",
+   "cas": "Ingeniería Forestal y del Medio Natural",
+   "w": [
+    "R5"
+   ],
+   "h": {
+    "2026": {
+     "p": 25,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "alb_ingen_elect",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Ingeniería Eléctrica",
+   "cas": "Ingeniería Eléctrica",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.375,
+     "f": "E"
+    },
+    "2026": {
+     "p": 50,
+     "c": 5.189,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "alb_ingen_elect_indus_autom",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Ingeniería Electrónica Industrial y Automática",
+   "cas": "Ingeniería Electrónica Industrial y Automática",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 65,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "alb_ingen_mecan",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Ingeniería Mecánica",
+   "cas": "Ingeniería Mecánica",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 10.578,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.44,
+     "f": ""
+    },
+    "2026": {
+     "p": 70,
+     "c": 9.104,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "alb_derec_econo",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Derecho + Economía",
+   "cas": "Derecho + Economía",
+   "w": [
+    "R7"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.965,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "alb_admin_direc_empre",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Administración y Dirección de Empresas",
+   "cas": "Administración y Dirección de Empresas",
+   "w": [
+    "R8"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 140,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "alb_econo",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Economía",
+   "cas": "Economía",
+   "w": [
+    "R9"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 75,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "alb_crimi",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Criminología",
+   "cas": "Criminología",
+   "w": [
+    "R10"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.5,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.622,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.863,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.5,
+     "f": ""
+    },
+    "2026": {
+     "p": 70,
+     "c": 8.375,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "alb_derec",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Derecho",
+   "cas": "Derecho",
+   "w": [
+    "R11"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 145,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "alb_maest_educa_prima_maest_educa_infan",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Maestro en Educación Primaria + Maestro en Educación Infantil",
+   "cas": "Maestro en Educación Primaria + Maestro en Educación Infantil",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.954,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.019,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.528,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.225,
+     "f": ""
+    },
+    "2026": {
+     "p": 20,
+     "c": 10.586,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "alb_maest_educa_infan",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Maestro en Educación Infantil",
+   "cas": "Maestro en Educación Infantil",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.418,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.38,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.5,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.5,
+     "f": ""
+    },
+    "2026": {
+     "p": 80,
+     "c": 8.81,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "alb_maest_educa_prima",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Maestro en Educación Primaria",
+   "cas": "Maestro en Educación Primaria",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.424,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.05,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.614,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.85,
+     "f": ""
+    },
+    "2026": {
+     "p": 140,
+     "c": 9.7,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "alb_enfer",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Enfermería",
+   "cas": "Enfermería",
+   "w": [
+    "R13"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.695,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.503,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.534,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.503,
+     "f": ""
+    },
+    "2026": {
+     "p": 125,
+     "c": 11.526,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "alb_farma",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Farmacia",
+   "cas": "Farmacia",
+   "w": [
+    "R14"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.918,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.583,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.086,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.253,
+     "f": ""
+    },
+    "2026": {
+     "p": 120,
+     "c": 10.684,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "alb_human_estud_socia",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Humanidades y Estudios Sociales",
+   "cas": "Humanidades y Estudios Sociales",
+   "w": [
+    "R15"
+   ],
+   "h": {
+    "2026": {
+     "p": 35,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "alb_medic",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Medicina",
+   "cas": "Medicina",
+   "w": [
+    "R13"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 13.142,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 12.96,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 12.978,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.779,
+     "f": ""
+    },
+    "2026": {
+     "p": 125,
+     "c": 12.889,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "alb_psico",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Psicología",
+   "cas": "Psicología",
+   "w": [
+    "R16"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 9.333,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.75,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.07,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 10.94,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "alb_relac_labor_desar_recur_human",
+   "campus": {
+    "eus": "UCLM · Albacete",
+    "cas": "UCLM · Albacete"
+   },
+   "eus": "Relaciones Laborales y Desarrollo de Recursos Humanos",
+   "cas": "Relaciones Laborales y Desarrollo de Recursos Humanos",
+   "w": [
+    "R17"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 55,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "2. atzerriko hizkuntza hizkuntzaren arabera haztatzen da: ingelesa 0,2 · frantsesa — · alemana — · italiera 0,2. Simulagailuak frantsesa/alemana hartzen ditu.",
+    "cas": "La 2.ª lengua extranjera pondera según el idioma: inglés 0,2 · francés — · alemán — · italiano 0,2. El simulador toma francés/alemán."
+   }
+  },
+  {
+   "key": "alm_ingen_elect",
+   "campus": {
+    "eus": "UCLM · Almadén",
+    "cas": "UCLM · Almadén"
+   },
+   "eus": "Ingeniería Eléctrica",
+   "cas": "Ingeniería Eléctrica",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2026": {
+     "p": 40,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "alm_ingen_mecan",
+   "campus": {
+    "eus": "UCLM · Almadén",
+    "cas": "UCLM · Almadén"
+   },
+   "eus": "Ingeniería Mecánica",
+   "cas": "Ingeniería Mecánica",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2026": {
+     "p": 40,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "alm_ingen_miner_energ",
+   "campus": {
+    "eus": "UCLM · Almadén",
+    "cas": "UCLM · Almadén"
+   },
+   "eus": "Ingeniería Minera y Energética",
+   "cas": "Ingeniería Minera y Energética",
+   "w": [
+    "R18"
+   ],
+   "h": {
+    "2026": {
+     "p": 25,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ciu_ingen_infor",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Ingeniería Informática",
+   "cas": "Ingeniería Informática",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.839,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.378,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.57,
+     "f": ""
+    },
+    "2026": {
+     "p": 150,
+     "c": 6.92,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "ciu_ingen_infor_admin_direc_empre",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Ingeniería Informática + Administración y Dirección de Empresas",
+   "cas": "Ingeniería Informática + Administración y Dirección de Empresas",
+   "w": [
+    "R2"
+   ],
+   "h": {
+    "2025": {
+     "p": null,
+     "c": 8.014,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 7.675,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "ciu_enolo",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Enología",
+   "cas": "Enología",
+   "w": [
+    "R19"
+   ],
+   "h": {
+    "2026": {
+     "p": 15,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ciu_ingen_agric_agroa",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Ingeniería Agrícola y Agroalimentaria",
+   "cas": "Ingeniería Agrícola y Agroalimentaria",
+   "w": [
+    "R4"
+   ],
+   "h": {
+    "2026": {
+     "p": 60,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ciu_ingen_civil_terri",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Ingeniería Civil y Territorial",
+   "cas": "Ingeniería Civil y Territorial",
+   "w": [
+    "R20"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.028,
+     "f": ""
+    },
+    "2026": {
+     "p": 45,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ciu_matem",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Matemáticas",
+   "cas": "Matemáticas",
+   "w": [
+    "R21"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 10.416,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.242,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.786,
+     "f": ""
+    },
+    "2026": {
+     "p": 55,
+     "c": 10.862,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "ciu_ingen_elect",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Ingeniería Eléctrica",
+   "cas": "Ingeniería Eléctrica",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 40,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ciu_ingen_elect_indus_autom",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Ingeniería Electrónica Industrial y Automática",
+   "cas": "Ingeniería Electrónica Industrial y Automática",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 7.133,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.028,
+     "f": ""
+    },
+    "2026": {
+     "p": 40,
+     "c": 7.136,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "ciu_ingen_mecan",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Ingeniería Mecánica",
+   "cas": "Ingeniería Mecánica",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.262,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 7.429,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.0,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.353,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 9.6,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "ciu_cienc_tecno_alime",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Ciencia y Tecnología de los Alimentos",
+   "cas": "Ciencia y Tecnología de los Alimentos",
+   "w": [
+    "R22"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 45,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ciu_ingen_quimi",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Ingeniería Química",
+   "cas": "Ingeniería Química",
+   "w": [
+    "R23"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 45,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ciu_ingen_quimi_admin_direc_empre",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Ingeniería Química + Administración y Dirección de Empresas",
+   "cas": "Ingeniería Química + Administración y Dirección de Empresas",
+   "w": [
+    "R24"
+   ],
+   "h": {
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 10,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ciu_quimi",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Química",
+   "cas": "Química",
+   "w": [
+    "R25"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 7.117,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 100,
+     "c": 10.05,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "ciu_derec_admin_direc_empre",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Derecho + Administración y Dirección de Empresas",
+   "cas": "Derecho + Administración y Dirección de Empresas",
+   "w": [
+    "R7"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 25,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ciu_admin_direc_empre",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Administración y Dirección de Empresas",
+   "cas": "Administración y Dirección de Empresas",
+   "w": [
+    "R8"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 140,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ciu_derec",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Derecho",
+   "cas": "Derecho",
+   "w": [
+    "R11"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 145,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ciu_relac_labor_desar_recur_human",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Relaciones Laborales y Desarrollo de Recursos Humanos",
+   "cas": "Relaciones Laborales y Desarrollo de Recursos Humanos",
+   "w": [
+    "R17"
+   ],
+   "h": {
+    "2026": {
+     "p": 85,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "2. atzerriko hizkuntza hizkuntzaren arabera haztatzen da: ingelesa 0,2 · frantsesa — · alemana — · italiera 0,2. Simulagailuak frantsesa/alemana hartzen ditu.",
+    "cas": "La 2.ª lengua extranjera pondera según el idioma: inglés 0,2 · francés — · alemán — · italiano 0,2. El simulador toma francés/alemán."
+   }
+  },
+  {
+   "key": "ciu_maest_educa_prima_maest_educa_infan",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Maestro en Educación Primaria + Maestro en Educación Infantil",
+   "cas": "Maestro en Educación Primaria + Maestro en Educación Infantil",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 10.86,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 9.236,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.92,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.764,
+     "f": ""
+    },
+    "2026": {
+     "p": 20,
+     "c": 10.901,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "ciu_maest_educa_infan",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Maestro en Educación Infantil",
+   "cas": "Maestro en Educación Infantil",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.024,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 6.29,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.59,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.08,
+     "f": ""
+    },
+    "2026": {
+     "p": 100,
+     "c": 8.0,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "ciu_maest_educa_prima",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Maestro en Educación Primaria",
+   "cas": "Maestro en Educación Primaria",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.08,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.69,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.272,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.21,
+     "f": ""
+    },
+    "2026": {
+     "p": 150,
+     "c": 8.889,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "ciu_enfer",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Enfermería",
+   "cas": "Enfermería",
+   "w": [
+    "R13"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.641,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.193,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.46,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.528,
+     "f": ""
+    },
+    "2026": {
+     "p": 125,
+     "c": 11.466,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "ciu_histo_histo_arte",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Historia + Historia del Arte",
+   "cas": "Historia + Historia del Arte",
+   "w": [
+    "R26"
+   ],
+   "h": {
+    "2026": {
+     "p": 24,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ciu_histo_geogr_desar_terri_soste",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Historia + Geografía, Desarrollo Territorial y Sostenibilidad",
+   "cas": "Historia + Geografía, Desarrollo Territorial y Sostenibilidad",
+   "w": [
+    "R27"
+   ],
+   "h": {
+    "2026": {
+     "p": 10,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ciu_espan_lengu_liter",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Español: Lengua y Literatura",
+   "cas": "Español: Lengua y Literatura",
+   "w": [
+    "R28"
+   ],
+   "h": {
+    "2026": {
+     "p": 40,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ciu_estud_ingle",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Estudios Ingleses",
+   "cas": "Estudios Ingleses",
+   "w": [
+    "R29"
+   ],
+   "h": {
+    "2026": {
+     "p": 80,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ciu_geogr_desar_terri_soste",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Geografía, Desarrollo Territorial y Sostenibilidad",
+   "cas": "Geografía, Desarrollo Territorial y Sostenibilidad",
+   "w": [
+    "R30"
+   ],
+   "h": {
+    "2026": {
+     "p": 20,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ciu_histo",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Historia",
+   "cas": "Historia",
+   "w": [
+    "R31"
+   ],
+   "h": {
+    "2026": {
+     "p": 40,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ciu_histo_arte",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Historia del Arte",
+   "cas": "Historia del Arte",
+   "w": [
+    "R26"
+   ],
+   "h": {
+    "2026": {
+     "p": 20,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ciu_lengu_liter_moder_franc_ingle",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Lenguas y Literaturas Modernas: Francés-Inglés",
+   "cas": "Lenguas y Literaturas Modernas: Francés-Inglés",
+   "w": [
+    "R29"
+   ],
+   "h": {
+    "2026": {
+     "p": 40,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "ciu_medic",
+   "campus": {
+    "eus": "UCLM · Ciudad Real",
+    "cas": "UCLM · Ciudad Real"
+   },
+   "eus": "Medicina",
+   "cas": "Medicina",
+   "w": [
+    "R13"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 13.192,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 13.02,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 13.11,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 12.869,
+     "f": ""
+    },
+    "2026": {
+     "p": 75,
+     "c": 12.948,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "cue_ingen_biome",
+   "campus": {
+    "eus": "UCLM · Cuenca",
+    "cas": "UCLM · Cuenca"
+   },
+   "eus": "Ingeniería Biomédica",
+   "cas": "Ingeniería Biomédica",
+   "w": [
+    "R32"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 9.607,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.009,
+     "f": ""
+    },
+    "2026": {
+     "p": 40,
+     "c": 7.5,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "cue_ingen_edifi",
+   "campus": {
+    "eus": "UCLM · Cuenca",
+    "cas": "UCLM · Cuenca"
+   },
+   "eus": "Ingeniería de Edificación",
+   "cas": "Ingeniería de Edificación",
+   "w": [
+    "R33"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 35,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "cue_ingen_tecno_telec",
+   "campus": {
+    "eus": "UCLM · Cuenca",
+    "cas": "UCLM · Cuenca"
+   },
+   "eus": "Ingeniería de Tecnologías de Telecomunicación",
+   "cas": "Ingeniería de Tecnologías de Telecomunicación",
+   "w": [
+    "R34"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 35,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "cue_bella_artes",
+   "campus": {
+    "eus": "UCLM · Cuenca",
+    "cas": "UCLM · Cuenca"
+   },
+   "eus": "Bellas Artes",
+   "cas": "Bellas Artes",
+   "w": [
+    "R35"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 110,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "cue_educa_socia",
+   "campus": {
+    "eus": "UCLM · Cuenca",
+    "cas": "UCLM · Cuenca"
+   },
+   "eus": "Educación Social",
+   "cas": "Educación Social",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.606,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 60,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "cue_human_histo_cultu",
+   "campus": {
+    "eus": "UCLM · Cuenca",
+    "cas": "UCLM · Cuenca"
+   },
+   "eus": "Humanidades: Historia Cultural",
+   "cas": "Humanidades: Historia Cultural",
+   "w": [
+    "R15"
+   ],
+   "h": {
+    "2026": {
+     "p": 15,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "cue_admin_direc_empre_turis",
+   "campus": {
+    "eus": "UCLM · Cuenca",
+    "cas": "UCLM · Cuenca"
+   },
+   "eus": "Administración y Dirección de Empresas + Turismo",
+   "cas": "Administración y Dirección de Empresas + Turismo",
+   "w": [
+    "R36"
+   ],
+   "h": {
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 15,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "cue_derec_admin_direc_empre",
+   "campus": {
+    "eus": "UCLM · Cuenca",
+    "cas": "UCLM · Cuenca"
+   },
+   "eus": "Derecho + Administración y Dirección de Empresas",
+   "cas": "Derecho + Administración y Dirección de Empresas",
+   "w": [
+    "R7"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.26,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.039,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 15,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "cue_admin_direc_empre",
+   "campus": {
+    "eus": "UCLM · Cuenca",
+    "cas": "UCLM · Cuenca"
+   },
+   "eus": "Administración y Dirección de Empresas",
+   "cas": "Administración y Dirección de Empresas",
+   "w": [
+    "R8"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "cue_derec",
+   "campus": {
+    "eus": "UCLM · Cuenca",
+    "cas": "UCLM · Cuenca"
+   },
+   "eus": "Derecho",
+   "cas": "Derecho",
+   "w": [
+    "R11"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 60,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "cue_relac_labor_desar_recur_human",
+   "campus": {
+    "eus": "UCLM · Cuenca",
+    "cas": "UCLM · Cuenca"
+   },
+   "eus": "Relaciones Laborales y Desarrollo de Recursos Humanos",
+   "cas": "Relaciones Laborales y Desarrollo de Recursos Humanos",
+   "w": [
+    "R17"
+   ],
+   "h": {
+    "2026": {
+     "p": 20,
+     "c": null,
+     "f": "*"
+    }
+   },
+   "note": {
+    "eus": "2. atzerriko hizkuntza hizkuntzaren arabera haztatzen da: ingelesa 0,2 · frantsesa — · alemana — · italiera 0,2. Simulagailuak frantsesa/alemana hartzen ditu.",
+    "cas": "La 2.ª lengua extranjera pondera según el idioma: inglés 0,2 · francés — · alemán — · italiano 0,2. El simulador toma francés/alemán."
+   }
+  },
+  {
+   "key": "cue_turis",
+   "campus": {
+    "eus": "UCLM · Cuenca",
+    "cas": "UCLM · Cuenca"
+   },
+   "eus": "Turismo",
+   "cas": "Turismo",
+   "w": [
+    "R37"
+   ],
+   "h": {
+    "2026": {
+     "p": 25,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "cue_comun_audio_perio",
+   "campus": {
+    "eus": "UCLM · Cuenca",
+    "cas": "UCLM · Cuenca"
+   },
+   "eus": "Comunicación Audiovisual + Periodismo",
+   "cas": "Comunicación Audiovisual + Periodismo",
+   "w": [
+    "R38"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.907,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.325,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 9.489,
+     "f": "E"
+    },
+    "2026": {
+     "p": 30,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "cue_comun_audio",
+   "campus": {
+    "eus": "UCLM · Cuenca",
+    "cas": "UCLM · Cuenca"
+   },
+   "eus": "Comunicación Audiovisual",
+   "cas": "Comunicación Audiovisual",
+   "w": [
+    "R39"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 45,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "cue_perio",
+   "campus": {
+    "eus": "UCLM · Cuenca",
+    "cas": "UCLM · Cuenca"
+   },
+   "eus": "Periodismo",
+   "cas": "Periodismo",
+   "w": [
+    "R40"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 6.001,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 40,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "cue_maest_educa_prima_maest_educa_infan",
+   "campus": {
+    "eus": "UCLM · Cuenca",
+    "cas": "UCLM · Cuenca"
+   },
+   "eus": "Maestro en Educación Primaria + Maestro en Educación Infantil",
+   "cas": "Maestro en Educación Primaria + Maestro en Educación Infantil",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.092,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.46,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.876,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.34,
+     "f": ""
+    },
+    "2026": {
+     "p": 20,
+     "c": 9.214,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "cue_maest_educa_infan",
+   "campus": {
+    "eus": "UCLM · Cuenca",
+    "cas": "UCLM · Cuenca"
+   },
+   "eus": "Maestro en Educación Infantil",
+   "cas": "Maestro en Educación Infantil",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.731,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 6.631,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.15,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.5,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 7.586,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "cue_maest_educa_prima",
+   "campus": {
+    "eus": "UCLM · Cuenca",
+    "cas": "UCLM · Cuenca"
+   },
+   "eus": "Maestro en Educación Primaria",
+   "cas": "Maestro en Educación Primaria",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 6.969,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.307,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 7.08,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 7.636,
+     "f": ""
+    },
+    "2026": {
+     "p": 130,
+     "c": 7.62,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "cue_enfer",
+   "campus": {
+    "eus": "UCLM · Cuenca",
+    "cas": "UCLM · Cuenca"
+   },
+   "eus": "Enfermería",
+   "cas": "Enfermería",
+   "w": [
+    "R13"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.262,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.856,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.971,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.961,
+     "f": ""
+    },
+    "2026": {
+     "p": 125,
+     "c": 10.946,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "cue_traba_socia",
+   "campus": {
+    "eus": "UCLM · Cuenca",
+    "cas": "UCLM · Cuenca"
+   },
+   "eus": "Trabajo Social",
+   "cas": "Trabajo Social",
+   "w": [
+    "R41"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 5.436,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "tol_arqui",
+   "campus": {
+    "eus": "UCLM · Toledo",
+    "cas": "UCLM · Toledo"
+   },
+   "eus": "Fundamentos de Arquitectura",
+   "cas": "Fundamentos de Arquitectura",
+   "w": [
+    "R42"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.265,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.182,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.79,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.528,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 9.766,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tol_ingen_aeroe",
+   "campus": {
+    "eus": "UCLM · Toledo",
+    "cas": "UCLM · Toledo"
+   },
+   "eus": "Ingeniería Aeroespacial",
+   "cas": "Ingeniería Aeroespacial",
+   "w": [
+    "R43"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.164,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.788,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.83,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.91,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 11.937,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tol_ingen_elect",
+   "campus": {
+    "eus": "UCLM · Toledo",
+    "cas": "UCLM · Toledo"
+   },
+   "eus": "Ingeniería Eléctrica",
+   "cas": "Ingeniería Eléctrica",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 60,
+     "c": 6.88,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tol_ingen_elect_indus_autom",
+   "campus": {
+    "eus": "UCLM · Toledo",
+    "cas": "UCLM · Toledo"
+   },
+   "eus": "Ingeniería Electrónica Industrial y Automática",
+   "cas": "Ingeniería Electrónica Industrial y Automática",
+   "w": [
+    "R6"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.211,
+     "f": "E"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.906,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.79,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.514,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 9.268,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tol_bioqu",
+   "campus": {
+    "eus": "UCLM · Toledo",
+    "cas": "UCLM · Toledo"
+   },
+   "eus": "Bioquímica",
+   "cas": "Bioquímica",
+   "w": [
+    "R44"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.116,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.678,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.443,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.628,
+     "f": ""
+    },
+    "2026": {
+     "p": 80,
+     "c": 10.504,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tol_cienc_ambie",
+   "campus": {
+    "eus": "UCLM · Toledo",
+    "cas": "UCLM · Toledo"
+   },
+   "eus": "Ciencias Ambientales",
+   "cas": "Ciencias Ambientales",
+   "w": [
+    "R45"
+   ],
+   "h": {
+    "2026": {
+     "p": 50,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "tol_fisic",
+   "campus": {
+    "eus": "UCLM · Toledo",
+    "cas": "UCLM · Toledo"
+   },
+   "eus": "Física",
+   "cas": "Física",
+   "w": [
+    "R46"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": 9.939,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.436,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.728,
+     "f": ""
+    },
+    "2026": {
+     "p": 50,
+     "c": 10.063,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tol_admin_direc_empre_estud_inter",
+   "campus": {
+    "eus": "UCLM · Toledo",
+    "cas": "UCLM · Toledo"
+   },
+   "eus": "Administración y Dirección de Empresas + Estudios Internacionales",
+   "cas": "Administración y Dirección de Empresas + Estudios Internacionales",
+   "w": [
+    "R47"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.133,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.386,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.264,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.35,
+     "f": ""
+    },
+    "2026": {
+     "p": 15,
+     "c": 11.675,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tol_derec_admin_direc_empre",
+   "campus": {
+    "eus": "UCLM · Toledo",
+    "cas": "UCLM · Toledo"
+   },
+   "eus": "Derecho + Administración y Dirección de Empresas",
+   "cas": "Derecho + Administración y Dirección de Empresas",
+   "w": [
+    "R7"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.296,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.154,
+     "f": ""
+    },
+    "2026": {
+     "p": 40,
+     "c": 7.833,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tol_derec_estud_inter",
+   "campus": {
+    "eus": "UCLM · Toledo",
+    "cas": "UCLM · Toledo"
+   },
+   "eus": "Derecho + Estudios Internacionales",
+   "cas": "Derecho + Estudios Internacionales",
+   "w": [
+    "R48"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.338,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.791,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.244,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.2,
+     "f": ""
+    },
+    "2026": {
+     "p": 15,
+     "c": 11.968,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tol_admin_direc_empre",
+   "campus": {
+    "eus": "UCLM · Toledo",
+    "cas": "UCLM · Toledo"
+   },
+   "eus": "Administración y Dirección de Empresas",
+   "cas": "Administración y Dirección de Empresas",
+   "w": [
+    "R8"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.139,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.325,
+     "f": ""
+    },
+    "2026": {
+     "p": 140,
+     "c": 7.136,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "tol_derec",
+   "campus": {
+    "eus": "UCLM · Toledo",
+    "cas": "UCLM · Toledo"
+   },
+   "eus": "Derecho",
+   "cas": "Derecho",
+   "w": [
+    "R11"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 5.998,
+     "f": ""
+    },
+    "2026": {
+     "p": 150,
+     "c": 7.725,
+     "f": "E"
+    }
+   }
+  },
+  {
+   "key": "tol_estud_inter",
+   "campus": {
+    "eus": "UCLM · Toledo",
+    "cas": "UCLM · Toledo"
+   },
+   "eus": "Estudios Internacionales",
+   "cas": "Estudios Internacionales",
+   "w": [
+    "R48"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": 5.872,
+     "f": "E"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.026,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 5.796,
+     "f": ""
+    },
+    "2026": {
+     "p": 45,
+     "c": 6.503,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tol_cienc_activ_fisic_depor",
+   "campus": {
+    "eus": "UCLM · Toledo",
+    "cas": "UCLM · Toledo"
+   },
+   "eus": "Ciencias de la Actividad Física y del Deporte",
+   "cas": "Ciencias de la Actividad Física y del Deporte",
+   "w": [
+    "R49"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.92,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.578,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 9.04,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.786,
+     "f": ""
+    },
+    "2026": {
+     "p": 100,
+     "c": 9.614,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tol_maest_educa_infan",
+   "campus": {
+    "eus": "UCLM · Toledo",
+    "cas": "UCLM · Toledo"
+   },
+   "eus": "Maestro en Educación Infantil",
+   "cas": "Maestro en Educación Infantil",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.15,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 7.826,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.364,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.67,
+     "f": ""
+    },
+    "2026": {
+     "p": 70,
+     "c": 8.539,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tol_maest_educa_prima",
+   "campus": {
+    "eus": "UCLM · Toledo",
+    "cas": "UCLM · Toledo"
+   },
+   "eus": "Maestro en Educación Primaria",
+   "cas": "Maestro en Educación Primaria",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.619,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 8.414,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.85,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 9.05,
+     "f": ""
+    },
+    "2026": {
+     "p": 135,
+     "c": 9.136,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tol_enfer",
+   "campus": {
+    "eus": "UCLM · Toledo",
+    "cas": "UCLM · Toledo"
+   },
+   "eus": "Enfermería",
+   "cas": "Enfermería",
+   "w": [
+    "R13"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.473,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 11.059,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 11.26,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.247,
+     "f": ""
+    },
+    "2026": {
+     "p": 105,
+     "c": 11.253,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tol_fisio",
+   "campus": {
+    "eus": "UCLM · Toledo",
+    "cas": "UCLM · Toledo"
+   },
+   "eus": "Fisioterapia",
+   "cas": "Fisioterapia",
+   "w": [
+    "R14"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.036,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.23,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.378,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 10.58,
+     "f": ""
+    },
+    "2026": {
+     "p": 90,
+     "c": 10.638,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tol_human_patri",
+   "campus": {
+    "eus": "UCLM · Toledo",
+    "cas": "UCLM · Toledo"
+   },
+   "eus": "Humanidades y Patrimonio",
+   "cas": "Humanidades y Patrimonio",
+   "w": [
+    "R50"
+   ],
+   "h": {
+    "2026": {
+     "p": 45,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "tal_enfer_podol",
+   "campus": {
+    "eus": "UCLM · Talavera de la Reina",
+    "cas": "UCLM · Talavera de la Reina"
+   },
+   "eus": "Enfermería + Podología",
+   "cas": "Enfermería + Podología",
+   "w": [
+    "R13"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.343,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.893,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.957,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.255,
+     "f": ""
+    },
+    "2026": {
+     "p": 15,
+     "c": 11.103,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tal_enfer",
+   "campus": {
+    "eus": "UCLM · Talavera de la Reina",
+    "cas": "UCLM · Talavera de la Reina"
+   },
+   "eus": "Enfermería",
+   "cas": "Enfermería",
+   "w": [
+    "R13"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 11.33,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 10.87,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 10.949,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 11.054,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 10.93,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tal_logop",
+   "campus": {
+    "eus": "UCLM · Talavera de la Reina",
+    "cas": "UCLM · Talavera de la Reina"
+   },
+   "eus": "Logopedia",
+   "cas": "Logopedia",
+   "w": [
+    "R51"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 5.9,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 7.202,
+     "f": "E"
+    },
+    "2025": {
+     "p": null,
+     "c": 6.652,
+     "f": ""
+    },
+    "2026": {
+     "p": 65,
+     "c": 6.31,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tal_podol",
+   "campus": {
+    "eus": "UCLM · Talavera de la Reina",
+    "cas": "UCLM · Talavera de la Reina"
+   },
+   "eus": "Podología",
+   "cas": "Podología",
+   "w": [
+    "R13"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 8.832,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": 6.846,
+     "f": ""
+    },
+    "2024": {
+     "p": null,
+     "c": 8.25,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 8.5,
+     "f": ""
+    },
+    "2026": {
+     "p": 55,
+     "c": 8.07,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tal_terap_ocupa",
+   "campus": {
+    "eus": "UCLM · Talavera de la Reina",
+    "cas": "UCLM · Talavera de la Reina"
+   },
+   "eus": "Terapia Ocupacional",
+   "cas": "Terapia Ocupacional",
+   "w": [
+    "R51"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": 7.018,
+     "f": ""
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": 7.271,
+     "f": ""
+    },
+    "2026": {
+     "p": 70,
+     "c": 7.528,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tal_admin_direc_empre",
+   "campus": {
+    "eus": "UCLM · Talavera de la Reina",
+    "cas": "UCLM · Talavera de la Reina"
+   },
+   "eus": "Administración y Dirección de Empresas",
+   "cas": "Administración y Dirección de Empresas",
+   "w": [
+    "R8"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 60,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "tal_educa_socia",
+   "campus": {
+    "eus": "UCLM · Talavera de la Reina",
+    "cas": "UCLM · Talavera de la Reina"
+   },
+   "eus": "Educación Social",
+   "cas": "Educación Social",
+   "w": [
+    "R12"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 40,
+     "c": null,
+     "f": "*"
+    }
+   }
+  },
+  {
+   "key": "tal_ingen_infor",
+   "campus": {
+    "eus": "UCLM · Talavera de la Reina",
+    "cas": "UCLM · Talavera de la Reina"
+   },
+   "eus": "Ingeniería Informática",
+   "cas": "Ingeniería Informática",
+   "w": [
+    "R1"
+   ],
+   "h": {
+    "2022": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": 6.2,
+     "f": ""
+    },
+    "2025": {
+     "p": null,
+     "c": 6.77,
+     "f": ""
+    },
+    "2026": {
+     "p": 60,
+     "c": 6.07,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tal_ingen_infor_admin_direc_empre",
+   "campus": {
+    "eus": "UCLM · Talavera de la Reina",
+    "cas": "UCLM · Talavera de la Reina"
+   },
+   "eus": "Ingeniería Informática + Administración y Dirección de Empresas",
+   "cas": "Ingeniería Informática + Administración y Dirección de Empresas",
+   "w": [
+    "R2"
+   ],
+   "h": {
+    "2025": {
+     "p": null,
+     "c": 6.953,
+     "f": ""
+    },
+    "2026": {
+     "p": 10,
+     "c": 7.477,
+     "f": ""
+    }
+   }
+  },
+  {
+   "key": "tal_traba_socia",
+   "campus": {
+    "eus": "UCLM · Talavera de la Reina",
+    "cas": "UCLM · Talavera de la Reina"
+   },
+   "eus": "Trabajo Social",
+   "cas": "Trabajo Social",
+   "w": [
+    "R41"
+   ],
+   "h": {
+    "2023": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2024": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2025": {
+     "p": null,
+     "c": null,
+     "f": "*"
+    },
+    "2026": {
+     "p": 40,
+     "c": null,
+     "f": "*"
+    }
+   }
+  }
+ ]
+}

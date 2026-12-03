@@ -1,0 +1,1399 @@
+[
+ {
+  "name": "Ciencias Ambientales",
+  "campus": [
+   "Toledo"
+  ],
+  "w": {
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.2,
+   "mate_gz": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "biologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Bioquímica",
+  "campus": [
+   "Toledo"
+  ],
+  "w": {
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "biologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Química",
+  "campus": [
+   "Ciudad Real"
+  ],
+  "w": {
+   "geologia": 0.1,
+   "mate_gz": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "biologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Ciencia y Tecnología de los Alimentos",
+  "campus": [
+   "Ciudad Real"
+  ],
+  "w": {
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.2,
+   "teknologia": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "biologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Enología",
+  "campus": [
+   "Ciudad Real"
+  ],
+  "w": {
+   "geologia": 0.2,
+   "zientzia_orokorrak": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "biologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Física",
+  "campus": [
+   "Toledo"
+  ],
+  "w": {
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "biologia": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Matemáticas",
+  "campus": [
+   "Ciudad Real"
+  ],
+  "w": {
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.1,
+   "mate_gz": 0.1,
+   "zientzia_orokorrak": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "biologia": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Enfermería",
+  "campus": [
+   "Cuenca",
+   "Toledo",
+   "Talavera de la Reina",
+   "Albacete",
+   "Ciudad Real"
+  ],
+  "w": {
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.1,
+   "biologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Enfermería - Podología",
+  "campus": [
+   "Talavera de la Reina"
+  ],
+  "w": {
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.1,
+   "biologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Fisioterapia",
+  "campus": [
+   "Toledo"
+  ],
+  "w": {
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "biologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Logopedia",
+  "campus": [
+   "Talavera de la Reina"
+  ],
+  "w": {
+   "mate_gz": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "biologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Terapia Ocupacional",
+  "campus": [
+   "Talavera de la Reina"
+  ],
+  "w": {
+   "mate_gz": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "biologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Medicina",
+  "campus": [
+   "Albacete",
+   "Ciudad Real"
+  ],
+  "w": {
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.1,
+   "biologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Farmacia",
+  "campus": [
+   "Albacete"
+  ],
+  "w": {
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "biologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Podología",
+  "campus": [
+   "Talavera de la Reina"
+  ],
+  "w": {
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.1,
+   "biologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Psicología",
+  "campus": [
+   "Albacete"
+  ],
+  "w": {
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.1,
+   "biologia": 0.2,
+   "mate_gz": 0.2,
+   "enpresa": 0.2,
+   "zientzia_orokorrak": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Ingeniería de Edificación",
+  "campus": [
+   "Cuenca"
+  ],
+  "w": {
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "mate_gz": 0.1,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "diseinua": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Ingeniería Forestal y del Medio Natural",
+  "campus": [
+   "Albacete"
+  ],
+  "w": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "mate_gz": 0.1,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "diseinua": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Ingeniería Agrícola y Agroalimentaria",
+  "campus": [
+   "Albacete",
+   "Ciudad Real"
+  ],
+  "w": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "mate_gz": 0.1,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "diseinua": 0.1,
+   "zientzia_orokorrak": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Ingeniería Agrícola y Agroalimentaria-Biotecnología",
+  "campus": [
+   "Albacete"
+  ],
+  "w": {
+   "biologia": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "mate_gz": 0.1,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "diseinua": 0.1,
+   "zientzia_orokorrak": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Ingeniería Civil y Territorial",
+  "campus": [
+   "Ciudad Real"
+  ],
+  "w": {
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Ingeniería Eléctrica",
+  "campus": [
+   "Albacete",
+   "Ciudad Real",
+   "Toledo",
+   "Almadén"
+  ],
+  "w": {
+   "marrazketa_teknikoa": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Ingeniería Mecánica",
+  "campus": [
+   "Albacete",
+   "Ciudad Real",
+   "Almadén"
+  ],
+  "w": {
+   "marrazketa_teknikoa": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Ingeniería Electrónica Industrial y Automática",
+  "campus": [
+   "Albacete",
+   "Ciudad Real",
+   "Toledo"
+  ],
+  "w": {
+   "marrazketa_teknikoa": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Ingeniería en Ingeniería Minera y Energética",
+  "campus": [
+   "Almadén"
+  ],
+  "w": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "diseinua": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Ingeniería Química",
+  "campus": [
+   "Ciudad Real"
+  ],
+  "w": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Ingeniería Química - Administración y Dirección de Empresas",
+  "campus": [
+   "Ciudad Real"
+  ],
+  "w": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Ingeniería de Tecnologías de Telecomunicación",
+  "campus": [
+   "Cuenca"
+  ],
+  "w": {
+   "marrazketa_teknikoa": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Ingeniería Informática",
+  "campus": [
+   "Albacete",
+   "Ciudad Real",
+   "Talavera de la Reina"
+  ],
+  "w": {
+   "marrazketa_teknikoa": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "mate_gz": 0.1,
+   "enpresa": 0.1,
+   "diseinua": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Ingeniería Informática - Administración y Dirección de Empresas",
+  "campus": [
+   "Albacete",
+   "Ciudad Real",
+   "Talavera de la Reina"
+  ],
+  "w": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.1,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "diseinua": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Arquitectura",
+  "campus": [
+   "Toledo"
+  ],
+  "w": {
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.1,
+   "geografia": 0.1,
+   "artearen_historia": 0.1,
+   "marrazketa_artistikoa": 0.1,
+   "marrazketa_teknikoa_ap": 0.1,
+   "diseinua": 0.1,
+   "teknika_grafikoak": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Ingeniería Aeroespacial",
+  "campus": [
+   "Toledo"
+  ],
+  "w": {
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "enpresa": 0.1,
+   "diseinua": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Biotecnología",
+  "campus": [
+   "Albacete"
+  ],
+  "w": {
+   "biologia": 0.2,
+   "kimika": 0.2,
+   "geologia": 0.1,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.1,
+   "enpresa": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Ingeniería Biomédica",
+  "campus": [
+   "Cuenca"
+  ],
+  "w": {
+   "biologia": 0.2,
+   "kimika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "matematika": 0.2,
+   "fisika": 0.2,
+   "teknologia": 0.2,
+   "mate_gz": 0.1,
+   "enpresa": 0.1,
+   "diseinua": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Bellas Artes",
+  "campus": [
+   "Cuenca"
+  ],
+  "w": {
+   "marrazketa_teknikoa": 0.2,
+   "mate_gz": 0.1,
+   "latina": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.1,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "mugimenduak": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "diseinua": 0.2,
+   "teknika_grafikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Estudios Ingleses",
+  "campus": [
+   "Ciudad Real"
+  ],
+  "w": {
+   "mate_gz": 0.1,
+   "latina": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Lenguas y Literaturas Modernas: Francés-Inglés",
+  "campus": [
+   "Ciudad Real"
+  ],
+  "w": {
+   "mate_gz": 0.1,
+   "latina": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Español: Lengua y Literatura",
+  "campus": [
+   "Ciudad Real"
+  ],
+  "w": {
+   "mate_gz": 0.1,
+   "latina": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Geografía , Desarrollo Territorial y Sostenibilidad",
+  "campus": [
+   "Ciudad Real"
+  ],
+  "w": {
+   "biologia": 0.1,
+   "marrazketa_teknikoa": 0.1,
+   "matematika": 0.2,
+   "geologia": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.1,
+   "arte_eszenikoak": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Historia",
+  "campus": [
+   "Ciudad Real"
+  ],
+  "w": {
+   "mate_gz": 0.1,
+   "latina": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Historia del Arte",
+  "campus": [
+   "Ciudad Real"
+  ],
+  "w": {
+   "marrazketa_teknikoa": 0.1,
+   "mate_gz": 0.1,
+   "latina": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.2,
+   "diseinua": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.1,
+   "musika_historia": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Historia - Historia del Arte",
+  "campus": [
+   "Ciudad Real"
+  ],
+  "w": {
+   "marrazketa_teknikoa": 0.1,
+   "mate_gz": 0.1,
+   "latina": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.2,
+   "diseinua": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.1,
+   "musika_historia": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Historia - Geografía, Desarrollo Territorial y Sostenibilidad",
+  "campus": [
+   "Ciudad Real"
+  ],
+  "w": {
+   "biologia": 0.1,
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Humanidades y Estudios Sociales",
+  "campus": [
+   "Albacete"
+  ],
+  "w": {
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.2,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "musika_historia": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Humanidades: Historia Cultural",
+  "campus": [
+   "Cuenca"
+  ],
+  "w": {
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.2,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.1,
+   "literatura_dramatikoa": 0.1,
+   "musika_historia": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Humanidades y Patrimonio",
+  "campus": [
+   "Toledo"
+  ],
+  "w": {
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.1,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.2,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.2,
+   "literatura_dramatikoa": 0.1,
+   "musika_historia": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Administración y Dirección de Empresas",
+  "campus": [
+   "Albacete",
+   "Ciudad Real",
+   "Cuenca",
+   "Toledo",
+   "Talavera de la Reina"
+  ],
+  "w": {
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "geologia": 0.1,
+   "teknologia": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Administración y Dirección de Empresas - Estudios Internacionales",
+  "campus": [
+   "Toledo"
+  ],
+  "w": {
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "geologia": 0.1,
+   "teknologia": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "mugimenduak": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Cc. de la Actividad Física y del Deporte",
+  "campus": [
+   "Toledo"
+  ],
+  "w": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "zientzia_orokorrak": 0.2,
+   "arte_eszenikoak": 0.2,
+   "musika_analisia": 0.1,
+   "musika_historia": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Derecho",
+  "campus": [
+   "Albacete",
+   "Ciudad Real",
+   "Cuenca",
+   "Toledo"
+  ],
+  "w": {
+   "biologia": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Derecho - Administración y Dirección de Empresas",
+  "campus": [
+   "Ciudad Real",
+   "Cuenca",
+   "Toledo"
+  ],
+  "w": {
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "geologia": 0.1,
+   "teknologia": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Derecho - Economía",
+  "campus": [
+   "Albacete"
+  ],
+  "w": {
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "geologia": 0.1,
+   "teknologia": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Derecho - Estudios Internacionales",
+  "campus": [
+   "Toledo"
+  ],
+  "w": {
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "mugimenduak": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Economía",
+  "campus": [
+   "Albacete"
+  ],
+  "w": {
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "teknologia": 0.1,
+   "geologia": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "atzerri2": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Periodismo",
+  "campus": [
+   "Cuenca"
+  ],
+  "w": {
+   "biologia": 0.1,
+   "fisika": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "geologia": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "mugimenduak": 0.2,
+   "marrazketa_teknikoa_ap": 0.1,
+   "diseinua": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Periodismo - Comunicación Audiovisual",
+  "campus": [
+   "Cuenca"
+  ],
+  "w": {
+   "biologia": 0.1,
+   "fisika": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "mugimenduak": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "diseinua": 0.2,
+   "teknika_grafikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "RRLL y Desarrollo de RRHH",
+  "campus": [
+   "Albacete",
+   "Ciudad Real",
+   "Cuenca"
+  ],
+  "w": {
+   "fisika": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1
+  },
+  "langs": {
+   "en": 0.2,
+   "fr": 0,
+   "de": 0,
+   "it": 0.2
+  }
+ },
+ {
+  "name": "Trabajo Social",
+  "campus": [
+   "Cuenca",
+   "Talavera de la Reina"
+  ],
+  "w": {
+   "fisika": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.1,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "mugimenduak": 0.1,
+   "atzerri2": 0.1
+  },
+  "langs": null
+ },
+ {
+  "name": "Maestro en Educación Primaria",
+  "campus": [
+   "Albacete",
+   "Ciudad Real",
+   "Cuenca",
+   "Toledo"
+  ],
+  "w": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.2,
+   "teknologia": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "mugimenduak": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "diseinua": 0.2,
+   "teknika_grafikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.2,
+   "musika_analisia": 0.2,
+   "korua": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "musika_historia": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Maestro en Educación Infantil",
+  "campus": [
+   "Albacete",
+   "Ciudad Real",
+   "Cuenca",
+   "Toledo"
+  ],
+  "w": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.2,
+   "teknologia": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "mugimenduak": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "diseinua": 0.2,
+   "teknika_grafikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.2,
+   "musika_analisia": 0.2,
+   "korua": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "musika_historia": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Maestro en Educación Primaria - Maestro en Educación Infantil",
+  "campus": [
+   "Albacete",
+   "Ciudad Real",
+   "Cuenca"
+  ],
+  "w": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.2,
+   "teknologia": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "mugimenduak": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "diseinua": 0.2,
+   "teknika_grafikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.2,
+   "musika_analisia": 0.2,
+   "korua": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "musika_historia": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Educación Social",
+  "campus": [
+   "Cuenca",
+   "Talavera de la Reina"
+  ],
+  "w": {
+   "biologia": 0.2,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.2,
+   "geologia": 0.2,
+   "teknologia": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.2,
+   "artearen_historia": 0.2,
+   "zientzia_orokorrak": 0.2,
+   "mugimenduak": 0.2,
+   "marrazketa_artistikoa": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "diseinua": 0.2,
+   "teknika_grafikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.2,
+   "musika_analisia": 0.2,
+   "korua": 0.2,
+   "literatura_dramatikoa": 0.2,
+   "musika_historia": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Criminología",
+  "campus": [
+   "Albacete"
+  ],
+  "w": {
+   "biologia": 0.2,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "zientzia_orokorrak": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Estudios Internacionales",
+  "campus": [
+   "Toledo"
+  ],
+  "w": {
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.1,
+   "mugimenduak": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Turismo",
+  "campus": [
+   "Cuenca"
+  ],
+  "w": {
+   "biologia": 0.1,
+   "fisika": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Administración y Dirección de Empresas - Turismo",
+  "campus": [
+   "Cuenca"
+  ],
+  "w": {
+   "biologia": 0.1,
+   "fisika": 0.2,
+   "kimika": 0.2,
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.1,
+   "teknologia": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.1,
+   "diseinua": 0.1,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.1,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ },
+ {
+  "name": "Comunicación Audiovisual",
+  "campus": [
+   "Cuenca"
+  ],
+  "w": {
+   "biologia": 0.1,
+   "fisika": 0.1,
+   "kimika": 0.1,
+   "matematika": 0.2,
+   "marrazketa_teknikoa": 0.1,
+   "geologia": 0.1,
+   "mate_gz": 0.2,
+   "latina": 0.2,
+   "enpresa": 0.2,
+   "geografia": 0.2,
+   "greziera": 0.1,
+   "artearen_historia": 0.2,
+   "mugimenduak": 0.2,
+   "marrazketa_teknikoa_ap": 0.2,
+   "diseinua": 0.2,
+   "teknika_grafikoak": 0.2,
+   "oinarri_artistikoak": 0.2,
+   "arte_eszenikoak": 0.2,
+   "atzerri2": 0.2
+  },
+  "langs": null
+ }
+]
