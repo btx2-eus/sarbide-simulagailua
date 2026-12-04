@@ -559,7 +559,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       filterL: 'Non bilatu', filterAll: 'Unibertsitate guztiak', filterEhu: 'EHU osoa', filterOther: 'Beste erkidegoak',
       gapOver: (y, c) => `${y}ko ebaki-notaren gainetik (${c})`, gapUnder: (y, c) => `${y}ko ebaki-notaren azpitik (${c})`,
       wiLive: y => `Zure graduak, ${y}ko ebaki-notarekin alderatuta:`,
-      itinL: 'Ibilbide ohikoak: sakatu eta modalitateko ikasgaiak jarriko dira (gero alda ditzakezu).',
+      itinL: 'Ikastetxeko ibilbideak: sakatu eta modalitateko ikasgaiak jarriko dira (gero alda ditzakezu).', itinAuk: 'Hautazkoak', or: 'edo',
       avg: 'Batez bestekoa', nsub: 'Ikasgai kopurua', subject: 'Ikasgaia', grade: 'Nota',
       addRow: '+ Ikasgaia gehitu', remove: 'Kendu',
       bn: 'Batxilergoko nota (BN)',
@@ -732,7 +732,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       filterL: 'Dónde buscar', filterAll: 'Todas las universidades', filterEhu: 'Toda la EHU', filterOther: 'Otras comunidades',
       gapOver: (y, c) => `por encima del corte ${y} (${c})`, gapUnder: (y, c) => `por debajo del corte ${y} (${c})`,
       wiLive: y => `Tus grados frente al corte ${y}:`,
-      itinL: 'Itinerarios habituales: pulsa uno y se ponen las materias de modalidad (luego puedes cambiarlas).',
+      itinL: 'Itinerarios del centro: pulsa uno y se ponen las materias de modalidad (luego puedes cambiarlas).', itinAuk: 'Optativas', or: 'o',
       avg: 'Media', nsub: 'N.º de materias', subject: 'Materia', grade: 'Nota',
       addRow: '+ Añadir materia', remove: 'Quitar',
       bn: 'Nota de bachillerato (NB)',
@@ -935,30 +935,39 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     b2: { zt: ['mat2', 'gzm2', 'bio', 'mt2', 'fis', 'geo', 'kim', 'ti2'], ggz: ['lat2', 'gzm2', 'enp', 'geog', 'grek2', 'ah'],
       arteak: ['ma2', 'mtap2', 'dis', 'aoin', 'agpt', 'am2', 'ae2', 'kor2', 'mdh', 'litd'], orokorra: ['zo', 'kam'] },
   };
-  // Typical itineraries per modality (generic LOMLOE combinations; a school's own offer may differ): one click puts
-  // their modality subjects in the course rows. [eu name, es name, 1st-year subjects, 2nd-year subjects]
+  // Itineraries per modality and course, as La Salle Donostia offers them (BTX1 2026-27: 3, BTX2: 4); the arts and
+  // general modalities, not offered there, keep the usual LOMLOE combinations. One click puts the modality subjects in
+  // the course rows. [eu name, es name, subjects ('a|b' = either, the first is put in), the school's optional subjects]
   const ITIN = {
-    zt: [['Osasun-zientziak', 'Ciencias de la salud', ['mat1', 'bgiz', 'fk'], ['mat2', 'bio', 'kim']],
-      ['Fisika eta Kimika', 'Física y Química', ['mat1', 'fk', 'bgiz'], ['mat2', 'fis', 'kim']],
-      ['Ingeniaritza', 'Ingeniería', ['mat1', 'fk', 'mt1'], ['mat2', 'fis', 'mt2']],
-      ['Teknologia', 'Tecnología', ['mat1', 'fk', 'ti1'], ['mat2', 'fis', 'ti2']]],
-    ggz: [['Ekonomia eta enpresa', 'Economía y empresa', ['gzm1', 'eko', 'mgh'], ['gzm2', 'enp', 'geog']],
-      ['Gizarte-zientziak', 'Ciencias sociales', ['gzm1', 'mgh', 'litu'], ['gzm2', 'geog', 'ah']],
-      ['Humanitateak', 'Humanidades', ['lat1', 'grek1', 'litu'], ['lat2', 'grek2', 'ah']]],
-    arteak: [['Arte plastikoak eta diseinua', 'Artes plásticas y diseño', ['ma1', 'iek', 'mtap1'], ['ma2', 'dis', 'agpt']],
-      ['Musika', 'Música', ['am1', 'kor1', 'mhp'], ['am2', 'kor2', 'mdh']],
-      ['Arte eszenikoak', 'Artes escénicas', ['ae1', 'iek', 'mhp'], ['ae2', 'litd', 'mdh']]],
-    orokorra: [['Orokorra', 'General', ['mato', 'eeej'], ['zo', 'kam']]],
+    zt: {
+      b1: [['Zientifiko-teknikoa', 'Científico-técnico', ['mat1', 'mt1', 'fk'], ['ikt1', 'kz', 'alj', 'abh1']],
+        ['Osasun-zientziak', 'Ciencias de la salud', ['mat1', 'bgiz', 'fk'], ['labt', 'anap', 'kz', 'abh1']]],
+      b2: [['Zientifiko-teknikoa', 'Científico-técnico', ['mat2', 'fis', 'mt2'], ['jfao', 'abh2', 'ikt2', 'psik']],
+        ['Osasun-zientziak', 'Ciencias de la salud', ['mat2|gzm2', 'bio', 'kim'], ['jfao', 'liz', 'abh2', 'psik']],
+        ['Zientziak', 'Ciencias', ['mat2', 'fis', 'kim'], ['jfao', 'liz', 'abh2', 'psik', 'ikt2']]],
+    },
+    ggz: {
+      b1: [['Gizarte-zientziak', 'Ciencias sociales', ['gzm1', 'eko', 'mgh'], ['ikt1', 'pint', 'kz', 'abh1']]],
+      b2: [['Gizarte-zientziak', 'Ciencias sociales', ['gzm2', 'enp', 'ah|geog'], ['jfao', 'abh2', 'psik', 'ikt2']]],
+    },
+    arteak: {
+      b1: [['Arte plastikoak eta diseinua', 'Artes plásticas y diseño', ['ma1', 'iek', 'mtap1']], ['Musika', 'Música', ['am1', 'kor1', 'mhp']], ['Arte eszenikoak', 'Artes escénicas', ['ae1', 'iek', 'mhp']]],
+      b2: [['Arte plastikoak eta diseinua', 'Artes plásticas y diseño', ['ma2', 'dis', 'agpt']], ['Musika', 'Música', ['am2', 'kor2', 'mdh']], ['Arte eszenikoak', 'Artes escénicas', ['ae2', 'litd', 'mdh']]],
+    },
+    orokorra: { b1: [['Orokorra', 'General', ['mato', 'eeej']]], b2: [['Orokorra', 'General', ['zo', 'kam']]] },
   };
-  const itinSubs = (it, key) => it[key === 'b1' ? 2 : 3];
-  // Put an itinerary's subjects in the course: rows that already hold one stay; empty modality slots and modality
-  // subjects with no grade yet (another itinerary) take the rest; graded rows are never touched.
+  const itinsOf = key => (ITIN[S.mota] || {})[key] || [];
+  const alts = sp => sp.split('|');
+  const slotHeld = (rows, sp) => rows.some(r => alts(sp).includes(r.s));
+  // Put an itinerary's subjects in the course: rows that already hold one (or its alternative) stay; empty modality
+  // slots and modality subjects with no grade yet (another itinerary) take the rest; graded rows are never touched.
   function applyItin(key, n) {
-    const it = (ITIN[S.mota] || [])[n]; if (!it) return;
-    const subs = itinSubs(it, key), rows = S[key].rows, allMod = new Set(Object.values(BM[key]).flat());
-    const want = subs.filter(id => !rows.some(r => r.s === id));
+    const it = itinsOf(key)[n]; if (!it) return;
+    const subs = it[2], rows = S[key].rows, allMod = new Set(Object.values(BM[key]).flat());
+    const mine = new Set(subs.flatMap(alts));
+    const want = subs.filter(sp => !slotHeld(rows, sp)).map(sp => alts(sp)[0]);
     for (const r of rows) {
-      const free = (r.s === '' && r.k === 'mod') || (allMod.has(r.s) && !subs.includes(r.s) && !String(r.g || '').trim());
+      const free = (r.s === '' && r.k === 'mod') || (allMod.has(r.s) && !mine.has(r.s) && !String(r.g || '').trim());
       if (!free) continue;
       if (want.length) Object.assign(r, { s: want.shift(), n: '', g: '', k: 'mod' });
       else Object.assign(r, { s: '', n: '', g: '', k: 'mod' });
@@ -1257,10 +1266,11 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     if (FOLD[key] && cs) return head + `<div class="fold"><span>${L.foldSum(cs.n, avgTxt)}</span>
       <button type="button" class="btn quiet" data-act="fold" data-k="${key}" aria-expanded="false">${L.unfold}</button></div>`;
     const dup = rowDups(c.rows);
-    const itins = ITIN[S.mota] || [];
+    const itins = itinsOf(key);
     const chips = itins.length ? `<div class="itin"><span class="small" id="${key}-itin">${L.itinL}</span><div class="chips" role="group" aria-labelledby="${key}-itin">${itins.map((it, n) => {
-      const subs = itinSubs(it, key), on = subs.every(id => c.rows.some(r => r.s === id));
-      return `<button type="button" class="chip" data-act="itin" data-k="${key}" data-i="${n}" aria-pressed="${on}" title="${esc(subs.map(bsName).join(' · '))}">${esc(it[S.lang === 'es' ? 1 : 0])}</button>`; }).join('')}</div></div>` : '';
+      const on = it[2].every(sp => slotHeld(c.rows, sp));
+      const tip = it[2].map(sp => alts(sp).map(bsName).join(` ${L.or} `)).join(' · ') + (it[3] ? ` — ${L.itinAuk}: ${it[3].map(bsName).join(', ')}` : '');
+      return `<button type="button" class="chip" data-act="itin" data-k="${key}" data-i="${n}" aria-pressed="${on}" title="${esc(tip)}">${esc(it[S.lang === 'es' ? 1 : 0])}</button>`; }).join('')}</div></div>` : '';
     const rows = c.rows.map((r, i) => { const nm = (r.s === 'x' ? r.n : bsName(r.s)) || `${L.subject} ${i + 1}`; return `<div class="row">
       <div class="subj">${subjSelect(key, r, i)}${r.s === 'x' ? `<input type="text" id="${key}-r${i}-n" value="${esc(r.n)}" placeholder="${L.otherPh}" aria-label="${L.otherPh}" data-bind="${key}.rows.${i}.n">` : ''}</div>
       ${gradeInput(`${key}-r${i}-g`, r.g, `aria-label="${L.grade}: ${esc(nm)}" data-bind="${key}.rows.${i}.g"`)}
