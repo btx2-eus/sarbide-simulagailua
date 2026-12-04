@@ -415,6 +415,8 @@ footer a { color: var(--accent); }
 .wi-r input[type="range"] { width: 100%; accent-color: var(--accent); margin: 0; }
 .wi-r output { text-align: right; font-weight: 700; }
 .wi p.small { margin: 0; }
+.wi-r .sug { display: block; font-size: .76rem; font-weight: 700; color: var(--warn); }
+.wi-sug { margin: 0; padding: 7px 10px; border-radius: var(--r-s); background: var(--warn-bg); color: var(--warn); font-size: .84rem; }
 .simtag { margin-bottom: 8px; padding: 6px 12px; border-radius: var(--r-s); background: var(--accent-soft); color: var(--accent-ink); font-size: .84rem; font-weight: 600; }
 .trend { margin: -4px 0 0; font-size: .84rem; color: var(--muted); }
 .trend.up { color: var(--warn); } .trend.down { color: var(--good); }
@@ -599,6 +601,8 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       wiHint: 'Mugitu notak eta ikusi emaitza guztiak berehala. Zure notak ez dira aldatzen.', wiOff: 'Itzuli nire notetara',
       wiBN: 'Batxilergoko nota (BN)', wiSF: 'Sarbide-fasea (batez bestekoa)',
       wiSFnote: 'Sarbide-faseko azterketa guztiak kopuru berean igotzen edo jaisten dira.',
+      wiSug: (v, blank) => `Hasierako nota iradokia: ${v} (${blank ? 'ez duzu notarik jarri' : 'zure nota tartetik kanpo dago'})`,
+      wiSugNote: 'Notarik ez dagoen tokian (edo nota tartetik kanpo dagoenean) hasierako nota iradoki batetik abiatzen da; horregatik, emaitzak alda daitezke ezer mugitu aurretik.',
       wiRec: 'gomendatua', wiRecNote: '“Gomendatua”: oraindik aukeratu ez duzun ikasgaia, zure graduetarako konbinazio onenekoa.',
       wiNoAdm: 'Onarpen-faseko ikasgaiak probatzeko, aukeratu graduak edo onarpen-faseko ikasgaiak.',
       simTag: 'Simulazioa', simTag2: 'ez dira zure benetako notak.',
@@ -772,6 +776,8 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       wiHint: 'Mueve las notas y mira todos los resultados al momento. Tus notas no cambian.', wiOff: 'Volver a mis notas',
       wiBN: 'Nota de bachillerato (NB)', wiSF: 'Fase de acceso (media)',
       wiSFnote: 'Todos los exámenes de la fase de acceso suben o bajan lo mismo.',
+      wiSug: (v, blank) => `Nota de partida sugerida: ${v} (${blank ? 'no has puesto nota' : 'tu nota queda fuera del rango'})`,
+      wiSugNote: 'Donde no hay nota (o queda fuera del rango) se parte de una nota sugerida; por eso los resultados pueden cambiar antes de mover nada.',
       wiRec: 'recomendada', wiRecNote: '«Recomendada»: materia que aún no has elegido, de la mejor combinación para tus grados.',
       wiNoAdm: 'Para probar materias de la fase de admisión, elige grados o materias de admisión.',
       simTag: 'Simulación', simTag2: 'no son tus notas reales.',
@@ -1526,14 +1532,17 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
   }
   function startWI() {
     const b = calcBN(), sf = calcSF(), st = admStatus();
+    // A grade the student has not typed (or one below the slider's range) starts at a suggested value, which already
+    // changes the results before anything moves: `sug` keeps that starting value to say so next to the slider.
     let adm = S.adm.filter((r, i) => r.s && st[i] === 'ok').map(r => {
-      const g = parseG(r.g);
-      return { s: r.s, l: r.l, g: g != null && !isNaN(g) ? g : 7, rec: false };
+      const g = parseG(r.g), has = g != null && !isNaN(g);
+      return { s: r.s, l: r.l, g: has ? g : 7, rec: false, sug: has ? null : { v: 7, blank: true } };
     });
-    if (!adm.length) { const best = bestFor(); if (best) adm = best.combo.map(s => ({ s, g: 7, rec: true })); }
-    const nmc = parseG(S.fp.nmc);
-    WI = { bn: b ? Math.max(5, b.bn) : 7, sf: sf != null ? Math.max(4, sf) : 6, sf0: sf, adm,
-      nau: nmc != null && !isNaN(nmc) ? Math.max(5, nmc) : 7 };
+    if (!adm.length) { const best = bestFor(); if (best) adm = best.combo.map(s => ({ s, g: 7, rec: true, sug: { v: 7, blank: true } })); }
+    const nmc = parseG(S.fp.nmc), hasN = nmc != null && !isNaN(nmc);
+    const bn = b ? Math.max(5, b.bn) : 7, sfv = sf != null ? Math.max(4, sf) : 6, nau = hasN ? Math.max(5, nmc) : 7;
+    WI = { bn, sf: sfv, sf0: sf, adm, nau,
+      sug: { bn: !b || b.bn < 5 ? { v: bn, blank: !b } : null, sf: sf == null || sf < 4 ? { v: sfv, blank: sf == null } : null, nau: !hasN || nmc < 5 ? { v: nau, blank: !hasN } : null } };
   }
   function whatIfState() {
     const v = JSON.parse(JSON.stringify(S));
@@ -1581,17 +1590,20 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     // The slider must start exactly on the grade the calculation uses: a range input snaps its value to the step
     // grid (counted from min), so a finer step is used when the starting grade is not on the coarse one.
     const onGrid = (v, min, st) => Math.abs((v - min) / st - Math.round((v - min) / st)) < 1e-6;
-    const row = (key, label, min, max, steps, dec, v, extra = '') => {
+    const row = (key, label, min, max, steps, dec, v, extra = '', sug = null) => {
       const step = steps.find(st => onGrid(v, min, st)) ?? 0.001;
       const d = Math.max(dec, step < 0.01 ? 3 : 2);
-      return `<div class="wi-r"><label for="wi-${key.replace('.', '-')}">${label}${extra}</label>
+      return `<div class="wi-r"><label for="wi-${key.replace('.', '-')}">${label}${extra}${sug ? `<span class="sug">${L.wiSug(fmt(sug.v, 2), sug.blank)}</span>` : ''}</label>
       <input type="range" id="wi-${key.replace('.', '-')}" data-wi="${key}" data-dec="${d}" min="${min}" max="${max}" step="${step}" value="${v}">
       <output id="wi-${key.replace('.', '-')}-o" class="num">${fmt(v, d)}</output></div>`;
     };
-    const adm = WI.adm.map((a, i) => row(`adm.${i}`, esc(sname(a.s)), 0, 10, [0.1, 0.01], 2, a.g, a.rec ? ` <span class="tag best">${L.wiRec}</span>` : '')).join('');
+    const sg = WI.sug || {};
+    const adm = WI.adm.map((a, i) => row(`adm.${i}`, esc(sname(a.s)), 0, 10, [0.1, 0.01], 2, a.g, a.rec ? ` <span class="tag best">${L.wiRec}</span>` : '', a.sug)).join('');
+    const anySug = WI.adm.some(a => a.sug) || (FP() ? !!sg.nau : !!(sg.bn || sg.sf));
     return `<div class="wi" role="group" aria-labelledby="wi-h"><div class="wi-h"><b id="wi-h">${L.wiT}</b><span class="small">${L.wiHint}</span>
       <button type="button" class="btn solid" data-act="wioff">${L.wiOff}</button></div>
-      <div class="wi-g">${FP() ? row('nau', L.wiNAU, 5, 10, [0.05, 0.01], 3, WI.nau) : row('bn', L.wiBN, 5, 10, [0.05, 0.01], 2, WI.bn) + row('sf', L.wiSF, 4, 10, [0.05, 0.01], 3, WI.sf)}${adm}</div>
+      ${anySug ? `<p class="wi-sug">${L.wiSugNote}</p>` : ''}
+      <div class="wi-g">${FP() ? row('nau', L.wiNAU, 5, 10, [0.05, 0.01], 3, WI.nau, '', sg.nau) : row('bn', L.wiBN, 5, 10, [0.05, 0.01], 2, WI.bn, '', sg.bn) + row('sf', L.wiSF, 4, 10, [0.05, 0.01], 3, WI.sf, '', sg.sf)}${adm}</div>
       <div id="wi-live">${live}</div>
       <p class="small">${FP() ? '' : L.wiSFnote} ${WI.adm.some(a => a.rec) ? L.wiRecNote : ''} ${WI.adm.length ? '' : L.wiNoAdm}</p></div>`;
   }
