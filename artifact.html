@@ -572,7 +572,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       bn: 'Batxilergoko nota (BN)',
       newRow: 'Ikasgai berria',
       pickSubj: 'Aukeratu ikasgaia…', pickMod: 'Aukeratu modalitatekoa…', pickAuk: 'Aukeratu aukerakoa…',
-      grpKom: 'Komunak', grpMod: m => `Modalitatekoak · ${m}`, grpOther: 'Beste modalitate batzuetakoak',
+      grpSchool: it => `La Salleko hautazkoak${it ? ` · ${it}` : ''}`, grpKom: 'Komunak', grpMod: m => `Modalitatekoak · ${m}`, grpOther: 'Beste modalitate batzuetakoak',
       grpAuk: 'Aukerakoak (76/2023 Dekretua)', otherSubj: 'Beste bat (ikastetxekoa)…', otherPh: 'Idatzi ikasgaiaren izena',
       s2: 'USaP · sarbide-fasea', s2hint: 'Derrigorrezkoa. Bost azterketen batez bestekoa; gutxienez 4 behar da. Oraindik ez badakizu, utzi hutsik: emaitzetan zenbat behar duzun ikusiko duzu.',
       gazt: 'Gaztelania eta Literatura II', eusk: 'Euskara eta Literatura II', euskEx: 'Euskaratik salbuetsita nago',
@@ -747,7 +747,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       bn: 'Nota de bachillerato (NB)',
       newRow: 'Materia nueva',
       pickSubj: 'Elige materia…', pickMod: 'Elige materia de modalidad…', pickAuk: 'Elige optativa…',
-      grpKom: 'Comunes', grpMod: m => `De modalidad · ${m}`, grpOther: 'De otras modalidades',
+      grpSchool: it => `Optativas de La Salle${it ? ` · ${it}` : ''}`, grpKom: 'Comunes', grpMod: m => `De modalidad · ${m}`, grpOther: 'De otras modalidades',
       grpAuk: 'Optativas (Decreto 76/2023)', otherSubj: 'Otra (propia del centro)…', otherPh: 'Escribe el nombre de la materia',
       s2: 'PAU · fase de acceso', s2hint: 'Obligatoria. Media de los cinco exámenes; hace falta al menos un 4. Si aún no lo sabes, déjalo en blanco: en los resultados verás cuánto necesitas.',
       gazt: 'Lengua Castellana y Literatura II', eusk: 'Euskara y Literatura II', euskEx: 'Estoy exento/a de euskera',
@@ -1250,17 +1250,28 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     const cls = g != null && isNaN(g) ? ' bad' : '';
     return `<input type="text" inputmode="decimal" class="g${cls}" id="${id}" value="${esc(val ?? '')}" placeholder="0–10" autocomplete="off" ${extra}>`;
   }
+  // The school's optional subjects for this course: those of the itinerary the rows already follow, or else those of
+  // every itinerary of the modality (none for the arts and general modalities, not offered at La Salle).
+  function schoolAuk(key) {
+    const its = itinsOf(key).filter(it => it[3]);
+    const on = its.find(it => it[2].every(sp => slotHeld(S[key].rows, sp)));
+    return { it: on, ids: [...new Set((on ? [on] : its).flatMap(it => it[3]))] };
+  }
   function subjSelect(key, r, i) {
     const L = t(), cmp = (a, b) => bsName(a).localeCompare(bsName(b), S.lang);
-    const mine = BM[key][S.mota] || [], seen = new Set([...BK[key], ...mine]);
+    const sch = schoolAuk(key), schIds = sch.ids.slice().sort(cmp);
+    const mine = BM[key][S.mota] || [], seen = new Set([...BK[key], ...mine, ...schIds]);
     const others = [...new Set(Object.values(BM[key]).flat())].filter(id => !seen.has(id)).sort(cmp);
     const auk = BA[key].filter(id => !seen.has(id) && !others.includes(id)).sort(cmp);
     const o = id => `<option value="${id}"${r.s === id ? ' selected' : ''}>${esc(bsName(id))}</option>`;
     const taken = new Set(S[key].rows.filter((x, j) => j !== i && x.s && x.s !== 'x').map(x => x.s));
     const grp = (lbl, all) => { const ids = all.filter(id => id === r.s || !taken.has(id)); return ids.length ? `<optgroup label="${esc(lbl)}">${ids.map(o).join('')}</optgroup>` : ''; };
     const pick = r.k === 'mod' ? L.pickMod : r.k === 'auk' ? L.pickAuk : L.pickSubj;
+    // optional slots (and new rows) offer the school's optional subjects first
+    const school = grp(L.grpSchool(sch.it ? sch.it[S.lang === 'es' ? 1 : 0] : ''), schIds.filter(id => !mine.includes(id)));
+    const first = r.k !== 'mod' && !BK[key].includes(r.s) && !mine.includes(r.s);
     return `<select id="${key}-r${i}-s" data-bind="${key}.rows.${i}.s" aria-label="${L.subject} ${i + 1}"><option value=""${r.s ? '' : ' selected'}>${pick}</option>`
-      + grp(L.grpKom, BK[key]) + grp(L.grpMod(L.motak[S.mota] || ''), mine) + grp(L.grpOther, others) + grp(L.grpAuk, auk)
+      + (first ? school : '') + grp(L.grpKom, BK[key]) + grp(L.grpMod(L.motak[S.mota] || ''), mine) + (first ? '' : school) + grp(L.grpOther, others) + grp(L.grpAuk, auk)
       + `<option value="x"${r.s === 'x' ? ' selected' : ''}>${L.otherSubj}</option></select>`;
   }
   function courseHTML(key) {
