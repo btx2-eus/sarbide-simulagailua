@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <!-- Sarbide-simulagailua: the app's 5–14 ruler. White dots = past cut-offs, yellow bar = your grade. -->
-  <rect width="64" height="64" rx="14" fill="#3442c8"/>
+  <rect width="64" height="64" rx="14" fill="#1f3d6e"/>
   <line x1="9" y1="42" x2="55" y2="42" stroke="#fff" stroke-opacity=".45" stroke-width="4" stroke-linecap="round"/>
   <circle cx="14" cy="42" r="4.5" fill="#fff"/>
   <circle cx="26" cy="42" r="4.5" fill="#fff"/>
   <circle cx="51" cy="42" r="4.5" fill="#fff"/>
-  <rect x="35" y="13" width="7.5" height="37" rx="3.75" fill="#ffcc33"/>
+  <rect x="35" y="13" width="7.5" height="37" rx="3.75" fill="#f1b600"/>
 </svg>
