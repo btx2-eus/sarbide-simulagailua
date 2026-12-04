@@ -1,5 +1,6 @@
 {
  "uni": {
+  "cutKind": "adj1",
   "code": "valencia",
   "short": {
    "eus": "Valentzia",
@@ -2166,10 +2167,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,276 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,276."
-   }
+   "fin": 8.276
   },
   {
    "key": "v346",
@@ -2209,10 +2207,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,645 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,645."
-   }
+   "fin": 9.645
   },
   {
    "key": "v355",
@@ -2256,10 +2251,7 @@
     "eus": "Ingelesa B1 egiaztatu behar da aurre-matrikulan (ziurtagiri ofiziala).",
     "cas": "Hay que acreditar inglés B1 en la preinscripción (certificado oficial)."
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,967 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,967."
-   }
+   "fin": 11.967
   },
   {
    "key": "v349",
@@ -2299,10 +2291,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,800 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,800."
-   }
+   "fin": 8.8
   },
   {
    "key": "v341",
@@ -2342,10 +2331,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v358",
@@ -2375,10 +2361,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 12,194 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 12,194."
-   }
+   "fin": 12.194
   },
   {
    "key": "v301",
@@ -2418,10 +2401,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v321",
@@ -2461,10 +2441,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,891 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,891."
-   }
+   "fin": 6.891
   },
   {
    "key": "v303",
@@ -2504,10 +2481,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,282 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,282."
-   }
+   "fin": 9.282
   },
   {
    "key": "v304",
@@ -2547,10 +2521,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,740 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,740."
-   }
+   "fin": 10.74
   },
   {
    "key": "v305",
@@ -2590,10 +2561,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,512 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,512."
-   }
+   "fin": 5.512
   },
   {
    "key": "v306",
@@ -2633,10 +2601,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,502 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,502."
-   }
+   "fin": 5.502
   },
   {
    "key": "v343",
@@ -2676,10 +2641,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v307",
@@ -2719,10 +2681,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,223 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,223."
-   }
+   "fin": 8.223
   },
   {
    "key": "v308",
@@ -2762,10 +2721,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,919 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,919."
-   }
+   "fin": 6.919
   },
   {
    "key": "v300",
@@ -2805,10 +2761,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,191 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,191."
-   }
+   "fin": 11.191
   },
   {
    "key": "v310",
@@ -2848,10 +2801,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v312",
@@ -2930,10 +2880,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v311",
@@ -3051,10 +2998,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,420 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,420."
-   }
+   "fin": 8.42
   },
   {
    "key": "v350",
@@ -3094,10 +3038,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,453 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,453."
-   }
+   "fin": 11.453
   },
   {
    "key": "v351",
@@ -3137,10 +3078,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,014 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,014."
-   }
+   "fin": 5.014
   },
   {
    "key": "v315",
@@ -3180,10 +3118,7 @@
      "f": "E"
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v316",
@@ -3223,10 +3158,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v317",
@@ -3266,10 +3198,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v318",
@@ -3309,10 +3238,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v319",
@@ -3352,10 +3278,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v359",
@@ -3385,10 +3308,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,953 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,953."
-   }
+   "fin": 11.953
   },
   {
    "key": "v347",
@@ -3428,10 +3348,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,473 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,473."
-   }
+   "fin": 10.473
   },
   {
    "key": "v320",
@@ -3471,10 +3388,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,495 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,495."
-   }
+   "fin": 6.495
   },
   {
    "key": "v323",
@@ -3514,10 +3428,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,060 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,060."
-   }
+   "fin": 8.06
   },
   {
    "key": "v324",
@@ -3557,10 +3468,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,918 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,918."
-   }
+   "fin": 6.918
   },
   {
    "key": "v325",
@@ -3600,10 +3508,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,855 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,855."
-   }
+   "fin": 8.855
   },
   {
    "key": "v348",
@@ -3643,10 +3548,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,197 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,197."
-   }
+   "fin": 9.197
   },
   {
    "key": "v357",
@@ -3681,10 +3583,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,950 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,950."
-   }
+   "fin": 9.95
   },
   {
    "key": "v322",
@@ -3724,10 +3623,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v360",
@@ -3757,10 +3653,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 7,691 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 7,691."
-   }
+   "fin": 7.691
   },
   {
    "key": "v327",
@@ -3800,10 +3693,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,902 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,902."
-   }
+   "fin": 8.902
   },
   {
    "key": "v353",
@@ -3843,10 +3733,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,488 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,488."
-   }
+   "fin": 8.488
   },
   {
    "key": "v326",
@@ -3886,10 +3773,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,559 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,559."
-   }
+   "fin": 9.559
   },
   {
    "key": "v354",
@@ -3929,10 +3813,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 7,392 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 7,392."
-   }
+   "fin": 7.392
   },
   {
    "key": "v328",
@@ -3972,10 +3853,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,650 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,650."
-   }
+   "fin": 11.65
   },
   {
    "key": "v356",
@@ -4010,10 +3888,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 12,775 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 12,775."
-   }
+   "fin": 12.775
   },
   {
    "key": "v329",
@@ -4053,10 +3928,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,238 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,238."
-   }
+   "fin": 8.238
   },
   {
    "key": "v331",
@@ -4096,10 +3968,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v332",
@@ -4139,10 +4008,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,044 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,044."
-   }
+   "fin": 9.044
   },
   {
    "key": "v352",
@@ -4186,10 +4052,7 @@
     "eus": "Ingelesa B1 egiaztatu behar da aurre-matrikulan (ziurtagiri ofiziala).",
     "cas": "Hay que acreditar inglés B1 en la preinscripción (certificado oficial)."
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,358 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,358."
-   }
+   "fin": 11.358
   },
   {
    "key": "v342",
@@ -4229,9 +4092,10 @@
      "f": "E"
     }
    },
+   "fin": 5.0,
    "note": {
-    "eus": "Zentro atxiki publikoa (Eldako Lan Harremanen Unibertsitate Eskola, UA). Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Centro adscrito público (Escuela Universitaria de Relaciones Laborales de Elda, UA). Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
+    "eus": "Zentro atxiki publikoa (Eldako Lan Harremanen Unibertsitate Eskola, UA).",
+    "cas": "Centro adscrito público (Escuela Universitaria de Relaciones Laborales de Elda, UA)."
    }
   },
   {
@@ -4272,10 +4136,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v335",
@@ -4315,10 +4176,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v336",
@@ -4358,10 +4216,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v338",
@@ -4401,10 +4256,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v339",
@@ -4483,10 +4335,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,246 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,246."
-   }
+   "fin": 8.246
   },
   {
    "key": "v337",
@@ -4526,10 +4375,7 @@
      "f": "E"
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v330",
@@ -4569,10 +4415,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,775 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,775."
-   }
+   "fin": 5.775
   },
   {
    "key": "v440",
@@ -4602,10 +4445,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,656 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,656."
-   }
+   "fin": 10.656
   },
   {
    "key": "v443",
@@ -4625,10 +4465,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,576 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,576."
-   }
+   "fin": 10.576
   },
   {
    "key": "v444",
@@ -4648,10 +4485,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,736 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,736."
-   }
+   "fin": 9.736
   },
   {
    "key": "v442",
@@ -4715,10 +4549,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,405 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,405."
-   }
+   "fin": 6.405
   },
   {
    "key": "v424",
@@ -4758,10 +4589,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 7,326 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 7,326."
-   }
+   "fin": 7.326
   },
   {
    "key": "v438",
@@ -4801,10 +4629,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,799 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,799."
-   }
+   "fin": 10.799
   },
   {
    "key": "v436",
@@ -4844,10 +4669,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,409 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,409."
-   }
+   "fin": 10.409
   },
   {
    "key": "v425",
@@ -4926,10 +4748,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 7,034 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 7,034."
-   }
+   "fin": 7.034
   },
   {
    "key": "v403",
@@ -4969,10 +4788,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,760 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,760."
-   }
+   "fin": 6.76
   },
   {
    "key": "v433",
@@ -5012,10 +4828,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,862 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,862."
-   }
+   "fin": 5.862
   },
   {
    "key": "v404",
@@ -5055,10 +4868,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,184 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,184."
-   }
+   "fin": 6.184
   },
   {
    "key": "v441",
@@ -5087,10 +4897,7 @@
     "eus": "Ingelesa B2 egiaztatzea ezinbestekotzat jotzen da (bestela, titulazio-batzordeak maila egiaztatzen du).",
     "cas": "Se considera indispensable acreditar inglés B2 (si no, la comisión de titulación comprueba el nivel)."
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,927 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,927."
-   }
+   "fin": 10.927
   },
   {
    "key": "v406",
@@ -5130,10 +4937,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,912 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,912."
-   }
+   "fin": 10.912
   },
   {
    "key": "v405",
@@ -5173,10 +4977,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v407",
@@ -5216,10 +5017,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,820 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,820."
-   }
+   "fin": 6.82
   },
   {
    "key": "v434",
@@ -5259,10 +5057,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v411",
@@ -5302,10 +5097,7 @@
      "f": "E"
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v412",
@@ -5384,10 +5176,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 7,486 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 7,486."
-   }
+   "fin": 7.486
   },
   {
    "key": "v419",
@@ -5427,10 +5216,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 7,430 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 7,430."
-   }
+   "fin": 7.43
   },
   {
    "key": "v420",
@@ -5470,10 +5256,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,952 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,952."
-   }
+   "fin": 8.952
   },
   {
    "key": "v421",
@@ -5513,10 +5296,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,141 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,141."
-   }
+   "fin": 6.141
   },
   {
    "key": "v416",
@@ -5556,10 +5336,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,682 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,682."
-   }
+   "fin": 6.682
   },
   {
    "key": "v418",
@@ -5599,10 +5376,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,793 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,793."
-   }
+   "fin": 9.793
   },
   {
    "key": "v437",
@@ -5642,10 +5416,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 7,424 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 7,424."
-   }
+   "fin": 7.424
   },
   {
    "key": "v426",
@@ -5685,10 +5456,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,112 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,112."
-   }
+   "fin": 9.112
   },
   {
    "key": "v423",
@@ -5728,10 +5496,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,846 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,846."
-   }
+   "fin": 9.846
   },
   {
    "key": "v439",
@@ -5761,10 +5526,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,508 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,508."
-   }
+   "fin": 8.508
   },
   {
    "key": "v427",
@@ -5804,10 +5566,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 7,516 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 7,516."
-   }
+   "fin": 7.516
   },
   {
    "key": "v432",
@@ -5847,10 +5606,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 12,703 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 12,703."
-   }
+   "fin": 12.703
   },
   {
    "key": "v430",
@@ -5890,10 +5646,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v429",
@@ -5933,10 +5686,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,840 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,840."
-   }
+   "fin": 9.84
   },
   {
    "key": "v408",
@@ -5976,10 +5726,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,246 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,246."
-   }
+   "fin": 8.246
   },
   {
    "key": "v409",
@@ -6019,10 +5766,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,254 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,254."
-   }
+   "fin": 8.254
   },
   {
    "key": "v413",
@@ -6062,10 +5806,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v410",
@@ -6163,9 +5904,10 @@
      "f": ""
     }
    },
+   "fin": 11.104,
    "note": {
-    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak. Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,104 izan zen.",
-    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen. Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,104."
+    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak.",
+    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen."
    }
   },
   {
@@ -6196,10 +5938,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v532",
@@ -6229,10 +5968,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,720 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,720."
-   }
+   "fin": 6.72
   },
   {
    "key": "v507",
@@ -6272,10 +6008,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,333 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,333."
-   }
+   "fin": 6.333
   },
   {
    "key": "v529",
@@ -6315,10 +6048,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,486 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,486."
-   }
+   "fin": 8.486
   },
   {
    "key": "v535",
@@ -6343,10 +6073,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 7,310 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 7,310."
-   }
+   "fin": 7.31
   },
   {
    "key": "v501",
@@ -6386,10 +6113,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,647 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,647."
-   }
+   "fin": 5.647
   },
   {
    "key": "v526",
@@ -6429,10 +6153,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v502",
@@ -6472,10 +6193,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v503",
@@ -6515,10 +6233,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,120 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,120."
-   }
+   "fin": 11.12
   },
   {
    "key": "v534",
@@ -6548,10 +6263,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,000."
-   }
+   "fin": 8.0
   },
   {
    "key": "v525",
@@ -6591,10 +6303,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v504",
@@ -6634,10 +6343,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v506",
@@ -6677,10 +6383,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v505",
@@ -6720,10 +6423,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,715 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,715."
-   }
+   "fin": 9.715
   },
   {
    "key": "v527",
@@ -6763,10 +6463,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,141 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,141."
-   }
+   "fin": 8.141
   },
   {
    "key": "v508",
@@ -6806,10 +6503,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,774 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,774."
-   }
+   "fin": 5.774
   },
   {
    "key": "v528",
@@ -6849,10 +6543,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,380 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,380."
-   }
+   "fin": 5.38
   },
   {
    "key": "v539",
@@ -6877,10 +6568,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,195 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,195."
-   }
+   "fin": 11.195
   },
   {
    "key": "v509",
@@ -6920,10 +6608,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v510",
@@ -6963,10 +6648,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,518 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,518."
-   }
+   "fin": 10.518
   },
   {
    "key": "v511",
@@ -7006,10 +6688,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,423 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,423."
-   }
+   "fin": 10.423
   },
   {
    "key": "v540",
@@ -7034,10 +6713,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v533",
@@ -7067,10 +6743,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,134 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,134."
-   }
+   "fin": 6.134
   },
   {
    "key": "v513",
@@ -7110,10 +6783,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,528 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,528."
-   }
+   "fin": 5.528
   },
   {
    "key": "v515",
@@ -7153,10 +6823,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,422 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,422."
-   }
+   "fin": 6.422
   },
   {
    "key": "v514",
@@ -7196,10 +6863,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,563 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,563."
-   }
+   "fin": 6.563
   },
   {
    "key": "v516",
@@ -7239,10 +6903,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 7,088 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 7,088."
-   }
+   "fin": 7.088
   },
   {
    "key": "v518",
@@ -7282,10 +6943,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,818 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,818."
-   }
+   "fin": 8.818
   },
   {
    "key": "v517",
@@ -7325,10 +6983,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v538",
@@ -7353,10 +7008,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 7,180 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 7,180."
-   }
+   "fin": 7.18
   },
   {
    "key": "v519",
@@ -7396,10 +7048,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 12,808 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 12,808."
-   }
+   "fin": 12.808
   },
   {
    "key": "v520",
@@ -7439,10 +7088,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v521",
@@ -7482,10 +7128,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,050 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,050."
-   }
+   "fin": 8.05
   },
   {
    "key": "v522",
@@ -7525,10 +7168,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,571 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,571."
-   }
+   "fin": 10.571
   },
   {
    "key": "v523",
@@ -7568,10 +7208,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v530",
@@ -7611,10 +7248,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,714 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,714."
-   }
+   "fin": 5.714
   },
   {
    "key": "v524",
@@ -7654,10 +7288,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 7,569 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 7,569."
-   }
+   "fin": 7.569
   },
   {
    "key": "v240",
@@ -7697,10 +7328,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,418 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,418."
-   }
+   "fin": 9.418
   },
   {
    "key": "v243",
@@ -7740,10 +7368,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,302 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,302."
-   }
+   "fin": 5.302
   },
   {
    "key": "v245",
@@ -7783,10 +7408,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,926 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,926."
-   }
+   "fin": 9.926
   },
   {
    "key": "v254",
@@ -7826,10 +7448,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 7,914 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 7,914."
-   }
+   "fin": 7.914
   },
   {
    "key": "v264",
@@ -7869,10 +7488,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,452 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,452."
-   }
+   "fin": 11.452
   },
   {
    "key": "v255",
@@ -7912,10 +7528,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,166 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,166."
-   }
+   "fin": 11.166
   },
   {
    "key": "v288",
@@ -7940,10 +7553,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 12,155 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 12,155."
-   }
+   "fin": 12.155
   },
   {
    "key": "v280",
@@ -7978,10 +7588,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 12,633 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 12,633."
-   }
+   "fin": 12.633
   },
   {
    "key": "v286",
@@ -8006,10 +7613,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,414 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,414."
-   }
+   "fin": 8.414
   },
   {
    "key": "v260",
@@ -8049,10 +7653,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,226 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,226."
-   }
+   "fin": 9.226
   },
   {
    "key": "v256",
@@ -8092,10 +7693,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,613 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,613."
-   }
+   "fin": 11.613
   },
   {
    "key": "v251",
@@ -8135,10 +7733,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,018 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,018."
-   }
+   "fin": 6.018
   },
   {
    "key": "v265",
@@ -8178,10 +7773,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 13,331 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 13,331."
-   }
+   "fin": 13.331
   },
   {
    "key": "v287",
@@ -8206,10 +7798,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v257",
@@ -8249,10 +7838,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 12,022 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 12,022."
-   }
+   "fin": 12.022
   },
   {
    "key": "v247",
@@ -8292,10 +7878,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,906 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,906."
-   }
+   "fin": 8.906
   },
   {
    "key": "v279",
@@ -8330,10 +7913,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,094 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,094."
-   }
+   "fin": 10.094
   },
   {
    "key": "v201",
@@ -8373,10 +7953,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,500 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,500."
-   }
+   "fin": 5.5
   },
   {
    "key": "v202",
@@ -8416,10 +7993,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,871 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,871."
-   }
+   "fin": 9.871
   },
   {
    "key": "v210",
@@ -8498,10 +8072,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,466 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,466."
-   }
+   "fin": 5.466
   },
   {
    "key": "v205",
@@ -8541,10 +8112,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,644 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,644."
-   }
+   "fin": 11.644
   },
   {
    "key": "v248",
@@ -8584,10 +8152,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,198 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,198."
-   }
+   "fin": 9.198
   },
   {
    "key": "v206",
@@ -8627,10 +8192,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,615 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,615."
-   }
+   "fin": 8.615
   },
   {
    "key": "v235",
@@ -8670,10 +8232,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v284",
@@ -8698,10 +8257,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,292 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,292."
-   }
+   "fin": 9.292
   },
   {
    "key": "v207",
@@ -8741,10 +8297,7 @@
      "f": "E"
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,428 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,428."
-   }
+   "fin": 5.428
   },
   {
    "key": "v259",
@@ -8784,10 +8337,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,020 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,020."
-   }
+   "fin": 9.02
   },
   {
    "key": "v250",
@@ -8827,10 +8377,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,880 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,880."
-   }
+   "fin": 10.88
   },
   {
    "key": "v289",
@@ -8850,10 +8397,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,170 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,170."
-   }
+   "fin": 8.17
   },
   {
    "key": "v290",
@@ -8873,10 +8417,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,166 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,166."
-   }
+   "fin": 11.166
   },
   {
    "key": "v203",
@@ -8916,10 +8457,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,239 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,239."
-   }
+   "fin": 9.239
   },
   {
    "key": "v263",
@@ -8959,10 +8497,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,800 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,800."
-   }
+   "fin": 9.8
   },
   {
    "key": "v208",
@@ -9002,10 +8537,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,267 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,267."
-   }
+   "fin": 5.267
   },
   {
    "key": "v261",
@@ -9045,10 +8577,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 7,088 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 7,088."
-   }
+   "fin": 7.088
   },
   {
    "key": "v262",
@@ -9088,10 +8617,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,829 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,829."
-   }
+   "fin": 9.829
   },
   {
    "key": "v209",
@@ -9131,10 +8657,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 13,014 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 13,014."
-   }
+   "fin": 13.014
   },
   {
    "key": "v211",
@@ -9174,10 +8697,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,758 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,758."
-   }
+   "fin": 6.758
   },
   {
    "key": "v285",
@@ -9202,10 +8722,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,082 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,082."
-   }
+   "fin": 6.082
   },
   {
    "key": "v239",
@@ -9245,10 +8762,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,740 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,740."
-   }
+   "fin": 11.74
   },
   {
    "key": "v212",
@@ -9288,10 +8802,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,456 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,456."
-   }
+   "fin": 9.456
   },
   {
    "key": "v221",
@@ -9331,10 +8842,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,510 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,510."
-   }
+   "fin": 10.51
   },
   {
    "key": "v219",
@@ -9374,10 +8882,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,378 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,378."
-   }
+   "fin": 10.378
   },
   {
    "key": "v220",
@@ -9417,10 +8922,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,833 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,833."
-   }
+   "fin": 5.833
   },
   {
    "key": "v224",
@@ -9460,10 +8962,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,736 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,736."
-   }
+   "fin": 5.736
   },
   {
    "key": "v258",
@@ -9503,10 +9002,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,648 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,648."
-   }
+   "fin": 11.648
   },
   {
    "key": "v225",
@@ -9546,10 +9042,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,638 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,638."
-   }
+   "fin": 6.638
   },
   {
    "key": "v226",
@@ -9589,10 +9082,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,054 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,054."
-   }
+   "fin": 9.054
   },
   {
    "key": "v228",
@@ -9632,10 +9122,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,333 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,333."
-   }
+   "fin": 8.333
   },
   {
    "key": "v229",
@@ -9675,10 +9162,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 12,194 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 12,194."
-   }
+   "fin": 12.194
   },
   {
    "key": "v231",
@@ -9718,10 +9202,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,738 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,738."
-   }
+   "fin": 10.738
   },
   {
    "key": "v232",
@@ -9800,10 +9281,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,432 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,432."
-   }
+   "fin": 11.432
   },
   {
    "key": "v233",
@@ -9843,10 +9321,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,832 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,832."
-   }
+   "fin": 8.832
   },
   {
    "key": "v216",
@@ -9886,10 +9361,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v238",
@@ -9929,10 +9401,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,269 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,269."
-   }
+   "fin": 10.269
   },
   {
    "key": "v217",
@@ -9972,10 +9441,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,385 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,385."
-   }
+   "fin": 10.385
   },
   {
    "key": "v218",
@@ -10015,10 +9481,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,110 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,110."
-   }
+   "fin": 6.11
   },
   {
    "key": "v222",
@@ -10058,10 +9521,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v223",
@@ -10101,10 +9561,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,230 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,230."
-   }
+   "fin": 11.23
   },
   {
    "key": "v282",
@@ -10129,10 +9586,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,880 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,880."
-   }
+   "fin": 9.88
   },
   {
    "key": "v283",
@@ -10157,10 +9611,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,206 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,206."
-   }
+   "fin": 8.206
   },
   {
    "key": "v253",
@@ -10200,10 +9651,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 7,526 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 7,526."
-   }
+   "fin": 7.526
   },
   {
    "key": "v246",
@@ -10243,10 +9691,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,487 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,487."
-   }
+   "fin": 5.487
   },
   {
    "key": "v268",
@@ -10286,9 +9731,10 @@
      "f": ""
     }
    },
+   "fin": 11.58,
    "note": {
-    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak. Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,580 izan zen.",
-    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen. Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,580."
+    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak.",
+    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen."
    }
   },
   {
@@ -10329,9 +9775,10 @@
      "f": ""
     }
    },
+   "fin": 8.48,
    "note": {
-    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak. Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,480 izan zen.",
-    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen. Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,480."
+    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak.",
+    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen."
    }
   },
   {
@@ -10372,9 +9819,10 @@
      "f": ""
     }
    },
+   "fin": 13.378,
    "note": {
-    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak. Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 13,378 izan zen.",
-    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen. Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 13,378."
+    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak.",
+    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen."
    }
   },
   {
@@ -10415,9 +9863,10 @@
      "f": ""
     }
    },
+   "fin": 9.02,
    "note": {
-    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak. Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,020 izan zen.",
-    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen. Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,020."
+    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak.",
+    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen."
    }
   },
   {
@@ -10458,9 +9907,10 @@
      "f": ""
     }
    },
+   "fin": 11.762,
    "note": {
-    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak. Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,762 izan zen.",
-    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen. Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,762."
+    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak.",
+    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen."
    }
   },
   {
@@ -10501,9 +9951,10 @@
      "f": ""
     }
    },
+   "fin": 11.378,
    "note": {
-    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak. Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,378 izan zen.",
-    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen. Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,378."
+    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak.",
+    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen."
    }
   },
   {
@@ -10544,9 +9995,10 @@
      "f": ""
     }
    },
+   "fin": 10.952,
    "note": {
-    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak. Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,952 izan zen.",
-    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen. Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,952."
+    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak.",
+    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen."
    }
   },
   {
@@ -10587,9 +10039,10 @@
      "f": ""
     }
    },
+   "fin": 11.281,
    "note": {
-    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak. Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,281 izan zen.",
-    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen. Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,281."
+    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak.",
+    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen."
    }
   },
   {
@@ -10630,9 +10083,10 @@
      "f": ""
     }
    },
+   "fin": 5.0,
    "note": {
-    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak. Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen. Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
+    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak.",
+    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen."
    }
   },
   {
@@ -10673,9 +10127,10 @@
      "f": ""
     }
    },
+   "fin": 9.99,
    "note": {
-    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak. Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,990 izan zen.",
-    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen. Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,990."
+    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak.",
+    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen."
    }
   },
   {
@@ -10716,9 +10171,10 @@
      "f": ""
     }
    },
+   "fin": 5.0,
    "note": {
-    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak. Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen. Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
+    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak.",
+    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen."
    }
   },
   {
@@ -10759,9 +10215,10 @@
      "f": ""
     }
    },
+   "fin": 5.0,
    "note": {
-    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak. Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen. Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
+    "eus": "PARS: gradua eta masterra jarraian (Programa Académico de Recorrido Sucesivo). Jatorrizko graduaren haztapenak.",
+    "cas": "PARS: grado y máster seguidos (Programa Académico de Recorrido Sucesivo). Ponderaciones del grado de origen."
    }
   },
   {
@@ -10802,10 +10259,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,090 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,090."
-   }
+   "fin": 11.09
   },
   {
    "key": "v179",
@@ -10835,10 +10289,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,330 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,330."
-   }
+   "fin": 11.33
   },
   {
    "key": "v140",
@@ -10878,10 +10329,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,944 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,944."
-   }
+   "fin": 10.944
   },
   {
    "key": "v162",
@@ -10921,10 +10369,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,590 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,590."
-   }
+   "fin": 10.59
   },
   {
    "key": "v177",
@@ -10968,10 +10413,7 @@
     "eus": "Ingelesa B1 egiaztatu behar da aurre-matrikulan (ziurtagiri ofiziala).",
     "cas": "Hay que acreditar inglés B1 en la preinscripción (certificado oficial)."
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,833 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,833."
-   }
+   "fin": 10.833
   },
   {
    "key": "v183",
@@ -10995,10 +10437,7 @@
     "eus": "Ingelesa B1 egiaztatu behar da aurre-matrikulan (ziurtagiri ofiziala).",
     "cas": "Hay que acreditar inglés B1 en la preinscripción (certificado oficial)."
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 12,138 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 12,138."
-   }
+   "fin": 12.138
   },
   {
    "key": "v166",
@@ -11038,10 +10477,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,214 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,214."
-   }
+   "fin": 11.214
   },
   {
    "key": "v175",
@@ -11081,10 +10517,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 12,746 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 12,746."
-   }
+   "fin": 12.746
   },
   {
    "key": "v176",
@@ -11124,10 +10557,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,714 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,714."
-   }
+   "fin": 11.714
   },
   {
    "key": "v822",
@@ -11162,10 +10592,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 12,770 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 12,770."
-   }
+   "fin": 12.77
   },
   {
    "key": "v823",
@@ -11200,10 +10627,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,758 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,758."
-   }
+   "fin": 10.758
   },
   {
    "key": "v182",
@@ -11223,10 +10647,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,480 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,480."
-   }
+   "fin": 11.48
   },
   {
    "key": "v178",
@@ -11266,10 +10687,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,770 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,770."
-   }
+   "fin": 10.77
   },
   {
    "key": "v171",
@@ -11309,10 +10727,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,883 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,883."
-   }
+   "fin": 9.883
   },
   {
    "key": "v170",
@@ -11352,10 +10767,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,140 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,140."
-   }
+   "fin": 9.14
   },
   {
    "key": "v181",
@@ -11375,10 +10787,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,596 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,596."
-   }
+   "fin": 10.596
   },
   {
    "key": "v157",
@@ -11418,10 +10827,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,038 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,038."
-   }
+   "fin": 8.038
   },
   {
    "key": "v163",
@@ -11461,10 +10867,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v180",
@@ -11484,10 +10887,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v103",
@@ -11527,10 +10927,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,627 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,627."
-   }
+   "fin": 10.627
   },
   {
    "key": "v154",
@@ -11570,10 +10967,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 12,125 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 12,125."
-   }
+   "fin": 12.125
   },
   {
    "key": "v155",
@@ -11613,10 +11007,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,350 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,350."
-   }
+   "fin": 11.35
   },
   {
    "key": "v173",
@@ -11656,10 +11047,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,733 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,733."
-   }
+   "fin": 8.733
   },
   {
    "key": "v156",
@@ -11699,10 +11087,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 7,909 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 7,909."
-   }
+   "fin": 7.909
   },
   {
    "key": "v104",
@@ -11742,10 +11127,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,164 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,164."
-   }
+   "fin": 8.164
   },
   {
    "key": "v169",
@@ -11785,10 +11167,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,148 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,148."
-   }
+   "fin": 6.148
   },
   {
    "key": "v149",
@@ -11828,10 +11207,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,428 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,428."
-   }
+   "fin": 8.428
   },
   {
    "key": "v105",
@@ -11871,10 +11247,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,664 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,664."
-   }
+   "fin": 10.664
   },
   {
    "key": "v168",
@@ -11914,10 +11287,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,580 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,580."
-   }
+   "fin": 9.58
   },
   {
    "key": "v106",
@@ -11957,10 +11327,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,340 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,340."
-   }
+   "fin": 10.34
   },
   {
    "key": "v137",
@@ -12000,10 +11367,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,953 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,953."
-   }
+   "fin": 8.953
   },
   {
    "key": "v141",
@@ -12043,10 +11407,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,540 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,540."
-   }
+   "fin": 8.54
   },
   {
    "key": "v145",
@@ -12086,10 +11447,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,274 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,274."
-   }
+   "fin": 8.274
   },
   {
    "key": "v129",
@@ -12129,10 +11487,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 7,902 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 7,902."
-   }
+   "fin": 7.902
   },
   {
    "key": "v127",
@@ -12172,10 +11527,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,280 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,280."
-   }
+   "fin": 11.28
   },
   {
    "key": "v172",
@@ -12215,10 +11567,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,914 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,914."
-   }
+   "fin": 10.914
   },
   {
    "key": "v128",
@@ -12258,10 +11607,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,894 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,894."
-   }
+   "fin": 8.894
   },
   {
    "key": "v130",
@@ -12301,10 +11647,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,232 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,232."
-   }
+   "fin": 8.232
   },
   {
    "key": "v109",
@@ -12344,10 +11687,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,890 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,890."
-   }
+   "fin": 10.89
   },
   {
    "key": "v120",
@@ -12387,10 +11727,7 @@
      "f": "E"
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v139",
@@ -12430,10 +11767,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,189 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,189."
-   }
+   "fin": 8.189
   },
   {
    "key": "v138",
@@ -12473,10 +11807,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,066 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,066."
-   }
+   "fin": 8.066
   },
   {
    "key": "v164",
@@ -12516,10 +11847,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,392 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,392."
-   }
+   "fin": 8.392
   },
   {
    "key": "v131",
@@ -12559,10 +11887,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,720 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,720."
-   }
+   "fin": 10.72
   },
   {
    "key": "v134",
@@ -12602,10 +11927,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,688 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,688."
-   }
+   "fin": 11.688
   },
   {
    "key": "v153",
@@ -12645,10 +11967,7 @@
      "f": "E"
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v116",
@@ -12688,10 +12007,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v117",
@@ -12770,10 +12086,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v151",
@@ -12813,10 +12126,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,980 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,980."
-   }
+   "fin": 8.98
   },
   {
    "key": "v150",
@@ -12856,10 +12166,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 7,176 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 7,176."
-   }
+   "fin": 7.176
   },
   {
    "key": "v152",
@@ -12899,10 +12206,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,890 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,890."
-   }
+   "fin": 8.89
   },
   {
    "key": "v101",
@@ -12942,10 +12246,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 7,032 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 7,032."
-   }
+   "fin": 7.032
   },
   {
    "key": "v108",
@@ -12985,10 +12286,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,680 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,680."
-   }
+   "fin": 9.68
   },
   {
    "key": "v102",
@@ -13028,10 +12326,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 7,116 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 7,116."
-   }
+   "fin": 7.116
   },
   {
    "key": "v174",
@@ -13075,10 +12370,7 @@
     "eus": "Ingelesa B1 egiaztatu behar da aurre-matrikulan (ziurtagiri ofiziala).",
     "cas": "Hay que acreditar inglés B1 en la preinscripción (certificado oficial)."
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,364 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,364."
-   }
+   "fin": 11.364
   },
   {
    "key": "v115",
@@ -13118,10 +12410,7 @@
      "f": "E"
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v114",
@@ -13161,10 +12450,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,721 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,721."
-   }
+   "fin": 8.721
   },
   {
    "key": "v142",
@@ -13204,10 +12490,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,506 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,506."
-   }
+   "fin": 9.506
   },
   {
    "key": "v147",
@@ -13247,10 +12530,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,402 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,402."
-   }
+   "fin": 8.402
   },
   {
    "key": "v148",
@@ -13290,10 +12570,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,120 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,120."
-   }
+   "fin": 10.12
   },
   {
    "key": "v119",
@@ -13333,10 +12610,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,294 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,294."
-   }
+   "fin": 11.294
   },
   {
    "key": "v132",
@@ -13376,10 +12650,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 12,796 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 12,796."
-   }
+   "fin": 12.796
   },
   {
    "key": "v124",
@@ -13419,10 +12690,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 11,646 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 11,646."
-   }
+   "fin": 11.646
   },
   {
    "key": "v133",
@@ -13462,10 +12730,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,238 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,238."
-   }
+   "fin": 8.238
   },
   {
    "key": "v143",
@@ -13505,10 +12770,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 12,684 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 12,684."
-   }
+   "fin": 12.684
   },
   {
    "key": "v121",
@@ -13548,10 +12810,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 7,940 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 7,940."
-   }
+   "fin": 7.94
   },
   {
    "key": "v122",
@@ -13591,10 +12850,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,963 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,963."
-   }
+   "fin": 9.963
   },
   {
    "key": "v158",
@@ -13634,10 +12890,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,538 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,538."
-   }
+   "fin": 9.538
   },
   {
    "key": "v123",
@@ -13677,10 +12930,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 10,325 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 10,325."
-   }
+   "fin": 10.325
   },
   {
    "key": "v144",
@@ -13720,10 +12970,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,604 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,604."
-   }
+   "fin": 9.604
   },
   {
    "key": "v135",
@@ -13763,10 +13010,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,794 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,794."
-   }
+   "fin": 5.794
   },
   {
    "key": "v107",
@@ -13806,10 +13050,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 6,800 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 6,800."
-   }
+   "fin": 6.8
   },
   {
    "key": "v136",
@@ -13849,10 +13090,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,398 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,398."
-   }
+   "fin": 5.398
   },
   {
    "key": "v159",
@@ -13892,9 +13130,10 @@
      "f": ""
     }
    },
+   "fin": 5.0,
    "note": {
-    "eus": "UVk B hizkuntza bakoitzeko kode bat du (frantsesa 25 plaza, alemana 25, ingelesa 50); GVAren zerrendek ez dute esaten 159 eta 161 kodeetatik zein den zein. Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "La UV tiene un código por lengua B (francés 25 plazas, alemán 25, inglés 50); las listas de la GVA no dicen cuál de los códigos 159 y 161 es cada una. Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
+    "eus": "UVk B hizkuntza bakoitzeko kode bat du (frantsesa 25 plaza, alemana 25, ingelesa 50); GVAren zerrendek ez dute esaten 159 eta 161 kodeetatik zein den zein.",
+    "cas": "La UV tiene un código por lengua B (francés 25 plazas, alemán 25, inglés 50); las listas de la GVA no dicen cuál de los códigos 159 y 161 es cada una."
    }
   },
   {
@@ -13935,10 +13174,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 9,574 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 9,574."
-   }
+   "fin": 9.574
   },
   {
    "key": "v161",
@@ -14021,10 +13257,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 5,000 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 5,000."
-   }
+   "fin": 5.0
   },
   {
    "key": "v146",
@@ -14064,10 +13297,7 @@
      "f": ""
     }
    },
-   "note": {
-    "eus": "Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) 8,586 izan zen.",
-    "cas": "Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue 8,586."
-   }
+   "fin": 8.586
   }
  ]
 }

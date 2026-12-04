@@ -196,6 +196,9 @@ input.g.low { border-color: var(--warn); }
 .verdict .ticks { display: inline-flex; gap: 4px; margin-left: auto; }
 .verdict .ticks span { width: 12px; height: 12px; border-radius: 4px; background: currentColor; opacity: .2; }
 .verdict .ticks span.y { opacity: 1; }
+.verdict .ticks span.m { opacity: .55; }
+.v-nopri { background: var(--warn-bg); color: var(--warn); }
+.mk.m { color: var(--warn); }
 
 /* the 5–14 scale */
 .ruler { position: relative; height: 58px; margin: 6px 6px 0; }
@@ -228,6 +231,7 @@ table.yrs tbody tr:last-child td { border-bottom: 0; }
 .mk { display: inline-block; min-width: 22px; text-align: center; font-weight: 800; }
 .mk.y { color: var(--good); }
 .mk.n { color: var(--bad); }
+.adj { display: block; font-size: .7rem; font-weight: 600; color: var(--warn); white-space: nowrap; }
 .flag { font-size: .7rem; color: var(--muted); margin-left: 2px; font-weight: 700; }
 ul.flags { list-style: none; margin: -4px 0 0; padding: 0; display: grid; gap: 2px; font-size: .8rem; color: var(--muted); }
 ul.flags b { color: var(--ink); margin-right: 2px; }
@@ -556,12 +560,16 @@ footer a { color: var(--accent); }
       nauLow: 'Sarbide-nota 5 baino txikiagoa da: USaPa ez zenuke gaindituko.',
       noDeg: 'Aukeratu gradu bat ezkerreko zerrendan (edo goian, mugikorrean) emaitzak ikusteko.',
       places: 'plaza', yourNag: 'Zure onarpen-nota',
-      v: { good: 'Urte guztietan', ok: 'Gehienetan', warn: 'Batzuetan', bad: 'Inoiz ez', thin: 'Datu gutxi', none: 'USaPeko notak falta dira' },
+      v: { good: 'Urte guztietan', ok: 'Gehienetan', warn: 'Batzuetan', bad: 'Inoiz ez', thin: 'Datu gutxi', nopri: 'Lehentasunik gabe', none: 'USaPeko notak falta dira' },
       yearsK: (k, n) => n === 1
         ? (k ? 'Ebaki-nota berdintzen edo gainditzen duzu datuak dituen ikasturte bakarrean.' : 'Ez duzu ebaki-nota berdintzen datuak dituen ikasturte bakarrean.')
         : k === 0 ? `Datuak dituzten ${n} ikasturteetatik bakar batean ere ez duzu ebaki-nota berdintzen edo gainditzen.`
         : `Ebaki-nota berdintzen edo gainditzen duzu datuak dituzten ${n} ikasturteetatik ${({ 1: 'batean', 2: 'bitan', 3: 'hirutan', 4: 'lautan', 5: 'bostetan' })[k] || k + 'etan'}.`,
       thinMsg: n => `Ikasturte ${n === 1 ? 'bakarreko' : n + 'ko'} datuak baino ez daude: ez da nahikoa orientatzeko.`,
+      adj1: '1. adjudikazioa', adj1t: 'Ebaki-nota 1. adjudikaziokoa da (uztaila), Valentzian argitaratzen den erreferentzia; hurrengo adjudikazioetan jaitsi ohi da.',
+      adjFin: v => `azkena: ${v}`, adjFinL: (y, v) => `${y}an, azken adjudikazioan: ${v}.`,
+      mkMaybe: 'Ebaki-nota berdintzen duzu, baina lehentasunik gabe: lehentasuna dutenak zure aurretik doaz.',
+      yearsKm: (k, n) => `Argitaratutako ebaki-nota berdintzen edo gainditzen duzu ${n}tik ${k} ikasturtetan, baina lehentasunik gabe: lehentasuna dutenak zure aurretik doaz, eta plazak soberan geratu ziren ala ez ez du ebaki-notak esaten.`,
       thYear: 'Ikasturtea', thPlaces: 'Plazak', thCut: 'Ebaki-nota', thIn: 'Sartu?', thDiff: 'Aldea',
       cap: u => u ? `Kupo orokorra (Batxilergoa + LH), ${u} argitaratutako gutxieneko notak.` : 'Zuk sartutako ebaki-notak.',
       flagStar: 'Plazak ez ziren bete: 5 nahikoa zen.',
@@ -720,9 +728,13 @@ footer a { color: var(--accent); }
       nauLow: 'La nota de acceso es menor que 5: no aprobarías la PAU.',
       noDeg: 'Elige un grado en la lista de la izquierda (o arriba, en el móvil) para ver los resultados.',
       places: 'plazas', yourNag: 'Tu nota de admisión',
-      v: { good: 'Todos los años', ok: 'La mayoría', warn: 'Algunos años', bad: 'Ningún año', thin: 'Pocos datos', none: 'Faltan las notas de la PAU' },
+      v: { good: 'Todos los años', ok: 'La mayoría', warn: 'Algunos años', bad: 'Ningún año', thin: 'Pocos datos', nopri: 'Sin prioridad', none: 'Faltan las notas de la PAU' },
       yearsK: (k, n) => `Igualas o superas el corte en ${k} de ${n} ${n === 1 ? 'curso' : 'cursos'} con datos.`,
       thinMsg: n => `Solo hay datos de ${n === 1 ? 'un curso' : n + ' cursos'}: no basta para orientarse.`,
+      adj1: '1.ª adjudicación', adj1t: 'El corte es el de la 1.ª adjudicación (julio), la referencia que se publica en Valencia; en las siguientes suele bajar.',
+      adjFin: v => `última: ${v}`, adjFinL: (y, v) => `En ${y}, en la última adjudicación: ${v}.`,
+      mkMaybe: 'Igualas el corte, pero sin prioridad: quienes la tienen van por delante.',
+      yearsKm: (k, n) => `Igualas o superas el corte publicado en ${k} de ${n} ${n === 1 ? 'curso' : 'cursos'}, pero sin prioridad: quienes la tienen van por delante y el corte no dice si sobraron plazas.`,
       thYear: 'Curso', thPlaces: 'Plazas', thCut: 'Nota de corte', thIn: '¿Entras?', thDiff: 'Diferencia',
       cap: u => u ? `Cupo general (Bachillerato + FP), notas mínimas publicadas por ${u}.` : 'Notas de corte introducidas por ti.',
       flagStar: 'Quedaron plazas libres: bastaba un 5.',
@@ -1009,9 +1021,11 @@ footer a { color: var(--accent); }
       const a = parseG(c.avg);
       if (a == null || isNaN(a) || !nOK(c.n)) return null;
       const n = parseInt(c.n, 10);
-      // Final bachillerato grades are whole numbers (RD 243/2022), so the course total is an integer: rounding
-      // average × subjects recovers it from a 2-decimal average and avoids a double rounding (7,33·9 → 66, not 65,97).
-      return { sum: Math.round(a * n), n };
+      // Final bachillerato grades are whole numbers (RD 243/2022), so the course total is an integer: when the typed
+      // average is that total ÷ n rounded to 2 decimals (|a·n − total| ≤ 0,005·n), use the total and avoid a double
+      // rounding (7,33·9 = 65,97 → 66). An average that no whole total gives (8,30·9 = 74,7) is used as typed.
+      const tot = Math.round(a * n);
+      return { sum: Math.abs(a * n - tot) <= 0.005 * n + 1e-9 ? tot : a * n, n };
     }
     const dup = rowDups(c.rows);
     const gs = c.rows.filter((r, i) => !dup[i]).map(r => parseG(r.g)).filter(g => g != null && !isNaN(g));
@@ -1394,8 +1408,9 @@ footer a { color: var(--accent); }
   function whatIfState() {
     const v = JSON.parse(JSON.stringify(S));
     const str = x => (Math.round(x * 1000) / 1000).toFixed(3);
-    v.b1 = { mode: 'avg', avg: str(WI.bn), n: '1', rows: [] };
-    v.b2 = { mode: 'avg', avg: str(WI.bn), n: '1', rows: [] };
+    // one free-text row per course: the simulated average is used as it is (the average mode rounds course totals)
+    v.b1 = { mode: 'rows', avg: '', n: '', rows: [{ s: 'x', n: '', g: str(WI.bn) }] };
+    v.b2 = { mode: 'rows', avg: '', n: '', rows: [{ s: 'x', n: '', g: str(WI.bn) }] };
     // access-phase exams: shift them all by the same amount, clamped to 0–10, so that their mean is exactly the
     // simulated one (a plain shift + clamp would leave the mean below the target when some exams hit 10)
     const keys = ['gazt', 'eusk', 'langG', 'histG', 'modG'].filter(k => !(k === 'eusk' && v.sf.euskEx));
@@ -1449,31 +1464,44 @@ footer a { color: var(--accent); }
     const sl = pts.reduce((a, p) => a + (p[0] - mx) * (p[1] - my), 0) / pts.reduce((a, p) => a + (p[0] - mx) ** 2, 0);
     return Math.abs(sl) >= 0.2 ? { sl, y1: pts[0][0], y2: pts[pts.length - 1][0] } : null;
   }
+  // Year result: 'y' in, 'n' out, 'm' grade ≥ published cut but FP without priority — those with priority go first
+  // and the published cut does not say whether anyone without it got in (a flag that made 5 enough, or Murcia's
+  // 'P', which effCut already turns into the cut for applicants without priority, does say it).
+  // cuts of the 1st allocation (Valencia): they usually fall in later allocations; d.fin = last allocation of LAST
+  const adj1 = d => !!d && !d.custom && UNIS[uniOf(d)] && UNIS[uniOf(d)].cutKind === 'adj1';
+  const adjTag = d => adj1(d) ? `<small class="adj" title="${esc(t().adj1t)}">${t().adj1}</small>` : '';
+  const finTag = d => adj1(d) && d.fin != null ? `<small class="adj">${t().adjFin(fmt(d.fin))}</small>` : '';
+  function yrIn(d, y, nag) {
+    const h = d.h[y];
+    if (nag < effCut(h, d)) return 'n';
+    return noPrio(d) && !h.f ? 'm' : 'y';
+  }
   function degStats(d, ctx) {
     const bon = bonusFor(d, ctx.cands);
     const nag = ctx.nau != null && ctx.nau >= 5 && (ctx.fp || ctx.sf >= 4) ? Math.min(14, r3(ctx.nau + bon.b)) : null;
     const ys = YEARS.filter(y => d.h[y]);
-    let k = null, cls = 'none';
+    let k = null, km = 0, cls = 'none';
     if (nag != null) {
-      k = ys.filter(y => nag >= effCut(d.h[y], d)).length;
-      cls = ys.length < 3 ? 'thin' : k === ys.length ? 'good' : k * 2 > ys.length ? 'ok' : k > 0 ? 'warn' : 'bad';
+      k = ys.filter(y => yrIn(d, y, nag) === 'y').length;
+      km = ys.filter(y => yrIn(d, y, nag) === 'm').length;
+      cls = ys.length < 3 ? 'thin' : km ? 'nopri' : k === ys.length ? 'good' : k * 2 > ys.length ? 'ok' : k > 0 ? 'warn' : 'bad';
     }
-    return { bon, nag, ys, k, cls };
+    return { bon, nag, ys, k, km, cls };
   }
   const yrLabel = y => `${y}-${String((y + 1) % 100).padStart(2, '0')}`;
   function cardHTML(d, i, ctx) {
     const L = t();
     const { bn, cands } = ctx;
-    const { bon, nag, ys, k, cls } = degStats(d, ctx);
+    const { bon, nag, ys, k, km, cls } = degStats(d, ctx);
     const last = d.h[LAST];
     const rows = ys.slice().reverse().map(y => {
       const h = d.h[y], c = effCut(h, d);
-      const inn = nag != null ? nag >= c : null;
+      const inn = nag != null ? yrIn(d, y, nag) : null;
       const flag = (h.f ? `<sup class="flag">${h.f}</sup>` : '') + (h.d ? '<sup class="flag">≠</sup>' : '');
       const diff = nag != null ? nag - c : null;
       return `<tr class="${y === LAST ? 'last' : ''}"><td>${y}-${String((y + 1) % 100).padStart(2, '0')}</td><td class="num">${h.p ?? '—'}</td>
         <td class="num">${fmt(c)}${flag}</td>
-        <td>${inn == null ? '' : `<span class="mk ${inn ? 'y' : 'n'}">${inn ? '✓' : '✗'}</span>`}</td>
+        <td>${inn == null ? '' : `<span class="mk ${inn}"${inn === 'm' ? ` title="${esc(L.mkMaybe)}"` : ''}>${{ y: '✓', n: '✗', m: '?' }[inn]}</span>`}</td>
         <td class="num">${diff == null ? '' : `<span class="diff ${diff >= 0 ? 'pos' : 'neg'}">${diff >= 0 ? '+' : '−'}${fmt(Math.abs(diff))}</span>`}</td></tr>`;
     }).join('');
     let verdict;
@@ -1481,9 +1509,9 @@ footer a { color: var(--accent); }
       verdict = `<div class="verdict v-none"><span class="pill">${L.v.none}</span></div>`;
     } else {
       const n = ys.length;
-      const msg = L.yearsK(k, n) + (cls === 'thin' ? ' ' + L.thinMsg(n) : '') + (ctx.prov ? ` <b>(${L.prov})</b>` : '');
+      const msg = (km ? L.yearsKm(k + km, n) : L.yearsK(k, n)) + (cls === 'thin' ? ' ' + L.thinMsg(n) : '') + (ctx.prov ? ` <b>(${L.prov})</b>` : '');
       verdict = `<div class="verdict v-${cls}"><span class="pill">${L.v[cls]}</span><span>${msg}</span>
-        <span class="ticks" aria-hidden="true">${ys.map(y => `<span class="${nag >= effCut(d.h[y], d) ? 'y' : ''}" title="${y}"></span>`).join('')}</span></div>`;
+        <span class="ticks" aria-hidden="true">${ys.map(y => `<span class="${{ y: 'y', m: 'm', n: '' }[yrIn(d, y, nag)]}" title="${y}"></span>`).join('')}</span></div>`;
     }
     // what do you need
     let need;
@@ -1537,8 +1565,9 @@ footer a { color: var(--accent); }
       <div>${rulerHTML(d, nag)}
         <div class="legend"><span><i class="lg-you"></i>${L.legYou}</span><span><i class="lg-last"></i>${L.legLast}</span><span><i class="lg-old"></i>${L.legOld}</span><span><i class="lg-band"></i>${L.legBand}</span></div></div>
       <div class="tbl-wrap"><table class="yrs"><caption>${L.cap(d.custom ? '' : uPub(uniOf(d)))}</caption>
-        <thead><tr><th scope="col">${L.thYear}</th><th scope="col">${L.thPlaces}</th><th scope="col">${L.thCut}</th><th scope="col">${L.thIn}</th><th scope="col">${L.thDiff}</th></tr></thead>
+        <thead><tr><th scope="col">${L.thYear}</th><th scope="col">${L.thPlaces}</th><th scope="col">${L.thCut}${adjTag(d)}</th><th scope="col">${L.thIn}</th><th scope="col">${L.thDiff}</th></tr></thead>
         <tbody>${rows}</tbody></table></div>
+      ${adj1(d) ? `<p class="small">${L.adj1t}${d.fin != null ? ' ' + L.adjFinL(yrLabel(LAST), fmt(d.fin)) : ''}</p>` : ''}
       ${flagNotes(d, ys)}
       ${(tr => tr ? `<p class="trend ${tr.sl > 0 ? 'up' : 'down'}">${tr.sl > 0 ? '▲' : '▼'} ${L.trend(tr.sl > 0, fmt(Math.abs(tr.sl), 2), yrLabel(tr.y1), yrLabel(tr.y2))}</p>` : '')(trendOf(d))}
       ${need}
@@ -1567,7 +1596,7 @@ footer a { color: var(--accent); }
     const st = pickedDegs().map(d => ({ d, ...degStats(d, ctx) }));
     if (!st.length) return '';
     const haveNag = st.some(x => x.nag != null);
-    const counts = { good: 0, ok: 0, warn: 0, bad: 0 };
+    const counts = { good: 0, ok: 0, nopri: 0, warn: 0, bad: 0 };
     st.forEach(x => { if (x.cls in counts) counts[x.cls]++; });
     let star = false;
     const rows = st.map((x, i) => {
@@ -1578,13 +1607,13 @@ footer a { color: var(--accent); }
       else col = ctx.fp ? needText(needNAU(c, x.bon.b)) : ctx.bn != null ? needText(needSF(c, ctx.bn, x.bon)) : L.missing;
       return `<tr><td class="rk">${rankOf(x.d)}</td>
         <td class="dn"><a href="#gradua-${i + 1}">${esc(nm(x.d))}</a><small>${placeOf(x.d)}${x.d.custom ? ` <span class="tag">${L.tagManual}</span>` : ''}${reqsOf(x.d.id).length || x.d.req ? ` <span class="tag req">${L.reqTag}</span>` : ''}${myCycle() && prioApplies(x.d) && !hasPrio(x.d, myCycle()) ? ` <span class="tag req">${L.tagNoPrio}</span>` : ''}</small></td>
-        <td class="num you">${x.nag == null ? L.missing : fmt(x.nag)}<span class="mob"> / ${fmt(c)}${fl ? '<sup class="flag">*</sup>' : ''}</span>${x.nag != null ? `<small class="mob">${col.replace(/<[^>]+>/g, '')} · ${L.histShort(x.k, x.ys.length)}</small>` : ''}${x.nag != null && ctx.prov ? `<small>${L.prov}</small>` : ''}</td>
-        <td class="num cut">${fmt(c)}${fl ? '<sup class="flag">*</sup>' : ''}${(tr => tr ? `<span class="tr ${tr.sl > 0 ? 'up' : 'down'}" title="${tr.sl > 0 ? L.trUp : L.trDown}" aria-label="${tr.sl > 0 ? L.trUp : L.trDown}">${tr.sl > 0 ? '▲' : '▼'}</span>` : '')(trendOf(x.d))}</td>
+        <td class="num you">${x.nag == null ? L.missing : fmt(x.nag)}<span class="mob"> / ${fmt(c)}${fl ? '<sup class="flag">*</sup>' : ''}</span>${x.nag != null ? `<small class="mob">${col.replace(/<[^>]+>/g, '')} · ${L.histShort(x.k + x.km, x.ys.length)}</small>` : ''}${x.nag != null && ctx.prov ? `<small>${L.prov}</small>` : ''}</td>
+        <td class="num cut">${fmt(c)}${fl ? '<sup class="flag">*</sup>' : ''}${adjTag(x.d)}${finTag(x.d)}${(tr => tr ? `<span class="tr ${tr.sl > 0 ? 'up' : 'down'}" title="${tr.sl > 0 ? L.trUp : L.trDown}" aria-label="${tr.sl > 0 ? L.trUp : L.trDown}">${tr.sl > 0 ? '▲' : '▼'}</span>` : '')(trendOf(x.d))}</td>
         <td class="num dcol">${col}</td>
-        ${haveNag ? `<td class="res">${x.nag == null ? '' : `<span class="vp v-${x.cls}">${L.v[x.cls]}</span> <span class="mini">${x.k}/${x.ys.length}</span>`}</td>` : ''}</tr>`;
+        ${haveNag ? `<td class="res">${x.nag == null ? '' : `<span class="vp v-${x.cls}">${L.v[x.cls]}</span> <span class="mini">${x.k + x.km}/${x.ys.length}</span>`}</td>` : ''}</tr>`;
     }).join('');
     const top = haveNag
-      ? `<p class="ovsum">${['good', 'ok', 'warn', 'bad'].filter(k => counts[k]).map(k => `<span class="vp v-${k}">${counts[k]} · ${L.v[k]}</span>`).join('')}</p>`
+      ? `<p class="ovsum">${['good', 'ok', 'nopri', 'warn', 'bad'].filter(k => counts[k]).map(k => `<span class="vp v-${k}">${counts[k]} · ${L.v[k]}</span>`).join('')}</p>`
       : `<p class="small">${ctx.fp ? L.ovNoNagFp : L.ovNoNag}</p>`;
     return `<section class="panel ov" aria-labelledby="ov-h"><h2 id="ov-h">${L.ovTitle}</h2>${top}
       <div class="tbl-wrap"><table class="ovt${haveNag ? ' hn' : ''}"><thead><tr><th scope="col">#</th><th scope="col">${L.ovDeg}</th><th scope="col"><span class="dsk">${L.ovYou}</span><span class="mob">${L.ovYouCut} ${yrLabel(LAST)}</span></th>
@@ -1987,7 +2016,7 @@ footer a { color: var(--accent); }
     listIdx = 0;
     const L = t();
     ul.innerHTML = listItems.length
-      ? listItems.map((d, i) => `<li role="option" id="deg-opt-${i}" aria-selected="${i === 0}"><button type="button" data-act="adddeg" data-v="${d.id}" class="${i === 0 ? 'on' : ''}"><span>${esc(nm(d))}</span><span class="meta">${placeOf(d)} · ${fmt(effCut(d.h[LAST], d))}</span></button></li>`).join('')
+      ? listItems.map((d, i) => `<li role="option" id="deg-opt-${i}" aria-selected="${i === 0}"><button type="button" data-act="adddeg" data-v="${d.id}" class="${i === 0 ? 'on' : ''}"><span>${esc(nm(d))}</span><span class="meta">${placeOf(d)} · ${fmt(effCut(d.h[LAST], d))}${adj1(d) ? ` (${t().adj1})` : ''}</span></button></li>`).join('')
       : `<li class="empty">${L.noMatch}</li>`;
     ul.hidden = false;
     inp.setAttribute('aria-expanded', 'true');

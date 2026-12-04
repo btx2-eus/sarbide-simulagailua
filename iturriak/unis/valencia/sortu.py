@@ -200,16 +200,15 @@ def main():
             note = NOTES['tmi']
         last = E['2026_azkena'].get(code)
         if last and h['2026']['c'] is not None and last['c'] < h['2026']['c'] - 1e-9:
-            lv = f"{last['c']:.3f}".replace('.', ',')
-            extra = {'eus': f'Ebaki-notak 1. adjudikaziokoak dira (uztaila), Valentzian argitaratzen den erreferentzia. 2026an, azken adjudikazioan (urriaren 1a) {lv} izan zen.',
-                     'cas': f'Las notas de corte son las de la 1.ª adjudicación (julio), la referencia que se publica en Valencia. En 2026, en la última adjudicación (1 de octubre) fue {lv}.'}
-            note = {k: (note[k] + ' ' if note else '') + extra[k] for k in ('eus', 'cas')}
+            # the app labels every cut «1.ª adjudicación» and shows this final 2026 cut (cutKind + fin)
+            d['fin'] = round(last['c'], 3)
         if note:
             d['note'] = note
         degrees.append(d)
     if problems:
         sys.exit('haztapenik gabe:\n  ' + '\n  '.join(problems))
     uni = {
+        'cutKind': 'adj1',  # ebaki-notak 1. adjudikaziokoak (aplikazioak etiketa erakusten du)
         'code': 'valencia',
         'short': {'eus': 'Valentzia', 'cas': 'C. Valenciana'},
         'pub': {'eus': 'Generalitat Valentzianak', 'cas': 'la Generalitat Valenciana'},
