@@ -1,0 +1,46 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Sarbide-simulagailua · probak</title>
+<style>
+  body { font: 15px/1.5 system-ui, sans-serif; margin: 24px; background: #fffdf8; color: #1b1f2a; }
+  li.ok::marker { content: '✓  '; color: #1a7f37; } li.ko::marker { content: '✗  '; color: #b42318; }
+  li.ko { color: #b42318; } iframe { width: 420px; height: 300px; border: 1px solid #d0c7b4; }
+</style>
+<h1>Probak</h1>
+<p>Ireki zerbitzari lokalarekin (<code>python3 -m http.server</code> karpeta nagusian) eta begiratu emaitzak. Nabigatzaileko datuak gorde eta berreskuratu egiten dira.</p>
+<ol id="out"></ol>
+<iframe id="f" src="../index.html"></iframe>
+<script>
+// Each test sets the app's state through its own form (the "change" events the user would fire),
+// then compares what the page shows with what the calculation uses.
+const KEYS = ['ehu-sarbide-sim-v1', 'ehu-sarbide-sim-v1-mine'];
+const backup = Object.fromEntries(KEYS.map(k => [k, localStorage.getItem(k)]));
+const restore = () => KEYS.forEach(k => backup[k] == null ? localStorage.removeItem(k) : localStorage.setItem(k, backup[k]));
+const out = document.getElementById('out');
+const ok = (name, cond, info = '') => { const li = document.createElement('li'); li.className = cond ? 'ok' : 'ko'; li.textContent = name + (info ? ' — ' + info : ''); out.append(li); };
+
+document.getElementById('f').addEventListener('load', () => {
+  const w = document.getElementById('f').contentWindow, doc = w.document, sim = w.__sim;
+  const change = (id, v) => { const el = doc.getElementById(id); el.value = v; el.dispatchEvent(new w.Event('change', { bubbles: true })); };
+  try {
+    const S = sim.state();
+    S.via = 'btx'; S.mota = 'zt';
+    S.sf.lang = 'ingelesa'; S.adm = [{ s: 'atzerri2', g: '9' }]; sim.render();
+    change('sf-lang', 'frantsesa');                       // 1st foreign language: French
+    const shown = doc.getElementById('adm-0-l').value;    // language the 2nd-language select shows
+    ok('2. hizkuntza: erakutsitakoa = kalkulatutakoa (L1 frantsesa)', shown === sim.l2Lang(), `${shown} / ${sim.l2Lang()}`);
+    const ucm = sim.DEG['madrid_c0054'];                  // Medicina UCM: only French weighs (0,1)
+    const b = sim.bonusFor(ucm, sim.weighable().filter(c => c.ids.some(i => i.startsWith('atzerri2'))));
+    ok('Medikuntza UCM: alemanak ez du haztatzen', b.b === 0, `bonus ${b.b}`);
+
+    change('adm-0-l', 'italiera'); change('sf-lang', 'ingelesa');
+    ok('L1 aldatu, L2 ez dator bat: aukera gordetzen da', sim.l2Lang() === 'italiera' && doc.getElementById('adm-0-l').value === 'italiera');
+    change('sf-lang', 'italiera');                        // now the 1st equals the chosen 2nd language
+    ok('L1 = L2: aukera ezabatu eta berriro eskatzen da', !S.adm[0].l && !!S.adm[0].lAsk && !!doc.getElementById('adm-0-m'));
+    ok('L1 = L2: erakutsitakoa = kalkulatutakoa', doc.getElementById('adm-0-l').value === sim.l2Lang(), sim.l2Lang());
+    change('adm-0-l', 'frantsesa');
+    ok('Berriro aukeratuta: abisua kentzen da', !S.adm[0].lAsk && sim.l2Lang() === 'frantsesa');
+  } catch (e) { ok('Errorea', false, e.message); }
+  finally { restore(); }
+});
+</script>

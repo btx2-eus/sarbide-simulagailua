@@ -216,7 +216,7 @@ input.g.low { border-color: var(--warn); }
 .verdict .ticks span { width: 12px; height: 12px; border-radius: 4px; background: currentColor; opacity: .2; }
 .verdict .ticks span.y { opacity: 1; }
 .verdict .ticks span.m { opacity: .55; }
-.v-nopri { background: var(--warn-bg); color: var(--warn); }
+.v-nopri, .v-late { background: var(--warn-bg); color: var(--warn); }
 .mk.m { color: var(--warn); }
 
 /* the 5–14 scale */
@@ -585,6 +585,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       mod: 'Modalitateko ikasgaia',
       sf: 'Sarbide-fasea (SF)',
       s3: 'USaP · onarpen-fasea', s3hint: 'Borondatezkoa. Gehienez 3 ikasgai, sarbide-fasekoen desberdinak, + bigarren atzerriko hizkuntza (sarbide-fasekoaren desberdina). 5 edo gehiago ateratzen badituzu, gradu bakoitzaren haztapenaren arabera puntu gehiago ematen dituzte. Sarbide-faseko azterketek ere balio dute.',
+      l2Ask: l => `Lehen atzerriko hizkuntza ${l.toLowerCase()} da orain: aukeratu berriro bigarrenaren hizkuntza.`,
       admAcc: 'Sarbide-fasean egin duzu: han ateratako notarekin haztatzen du, ez da bi aldiz kontatzen.',
       admDup: 'Errepikatuta: behin bakarrik kontatzen da.',
       admOver: 'Gehienez 3 ikasgai (+ 2. atzerriko hizkuntza): hau ez da kontatzen.',
@@ -602,7 +603,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       wiSFnote: 'Sarbide-faseko azterketa guztiak kopuru berean igotzen edo jaisten dira.',
       wiSug: (v, blank) => `Hasierako nota iradokia: ${v} (${blank ? 'ez duzu notarik jarri' : 'zure nota tartetik kanpo dago'})`,
       wiSugNote: 'Notarik ez dagoen tokian (edo nota tartetik kanpo dagoenean) hasierako nota iradoki batetik abiatzen da; horregatik, emaitzak alda daitezke ezer mugitu aurretik.',
-      wiRec: 'gomendatua', wiRecNote: '“Gomendatua”: oraindik aukeratu ez duzun ikasgaia, zure graduetarako konbinazio onenekoa.',
+      wiRec: 'gomendatua', wiRecNote: '“Gomendatua”: oraindik aukeratu ez duzun ikasgaia, zure gradu gehien estaltzen dituen ikasgaietakoa.',
       wiNoAdm: 'Onarpen-faseko ikasgaiak probatzeko, aukeratu graduak edo onarpen-faseko ikasgaiak.',
       simTag: 'Simulazioa', simTag2: 'ez dira zure benetako notak.',
       placesCh: (a, b, pct, y1, y2) => `Plazak: ${a} → ${b} (${pct > 0 ? '+' : '−'}${Math.abs(pct)} %), ${y1}tik ${y2}ra. ${b < a ? 'Plaza gutxiago izanda, ebaki-nota igo daiteke.' : 'Plaza gehiago izanda, ebaki-nota jaitsi daiteke.'}`,
@@ -624,7 +625,12 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       nauLow: 'Sarbide-nota 5 baino txikiagoa da: USaPa ez zenuke gaindituko.',
       noDeg: 'Aukeratu gradu bat ezkerreko zerrendan (edo goian, mugikorrean) emaitzak ikusteko.',
       places: 'plaza', yourNag: 'Zure onarpen-nota',
-      v: { good: 'Urte guztietan', ok: 'Gehienetan', warn: 'Batzuetan', bad: 'Inoiz ez', thin: 'Datu gutxi', nopri: 'Lehentasunik gabe', none: 'USaPeko notak falta dira' },
+      v: { good: 'Urte guztietan', ok: 'Gehienetan', warn: 'Batzuetan', bad: 'Inoiz ez', thin: 'Datu gutxi', nopri: 'Lehentasunik gabe', late: 'Azken zerrendan bai', none: 'USaPeko notak falta dira' },
+      yearsK1: (k, n) => `1. adjudikazioko ebaki-nota berdintzen edo gainditzen duzu ${n}tik ${k} ikasturtetan (aurreko urteetan hori bakarrik dago argitaratuta).`,
+      lateMsg: (y, v, df) => `${y}an, azken adjudikazioan (${v}), ${df} puntu gainetik geratzen zara: plaza geroko zerrenda batean lortuko zenuke.`,
+      adj1Short: '1. adj.:',
+      gapFin: (v, up, df) => up ? `Azken adjudikazioan (${v}) ${df} gainetik` : `Azken adjudikazioan (${v}) ere ${df} azpitik`,
+      gapExtra: (v, up, df) => up ? `Ezohikoan (${v}) ere ${df} gainetik` : `Ezohikoan aurkeztuz gero, ${df} falta zaizkizu (${v})`,
       yearsK: (k, n) => n === 1
         ? (k ? 'Ebaki-nota berdintzen edo gainditzen duzu datuak dituen ikasturte bakarrean.' : 'Ez duzu ebaki-nota berdintzen datuak dituen ikasturte bakarrean.')
         : k === 0 ? `Datuak dituzten ${n} ikasturteetatik bakar batean ere ez duzu ebaki-nota berdintzen edo gainditzen.`
@@ -648,12 +654,12 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       ovNoNag: 'USaPeko notak sartzean, hemen ikusiko duzu gradu bakoitzean sartuko zinatekeen. Bitartean, “SF behar”: azken ebaki-notara iristeko sarbide-fasean behar duzuna, orain dituzun haztapenekin.',
       ovStar: '* Plazak ez ziren bete: 5 nahikoa zen.',
       subjTitle: 'Zein ikasgai aurkeztu onarpen-fasean?',
-      subjBest: (list, k, n) => `Zure graduetarako konbinazio onena: <b>${list}</b>. Horrekin, haztapen osoa (0,2 + 0,2) lortuko zenuke <b>${k}/${n}</b> gradutan.`,
+      subjBest: (list, k, n) => `Gradu gehien estaltzen dizkizuten ikasgaiak: <b>${list}</b>. Horrela, haztapen osoa (0,2 + 0,2) lortuko zenuke <b>${k}/${n}</b> gradutan.`,
       subjNone: (k, n) => `Sarbide-faseko azterketekin dagoeneko lortzen duzu ahal den haztapenik onena (osoa ${k}/${n} gradutan).`,
       subjNow: (k, n) => `Orain aukeratuta dituzun ikasgaiekin: haztapen osoa ${k}/${n} gradutan.`,
       subjNote: 'Onarpen-fasean gehienez 3 ikasgai + bigarren atzerriko hizkuntza; 5 edo gehiago atera behar da kontatzeko, eta gradu bakoitzean bi haztapen onenak bakarrik kontatzen dira. Normalean hobe da batxilergoan landu dituzun ikasgaiak aukeratzea.',
       subjCol: 'Ikasgaia', subjLegend: 'Zutabeak: zure zerrendako graduak, «Zure zerrenda»ko zenbaki berarekin (unibertsitate bakoitzeko lehentasuna). Iluna = 0,2 · argia = 0,1.',
-      tagSF: 'SF', tagSFt: 'Sarbide-fasean dagoeneko', tagMine: '✓', tagMinet: 'Zuk aukeratua', tagBest: '★', tagBestt: 'Konbinazio onena',
+      tagSF: 'SF', tagSFt: 'Sarbide-fasean dagoeneko', tagMine: '✓', tagMinet: 'Zuk aukeratua', tagBest: '★', tagBestt: 'Gradu gehien estaltzen ditu',
       more: n => `Erakutsi denak (${n})`, less: 'Gutxiago erakutsi',
       needTitle: 'Zenbat behar duzu?',
       needGoal: 'Helburua', needLastRow: yr => `${yr}ko ebaki-nota`, needMaxRow: 'Bost urteetako altuena',
@@ -762,6 +768,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       mod: 'Materia de modalidad',
       sf: 'Fase de acceso (FA)',
       s3: 'PAU · fase de admisión', s3hint: 'Voluntaria. Hasta 3 materias distintas de las de acceso + una segunda lengua extranjera (distinta de la de acceso). Si sacas 5 o más, suman según la ponderación de cada grado. Los exámenes de la fase de acceso también valen.',
+      l2Ask: l => `Tu primera lengua extranjera es ahora ${l.toLowerCase()}: vuelve a elegir el idioma de la segunda.`,
       admAcc: 'Ya la hiciste en la fase de acceso: pondera con esa nota, no cuenta dos veces.',
       admDup: 'Repetida: solo cuenta una vez.',
       admOver: 'Máximo 3 materias (+ 2.ª lengua extranjera): esta no cuenta.',
@@ -779,7 +786,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       wiSFnote: 'Todos los exámenes de la fase de acceso suben o bajan lo mismo.',
       wiSug: (v, blank) => `Nota de partida sugerida: ${v} (${blank ? 'no has puesto nota' : 'tu nota queda fuera del rango'})`,
       wiSugNote: 'Donde no hay nota (o queda fuera del rango) se parte de una nota sugerida; por eso los resultados pueden cambiar antes de mover nada.',
-      wiRec: 'recomendada', wiRecNote: '«Recomendada»: materia que aún no has elegido, de la mejor combinación para tus grados.',
+      wiRec: 'recomendada', wiRecNote: '«Recomendada»: materia que aún no has elegido, de las que más grados te cubren.',
       wiNoAdm: 'Para probar materias de la fase de admisión, elige grados o materias de admisión.',
       simTag: 'Simulación', simTag2: 'no son tus notas reales.',
       placesCh: (a, b, pct, y1, y2) => `Plazas: ${a} → ${b} (${pct > 0 ? '+' : '−'}${Math.abs(pct)} %) de ${y1} a ${y2}. ${b < a ? 'Con menos plazas, el corte puede subir.' : 'Con más plazas, el corte puede bajar.'}`,
@@ -801,7 +808,12 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       nauLow: 'La nota de acceso es menor que 5: no aprobarías la PAU.',
       noDeg: 'Elige un grado en la lista de la izquierda (o arriba, en el móvil) para ver los resultados.',
       places: 'plazas', yourNag: 'Tu nota de admisión',
-      v: { good: 'Todos los años', ok: 'La mayoría', warn: 'Algunos años', bad: 'Ningún año', thin: 'Pocos datos', nopri: 'Sin prioridad', none: 'Faltan las notas de la PAU' },
+      v: { good: 'Todos los años', ok: 'La mayoría', warn: 'Algunos años', bad: 'Ningún año', thin: 'Pocos datos', nopri: 'Sin prioridad', late: 'En la última lista', none: 'Faltan las notas de la PAU' },
+      yearsK1: (k, n) => `Alcanzas el corte de la 1.ª adjudicación en ${k} de ${n} ${n === 1 ? 'curso' : 'cursos'} (de los años anteriores solo se publica esa).`,
+      lateMsg: (y, v, df) => `En ${y}, en la última adjudicación (${v}), quedas ${df} por encima: habrías entrado en una lista posterior.`,
+      adj1Short: '1.ª adj.:',
+      gapFin: (v, up, df) => up ? `En la última adjudicación (${v}), ${df} por encima` : `En la última adjudicación (${v}), también ${df} por debajo`,
+      gapExtra: (v, up, df) => up ? `En la extraordinaria (${v}), también ${df} por encima` : `Si te presentas a la extraordinaria, te faltarían ${df} (${v})`,
       yearsK: (k, n) => `Igualas o superas el corte en ${k} de ${n} ${n === 1 ? 'curso' : 'cursos'} con datos.`,
       thinMsg: n => `Solo hay datos de ${n === 1 ? 'un curso' : n + ' cursos'}: no basta para orientarse.`,
       adj1: '1.ª adjudicación', adj1t: 'El corte es el de la 1.ª adjudicación (julio), la referencia que se publica en Valencia; en las siguientes suele bajar.',
@@ -822,12 +834,12 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       ovNoNag: 'Cuando metas las notas de la PAU verás aquí si habrías entrado en cada grado. Mientras tanto, «FA necesaria»: lo que necesitas en la fase de acceso para llegar al último corte, con tus ponderaciones actuales.',
       ovStar: '* Quedaron plazas libres: bastaba un 5.',
       subjTitle: '¿Qué materias presentar en la fase de admisión?',
-      subjBest: (list, k, n) => `La mejor combinación para tus grados: <b>${list}</b>. Con ella tendrías la ponderación completa (0,2 + 0,2) en <b>${k}/${n}</b> grados.`,
+      subjBest: (list, k, n) => `Materias que más grados te cubren: <b>${list}</b>. Así tendrías la ponderación completa (0,2 + 0,2) en <b>${k}/${n}</b> grados.`,
       subjNone: (k, n) => `Con los exámenes de la fase de acceso ya consigues la mejor ponderación posible (completa en ${k}/${n} grados).`,
       subjNow: (k, n) => `Con las materias que has elegido: ponderación completa en ${k}/${n} grados.`,
       subjNote: 'En la fase de admisión, hasta 3 materias + segunda lengua extranjera; hay que sacar 5 o más para que cuenten, y en cada grado solo cuentan las dos mejores ponderaciones. Normalmente conviene elegir materias que hayas cursado.',
       subjCol: 'Materia', subjLegend: 'Columnas: los grados de tu lista, con el mismo número que en «Tu lista» (preferencia en cada universidad). Oscuro = 0,2 · claro = 0,1.',
-      tagSF: 'FA', tagSFt: 'Ya en la fase de acceso', tagMine: '✓', tagMinet: 'Elegida por ti', tagBest: '★', tagBestt: 'Mejor combinación',
+      tagSF: 'FA', tagSFt: 'Ya en la fase de acceso', tagMine: '✓', tagMinet: 'Elegida por ti', tagBest: '★', tagBestt: 'Cubre más grados',
       more: n => `Mostrar todas (${n})`, less: 'Mostrar menos',
       needTitle: '¿Cuánto necesitas?',
       needGoal: 'Objetivo', needLastRow: yr => `Corte ${yr}`, needMaxRow: 'El más alto de los cinco años',
@@ -1103,13 +1115,19 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
   const prioApplies = d => !!d && (d.uni === 'ehu' || !!(UNIS[d.uni] && UNIS[d.uni].fpPrio === true)) && !!(d.rama && d.rama.length);
   // FP student whose cycle has no priority for d (no cycle chosen yet counts as no priority: the safe side)
   const noPrio = d => FP() && prioApplies(d) && !(myCycle() && hasPrio(d, myCycle()));
+  // EHU degrees whose priority Bachillerato is Science and Technology (d.prio): a student from another modality
+  // goes after them, and the published cut does not say whether places were left for the rest
+  const btxNoPrio = d => !FP() && !!d && !!d.prio && S.mota !== 'zt';
   const fpPrioURL = d => d.uni === 'ehu' ? FP_URL : UNIS[d.uni].fpSrc || UNIS[d.uni].src.prein;
   // Admission-phase exams also match '<id>@adm' weights (subjects some universities weight only when taken
   // in the admission phase, e.g. Madrid: Historia de la Filosofía / de España).
   // 2nd foreign language: some universities weigh each language apart. A weight row may then carry
   // 'atzerri2~<language>' entries (0 included) that override the plain 'atzerri2' value for that language.
   const L2LANGS = ['frantsesa', 'alemana', 'italiera', 'portugesa', 'ingelesa'];
-  const l2Lang = (l = (S.adm.find(r => r.s === 'atzerri2') || {}).l) => L2LANGS.includes(l) ? l : 'frantsesa';
+  // The language counted is always the one the select shows: a stored choice that is valid and differs from the
+  // 1st foreign language, else the first option of the select (French, or German when the 1st language is French).
+  const l2Opts = () => L2LANGS.filter(l => l !== S.sf.lang);
+  const l2Lang = (l = (S.adm.find(r => r.s === 'atzerri2') || {}).l) => l2Opts().includes(l) ? l : l2Opts()[0];
   const l2Id = l => 'atzerri2~' + l2Lang(l);
   const wv = (w, id) => /^atzerri2~[a-z]+$/.test(id) ? (id in w ? w[id] : w.atzerri2 || 0) : w[id] || 0;
   const examOf = (id, l) => {
@@ -1341,8 +1359,8 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       const full = others.filter(id => !isL(id) && !noAdm.has(id)).length >= 3;
       const langTaken = others.some(isL);
       const opts = allOpts.filter(o => o.id === r.s || (!noAdm.has(o.id) && !others.includes(o.id) && (isL(o.id) ? !langTaken : !full)));
-      const msg = { acc: L.admAcc, dup: L.admDup, over: fp ? L.admOverFp : L.admOver }[ast[i]];
-      const lsel = r.s === L2 && !fp ? `<select id="adm-${i}-l" data-bind="adm.${i}.l" aria-label="${L.l2Lang}">${L2LANGS.filter(l => l !== f.lang).map(l => `<option value="${l}"${l === l2Lang(r.l) ? ' selected' : ''}>${esc(L.langs[l])}</option>`).join('')}</select>` : '';
+      const msg = { acc: L.admAcc, dup: L.admDup, over: fp ? L.admOverFp : L.admOver }[ast[i]] || (r.s === L2 && !fp && r.lAsk ? L.l2Ask(L.langs[f.lang]) : '');
+      const lsel = r.s === L2 && !fp ? `<select id="adm-${i}-l" data-bind="adm.${i}.l" aria-label="${L.l2Lang}">${l2Opts().map(l => `<option value="${l}"${l === l2Lang(r.l) ? ' selected' : ''}>${esc(L.langs[l])}</option>`).join('')}</select>` : '';
       return `<div class="row">
       <div class="subj"><select id="adm-${i}-s" data-bind="adm.${i}.s" aria-label="${L.subject} ${i + 1}"${msg ? ` aria-describedby="adm-${i}-m"` : ''}><option value="">${L.pick}</option>${opts.map(o => `<option value="${o.id}"${o.id === r.s ? ' selected' : ''}>${esc(o.n)}</option>`).join('')}</select>${lsel}</div>
       ${gradeInput(`adm-${i}-g`, r.g, `aria-label="${L.grade}" data-bind="adm.${i}.g"`)}
@@ -1651,7 +1669,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
   function yrIn(d, y, nag) {
     const h = d.h[y];
     if (nag < effCut(h, d)) return 'n';
-    return noPrio(d) && !h.f ? 'm' : 'y';
+    return (noPrio(d) || btxNoPrio(d)) && !h.f ? 'm' : 'y';
   }
   // the card's first answer: how far the grade is from the last published cut
   function gapHTML(d, nag) {
@@ -1660,7 +1678,9 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     if (c == null) return '';
     const df = nag - c;
     return `<div class="gap"><span class="diff ${df >= 0 ? 'pos' : 'neg'}">${df >= 0 ? '+' : '−'}${fmt(Math.abs(df))}</span>
-      <span>${(df >= 0 ? L.gapOver : L.gapUnder)(yrLabel(LAST), pubAlt(h, d) ? L.cutNote(h.f, fmt(h.c)) : fmt(c))}${adj1(d) ? ` · ${L.adj1}` : ''}</span></div>`;
+      <span>${(df >= 0 ? L.gapOver : L.gapUnder)(yrLabel(LAST), pubAlt(h, d) ? L.cutNote(h.f, fmt(h.c)) : fmt(c))}${adj1(d) ? ` · ${L.adj1}` : ''}${
+        adj1(d) && d.fin != null && d.fin < c ? `. ${L.gapFin(fmt(d.fin), nag >= d.fin, fmt(Math.abs(nag - d.fin)))}` : ''}${
+        h.f === 'E' && pubAlt(h, d) ? `. ${L.gapExtra(fmt(h.c), nag >= h.c, fmt(Math.abs(nag - h.c)))}` : ''}</span></div>`;
   }
   function degStats(d, ctx) {
     const bon = bonusFor(d, ctx.cands);
@@ -1672,13 +1692,17 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       km = ys.filter(y => yrIn(d, y, nag) === 'm').length;
       cls = ys.length < 3 ? 'thin' : km ? 'nopri' : k === ys.length ? 'good' : k * 2 > ys.length ? 'ok' : k > 0 ? 'warn' : 'bad';
     }
-    return { bon, nag, ys, k, km, cls };
+    // Valencia publishes the 1st allocation's cut; below it but at or above the last allocation of LAST, the
+    // answer is "in a later list", not "never"
+    const late = nag != null && adj1(d) && d.fin != null && d.h[LAST] && yrIn(d, LAST, nag) === 'n' && nag >= d.fin;
+    if (late && (cls === 'bad' || cls === 'warn')) cls = 'late';
+    return { bon, nag, ys, k, km, cls, late };
   }
   const yrLabel = y => `${y}-${String((y + 1) % 100).padStart(2, '0')}`;
   function cardHTML(d, i, ctx) {
     const L = t();
     const { bn, cands } = ctx;
-    const { bon, nag, ys, k, km, cls } = degStats(d, ctx);
+    const { bon, nag, ys, k, km, cls, late } = degStats(d, ctx);
     const last = d.h[LAST];
     const rows = ys.slice().reverse().map(y => {
       const h = d.h[y], c = effCut(h, d);
@@ -1695,7 +1719,8 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       verdict = `<div class="verdict v-none"><span class="pill">${L.v.none}</span></div>`;
     } else {
       const n = ys.length;
-      const msg = (km ? L.yearsKm(k + km, n) : L.yearsK(k, n)) + (cls === 'thin' ? ' ' + L.thinMsg(n) : '') + (ctx.prov ? ` <b>(${L.prov})</b>` : '');
+      const msg = (km ? L.yearsKm(k + km, n) : adj1(d) ? L.yearsK1(k, n) : L.yearsK(k, n))
+        + (late ? ' ' + L.lateMsg(yrLabel(LAST), fmt(d.fin), fmt(nag - d.fin)) : '') + (cls === 'thin' ? ' ' + L.thinMsg(n) : '') + (ctx.prov ? ` <b>(${L.prov})</b>` : '');
       verdict = `<div class="verdict v-${cls}"><span class="pill">${L.v[cls]}</span><span>${msg}</span>
         <span class="ticks" aria-hidden="true">${ys.map(y => `<span class="${{ y: 'y', m: 'm', n: '' }[yrIn(d, y, nag)]}" title="${y}"></span>`).join('')}</span></div>`;
     }
@@ -1783,7 +1808,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     const st = pickedDegs().map(d => ({ d, ...degStats(d, ctx) }));
     if (!st.length) return '';
     const haveNag = st.some(x => x.nag != null);
-    const counts = { good: 0, ok: 0, nopri: 0, warn: 0, bad: 0 };
+    const counts = { good: 0, ok: 0, nopri: 0, late: 0, warn: 0, bad: 0 };
     st.forEach(x => { if (x.cls in counts) counts[x.cls]++; });
     let star = false;
     const rows = st.map((x, i) => {
@@ -1793,14 +1818,14 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       if (x.nag != null) { const df = x.nag - c; col = `<span class="diff ${df >= 0 ? 'pos' : 'neg'}">${df >= 0 ? '+' : '−'}${fmt(Math.abs(df))}</span>`; }
       else col = ctx.fp ? needText(needNAU(c, x.bon.b)) : ctx.bn != null ? needText(needSF(c, ctx.bn, x.bon)) : L.missing;
       return `<tr><td class="rk">${rankOf(x.d)}</td>
-        <td class="dn"><a href="#gradua-${i + 1}">${esc(nm(x.d))}</a><small>${placeOf(x.d)}${x.d.custom ? ` <span class="tag">${L.tagManual}</span>` : ''}${reqsOf(x.d.id).length || x.d.req ? ` <span class="tag req">${L.reqTag}</span>` : ''}${myCycle() && prioApplies(x.d) && !hasPrio(x.d, myCycle()) ? ` <span class="tag req">${L.tagNoPrio}</span>` : ''}</small></td>
+        <td class="dn"><a href="#gradua-${i + 1}">${esc(nm(x.d))}</a><small>${placeOf(x.d)}${x.d.custom ? ` <span class="tag">${L.tagManual}</span>` : ''}${reqsOf(x.d.id).length || x.d.req ? ` <span class="tag req">${L.reqTag}</span>` : ''}${myCycle() && prioApplies(x.d) && !hasPrio(x.d, myCycle()) || btxNoPrio(x.d) ? ` <span class="tag req">${L.tagNoPrio}</span>` : ''}</small></td>
         <td class="num you">${x.nag == null ? L.missing : `<span class="dsk">${fmt(x.nag)}</span><span class="mob">${col}</span><small class="mob">${fmt(x.nag)} / ${alt ? `${fmt(h.c)}</small><small class="mob alt">${L.flagShort[h.f] || h.f}</small><small class="mob alt">${L.enough5}` : `${fmt(c)}${fl ? '<sup class="flag">*</sup>' : ''}`}</small>`}${x.nag != null && ctx.prov ? `<small>${L.prov}</small>` : ''}</td>
         <td class="num cut">${alt || fmt(c) + (fl ? '<sup class="flag">*</sup>' : '')}${adjTag(x.d)}${finTag(x.d)}${(tr => tr ? `<span class="tr ${tr.sl > 0 ? 'up' : 'down'}" title="${tr.sl > 0 ? L.trUp : L.trDown}" aria-label="${tr.sl > 0 ? L.trUp : L.trDown}">${tr.sl > 0 ? '▲' : '▼'}</span>` : '')(trendOf(x.d))}</td>
         <td class="num dcol">${col}</td>
-        ${haveNag ? `<td class="res">${x.nag == null ? '' : `<span class="vt v-${x.cls}">${L.v[x.cls]}</span><span class="mini">${L.histShort(x.k + x.km, x.ys.length)}</span>`}</td>` : ''}</tr>`;
+        ${haveNag ? `<td class="res">${x.nag == null ? '' : `<span class="vt v-${x.cls}">${L.v[x.cls]}</span><span class="mini">${adj1(x.d) ? L.adj1Short + ' ' : ''}${L.histShort(x.k + x.km, x.ys.length)}</span>`}</td>` : ''}</tr>`;
     }).join('');
     const top = haveNag
-      ? `<p class="ovsum">${['good', 'ok', 'nopri', 'warn', 'bad'].filter(k => counts[k]).map(k => `<span class="vp v-${k}">${counts[k]} · ${L.v[k]}</span>`).join('')}</p>`
+      ? `<p class="ovsum">${['good', 'ok', 'nopri', 'late', 'warn', 'bad'].filter(k => counts[k]).map(k => `<span class="vp v-${k}">${counts[k]} · ${L.v[k]}</span>`).join('')}</p>`
       : `<p class="small">${ctx.fp ? L.ovNoNagFp : L.ovNoNag}</p>`;
     return `<section class="panel ov" aria-labelledby="ov-h"><h2 id="ov-h">${L.ovTitle}</h2>${top}
       <div class="tbl-wrap"><table class="ovt${haveNag ? ' hn' : ''}"><thead><tr><th scope="col">#</th><th scope="col">${L.ovDeg}</th><th scope="col"><span class="dsk">${L.ovYou}</span><span class="mob">${haveNag ? `${L.thDiff}<small>${L.ovYouCut} ${yrLabel(LAST)}</small>` : `${L.ovYouCut} ${yrLabel(LAST)}`}</span></th>
@@ -1954,15 +1979,18 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     return !any(S.b1) && !any(S.b2) && ![f.gazt, f.eusk, f.langG, f.histG, f.modG].some(v => String(v || '').trim())
       && !S.adm.some(r => String(r.g || '').trim()) && !S.degrees.length && !S.custom.length;
   }
-  function resultsHTML() {
-    const L = t();
+  function ctxNow() {
     const fp = FP();
     const b = fp ? null : calcBN(), sf = calcSF();
     const bn = b ? b.bn : null;
     const nmc = fp ? parseG(S.fp.nmc) : null;
     const nau = fp ? (nmc != null && !isNaN(nmc) ? r3(nmc) : null) : bn != null && sf != null ? r3(0.6 * bn + 0.4 * sf) : null;
     const miss = isEmpty() ? [] : missingList();
-    const ctx = { bn, sf, nau, fp, cands: weighable(), prov: miss.length > 0 };
+    return { bn, sf, nau, fp, cands: weighable(), prov: miss.length > 0, miss };
+  }
+  function resultsHTML() {
+    const L = t();
+    const ctx = ctxNow(), { bn, sf, nau, fp, miss } = ctx;
     let warn = '';
     if (fp && nau != null && nau < 5) warn = `<div class="warnbox">${L.fpLow}</div>`;
     else if (sf != null && sf < 4) warn = `<div class="warnbox">${L.sfLow}</div>`;
@@ -2110,6 +2138,10 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     if (!el.dataset.bind || !(el.tagName === 'SELECT' || el.type === 'checkbox')) return;
     const am = el.dataset.bind.match(/^adm\.(\d+)\.s$/);
     if (am && S.adm[+am[1]] && S.adm[+am[1]].s !== el.value) { S.adm[+am[1]].g = ''; delete S.adm[+am[1]].l; }  // a grade belongs to its subject
+    const al = el.dataset.bind.match(/^adm\.(\d+)\.l$/);
+    if (al && S.adm[+al[1]]) delete S.adm[+al[1]].lAsk;
+    // the 1st foreign language now equals the chosen 2nd one: drop that choice and ask for it again
+    if (el.dataset.bind === 'sf.lang') for (const r of S.adm) if (r.s === L2 && r.l === el.value) { delete r.l; r.lAsk = true; }
     setPath(el.dataset.bind, el.type === 'checkbox' ? el.checked : el.value);
     if (el.dataset.bind === 'mota') fixMod();
     dropSample();
@@ -2260,6 +2292,6 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
   renderAll();
   booted = true;
   // expose the pure functions for quick checks
-  window.__sim = { calcBN, calcSF, bonusFor, weighable, admStatus, needSF, needAll, missingList, state: () => S, DEG };
+  window.__sim = { render: () => renderAll(), calcBN, calcSF, bonusFor, l2Lang, degStats: d => degStats(d, ctxNow()), weighable, admStatus, needSF, needAll, missingList, state: () => S, DEG };
 })();
 </script>
