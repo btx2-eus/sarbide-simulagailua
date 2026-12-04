@@ -268,6 +268,8 @@ table.ovt td.dcol .diff { font-size: 1.05rem; }
 .wi-live .vt { font-size: .76rem; text-align: right; }
 .wi-live .vt::before { width: 7px; height: 7px; }
 @media (min-width: 921px) { #wi-live { display: none; } }
+small.alt { display: block; font-size: .7rem; font-weight: 600; color: var(--muted); white-space: nowrap; }
+.ovt small.mob.alt { display: none; }
 .adj { display: block; font-size: .7rem; font-weight: 600; color: var(--warn); white-space: nowrap; }
 .flag { font-size: .7rem; color: var(--muted); margin-left: 2px; font-weight: 700; }
 ul.flags { list-style: none; margin: -4px 0 0; padding: 0; display: grid; gap: 2px; font-size: .8rem; color: var(--muted); }
@@ -358,6 +360,7 @@ details summary { cursor: pointer; color: var(--accent); font-weight: 700; }
   .ovt .mob { display: inline; }
   .ovt small.mob { display: block; font-size: .76rem; color: var(--muted); font-weight: 400; white-space: nowrap; }
   .ovt th .mob small { display: block; font-weight: 400; }
+  .ovt small.mob.alt { display: block; font-size: .68rem; }
   .ovt td.you .mob .diff { font-size: 1.02rem; }
   .ovt .dsk { display: none; }
   .ovt.hn .dcol { display: none; }
@@ -634,6 +637,8 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       thYear: 'Ikasturtea', thPlaces: 'Plazak', thCut: 'Ebaki-nota', thIn: 'Sartu?', thDiff: 'Aldea',
       cap: u => u ? `Kupo orokorra (Batxilergoa + LH), ${u} argitaratutako gutxieneko notak.` : 'Zuk sartutako ebaki-notak.',
       flagStar: 'Plazak ez ziren bete: 5 nahikoa zen.',
+      flagShort: { E: 'ezohikoa', S: '2. epea', P: 'LH lehentasunik gabe' }, enough5: '5 nahikoa',
+      cutNote: (f, v) => ({ E: `${v} ezohiko deialdian; ohikoan 5 nahikoa zen`, S: `${v} bigarren epean; lehenengoan 5 nahikoa zen`, P: `${v} lehentasunik gabeko LHrentzat; lehentasunarekin 5 nahikoa zen` })[f] || v,
       flagDiff: (eu, es) => `EHUren bi zerrendek ez datoz bat: ${eu} euskarazkoan eta ${es} gaztelaniazkoan. Altuena hartu dugu.`,
       flagE: v => `Ohiko deialdian plazak ez ziren bete (5 nahikoa). ${v} ezohiko deialdiko nota da.`,
       flagS: v => `Lehen epean plazak ez ziren bete (5 nahikoa). ${v} bigarren epeko nota da.`,
@@ -806,6 +811,8 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       thYear: 'Curso', thPlaces: 'Plazas', thCut: 'Nota de corte', thIn: '¿Entras?', thDiff: 'Diferencia',
       cap: u => u ? `Cupo general (Bachillerato + FP), notas mínimas publicadas por ${u}.` : 'Notas de corte introducidas por ti.',
       flagStar: 'Quedaron plazas libres: bastaba un 5.',
+      flagShort: { E: 'extraordinaria', S: '2.º plazo', P: 'FP sin prioridad' }, enough5: 'bastaba un 5',
+      cutNote: (f, v) => ({ E: `${v} en la extraordinaria; en la ordinaria bastaba un 5`, S: `${v} en el 2.º plazo; en el 1.º bastaba un 5`, P: `${v} para FP sin prioridad; con prioridad bastaba un 5` })[f] || v,
       flagDiff: (eu, es) => `Las dos listas de la EHU no coinciden: ${eu} en la de euskera y ${es} en la de castellano. Usamos la más alta.`,
       flagE: v => `En la convocatoria ordinaria quedaron plazas libres (bastaba un 5). ${v} es la nota de la extraordinaria.`,
       flagS: v => `En el primer plazo quedaron plazas libres (bastaba un 5). ${v} es la nota del segundo plazo.`,
@@ -1244,6 +1251,11 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
   // Effective cut-off: any flag means 5 was enough, except 'P' (all applicants with priority got in; c is the last FP
   // applicant without priority), which still applies to an FP student without priority for that degree.
   function effCut(y, d) { return y.f === 'P' && d && noPrio(d) ? y.c : y.f ? 5 : y.c; }
+  // A flagged year with a published figure that is not the cut that applies (5 was enough: 'E' extraordinary call,
+  // 'S' second round, 'P' FP without priority): the figure is shown, with why 5 is what counts.
+  const pubAlt = (h, d) => !!h && !!h.f && h.f !== '*' && h.c != null && h.c !== 5 && effCut(h, d) === 5;
+  const cutShown = (h, d) => pubAlt(h, d)
+    ? `${fmt(h.c)}<small class="alt">${t().flagShort[h.f] || h.f}</small><small class="alt">${t().enough5}</small>` : null;
 
   // ---------------------------------------------------------------- render: input sheet
   function gradeInput(id, val, extra = '') {
@@ -1648,7 +1660,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     if (c == null) return '';
     const df = nag - c;
     return `<div class="gap"><span class="diff ${df >= 0 ? 'pos' : 'neg'}">${df >= 0 ? '+' : '−'}${fmt(Math.abs(df))}</span>
-      <span>${(df >= 0 ? L.gapOver : L.gapUnder)(yrLabel(LAST), fmt(c))}${adj1(d) ? ` · ${L.adj1}` : ''}</span></div>`;
+      <span>${(df >= 0 ? L.gapOver : L.gapUnder)(yrLabel(LAST), pubAlt(h, d) ? L.cutNote(h.f, fmt(h.c)) : fmt(c))}${adj1(d) ? ` · ${L.adj1}` : ''}</span></div>`;
   }
   function degStats(d, ctx) {
     const bon = bonusFor(d, ctx.cands);
@@ -1674,7 +1686,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       const flag = (h.f ? `<sup class="flag">${h.f}</sup>` : '') + (h.d ? '<sup class="flag">≠</sup>' : '');
       const diff = nag != null ? nag - c : null;
       return `<tr class="${y === LAST ? 'last' : ''}"><td>${y}-${String((y + 1) % 100).padStart(2, '0')}</td><td class="num">${h.p ?? '—'}</td>
-        <td class="num">${fmt(c)}${flag}</td>
+        <td class="num">${pubAlt(h, d) ? `${fmt(h.c)}${flag}<small class="alt">${L.enough5}</small>` : `${fmt(c)}${flag}`}</td>
         <td>${inn == null ? '' : `<span class="mk ${inn}"${inn === 'm' ? ` title="${esc(L.mkMaybe)}"` : ''}>${{ y: '✓', n: '✗', m: '?' }[inn]}</span>`}</td>
         <td class="num">${diff == null ? '' : `<span class="diff ${diff >= 0 ? 'pos' : 'neg'}">${diff >= 0 ? '+' : '−'}${fmt(Math.abs(diff))}</span>`}</td></tr>`;
     }).join('');
@@ -1775,15 +1787,15 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     st.forEach(x => { if (x.cls in counts) counts[x.cls]++; });
     let star = false;
     const rows = st.map((x, i) => {
-      const h = x.d.h[LAST], c = effCut(h, x.d), fl = !!h.f && c === 5 && h.c !== 5;  // 'P' without priority keeps its cut
+      const h = x.d.h[LAST], c = effCut(h, x.d), alt = cutShown(h, x.d), fl = !alt && !!h.f && c === 5 && h.c !== 5;  // 'P' without priority keeps its cut
       if (fl) star = true;
       let col;
       if (x.nag != null) { const df = x.nag - c; col = `<span class="diff ${df >= 0 ? 'pos' : 'neg'}">${df >= 0 ? '+' : '−'}${fmt(Math.abs(df))}</span>`; }
       else col = ctx.fp ? needText(needNAU(c, x.bon.b)) : ctx.bn != null ? needText(needSF(c, ctx.bn, x.bon)) : L.missing;
       return `<tr><td class="rk">${rankOf(x.d)}</td>
         <td class="dn"><a href="#gradua-${i + 1}">${esc(nm(x.d))}</a><small>${placeOf(x.d)}${x.d.custom ? ` <span class="tag">${L.tagManual}</span>` : ''}${reqsOf(x.d.id).length || x.d.req ? ` <span class="tag req">${L.reqTag}</span>` : ''}${myCycle() && prioApplies(x.d) && !hasPrio(x.d, myCycle()) ? ` <span class="tag req">${L.tagNoPrio}</span>` : ''}</small></td>
-        <td class="num you">${x.nag == null ? L.missing : `<span class="dsk">${fmt(x.nag)}</span><span class="mob">${col}</span><small class="mob">${fmt(x.nag)} / ${fmt(c)}${fl ? '<sup class="flag">*</sup>' : ''}</small>`}${x.nag != null && ctx.prov ? `<small>${L.prov}</small>` : ''}</td>
-        <td class="num cut">${fmt(c)}${fl ? '<sup class="flag">*</sup>' : ''}${adjTag(x.d)}${finTag(x.d)}${(tr => tr ? `<span class="tr ${tr.sl > 0 ? 'up' : 'down'}" title="${tr.sl > 0 ? L.trUp : L.trDown}" aria-label="${tr.sl > 0 ? L.trUp : L.trDown}">${tr.sl > 0 ? '▲' : '▼'}</span>` : '')(trendOf(x.d))}</td>
+        <td class="num you">${x.nag == null ? L.missing : `<span class="dsk">${fmt(x.nag)}</span><span class="mob">${col}</span><small class="mob">${fmt(x.nag)} / ${alt ? `${fmt(h.c)}</small><small class="mob alt">${L.flagShort[h.f] || h.f}</small><small class="mob alt">${L.enough5}` : `${fmt(c)}${fl ? '<sup class="flag">*</sup>' : ''}`}</small>`}${x.nag != null && ctx.prov ? `<small>${L.prov}</small>` : ''}</td>
+        <td class="num cut">${alt || fmt(c) + (fl ? '<sup class="flag">*</sup>' : '')}${adjTag(x.d)}${finTag(x.d)}${(tr => tr ? `<span class="tr ${tr.sl > 0 ? 'up' : 'down'}" title="${tr.sl > 0 ? L.trUp : L.trDown}" aria-label="${tr.sl > 0 ? L.trUp : L.trDown}">${tr.sl > 0 ? '▲' : '▼'}</span>` : '')(trendOf(x.d))}</td>
         <td class="num dcol">${col}</td>
         ${haveNag ? `<td class="res">${x.nag == null ? '' : `<span class="vt v-${x.cls}">${L.v[x.cls]}</span><span class="mini">${L.histShort(x.k + x.km, x.ys.length)}</span>`}</td>` : ''}</tr>`;
     }).join('');
@@ -2194,7 +2206,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     listIdx = 0;
     const L = t();
     ul.innerHTML = listItems.length
-      ? listItems.map((d, i) => `<li role="option" id="deg-opt-${i}" aria-selected="${i === 0}"><button type="button" data-act="adddeg" data-v="${d.id}" class="${i === 0 ? 'on' : ''}"><span>${esc(nm(d))}</span><span class="meta">${placeOf(d)} · ${fmt(effCut(d.h[LAST], d))}${adj1(d) ? ` (${t().adj1})` : ''}</span></button></li>`).join('')
+      ? listItems.map((d, i) => `<li role="option" id="deg-opt-${i}" aria-selected="${i === 0}"><button type="button" data-act="adddeg" data-v="${d.id}" class="${i === 0 ? 'on' : ''}"><span>${esc(nm(d))}</span><span class="meta">${placeOf(d)} · ${pubAlt(d.h[LAST], d) ? `${fmt(d.h[LAST].c)} (${t().flagShort[d.h[LAST].f] || d.h[LAST].f})` : fmt(effCut(d.h[LAST], d))}${adj1(d) ? ` (${t().adj1})` : ''}</span></button></li>`).join('')
       : `<li class="empty">${L.noMatch}</li>`;
     ul.hidden = false;
     inp.setAttribute('aria-expanded', 'true');
