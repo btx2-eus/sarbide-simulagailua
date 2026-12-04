@@ -279,6 +279,7 @@ ul.flags b { color: var(--ink); margin-right: 2px; }
 .vp { display: inline-block; font-size: .78rem; font-weight: 700; padding: 2px 8px; border-radius: 6px; white-space: nowrap; }
 .mini { font-size: .76rem; color: var(--muted); }
 .ovsum { display: flex; flex-wrap: wrap; gap: 6px; }
+.caveat { margin: 0 0 10px; padding: 2px 0 2px 10px; border-left: 3px solid var(--accent-mid); font-size: .84rem; color: var(--muted); max-width: 62ch; }
 table.ovt { width: 100%; border-collapse: collapse; font-size: .9rem; }
 table.ovt th, table.ovt td { padding: 9px 6px; border-bottom: 1px solid var(--line); text-align: right; vertical-align: middle; }
 table.ovt th { font-size: .78rem; color: var(--muted); font-weight: 600; white-space: nowrap; border-bottom-color: var(--line-strong); }
@@ -387,6 +388,8 @@ details summary { cursor: pointer; color: var(--accent); font-weight: 700; }
 .formula { font-family: var(--f-mono); font-size: .84rem; background: var(--bg); padding: 9px 11px; border-radius: var(--r-s); overflow-x: auto; white-space: nowrap; }
 footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); font-size: .82rem; color: var(--muted); display: grid; gap: 6px; }
 footer a { color: var(--accent); }
+.srcall summary { cursor: pointer; color: var(--accent); width: fit-content; }
+.srcall ul { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 4px; }
 
 .via { display: grid; gap: 6px; padding-top: 16px; }
 .via .seg { display: flex; background: var(--surface-2); }
@@ -536,7 +539,7 @@ footer a { color: var(--accent); }
       needFpB: c => `Onarpen-fasean<small>bi ikasgaitan, haztapenak: ${c}</small>`,
       needFpNote: '“Onarpen-fasean”: zure zikloaren notarekin, gradu honetan gehien haztatzen duten bi ikasgaietan atera beharko zenukeena.',
       needNo: 'ez da behar', needFp5: 'gutxienez 5',
-      ovNeedFp: 'Zikloa behar', ovNoNagFp: 'Zikloaren nota sartzean, hemen ikusiko duzu gradu bakoitzean sartuko zinatekeen. Bitartean, “Zikloa behar”: azken ebaki-notara iristeko behar duzun zikloaren nota, orain dituzun haztapenekin.',
+      ovNeedFp: 'Zikloa behar', ovNoNagFp: 'Zikloaren nota sartzean, hemen ikusiko duzu gradu bakoitzeko ebaki-notara iristen zinen. Bitartean, “Zikloa behar”: azken ebaki-notara iristeko behar duzun zikloaren nota, orain dituzun haztapenekin.',
       fpPrio: r => `Lehentasuna: zure zikloaren lanbide-familia gradu honen jakintza-adarrari (${r}) lotuta badago, lehentasuna duzu; bestela, lehentasuna dutenen ondoren sartzen zara.`,
       fpPrioLink: u => `Familiak eta adarrak (${u})`,
       ramak: { 1: 'Arte eta Humanitateak', 2: 'Zientziak', 3: 'Osasun Zientziak', 4: 'Gizarte eta Lege Zientziak', 5: 'Ingeniaritza eta Arkitektura' },
@@ -636,7 +639,7 @@ footer a { color: var(--accent); }
       adjFin: v => `azkena: ${v}`, adjFinL: (y, v) => `${y}an, azken adjudikazioan: ${v}.`,
       mkMaybe: 'Ebaki-nota berdintzen duzu, baina lehentasunik gabe: lehentasuna dutenak zure aurretik doaz.',
       yearsKm: (k, n) => `Argitaratutako ebaki-nota berdintzen edo gainditzen duzu ${n}tik ${k} ikasturtetan, baina lehentasunik gabe: lehentasuna dutenak zure aurretik doaz, eta plazak soberan geratu ziren ala ez ez du ebaki-notak esaten.`,
-      thYear: 'Ikasturtea', thPlaces: 'Plazak', thCut: 'Ebaki-nota', thIn: 'Sartu?', thDiff: 'Aldea',
+      thYear: 'Ikasturtea', thPlaces: 'Plazak', thCut: 'Ebaki-nota', thIn: 'Ebaki-notara iritsiko zinen?', thDiff: 'Aldea',
       cap: u => u ? `Kupo orokorra (Batxilergoa + LH), ${u} argitaratutako gutxieneko notak.` : 'Zuk sartutako ebaki-notak.',
       flagStar: 'Plazak ez ziren bete: 5 nahikoa zen.',
       flagShort: { E: 'ezohikoa', S: '2. epea', P: 'LH lehentasunik gabe' }, enough5: '5 nahikoa',
@@ -647,7 +650,7 @@ footer a { color: var(--accent); }
       flagP: v => `Lehentasuna zuten guztiak sartu ziren (5 nahikoa). ${v} lehentasunik gabeko LHko azken onartuaren nota da: zure zikloak gradu honetan lehentasunik ez badu, hori da zure ebakia.`,
       legYou: 'Zure nota', legLast: `${LAST}-${(LAST + 1) % 100}`, legOld: 'Aurreko urteak', legBand: 'Bost urteetako tartea',
       ovTitle: 'Zure zerrenda', ovDeg: 'Gradua', ovYou: 'Zure nota', ovCut: 'Ebaki-nota', ovNeed: 'SF behar', ovRes: 'Emaitza',
-      ovNoNag: 'USaPeko notak sartzean, hemen ikusiko duzu gradu bakoitzean sartuko zinatekeen. Bitartean, “SF behar”: azken ebaki-notara iristeko sarbide-fasean behar duzuna, orain dituzun haztapenekin.',
+      ovNoNag: 'USaPeko notak sartzean, hemen ikusiko duzu gradu bakoitzeko ebaki-notara iristen zinen. Bitartean, “SF behar”: azken ebaki-notara iristeko sarbide-fasean behar duzuna, orain dituzun haztapenekin.',
       ovStar: '* Plazak ez ziren bete: 5 nahikoa zen.',
       subjTitle: 'Zein ikasgai aurkeztu onarpen-fasean?',
       subjBest: (list, k, n) => `Gradu gehien estaltzen dizkizuten ikasgaiak: <b>${list}</b>. Horrela, haztapen osoa (0,2 + 0,2) lortuko zenuke <b>${k}/${n}</b> gradutan.`,
@@ -684,6 +687,9 @@ footer a { color: var(--accent); }
       cNote: 'Zuk sartutako datuekin kalkulatuta: egiaztatu iturrian. Unibertsitate horretako aurre-matrikula bereizia da, EHUkoaz gain egin behar da.',
       oUni: (u, url) => `${u}: zure sarbide-nota bera da, baina haztapenak eta ebaki-notak unibertsitate honenak dira. Aurre-matrikula bereizia da: <a href="${url}" target="_blank" rel="noopener">informazioa</a>.`,
       tagManual: 'eskuz', srcCutsU: 'ebaki-notak', srcWU: 'haztapenak',
+      srcAll: n => `Iturri guztiak (${n} unibertsitate edo barruti)`, srcGuideU: 'sarbide-gida', srcPrein: 'aurre-matrikula',
+      srcFpAcc: 'LHtik sarbidea', srcFam: 'LHko familiak eta adarrak (PDF)', srcReq: 'baldintza gehigarriak', srcFpPrio: 'LHrako arauak',
+      caveat: 'Orientaziorako simulazioa: zure nota aurreko urteetako ebaki-notekin alderatzen du. Onarpena plaza kopuruaren, eskaeraren, deialdiaren eta lehentasunen araberakoa ere bada. Gradu bat baztertu aurretik, begiratu informazio ofiziala.',
       howT1: 'Nola kalkulatzen da?', howT2: 'Nola irakurri emaitza', howT3: 'Kontuan izan',
       how1: [
         'Batxilergoko nota (BN): BTX1 eta BTX2ko ikasgai guztien batez bestekoa (Erlijioa kanpo), bi hamartarrekin.',
@@ -719,7 +725,7 @@ footer a { color: var(--accent); }
       needFpB: c => `En la fase de admisión<small>en dos materias, ponderaciones: ${c}</small>`,
       needFpNote: '«En la fase de admisión»: lo que necesitarías, con tu nota del ciclo, en las dos materias que más ponderan en este grado.',
       needNo: 'no hace falta', needFp5: 'mínimo 5',
-      ovNeedFp: 'Ciclo necesario', ovNoNagFp: 'Cuando metas la nota del ciclo verás aquí si habrías entrado en cada grado. Mientras tanto, «Ciclo necesario»: la nota del ciclo que necesitas para llegar al último corte, con tus ponderaciones actuales.',
+      ovNeedFp: 'Ciclo necesario', ovNoNagFp: 'Cuando metas la nota del ciclo verás aquí si alcanzabas el corte de cada grado. Mientras tanto, «Ciclo necesario»: la nota del ciclo que necesitas para llegar al último corte, con tus ponderaciones actuales.',
       fpPrio: r => `Prioridad: si la familia profesional de tu ciclo está vinculada a la rama de este grado (${r}), tienes prioridad; si no, entras después de quienes la tienen.`,
       fpPrioLink: u => `Familias y ramas (${u})`,
       ramak: { 1: 'Artes y Humanidades', 2: 'Ciencias', 3: 'Ciencias de la Salud', 4: 'Ciencias Sociales y Jurídicas', 5: 'Ingeniería y Arquitectura' },
@@ -816,7 +822,7 @@ footer a { color: var(--accent); }
       adjFin: v => `última: ${v}`, adjFinL: (y, v) => `En ${y}, en la última adjudicación: ${v}.`,
       mkMaybe: 'Igualas el corte, pero sin prioridad: quienes la tienen van por delante.',
       yearsKm: (k, n) => `Igualas o superas el corte publicado en ${k} de ${n} ${n === 1 ? 'curso' : 'cursos'}, pero sin prioridad: quienes la tienen van por delante y el corte no dice si sobraron plazas.`,
-      thYear: 'Curso', thPlaces: 'Plazas', thCut: 'Nota de corte', thIn: '¿Entras?', thDiff: 'Diferencia',
+      thYear: 'Curso', thPlaces: 'Plazas', thCut: 'Nota de corte', thIn: '¿Alcanzabas el corte?', thDiff: 'Diferencia',
       cap: u => u ? `Cupo general (Bachillerato + FP), notas mínimas publicadas por ${u}.` : 'Notas de corte introducidas por ti.',
       flagStar: 'Quedaron plazas libres: bastaba un 5.',
       flagShort: { E: 'extraordinaria', S: '2.º plazo', P: 'FP sin prioridad' }, enough5: 'bastaba un 5',
@@ -827,7 +833,7 @@ footer a { color: var(--accent); }
       flagP: v => `Entraron todas las personas con prioridad (bastaba un 5). ${v} es la nota de la última persona admitida de FP sin prioridad: si tu ciclo no tiene prioridad en este grado, ese es tu corte.`,
       legYou: 'Tu nota', legLast: `${LAST}-${(LAST + 1) % 100}`, legOld: 'Años anteriores', legBand: 'Rango de los cinco años',
       ovTitle: 'Tu lista', ovDeg: 'Grado', ovYou: 'Tu nota', ovCut: 'Corte', ovNeed: 'FA necesaria', ovRes: 'Resultado',
-      ovNoNag: 'Cuando metas las notas de la PAU verás aquí si habrías entrado en cada grado. Mientras tanto, «FA necesaria»: lo que necesitas en la fase de acceso para llegar al último corte, con tus ponderaciones actuales.',
+      ovNoNag: 'Cuando metas las notas de la PAU verás aquí si alcanzabas el corte de cada grado. Mientras tanto, «FA necesaria»: lo que necesitas en la fase de acceso para llegar al último corte, con tus ponderaciones actuales.',
       ovStar: '* Quedaron plazas libres: bastaba un 5.',
       subjTitle: '¿Qué materias presentar en la fase de admisión?',
       subjBest: (list, k, n) => `Materias que más grados te cubren: <b>${list}</b>. Así tendrías la ponderación completa (0,2 + 0,2) en <b>${k}/${n}</b> grados.`,
@@ -864,6 +870,9 @@ footer a { color: var(--accent); }
       cNote: 'Calculado con los datos que has introducido: compruébalos en la fuente. La preinscripción en esa universidad es aparte y hay que hacerla además de la de la EHU.',
       oUni: (u, url) => `${u}: tu nota de acceso es la misma, pero las ponderaciones y notas de corte son las de esta universidad. La preinscripción es aparte: <a href="${url}" target="_blank" rel="noopener">información</a>.`,
       tagManual: 'a mano', srcCutsU: 'notas de corte', srcWU: 'ponderaciones',
+      srcAll: n => `Todas las fuentes (${n} universidades o distritos)`, srcGuideU: 'guía de acceso', srcPrein: 'preinscripción',
+      srcFpAcc: 'acceso desde FP', srcFam: 'familias y ramas de FP (PDF)', srcReq: 'requisitos adicionales', srcFpPrio: 'normas para FP',
+      caveat: 'Simulación orientativa: compara tu nota con los cortes de años anteriores. La admisión depende también de las plazas, la demanda, la convocatoria y las prioridades. Antes de descartar un grado, consulta la información oficial.',
       howT1: '¿Cómo se calcula?', howT2: 'Cómo leer el resultado', howT3: 'Ten en cuenta',
       how1: [
         'Nota de bachillerato (NB): media de todas las materias de 1.º y 2.º (sin Religión), con dos decimales.',
@@ -1823,7 +1832,7 @@ footer a { color: var(--accent); }
     const top = haveNag
       ? `<p class="ovsum">${['good', 'ok', 'nopri', 'late', 'warn', 'bad'].filter(k => counts[k]).map(k => `<span class="vp v-${k}">${counts[k]} · ${L.v[k]}</span>`).join('')}</p>`
       : `<p class="small">${ctx.fp ? L.ovNoNagFp : L.ovNoNag}</p>`;
-    return `<section class="panel ov" aria-labelledby="ov-h"><h2 id="ov-h">${L.ovTitle}</h2>${top}
+    return `<section class="panel ov" aria-labelledby="ov-h"><h2 id="ov-h">${L.ovTitle}</h2><p class="caveat">${L.caveat}</p>${top}
       <div class="tbl-wrap"><table class="ovt${haveNag ? ' hn' : ''}"><thead><tr><th scope="col">#</th><th scope="col">${L.ovDeg}</th><th scope="col"><span class="dsk">${L.ovYou}</span><span class="mob">${haveNag ? `${L.thDiff}<small>${L.ovYouCut} ${yrLabel(LAST)}</small>` : `${L.ovYouCut} ${yrLabel(LAST)}`}</span></th>
       <th scope="col" class="cut">${L.ovCut} ${yrLabel(LAST)}</th><th scope="col" class="dcol">${haveNag ? L.thDiff : ctx.fp ? L.ovNeedFp : L.ovNeed}</th>${haveNag ? `<th scope="col">${L.ovRes}</th>` : ''}</tr></thead>
       <tbody>${rows}</tbody></table></div>${star ? `<p class="small">${L.ovStar}</p>` : ''}</section>`;
@@ -2025,6 +2034,19 @@ footer a { color: var(--accent); }
   }
 
   // ---------------------------------------------------------------- page
+  // every source the data comes from, one line per university (the line above lists only the EHU's and the chosen ones)
+  let srcOpen = false;
+  function allSourcesHTML() {
+    const L = t(), a = (href, txt) => href ? `<a href="${esc(href)}" target="_blank" rel="noopener">${txt}</a>` : '';
+    const line = (name, links) => `<li><b>${esc(name)}</b>: ${links.filter(Boolean).join(' · ')}</li>`;
+    const others = Object.keys(UNIS).filter(u => u !== 'ehu').sort((x, y) => uniName(x).localeCompare(uniName(y), S.lang));
+    const u = UNIS.ehu.src;
+    const ehu = line(uniName('ehu'), [a(D.sources.cuts, L.srcCutsU), a(D.sources.weights, L.srcWU), a(D.sources.guide, L.srcGuideU), a(u.prein, L.srcPrein),
+      a(FP_URL, L.srcFpAcc), a(D.sources.cycles, L.srcFam), a(REQ_URL, L.srcReq)]);
+    const rest = others.map(k => { const s = UNIS[k].src;
+      return line(uniName(k), [a(s.cuts, L.srcCutsU), a(s.weights, L.srcWU), a(s.prein, L.srcPrein), a(UNIS[k].fpSrc, L.srcFpPrio)]); }).join('');
+    return `<details class="srcall"${srcOpen ? ' open' : ''}><summary>${L.srcAll(others.length + 1)}</summary><ul>${ehu}${rest}</ul></details>`;
+  }
   function howHTML() {
     const L = t();
     const li = a => `<ul>${a.map(x => `<li>${x}</li>`).join('')}</ul>`;
@@ -2034,6 +2056,7 @@ footer a { color: var(--accent); }
       <div><h3>${L.howT3}</h3>${li(L.how3)}</div></section>
       <footer><span>${L.disclaimer} ${L.saved}</span>
       <span>${L.src}: <a href="${D.sources.cuts}" target="_blank" rel="noopener">${L.srcCuts}</a> · <a href="${D.sources.weights}" target="_blank" rel="noopener">${L.srcW}</a> · <a href="${D.sources.guide}" target="_blank" rel="noopener">${L.srcGuide}</a>${[...new Set(S.degrees.map(id => uniOf(DEG[id])).filter(u => u !== 'ehu'))].map(u => ` · ${esc(uShort(u))}: <a href="${UNIS[u].src.cuts}" target="_blank" rel="noopener">${L.srcCutsU}</a>, <a href="${UNIS[u].src.weights}" target="_blank" rel="noopener">${L.srcWU}</a>`).join('')}</span>
+      ${allSourcesHTML()}
       <span class="author">${L.author}: Luken San Sebastián · <a href="mailto:luken@lasalledonostia.com">luken@lasalledonostia.com</a> · ${L.license}: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.${S.lang === 'eu' ? 'eu' : 'es'}" target="_blank" rel="noopener license">CC BY-NC-SA 4.0</a></span></footer>`;
   }
   const app = document.getElementById('app');
@@ -2148,6 +2171,7 @@ footer a { color: var(--accent); }
     if (n) n.focus();
   });
   app.addEventListener('submit', e => e.preventDefault());
+  app.addEventListener('toggle', e => { if (e.target.classList && e.target.classList.contains('srcall')) srcOpen = e.target.open; }, true);
   app.addEventListener('click', e => {
     const b = e.target.closest('[data-act]');
     if (!b) {
