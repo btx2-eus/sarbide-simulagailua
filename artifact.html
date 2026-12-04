@@ -147,7 +147,8 @@ input.g.low { border-color: var(--warn); }
 
 /* degree picker */
 .picker { position: relative; min-width: 0; }
-.find { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin: 10px 0 4px; }
+.chips.comms { margin-top: -4px; padding: 8px 0 0 12px; border-left: 2px solid var(--line-strong); }
+.chips.comms .chip { font-size: .78rem; padding: 3px 10px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 10px; }
 .chip { border: 1px solid var(--line-strong); background: var(--bg); border-radius: 999px; padding: 4px 12px; font-size: .82rem; font-weight: 600; cursor: pointer; color: var(--muted); }
 .chip:hover { color: var(--ink); }
@@ -563,7 +564,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       b1: '1. maila (BTX1)', b2: '2. maila (BTX2)',
       modeAvg: 'Batez bestekoa', modeRows: 'Ikasgaiz ikasgai',
       fold: 'Tolestu', unfold: 'Ikasgaiak ikusi', foldSum: (n, a) => `${n} ikasgai · batez bestekoa <b class="num">${a}</b>`,
-      filterL: 'Non bilatu', filterAll: 'Unibertsitate guztiak', filterEhu: 'EHU osoa', filterOther: 'Beste erkidegoak',
+      filterL: 'Non bilatu', filterState: 'Estatua', filterAllComms: 'Erkidego guztiak', filterOther: 'Beste erkidegoak',
       gapOver: (y, c) => `${y}ko ebaki-notaren gainetik (${c})`, gapUnder: (y, c) => `${y}ko ebaki-notaren azpitik (${c})`,
       wiLive: y => `Zure graduak, ${y}ko ebaki-notarekin alderatuta:`,
       itinL: 'Ikastetxeko ibilbideak: sakatu eta modalitateko ikasgaiak jarriko dira (gero alda ditzakezu).', itinAuk: 'Hautazkoak', or: 'edo',
@@ -738,7 +739,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
       b1: '1.º (BTX1)', b2: '2.º (BTX2)',
       modeAvg: 'Media', modeRows: 'Materia a materia',
       fold: 'Plegar', unfold: 'Ver materias', foldSum: (n, a) => `${n} materias · media <b class="num">${a}</b>`,
-      filterL: 'Dónde buscar', filterAll: 'Todas las universidades', filterEhu: 'Toda la EHU', filterOther: 'Otras comunidades',
+      filterL: 'Dónde buscar', filterState: 'Estado', filterAllComms: 'Todas las comunidades', filterOther: 'Otras comunidades',
       gapOver: (y, c) => `por encima del corte ${y} (${c})`, gapUnder: (y, c) => `por debajo del corte ${y} (${c})`,
       wiLive: y => `Tus grados frente al corte ${y}:`,
       itinL: 'Itinerarios del centro: pulsa uno y se ponen las materias de modalidad (luego puedes cambiarlas).', itinAuk: 'Optativas', or: 'o',
@@ -1375,12 +1376,10 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
     <section class="sec" id="sec-degs" aria-labelledby="h-s4">
       <h2 id="h-s4"><span class="step" aria-hidden="true">${fp ? '03' : '04'}</span>${L.s4} <span class="small num">${degCount()}</span></h2>
       <p class="hint">${L.s4hint}</p>
-      <div class="find">
-        <div class="picker">
-          <input type="search" id="deg-search" role="combobox" aria-autocomplete="list" aria-expanded="false" placeholder="${esc(L.search)}" autocomplete="off" aria-label="${esc(L.search)}" aria-controls="deg-list" ${allFull() ? 'disabled' : ''}>
-          <ul class="list" id="deg-list" role="listbox" hidden></ul>
-        </div>
-        <select id="deg-filter" aria-label="${esc(L.filterL)}">${filterOpts()}</select>
+      ${placeChips()}
+      <div class="picker">
+        <input type="search" id="deg-search" role="combobox" aria-autocomplete="list" aria-expanded="false" placeholder="${esc(L.search)}" autocomplete="off" aria-label="${esc(L.search)}" aria-controls="deg-list" ${allFull() ? 'disabled' : ''}>
+        <ul class="list" id="deg-list" role="listbox" hidden></ul>
       </div>
       ${uniFull('ehu') ? `<p class="hint">${L.full}</p>` : ''}
       ${pickedHTML()}
@@ -1389,12 +1388,14 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
   }
 
   const allFull = () => ['ehu', ...PACKS].every(uniFull);
-  // where to search: everywhere, the EHU (whole or one campus) or one other community's pack
-  function filterOpts() {
-    const L = t(), o = (v, txt) => `<option value="${v}"${campusFilter === v ? ' selected' : ''}>${esc(txt)}</option>`;
+  // where to search: everywhere, one EHU campus, or the rest of the state (all other communities, or one of them,
+  // whose chips only show once «State» is chosen, so the row stays short)
+  function placeChips() {
+    const L = t(), chip = (v, txt, on) => `<button type="button" class="chip" data-act="campus" data-v="${v}" aria-pressed="${on}">${esc(txt)}</button>`;
+    const state = campusFilter === 'state' || campusFilter.startsWith('u:');
     const others = [...PACKS].sort((a, b) => uShort(a).localeCompare(uShort(b), S.lang === 'es' ? 'es' : 'eu'));
-    return o('all', L.filterAll) + `<optgroup label="EHU">${o('u:ehu', L.filterEhu)}${['araba', 'bizkaia', 'gipuzkoa'].map(c => o(c, L.campus[c])).join('')}</optgroup>`
-      + (others.length ? `<optgroup label="${esc(L.filterOther)}">${others.map(u => o('u:' + u, uShort(u))).join('')}</optgroup>` : '');
+    return `<div class="chips" role="group" aria-label="${esc(L.filterL)}">${chip('all', L.all, campusFilter === 'all')}${['araba', 'bizkaia', 'gipuzkoa'].map(c => chip(c, L.campus[c], campusFilter === c)).join('')}${others.length ? chip('state', L.filterState, state) : ''}</div>`
+      + (state && others.length ? `<div class="chips comms" role="group" aria-label="${esc(L.filterOther)}">${chip('state', L.filterAllComms, campusFilter === 'state')}${others.map(u => chip('u:' + u, uShort(u), campusFilter === 'u:' + u)).join('')}</div>` : '');
   }
   // chosen degrees, one ordered list per university (the order is that university's preinscription order)
   function pickedHTML() {
@@ -2094,11 +2095,6 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
   // selects and checkboxes change the form's structure, so they re-render everything
   app.addEventListener('change', e => {
     const el = e.target;
-    if (el.id === 'deg-filter') {
-      campusFilter = el.value; renderAll();
-      const s = document.getElementById('deg-search'); if (s && !s.disabled) { s.focus(); showList(); }
-      return;
-    }
     if (!el.dataset.bind || !(el.tagName === 'SELECT' || el.type === 'checkbox')) return;
     const am = el.dataset.bind.match(/^adm\.(\d+)\.s$/);
     if (am && S.adm[+am[1]] && S.adm[+am[1]].s !== el.value) { S.adm[+am[1]].g = ''; delete S.adm[+am[1]].l; }  // a grade belongs to its subject
@@ -2187,7 +2183,7 @@ window.EHU_DATA = {"years":[2022,2023,2024,2025,2026],"subjects":[{"id":"musika_
   function matches(q) {
     const f = fold(q.trim());
     return D.degrees.filter(d => !S.degrees.includes(d.id) && !uniFull(uniOf(d))
-      && (campusFilter === 'all' || (campusFilter.startsWith('u:') ? uniOf(d) === campusFilter.slice(2) : uniOf(d) === 'ehu' && d.campus === campusFilter))
+      && (campusFilter === 'all' || (campusFilter === 'state' ? uniOf(d) !== 'ehu' : campusFilter.startsWith('u:') ? uniOf(d) === campusFilter.slice(2) : uniOf(d) === 'ehu' && d.campus === campusFilter))
       && (!f || fold(d.eus).includes(f) || fold(d.cas).includes(f)))
       .sort((a, b) => nm(a).localeCompare(nm(b), S.lang));
   }
